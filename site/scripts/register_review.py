@@ -32,7 +32,19 @@ def full_question_text(question):
 
 def register(question_id, reason, before, after, source_url=None, kind='題目訂正確認', root=ROOT):
     data = json.loads((root/'site/dist/data.json').read_text())
-    question = next(q for q in data['questions'] if q['id'] == question_id)
+    question = next((q for q in data['questions'] if q['id'] == question_id), None)
+    if question is None:
+        parent, question = next(
+            (page, child)
+            for page in data['questions']
+            for child in (page.get('groupQuestions') or [])
+            if child['id'] == question_id
+        )
+        question = dict(question)
+        if not question.get('passage'):
+            question['passage'] = parent.get('passage', '')
+        if not question.get('questionFigures'):
+            question['questionFigures'] = parent.get('questionFigures', [])
     if not source_url:
         source_url = next(s['url'] for s in data['sources'] if s['id'] == question['sourceId'])
     url = urlsplit(source_url)

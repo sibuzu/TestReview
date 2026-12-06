@@ -1,0 +1,2054 @@
+錯題解析 C到A
+https://chatgpt.com/share/6b15195a-94a0-83e8-b978-e6959404058c
+
+[user 2026-12-06T16:02:04.156571+08:00]
+[使用者原卷附件 01]
+1@錯題C → A
+
+[assistant 2026-12-06T16:02:08.160250+08:00]
+# @錯題｜融合模式 v2.1
+理化｜P.149 第1題｜反應速率與接觸面積
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+## 一、原題核心
+
+利用不同形狀的胡蘿蔔與雙氧水進行實驗，記錄反應開始 **5 分鐘內**所收集到的氧氣體積。
+
+<card gap={2}>
+  <title size="md">實驗結果</title>
+  <caption>反應開始 5 分鐘內收集的氧氣量（mL）</caption>
+  {#each [{n:"泥狀",v:395},{n:"丁塊",v:48},{n:"片狀",v:63},{n:"絲狀",v:328},{n:"薄片",v:180}] as d}
+    <row align="center">
+      <box width="44px"><text size="sm">{d.n}</text></box>
+      <box flex={1}>
+        <box height={24} radius="sm" background="#E48B42" width={`${d.v/395*100}%`}/>
+      </box>
+      <box width="60px"><text textAlign="end" tabularNums={true}>{d.v} mL</text></box>
+    </row>
+  {/each}
+  <divider/>
+  <caption>相同時間內，泥狀胡蘿蔔產生的氧氣最多，丁塊最少。</caption>
+</card>
+
+## 二、5 秒解題入口
+
+看到「改變胡蘿蔔形狀」＋「固定5分鐘」：
+
+- 改變形狀 → 改變接觸面積。
+- 固定時間比較氧氣量 → 比較反應速率。
+
+因此直接選 **A**。
+
+## 三、四選項解析
+
+| 原題選項 | 判斷與原因 |
+|---|---|
+| (A) 本實驗是在探討胡蘿蔔接觸面積與反應速率的關係 | <text color="success">正確。</text>改變形狀，比較相同時間內的產氣量。 |
+| (B) 本實驗是在探討胡蘿蔔濃度與產生氧氣體積多寡的關係 | <text color="danger">錯誤。</text>改變的是形狀，不是濃度。 |
+| (C) 若改變步驟一中所加入水量的多寡，並不會影響表中的實驗數值 | <text color="danger">錯誤。</text>水量會影響混合後的雙氧水濃度，可能改變反應速率。 |
+| (D) 胡蘿蔔為本實驗的反應物，且接觸面積愈大，氧氣的最終總產量愈多 | <text color="danger">錯誤。</text>胡蘿蔔中的酵素扮演催化劑角色，催化劑不會增加理論最終產量。 |
+
+## 四、核心觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 210" width="100%">
+    <rect x="12" y="5" width="150" height="193" rx="10" fill="#F2A65A" opacity=".09"/>
+    <rect x="178" y="5" width="150" height="193" rx="10" fill="#F2A65A" opacity=".09"/>
+    <text x="87" y="25" fontSize="13" fill="currentColor" textAnchor="middle" fontWeight="bold">丁塊狀胡蘿蔔</text>
+    <text x="253" y="25" fontSize="13" fill="currentColor" textAnchor="middle" fontWeight="bold">磨成泥狀</text>
+    <path d="M23 65 L23 136 Q23 149 36 149 H138 Q151 149 151 136 V65" stroke="#8295A8" strokeWidth="2" fill="none"/>
+    <path d="M189 65 L189 136 Q189 149 202 149 H304 Q317 149 317 136 V65" stroke="#8295A8" strokeWidth="2" fill="none"/>
+    <rect x="24" y="80" width="126" height="67" fill="#80C7EC" opacity=".24"/>
+    <rect x="190" y="80" width="126" height="67" fill="#80C7EC" opacity=".24"/>
+    {#each [[39,112],[74,112],[109,112]] as p}
+      <rect x={p[0]} y={p[1]} width="27" height="28" fill="#E98A35" stroke="#BC6828" rx="2"/>
+    {/each}
+    {#each Array.from({length:32},(_,i)=>[198+(i%8)*15,110+Math.floor(i/8)*10]) as p}
+      <circle cx={p[0]} cy={p[1]} r="4" fill="#E98A35"/>
+    {/each}
+    {#each [[52,100,4],[91,88,4],[121,103,3]] as p}
+      <circle cx={p[0]} cy={p[1]} r={p[2]} stroke="#54A7CE" fill="none" strokeWidth="1.5"/>
+    {/each}
+    {#each Array.from({length:20},(_,i)=>[199+(i%5)*26+Math.floor(i/5)*2,49+Math.floor(i/5)*15]) as p}
+      <circle cx={p[0]} cy={p[1]} r="4" stroke="#54A7CE" fill="none" strokeWidth="1.5"/>
+    {/each}
+    <text x="87" y="169" textAnchor="middle" fontSize="12" fill="currentColor">接觸面積小</text>
+    <text x="253" y="169" textAnchor="middle" fontSize="12" fill="currentColor">接觸面積大</text>
+    <text x="87" y="187" textAnchor="middle" fontSize="13" fill="#D97706" fontWeight="bold">反應較慢</text>
+    <text x="253" y="187" textAnchor="middle" fontSize="13" fill="#16A34A" fontWeight="bold">反應較快</text>
+  </svg>
+  <caption>接觸面積愈大，酵素與雙氧水接觸的機會愈多，反應速率愈快。</caption>
+</card>
+
+雙氧水分解反應：
+
+\[
+2H_2O_2\xrightarrow{\text{催化劑}}2H_2O+O_2
+\]
+
+## 五、誤選 C 與正解 A 的決勝點
+
+本題最需要釐清的是**實驗變因的控制**。
+
+| 實驗變因 | 本題對應 |
+|---|---|
+| 操縱變因（刻意改變） | 胡蘿蔔的形狀、接觸面積 |
+| 應變變因（觀察結果） | 5分鐘內收集到的氧氣量 |
+| 控制變因（應保持相同） | 胡蘿蔔重量、加水量、雙氧水濃度與用量、反應時間等 |
+
+C 選項的陷阱在於：水雖然不是本實驗主要探討的對象，但加入不同水量會造成雙氧水稀釋程度不同，因而可能影響反應速率。
+
+**不是主要反應物，不代表不會影響實驗結果。**
+
+## 六、會考易混淆觀念
+
+<card gap={2}>
+  <svg viewBox="0 0 340 220" width="100%">
+    <path d="M40 20 V181 H322" fill="none" stroke="currentColor" strokeWidth="1.4"/>
+    <path d="M40 181 C66 65 102 49 150 49 H315" fill="none" stroke="#16A34A" strokeWidth="2.8"/>
+    <path d="M40 181 C105 161 145 104 195 72 S270 49 315 49" fill="none" stroke="#D97706" strokeWidth="2.8"/>
+    <path d="M40 49 H315 M110 49 V181" stroke="currentColor" strokeDasharray="4 4" opacity=".35"/>
+    <circle cx="110" cy="55" r="4" fill="#16A34A"/>
+    <circle cx="110" cy="143" r="4" fill="#D97706"/>
+    <text x="48" y="14" fontSize="11" fill="currentColor">氧氣累積產量</text>
+    <text x="109" y="197" textAnchor="middle" fontSize="11" fill="currentColor">5分鐘</text>
+    <text x="320" y="197" textAnchor="end" fontSize="11" fill="currentColor">時間</text>
+    <text x="313" y="40" textAnchor="end" fontSize="11" fill="currentColor">相同理論最終產量</text>
+    <text x="118" y="72" fontSize="11" fill="#16A34A">反應快</text>
+    <text x="118" y="151" fontSize="11" fill="#D97706">反應慢</text>
+  </svg>
+  <caption>觀念示意圖，假設雙氧水用量相同且最終完全反應，並非原題實測曲線。</caption>
+  <divider/>
+  **固定時間的產量不同，不代表最終總產量不同。**
+</card>
+
+## 七、錯題診斷
+
+- 主要觀念：實驗變因判讀。
+- 次要觀念：濃度對反應速率的影響。
+- 潛在陷阱：反應速率與最終產量混淆。
+- 優先複習程度：<text color="warning" weight="medium">中高</text>
+
+目前只能由誤選 C 推測可能的觀念漏洞，尚不能確認孩子真正的錯因。
+
+## 八、原題一句話訂正
+
+**改變胡蘿蔔形狀會改變接觸面積，固定5分鐘比較氧氣產量是在探討反應速率；加水量也可能影響雙氧水濃度，因此選 A。**
+
+本題已依照片中的原題及實驗數據解析，未另行查核教材 PDF 原頁，不增加額外練習題。
+
+[user 2026-12-06T16:03:27.161875+08:00]
+[使用者原卷附件 02]
+2@錯題C → A
+
+[assistant 2026-12-06T16:03:30.041572+08:00]
+# @錯題｜融合模式 v2.1
+理化｜P.149 第2題｜反應速率、濃度與倒數關係
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 A</badge>
+  <spacer/>
+  <caption>110年會考｜通過率37%</caption>
+</row>
+
+## 一、原題關鍵
+
+小憲欲探討反應物的四種濃度與應變變因 X 的關係，經由實驗結果，得到「反應物濃度上升，應變變因 X 之值愈小」的結論。根據上述結論，小憲的實驗紀錄和應變變因 X 的倒數（1／X）與反應物濃度的關係圖，可能為下列何者？
+
+本題必須同時核對**表格數據與圖形趨勢**，不能只看其中一項。
+
+## 二、5 秒解題入口
+
+<card gap={2}>
+  <row align="center" justify="center">
+    <box flex={1} align="center">
+      <caption>反應物濃度</caption>
+      <icon name="arrow-up" color="success" size="3xl"/>
+      **增加**
+    </box>
+    <icon name="arrow-right" color="secondary"/>
+    <box flex={1} align="center">
+      <caption>應變變因 X</caption>
+      <icon name="arrow-down" color="danger" size="3xl"/>
+      **減少**
+    </box>
+    <icon name="arrow-right" color="secondary"/>
+    <box flex={1} align="center">
+      <caption>倒數 1／X</caption>
+      <icon name="arrow-up" color="success" size="3xl"/>
+      **增加**
+    </box>
+  </row>
+  <divider/>
+  <text textAlign="center" weight="medium">表格數值下降 ＋ 圖形向右上升</text>
+  <title color="success" textAlign="center" size="xl">答案 A</title>
+</card>
+
+## 三、四選項圖表解析
+
+<grid columns={2} gap={3}>
+  {#each [{n:"A",v:[100,50,33,25],p:"M35 98 L70 76 L105 54 L140 32",pts:[[35,98],[70,76],[105,54],[140,32]],ok:true,reason:"表格下降、圖形上升，兩者皆符合。",t:"下降"},{n:"B",v:[25,33,50,100],p:"M35 32 L70 54 L105 76 L140 98",pts:[[35,32],[70,54],[105,76],[140,98]],ok:false,reason:"X 隨濃度增加而增加，不符合題意。",t:"上升"},{n:"C",v:[10,20,30,40],p:"M35 94 Q100 90 140 30",pts:[[35,94],[70,85],[105,65],[140,30]],ok:false,reason:"表格中的 X 上升，而且倒數應下降。",t:"上升"},{n:"D",v:[40,30,20,10],p:"M35 30 Q70 85 140 96",pts:[[35,30],[70,68],[105,87],[140,96]],ok:false,reason:"表格符合，但倒數圖形方向錯誤。",t:"下降"}] as d}
+    <grid-item>
+      <card gap={1}>
+        <row>
+          <title size="md">({d.n})</title>
+          <spacer/>
+          {#if d.ok}<icon name="check-circle" color="success"/>{:else}<icon name="x-circle" color="danger"/>{/if}
+        </row>
+        <grid columns={4} gap={1}>
+          {#each [0.1,0.2,0.3,0.4] as c}
+            <grid-item><box background="surface-tertiary" radius="sm" padding={1}><text size="xs" textAlign="center">{c}</text></box></grid-item>
+          {/each}
+          {#each d.v as v}
+            <grid-item><text size="sm" textAlign="center" weight="medium">{v}</text></grid-item>
+          {/each}
+        </grid>
+        <caption>表格 X：{d.t}</caption>
+        <svg viewBox="0 0 168 140" width="100%">
+          <path d="M23 18 V114 H155 M19 24 L23 18 L27 24 M149 110 L155 114 L149 118" stroke="currentColor" fill="none" strokeWidth="1.3"/>
+          <text x="7" y="12" fontSize="11" fill="currentColor">1/X</text>
+          <text x="154" y="132" fontSize="10" textAnchor="end" fill="currentColor">濃度(M)</text>
+          <path d={d.p} fill="none" stroke={d.ok?"#16A34A":"#64748B"} strokeWidth="2"/>
+          {#each d.pts as p}
+            <circle cx={p[0]} cy={p[1]} r="3" fill={d.ok?"#16A34A":"#64748B"}/>
+          {/each}
+        </svg>
+        <text size="sm" color={d.ok?"success":"default"}>{d.reason}</text>
+      </card>
+    </grid-item>
+  {/each}
+</grid>
+<caption>依原題表格數據及圖形趨勢重現，圖形為示意，非原圖裁切。</caption>
+
+## 四、為什麼 X 變小，倒數反而變大？
+
+以 A 選項實際計算：
+
+| 濃度（M） | X（秒） | 倒數 1／X |
+|---|---:|---:|
+| 0.1 | 100 | 0.01 |
+| 0.2 | 50 | 0.02 |
+| 0.3 | 33 | 約0.03 |
+| 0.4 | 25 | 0.04 |
+
+<Chart content={{"chartType":"line","xKey":"濃度","series":[{"dataKey":"倒數","label":"1/X（1/秒）"}],"data":[{"濃度":"0.1","倒數":0.01},{"濃度":"0.2","倒數":0.02},{"濃度":"0.3","倒數":0.030303},{"濃度":"0.4","倒數":0.04}]}}/>
+
+分母愈小，分數就愈大（本題數值皆為正數）。
+
+例如：
+
+\[
+\frac{1}{100}<\frac{1}{50}<\frac{1}{25}
+\]
+
+在達到相同反應程度的條件下，所需時間愈短，代表反應速率愈快，因此可以利用時間的倒數表示相對反應速率。
+
+## 五、二選一決勝：C 與 A
+
+| 比較項目 | A 正解 | C 誤選 |
+|---|---|---|
+| 圖形向右上升 | 正確 | 看似正確 |
+| X 隨濃度增加而減少 | 正確 | 錯誤 |
+| 表格與倒數圖形一致 | 正確 | 錯誤 |
+
+C 選項的迷惑性在於圖形也是向右上升，但表格中的 X 是 10、20、30、40，明明愈來愈大，倒數卻畫成愈來愈大，兩者互相矛盾。
+
+**下次遇到圖表題，先看表格，再看座標軸，最後核對兩者是否一致。**
+
+## 六、錯題診斷
+
+| 檢核能力 | 診斷 |
+|---|---|
+| 題幹條件擷取 | 需確認 |
+| 倒數與數值大小關係 | 優先檢核 |
+| 表格與圖形交叉驗證 | 優先強化 |
+| 反應速率概念 | 需確認 |
+
+<text color="warning" weight="medium">複習優先程度：高</text>
+
+本題與上一題都涉及實驗資料判讀，但本題還結合了數學倒數觀念。孩子可能不是不懂反應速率，而是只注意圖形、忽略表格，或尚未熟練倒數的大小關係。目前不能僅憑誤選 C 確定真正錯因。
+
+## 七、原題一句話訂正
+
+**反應物濃度愈高，X 愈小，則 1／X 愈大，因此必須選擇表格數值下降、倒數圖形上升的 A 選項。**
+
+本題依原題照片、數據及倒數計算核對，未另行查核教材 PDF 原頁，不增加額外練習題。
+
+[user 2026-12-06T16:04:18.250248+08:00]
+[使用者原卷附件 03]
+2@錯題D → C
+
+[assistant 2026-12-06T16:04:21.924480+08:00]
+# @錯題｜融合模式 v2.1
+理化｜P.152 情境演練第2題｜動態平衡與密閉系統
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+## 一、原題核對
+
+小志在燒杯中盛有飽和硝酸鉀水溶液（如右圖），探討水溶液中平衡狀態的反應式，他寫了三個：
+
+甲：\(\mathrm{KNO_3（固體）\rightleftharpoons K^++NO_3^-}\)
+
+乙：\(\mathrm{H_2O\rightleftharpoons OH^-+H^+}\)
+
+丙：水（液體）⇌ 水蒸氣
+
+試問上述三種反應式中呈現平衡的有哪些？
+
+- (A) 僅有甲
+- (B) 僅有乙
+- (C) 僅有甲、乙兩種
+- (D) 有甲、乙、丙三種
+
+## 二、5 秒解題入口
+
+看到題目中的燒杯，立即注意兩個關鍵：
+
+**飽和溶液、有剩餘固體、燒杯沒有加蓋。**
+
+甲、乙可以達到動態平衡；丙的水蒸氣會逸散到空氣中，在一般開放燒杯的情況下無法維持汽化與凝結的動態平衡。
+
+所以選 **C**。
+
+## 三、三種反應圖解
+
+<card gap={3}>
+  <row align="center">
+    <svg viewBox="0 0 140 145" width="120px">
+      <path d="M20 18 V125 Q20 135 32 135 H108 Q120 135 120 125 V18" fill="none" stroke="#8294A8" strokeWidth="2.5"/>
+      <path d="M21 57 H119 V124 Q119 133 107 133 H33 Q21 133 21 124Z" fill="#83C5F5" opacity=".28"/>
+      {#each [35,48,61,74,87,100] as x}
+        <circle cx={x} cy="125" r="6" fill="#A1A1AA" stroke="#64748B"/>
+      {/each}
+      {#each [[36,72],[91,89],[63,66],[105,62]] as p}
+        <text x={p[0]} y={p[1]} fontSize="10" fill="#2563EB">K⁺</text>
+      {/each}
+      {#each [[43,94],[80,56],[78,106]] as p}
+        <text x={p[0]} y={p[1]} fontSize="10" fill="#D97706">NO₃⁻</text>
+      {/each}
+      <path d="M48 119 V103 M43 109 L48 103 L53 109 M67 103 V119 M62 113 L67 119 L72 113" stroke="currentColor" strokeWidth="1.6" fill="none"/>
+    </svg>
+    <box flex={1} gap={1}>
+      **甲：溶解與結晶**
+      <text color="success" weight="medium">達到平衡</text>
+      硝酸鉀固體持續溶解，溶液中的離子也持續結晶。
+      溶解速率＝結晶速率。
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <svg viewBox="0 0 140 125" width="120px">
+      <rect x="5" y="8" width="130" height="108" rx="10" fill="#83C5F5" opacity=".14"/>
+      <text x="70" y="30" textAnchor="middle" fontSize="19" fill="currentColor">H₂O</text>
+      <path d="M56 43 V78 M51 72 L56 78 L61 72 M84 78 V43 M79 49 L84 43 L89 49" stroke="#16A34A" strokeWidth="2" fill="none"/>
+      <text x="70" y="103" textAnchor="middle" fontSize="19" fill="currentColor">H⁺ + OH⁻</text>
+    </svg>
+    <box flex={1} gap={1}>
+      **乙：水的解離與結合**
+      <text color="success" weight="medium">達到平衡</text>
+      水分子解離成離子，離子也能重新結合成水分子。
+      正反應速率＝逆反應速率。
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <svg viewBox="0 0 140 145" width="120px">
+      <path d="M20 50 V125 Q20 135 32 135 H108 Q120 135 120 125 V50" fill="none" stroke="#8294A8" strokeWidth="2.5"/>
+      <path d="M21 88 H119 V124 Q119 133 107 133 H33 Q21 133 21 124Z" fill="#83C5F5" opacity=".4"/>
+      {#each [[40,3],[70,16],[100,0]] as p}
+        <path d={`M${p[0]} ${75+p[1]} V${15+p[1]} l-5 7 m5 -7 l5 7`} stroke="#64748B" strokeDasharray="4 3" fill="none" strokeWidth="1.8"/>
+      {/each}
+      <text x="70" y="111" textAnchor="middle" fontSize="13" fill="currentColor">液態水</text>
+      <text x="70" y="10" textAnchor="middle" fontSize="11" fill="currentColor">水蒸氣逸散</text>
+    </svg>
+    <box flex={1} gap={1}>
+      **丙：汽化與凝結**
+      <text color="danger" weight="medium">未達平衡</text>
+      燒杯沒有密閉，水蒸氣持續逸散，通常汽化速率大於凝結速率。
+    </box>
+  </row>
+  <caption>依原題燒杯情境繪製的觀念示意圖。</caption>
+</card>
+
+## 四、四選項解析
+
+| 選項 | 判斷 |
+|---|---|
+| A 僅有甲 | 錯誤，乙也達到平衡。 |
+| B 僅有乙 | 錯誤，甲也達到平衡。 |
+| C 僅有甲、乙兩種 | <text color="success" weight="medium">正確。</text> |
+| D 有甲、乙、丙三種 | 錯誤，丙在題示情境下未達平衡。 |
+
+## 五、二選一決勝：D 與 C
+
+兩個選項唯一的差異，就是**丙是否達到平衡**。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <card gap={1}>
+      <svg viewBox="0 0 150 150" width="100%">
+        <path d="M23 42 V130 Q23 140 35 140 H115 Q127 140 127 130 V42" stroke="#8294A8" strokeWidth="2.5" fill="none"/>
+        <rect x="24" y="96" width="102" height="40" fill="#83C5F5" opacity=".4"/>
+        {#each [45,75,105] as x}
+          <path d={`M${x} 88 V17 l-5 7 m5 -7 l5 7`} stroke="#64748B" strokeDasharray="4 3" fill="none" strokeWidth="1.8"/>
+        {/each}
+      </svg>
+      **開放容器**
+      <text color="danger" size="sm">水蒸氣持續逸散</text>
+      汽化速率通常大於凝結速率。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <svg viewBox="0 0 150 150" width="100%">
+        <path d="M23 42 V130 Q23 140 35 140 H115 Q127 140 127 130 V42" stroke="#8294A8" strokeWidth="2.5" fill="none"/>
+        <rect x="17" y="34" width="116" height="10" rx="3" fill="#94A3B8"/>
+        <rect x="24" y="96" width="102" height="40" fill="#83C5F5" opacity=".4"/>
+        {#each [45,85] as x}
+          <path d={`M${x} 91 V54 l-5 7 m5 -7 l5 7 M${x+17} 54 V91 l-5 -7 m5 7 l5 -7`} stroke="#16A34A" fill="none" strokeWidth="1.8"/>
+        {/each}
+      </svg>
+      **密閉容器**
+      <text color="success" size="sm">水蒸氣無法逸散</text>
+      恆溫且氣液共存達平衡時，汽化速率＝凝結速率。
+    </card>
+  </grid-item>
+</grid>
+
+孩子可能看到三個反應式都有「⇌」符號，就認為三個都已經達到平衡。
+
+但是：
+
+**可逆反應不等於已達動態平衡。**
+
+| 名詞 | 意義 |
+|---|---|
+| 可逆反應 | 正反應與逆反應皆可進行。 |
+| 動態平衡 | 正、逆反應速率相等，且不為零。 |
+
+## 六、錯題診斷
+
+| 觀念能力 | 診斷 |
+|---|---|
+| 可逆反應的辨識 | 需確認 |
+| 動態平衡成立的條件 | 優先強化 |
+| 開放與密閉容器的差異 | 優先強化 |
+| 題目圖像與文字交叉判讀 | 需加強檢核 |
+
+<text color="warning" weight="medium">複習優先程度：高</text>
+
+本題可能的錯因是將「可以達到平衡」誤認為「已經達到平衡」，或忽略原題燒杯沒有加蓋的圖像線索。實際錯因仍需由孩子的解題理由確認。
+
+## 七、原題一句話訂正
+
+**甲的溶解與結晶、乙的水分子解離與結合皆可呈現動態平衡；丙因燒杯未密閉，水蒸氣會逸散，因此選 C。**
+
+本題已依原題照片及國中理化核心觀念核對，未另行查核教材 PDF 原頁，不增加額外練習題。
+
+[user 2026-12-06T16:05:36.152553+08:00]
+[使用者原卷附件 04]
+12@錯題C → A
+
+[assistant 2026-12-06T16:05:40.519521+08:00]
+# @錯題｜融合模式 v2.1
+理化｜P.155 第12題｜動態平衡與密閉容器
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+## 一、原題核對
+
+兩個相同的燒杯，分別裝入相同體積的水，甲燒杯以保鮮膜密封，乙燒杯未加蓋，如右圖所示。經過一段時間後，哪一個燒杯內水的狀態反應可達平衡狀態？
+
+- (A) 甲杯達平衡
+- (B) 乙杯達平衡
+- (C) 兩杯都平衡
+- (D) 兩杯都未平衡
+
+## 二、5 秒解題入口
+
+看到「水的狀態反應＋平衡」，立即檢查容器有沒有密封。
+
+甲有密封、乙沒有加蓋。
+
+**只有甲杯能在一般題設條件下達到汽化與凝結的動態平衡，因此選 A。**
+
+## 三、核心觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 245" width="100%">
+    <text x="87" y="18" textAnchor="middle" fontSize="14" fontWeight="bold" fill="currentColor">甲：密封</text>
+    <text x="253" y="18" textAnchor="middle" fontSize="14" fontWeight="bold" fill="currentColor">乙：未加蓋</text>
+    {#each [22,188] as x}
+      <path d={`M${x} 65 V177 Q${x} 190 ${x+65} 190 Q${x+130} 190 ${x+130} 177 V65`} stroke="#8294A8" strokeWidth="2.5" fill="none"/>
+      <path d={`M${x+1} 123 Q${x+65} 135 ${x+129} 123 V176 Q${x+65} 200 ${x+1} 176 Z`} fill="#60A5FA" opacity=".24"/>
+      <ellipse cx={x+65} cy="123" rx="64" ry="9" fill="#93C5FD" fillOpacity=".4" stroke="#8294A8"/>
+      <text x={x+65} y="158" textAnchor="middle" fontSize="13" fill="currentColor">100 mL 水</text>
+    {/each}
+    <rect x="17" y="60" width="140" height="10" rx="4" fill="#A1A1AA"/>
+    <text x="87" y="49" fontSize="11" textAnchor="middle" fill="currentColor">保鮮膜</text>
+    {#each [48,89] as x}
+      <path d={`M${x} 116 V80 l-5 7 m5 -7 l5 7`} stroke="#D97706" strokeWidth="2" fill="none"/>
+      <path d={`M${x+18} 80 V116 l-5 -7 m5 7 l5 -7`} stroke="#2563EB" strokeWidth="2" fill="none"/>
+    {/each}
+    {#each [213,253,293] as x}
+      <path d={`M${x} 116 V32 l-5 7 m5 -7 l5 7`} stroke="#D97706" strokeWidth="2" strokeDasharray="5 3" fill="none"/>
+    {/each}
+    <path d="M273 83 V116 l-5 -7 m5 7 l5 -7" stroke="#2563EB" strokeWidth="2" fill="none"/>
+    <text x="87" y="209" textAnchor="middle" fontSize="12" fill="currentColor">汽化速率＝凝結速率</text>
+    <text x="253" y="209" textAnchor="middle" fontSize="12" fill="currentColor">汽化速率＞凝結速率</text>
+    <text x="87" y="233" textAnchor="middle" fontSize="15" fontWeight="bold" fill="#16A34A">達到動態平衡</text>
+    <text x="253" y="233" textAnchor="middle" fontSize="15" fontWeight="bold" fill="#DC2626">未達動態平衡</text>
+  </svg>
+  <row justify="center">
+    <row align="center" gap={1}><box background="#D97706" size="10px" radius="sm"/><caption>汽化</caption></row>
+    <row align="center" gap={1}><box background="#2563EB" size="10px" radius="sm"/><caption>凝結</caption></row>
+  </row>
+  <caption>依原題兩個燒杯繪製的觀念示意圖，假設恆溫及一般未飽和的外界空氣。</caption>
+</card>
+
+甲杯中的水蒸氣無法逸散，隨著水蒸氣逐漸累積，凝結速率增加，最後與汽化速率相等。
+
+乙杯中的水蒸氣會持續逸散，因此通常無法維持汽化與凝結的動態平衡。
+
+## 四、四選項解析
+
+| 原題選項 | 判斷與原因 |
+|---|---|
+| (A) 甲杯達平衡 | <text color="success">正確。</text>密封使水蒸氣無法逸散，可達動態平衡。 |
+| (B) 乙杯達平衡 | 錯誤。水蒸氣會逸散。 |
+| (C) 兩杯都平衡 | 錯誤。忽略乙杯未加蓋的條件。 |
+| (D) 兩杯都未平衡 | 錯誤。甲杯可以達到動態平衡。 |
+
+## 五、動態平衡是如何形成的？
+
+<card gap={2}>
+  <svg viewBox="0 0 340 205" width="100%">
+    <path d="M38 20 V169 H320" stroke="currentColor" strokeWidth="1.5" fill="none"/>
+    <text x="39" y="13" fontSize="11" fill="currentColor">反應速率</text>
+    <text x="320" y="187" fontSize="11" textAnchor="end" fill="currentColor">時間</text>
+    <path d="M39 60 H190" stroke="#D97706" strokeWidth="2.8" fill="none"/>
+    <path d="M39 160 C80 155 110 86 160 66 Q175 60 190 60" stroke="#2563EB" strokeWidth="2.8" fill="none"/>
+    <path d="M190 60 H315" stroke="#16A34A" strokeWidth="3" fill="none"/>
+    <path d="M190 60 V169" stroke="currentColor" strokeDasharray="4 4" opacity=".5"/>
+    <text x="85" y="49" fontSize="12" fill="#D97706">汽化速率</text>
+    <text x="65" y="105" fontSize="12" fill="#2563EB">凝結速率</text>
+    <text x="250" y="45" textAnchor="middle" fontSize="12" fill="#16A34A">兩者速率相等</text>
+    <text x="190" y="186" textAnchor="middle" fontSize="11" fill="currentColor">達到平衡</text>
+  </svg>
+  <caption>甲杯在恆溫下達到氣液平衡的理想化示意圖。</caption>
+</card>
+
+注意：達到動態平衡後，水仍然在汽化，水蒸氣仍然在凝結，只是兩者速率相同，因此液態水與水蒸氣的量不再出現淨變化。
+
+## 六、跨題錯誤追蹤
+
+<card gap={2}>
+  <title size="md">同一核心觀念連續出現兩次錯誤</title>
+  <row align="center">
+    <box flex={1}>
+      **P.152 第2題**
+      <caption>飽和硝酸鉀溶液</caption>
+    </box>
+    <text color="danger">D → C</text>
+  </row>
+  <divider/>
+  <row align="center">
+    <box flex={1}>
+      **P.155 第12題**
+      <caption>密封與未加蓋的燒杯</caption>
+    </box>
+    <text color="danger">C → A</text>
+  </row>
+  <divider/>
+  <caption>共同錯誤：將開放容器中的汽化與凝結判斷為已達動態平衡。</caption>
+  <text color="danger" weight="medium">複習優先程度：高</text>
+</card>
+
+這兩題值得合併診斷，因為考題情境雖然不同，孩子卻在相同的觀念上出現誤選。
+
+目前已觀察到：
+
+| 核心觀念 | 診斷 |
+|---|---|
+| 可逆反應與動態平衡的差異 | 尚待確認 |
+| 開放與密閉容器的差異 | 連續誤選 |
+| 水蒸氣逸散對平衡的影響 | 優先補強 |
+| 正逆反應速率相等 | 尚待確認 |
+
+這已不是單一錯題，而是**同概念重複犯錯的警訊**。不過，尚無法確認兩題的作答先後是否經過訂正教學，因此不能直接判定先前的訂正無效。
+
+## 七、原題一句話訂正
+
+**甲杯密封，水蒸氣無法逸散，可使汽化速率等於凝結速率；乙杯未加蓋，水蒸氣會逸散，因此選 A。**
+
+建議將 P.152 第2題與本題一起列入 @適性家教 V1.2 的優先觀念檢核，不必分開重複教學。
+
+本次依原題照片及理化核心觀念解析，未另行查核教材 PDF 原頁，不增加額外作業。
+
+[user 2026-12-06T16:06:31.304571+08:00]
+[使用者原卷附件 05]
+18@錯題A → B
+
+[assistant 2026-12-06T16:06:34.227721+08:00]
+# @錯題｜融合模式 v2.1
+理化｜P.156 第18題｜催化劑、反應速率與化學平衡
+
+<row align="center">
+  <badge color="danger">誤選 A</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 B</badge>
+</row>
+
+## 一、原題核對
+
+下列有關影響反應速率及化學平衡，哪一個敘述**最不合理**？
+
+(A) \(\mathrm{Br_2+H_2O\rightleftharpoons H^++Br^-+HBrO}\) 的反應式中加入氫氧化鈉溶液，反應趨向正反應
+
+(B) 催化劑能加速反應是因催化劑能提高反應物的能量，使反應容易進行
+
+(C) 增加溫度可加快反應速率，是因為高溫時粒子能量較高且運動較快
+
+(D) 在一個可逆反應中，達平衡時，正、逆反應仍不斷進行
+
+## 二、5 秒解題入口
+
+看到催化劑「提高反應物的能量」，立即判斷錯誤。
+
+- 升高溫度：提高粒子的平均動能。
+- 加入催化劑：降低反應所需的活化能。
+
+題目問「最不合理」，因此選 **B**。
+
+## 三、核心觀念圖解：催化劑如何加快反應？
+
+<card gap={2}>
+  <svg viewBox="0 0 340 245" width="100%">
+    <path d="M35 20 V208 H322" stroke="currentColor" strokeWidth="1.5" fill="none"/>
+    <text x="13" y="16" fontSize="12" fill="currentColor">能量</text>
+    <text x="319" y="227" fontSize="12" textAnchor="end" fill="currentColor">反應過程</text>
+    <path d="M36 150 H80 C115 150 112 42 170 42 S225 178 270 178 H315" stroke="#DC2626" strokeWidth="2.8" fill="none"/>
+    <path d="M36 150 H80 C117 150 125 100 170 100 S225 178 270 178 H315" stroke="#16A34A" strokeWidth="2.8" fill="none"/>
+    <path d="M80 150 H200 M102 42 H170 M170 100 H211" stroke="currentColor" opacity=".35" strokeDasharray="4 3"/>
+    <path d="M102 44 V148 M98 50 L102 44 L106 50 M98 142 L102 148 L106 142" stroke="#DC2626" strokeWidth="1.5" fill="none"/>
+    <path d="M190 102 V148 M186 108 L190 102 L194 108 M186 142 L190 148 L194 142" stroke="#16A34A" strokeWidth="1.5" fill="none"/>
+    <text x="170" y="30" fontSize="12" textAnchor="middle" fill="#DC2626">未加催化劑</text>
+    <text x="226" y="94" fontSize="12" fill="#16A34A">加入催化劑</text>
+    <text x="95" y="92" fontSize="10" textAnchor="end" fill="#DC2626">活化能高</text>
+    <text x="199" y="130" fontSize="10" fill="#16A34A">活化能低</text>
+    <text x="40" y="169" fontSize="11" fill="currentColor">反應物</text>
+    <text x="273" y="196" fontSize="11" fill="currentColor">生成物</text>
+  </svg>
+  <caption>能量變化示意圖：加入催化劑前後，反應物與生成物的能量並未改變，改變的是反應途徑及活化能。</caption>
+  <divider/>
+  **催化劑不是把起點抬高，而是把需要跨越的門檻降低。**
+</card>
+
+## 四、四選項解析
+
+| 選項 | 判斷與原因 |
+|---|---|
+| A | <text color="success">合理。</text>氫氧化鈉會消耗氫離子，使平衡趨向正反應。 |
+| B | <text color="danger">不合理。</text>催化劑降低活化能，而非提高反應物能量。 |
+| C | <text color="success">合理。</text>溫度升高，粒子平均動能增加，反應通常加快。 |
+| D | <text color="success">合理。</text>動態平衡時，正、逆反應仍持續進行，且速率相等。 |
+
+## 五、誤選 A 與正解 B 的決勝點
+
+### 為什麼 A 是合理的？
+
+原反應式：
+
+<card gap={2}>
+  <svg viewBox="0 0 340 150" width="100%">
+    <text x="169" y="25" fontSize="19" fill="currentColor" textAnchor="middle">Br₂ + H₂O ⇌ H⁺ + Br⁻ + HBrO</text>
+    <rect x="166" y="6" width="27" height="26" rx="4" fill="#F59E0B" fillOpacity=".2" stroke="#D97706"/>
+    <path d="M179 37 V57 l-5 -6 m5 6 l5 -6" stroke="#D97706" strokeWidth="2" fill="none"/>
+    <text x="179" y="77" textAnchor="middle" fontSize="17" fill="currentColor">H⁺ + OH⁻ → H₂O</text>
+    <text x="179" y="98" textAnchor="middle" fontSize="12" fill="#D97706">氫離子被消耗</text>
+    <path d="M55 118 H280 l-10 -7 m10 7 l-10 7" stroke="#16A34A" strokeWidth="3" fill="none"/>
+    <text x="169" y="143" fontSize="13" textAnchor="middle" fill="#16A34A" fontWeight="bold">平衡向右移動（正反應）</text>
+  </svg>
+</card>
+
+加入氫氧化鈉後，氫氧根離子（OH⁻）會與氫離子（H⁺）結合成水。
+
+右邊的生成物 H⁺ 減少，平衡便趨向右方，以補充被消耗的氫離子。
+
+這就是勒沙特列原理的應用。
+
+**減少生成物 → 趨向正反應。**
+
+### 為什麼 B 才是錯誤的？
+
+| 比較項目 | 升高溫度 | 加入催化劑 |
+|---|---|---|
+| 提高粒子平均動能 | 是 | 否 |
+| 降低活化能 | 否 | 是 |
+| 加快反應速率 | 是 | 是 |
+| 可能改變化學平衡位置 | 是 | 否 |
+
+催化劑能同時加快正、逆反應，使反應較快達到平衡，但不改變平衡位置及平衡產量。
+
+## 六、化學平衡移動必背表
+
+<card gap={2}>
+  {#each [{n:"增加反應物",right:true},{n:"減少反應物",right:false},{n:"增加生成物",right:false},{n:"減少生成物",right:true}] as d}
+    <row align="center">
+      <box flex={1}>{d.n}</box>
+      <icon name={d.right?"arrow-right":"arrow-left"} color={d.right?"#16A34A":"#2563EB"} size="xl"/>
+      <box width="90px"><text color={d.right?"#16A34A":"#2563EB"}>{d.right?"正反應":"逆反應"}</text></box>
+    </row>
+    <divider/>
+  {/each}
+  <row align="center">
+    <box flex={1}>加入催化劑</box>
+    <icon name="equal" color="secondary" size="xl"/>
+    <text>平衡不移動</text>
+  </row>
+</card>
+
+## 七、錯題診斷與本批追蹤
+
+| 題號 | 核心觀念 | 誤選紀錄 |
+|---|---|---|
+| P.149 第1題 | 接觸面積、實驗變因 | C → A |
+| P.149 第2題 | 反應速率與倒數 | C → A |
+| P.152 第2題 | 動態平衡成立條件 | D → C |
+| P.155 第12題 | 密閉容器與氣液平衡 | C → A |
+| P.156 第18題 | 催化劑、平衡移動 | A → B |
+
+<text color="danger" weight="medium">本題複習優先程度：高</text>
+
+目前這五題顯示，孩子在「反應速率與化學平衡」單元有幾個值得優先檢核的觀念：
+
+- 實驗變因及圖表判讀。
+- 動態平衡的成立條件（已出現兩次同概念誤選）。
+- 催化劑與溫度影響反應速率的不同機制。
+- 增減反應物、生成物對平衡移動的影響。
+
+本題誤選 A，可能代表孩子不熟悉氫氧化鈉消耗氫離子後的平衡移動，也可能沒有辨識出 B 的催化劑觀念錯誤，兩者均需確認，不能直接判定。
+
+## 八、原題一句話訂正
+
+**氫氧化鈉消耗生成物 H⁺，使平衡趨向正反應；催化劑是降低活化能，而非提高反應物能量，因此最不合理的是 B。**
+
+本題依原題照片與理化核心觀念核對，未另行查核教材 PDF 原頁，不增加額外練習題。
+
+[user 2026-12-06T16:07:23.728411+08:00]
+[使用者原卷附件 06]
+23@錯題D → C
+
+[assistant 2026-12-06T16:07:28.110236+08:00]
+# @錯題｜融合模式 v2.1
+理化｜P.157 第23題｜化學平衡與濃度改變
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+## 一、原題核對
+
+氯氣的水溶液稱作氯水，具有刺激性的臭味，外觀呈現淺黃綠色，常用來消毒殺菌用。已知氯水的平衡反應式如下：
+
+\[
+\mathrm{Cl_2+H_2O\rightleftharpoons H^++Cl^-+HClO}
+\]
+
+因為氯氣有劇毒，須如何處理才能減少毒性，降低環境污染？
+
+- (A) 加入氯化鈉溶液
+- (B) 加入鹽酸溶液
+- (C) 加入氫氧化鈉溶液
+- (D) 加入更多氯氣
+
+## 二、5 秒解題入口
+
+題目要求減少氯氣（Cl₂），而氯氣位於反應式的左邊。
+
+因此必須讓平衡**向右移動，消耗氯氣**。
+
+氫氧化鈉中的 OH⁻ 可以消耗右邊的 H⁺，使反應趨向右方，所以選 **C**。
+
+## 三、核心觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 244" width="100%">
+    <rect x="9" y="12" width="115" height="49" rx="7" fill="#EAB308" fillOpacity=".16" stroke="#CA8A04"/>
+    <rect x="177" y="12" width="154" height="49" rx="7" fill="#60A5FA" fillOpacity=".1" stroke="#8294A8"/>
+    <text x="66" y="31" fontSize="11" textAnchor="middle" fill="currentColor">反應物</text>
+    <text x="66" y="49" fontSize="17" textAnchor="middle" fill="currentColor">Cl₂ + H₂O</text>
+    <text x="150" y="42" fontSize="23" textAnchor="middle" fill="currentColor">⇌</text>
+    <text x="254" y="31" fontSize="11" textAnchor="middle" fill="currentColor">生成物</text>
+    <text x="254" y="49" fontSize="15" textAnchor="middle" fill="currentColor">H⁺ + Cl⁻ + HClO</text>
+    <rect x="183" y="34" width="28" height="21" rx="3" fill="#F59E0B" fillOpacity=".2" stroke="#D97706"/>
+    <path d="M197 62 V90 l-5 -7 m5 7 l5 -7" fill="none" stroke="#D97706" strokeWidth="2"/>
+    <rect x="78" y="92" width="184" height="51" rx="7" fill="#F59E0B" fillOpacity=".09" stroke="#D97706"/>
+    <text x="170" y="110" fontSize="12" textAnchor="middle" fill="currentColor">加入氫氧化鈉，消耗 H⁺</text>
+    <text x="170" y="132" fontSize="18" textAnchor="middle" fill="currentColor">H⁺ + OH⁻ → H₂O</text>
+    <path d="M170 147 V166 l-5 -7 m5 7 l5 -7" stroke="currentColor" fill="none" strokeWidth="1.5"/>
+    <path d="M48 185 H291 l-12 -8 m12 8 l-12 8" stroke="#16A34A" strokeWidth="3" fill="none"/>
+    <text x="170" y="207" fontSize="14" textAnchor="middle" fontWeight="bold" fill="#16A34A">平衡向右移動</text>
+    <text x="170" y="230" fontSize="14" textAnchor="middle" fill="currentColor">消耗 Cl₂，使氯氣減少</text>
+  </svg>
+  <caption>依原題反應式繪製的平衡移動示意圖。</caption>
+</card>
+
+這就是勒沙特列原理：
+
+**減少生成物，平衡會朝向生成物的方向移動。**
+
+## 四、四選項解析
+
+| 原題選項 | 造成的變化 | 判斷 |
+|---|---|---|
+| (A) 加入氯化鈉溶液 | 增加 Cl⁻，平衡趨向左方 | <text color="danger">錯誤</text> |
+| (B) 加入鹽酸溶液 | 增加 H⁺、Cl⁻，平衡趨向左方 | <text color="danger">錯誤</text> |
+| (C) 加入氫氧化鈉溶液 | 消耗 H⁺，平衡趨向右方，消耗氯氣 | <text color="success">正確</text> |
+| (D) 加入更多氯氣 | 增加有毒的反應物，並非減少氯氣的適當方法 | <text color="danger">錯誤</text> |
+
+## 五、二選一決勝：D 與 C
+
+這一題最容易掉入的陷阱是：D 增加反應物，也會促使平衡向右移動，為什麼不能選 D？
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <card gap={2}>
+      **D：增加氯氣**
+      <svg viewBox="0 0 150 110" width="100%">
+        {#each [[35,24],[75,24],[115,24],[55,55],[95,55]] as p}
+          <circle cx={p[0]-6} cy={p[1]} r="8" fill="#84CC16" opacity=".7"/>
+          <circle cx={p[0]+6} cy={p[1]} r="8" fill="#84CC16" opacity=".7"/>
+        {/each}
+        <text x="75" y="85" fontSize="13" textAnchor="middle" fill="#DC2626">額外增加 Cl₂</text>
+        <text x="75" y="103" fontSize="11" textAnchor="middle" fill="currentColor">增加有毒物質</text>
+      </svg>
+      <text color="danger" weight="medium">方向對，不代表目的對。</text>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={2}>
+      **C：消耗生成物**
+      <svg viewBox="0 0 150 110" width="100%">
+        <circle cx="36" cy="30" r="19" fill="#F59E0B" opacity=".2" stroke="#D97706"/>
+        <text x="36" y="35" fontSize="15" textAnchor="middle" fill="currentColor">H⁺</text>
+        <text x="75" y="35" fontSize="18" textAnchor="middle" fill="currentColor">+</text>
+        <circle cx="114" cy="30" r="19" fill="#60A5FA" opacity=".2" stroke="#2563EB"/>
+        <text x="114" y="35" fontSize="15" textAnchor="middle" fill="currentColor">OH⁻</text>
+        <path d="M75 52 V72 l-5 -7 m5 7 l5 -7" stroke="#16A34A" strokeWidth="2" fill="none"/>
+        <text x="75" y="91" fontSize="19" textAnchor="middle" fill="#16A34A">H₂O</text>
+      </svg>
+      <text color="success" weight="medium">不增加氯氣，促使氯氣被消耗。</text>
+    </card>
+  </grid-item>
+</grid>
+
+會考遇到這類題目，除了判斷平衡移動方向，還要核對操作是否符合題目要求的最終目的。
+
+## 六、跨題錯誤追蹤
+
+<card gap={2}>
+  <title size="md">同一化學平衡觀念再次出現誤選</title>
+  <row align="center">
+    <box flex={1}>
+      **P.156 第18題 A 選項**
+      <caption>Br₂＋H₂O ⇌ H⁺＋Br⁻＋HBrO</caption>
+      <caption>加入氫氧化鈉，平衡趨向正反應。</caption>
+    </box>
+    <text color="danger">A → B</text>
+  </row>
+  <divider/>
+  <row align="center">
+    <box flex={1}>
+      **P.157 第23題**
+      <caption>Cl₂＋H₂O ⇌ H⁺＋Cl⁻＋HClO</caption>
+      <caption>加入氫氧化鈉，促使氯氣被消耗。</caption>
+    </box>
+    <text color="danger">D → C</text>
+  </row>
+</card>
+
+這兩題的反應式非常相似，只是溴（Br₂）換成氯（Cl₂），背後的酸鹼中和與平衡移動原理完全相同。
+
+| 核心觀念 | 目前診斷 |
+|---|---|
+| 酸鹼中和：H⁺＋OH⁻ → H₂O | 優先檢核 |
+| 減少生成物使平衡向右移動 | 優先補強 |
+| 平衡移動與題目最終目的的區別 | 優先補強 |
+| 同觀念跨情境應用 | 尚不穩定 |
+
+## 七、本批錯題累積診斷
+
+<card gap={3}>
+  <title size="md">目前6道錯題的觀念分布</title>
+  {#each [{n:"反應速率與實驗資料",v:2},{n:"動態平衡與密閉條件",v:2},{n:"化學平衡移動及催化劑",v:2}] as d}
+    <box gap={1}>
+      <row>
+        <text size="sm">{d.n}</text>
+        <spacer/>
+        **{d.v} 題**
+      </row>
+      <box height={9} radius="full" background="surface-tertiary">
+        <box height={9} width={`${d.v/6*100}%`} radius="full" background="#D97706"/>
+      </box>
+    </box>
+  {/each}
+  <caption>僅統計本次已提供的6道錯題，不代表整份試卷的錯誤率。</caption>
+</card>
+
+建議 @適性家教 V1.2 優先合併處理兩組觀念：
+
+- **第一組：P.152 第2題、P.155 第12題**——動態平衡與密閉容器。
+- **第二組：P.156 第18題、P.157 第23題**——酸鹼中和與化學平衡移動。
+
+這樣可以避免相同觀念反覆講解，集中處理真正需要補強的部分。但目前尚不能確認孩子是在訂正前或訂正後重複犯錯，因此不能判定訂正成效。
+
+## 八、原題一句話訂正
+
+**加入氫氧化鈉會消耗生成物 H⁺，使平衡向右移動，消耗有毒的氯氣，因此選 C。**
+
+本題依原題照片及理化核心觀念核對，未另行查核教材 PDF 原頁。上述為考題原理解析，並非實際有毒氯氣的處理操作指引。
+
+[user 2026-12-06T16:08:21.344106+08:00]
+[使用者原卷附件 07]
+27@錯題C → D
+
+[assistant 2026-12-06T16:08:26.043536+08:00]
+# @錯題｜融合模式 v2.1
+理化｜P.158 第27題｜強酸、弱酸與反應速率
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 D</badge>
+</row>
+
+## 一、原題核對
+
+若小敏另取一燒杯戊，加入 1 M 醋酸 30 mL 和蒸餾水 70 mL，並加入質量 1.5 g 且形狀相同的鎂片，如右圖。她分析戊燒杯中發生的現象，其原因為何？
+
+- (A) 氣體產生的速率比丙快，因為醋酸在水中較易溶解
+- (B) 氣體產生的速率和丙相等，因為兩溶液都是酸性
+- (C) 氣體產生的速率比丙快，因為醋酸解離出的氫離子較多
+- (D) 氣體產生的速率比丙慢，因為醋酸溶液的 pH 值較大
+
+## 二、5 秒解題入口
+
+看到相同濃度的鹽酸與醋酸，立即想到：
+
+**鹽酸是強酸，醋酸是弱酸。**
+
+醋酸解離程度較小 → 氫離子濃度較低 → pH 值較大 → 產生氫氣的速率較慢。
+
+因此選 **D**。
+
+## 三、核心觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 265" width="100%">
+    <text x="87" y="18" fontSize="15" textAnchor="middle" fontWeight="bold" fill="currentColor">丙：鹽酸（強酸）</text>
+    <text x="253" y="18" fontSize="15" textAnchor="middle" fontWeight="bold" fill="currentColor">戊：醋酸（弱酸）</text>
+    {#each [22,188] as x}
+      <path d={`M${x} 36 V166 Q${x} 180 ${x+15} 180 H${x+115} Q${x+130} 180 ${x+130} 166 V36`} stroke="#8294A8" strokeWidth="2" fill="none"/>
+      <path d={`M${x+1} 75 H${x+129} V165 Q${x+129} 179 ${x+115} 179 H${x+15} Q${x+1} 179 ${x+1} 165Z`} fill="#60A5FA" opacity=".13"/>
+      <rect x={x+41} y="151" width="55" height="13" rx="2" fill="#9CA3AF" transform={`rotate(-25 ${x+68} 157)`}/>
+      <text x={x+65} y="195" fontSize="11" textAnchor="middle" fill="currentColor">1.5 g 鎂片</text>
+    {/each}
+    {#each [[40,89],[78,100],[116,87],[45,132],[91,132],[126,125]] as p}
+      <circle cx={p[0]} cy={p[1]} r="10" fill="#EF4444" opacity=".16"/>
+      <text x={p[0]} y={p[1]+4} fontSize="11" fill="#DC2626" textAnchor="middle">H⁺</text>
+    {/each}
+    {#each [[56,109],[105,111],[64,149],[132,99],[112,145],[35,151]] as p}
+      <text x={p[0]} y={p[1]} fontSize="10" fill="#2563EB" textAnchor="middle">Cl⁻</text>
+    {/each}
+    {#each [[221,96],[281,132]] as p}
+      <circle cx={p[0]} cy={p[1]} r="10" fill="#EF4444" opacity=".16"/>
+      <text x={p[0]} y={p[1]+4} fontSize="11" fill="#DC2626" textAnchor="middle">H⁺</text>
+    {/each}
+    {#each [[234,120],[272,84],[228,143],[285,103]] as p}
+      <rect x={p[0]-23} y={p[1]-9} width="46" height="18" rx="7" fill="#D97706" opacity=".15"/>
+      <text x={p[0]} y={p[1]+3} fontSize="9" fill="#D97706" textAnchor="middle">CH₃COOH</text>
+    {/each}
+    <text x="295" y="155" fontSize="9" fill="#2563EB" textAnchor="middle">CH₃COO⁻</text>
+    <text x="203" y="116" fontSize="9" fill="#2563EB" textAnchor="middle">CH₃COO⁻</text>
+    {#each [[48,49,4],[75,63,5],[93,45,4],[111,62,6],[130,42,3],[60,35,3],[97,75,3]] as p}
+      <circle cx={p[0]} cy={p[1]} r={p[2]} fill="none" stroke="#54A7CE" strokeWidth="1.5"/>
+    {/each}
+    <circle cx="243" cy="60" r="5" fill="none" stroke="#54A7CE" strokeWidth="1.5"/>
+    <circle cx="276" cy="48" r="4" fill="none" stroke="#54A7CE" strokeWidth="1.5"/>
+    <text x="87" y="219" fontSize="13" fill="currentColor" textAnchor="middle">H⁺較多、pH較小</text>
+    <text x="253" y="219" fontSize="13" fill="currentColor" textAnchor="middle">H⁺較少、pH較大</text>
+    <text x="87" y="244" fontSize="15" fill="#16A34A" fontWeight="bold" textAnchor="middle">產氣較快</text>
+    <text x="253" y="244" fontSize="15" fill="#D97706" fontWeight="bold" textAnchor="middle">產氣較慢</text>
+  </svg>
+  <caption>依原題實驗條件繪製的粒子示意圖，粒子數量不代表實際解離比例。</caption>
+</card>
+
+鎂片與酸反應產生氫氣：
+
+\[
+\mathrm{Mg+2H^+\rightarrow Mg^{2+}+H_2}
+\]
+
+氫離子濃度愈高，在其他條件相同時，反應通常愈快。
+
+## 四、實驗條件比較
+
+| 實驗條件 | 丙 | 戊 |
+|---|---|---|
+| 酸的種類 | 鹽酸 | 醋酸 |
+| 稀釋前濃度 | 1 M | 1 M |
+| 酸溶液用量 | 30 mL | 30 mL |
+| 蒸餾水 | 70 mL | 70 mL |
+| 稀釋後酸的形式濃度 | 0.3 M | 0.3 M |
+| 鎂片質量 | 1.5 g | 1.5 g |
+| 酸的強弱 | 強酸 | 弱酸 |
+| 氫離子濃度 | 較高 | 較低 |
+| pH 值 | 較小 | 較大 |
+| 產氣速率 | 較快 | 較慢 |
+
+**酸溶液的形式濃度相同，不代表氫離子濃度相同。**
+
+## 五、四選項解析
+
+| 選項 | 判斷與原因 |
+|---|---|
+| A | 錯誤。溶解與解離是不同的概念，醋酸的解離程度較小。 |
+| B | 錯誤。兩者都是酸性，但氫離子濃度不同。 |
+| C | 錯誤。相同形式濃度下，醋酸解離出的氫離子比鹽酸少。 |
+| D | <text color="success" weight="medium">正確。</text>醋酸的氫離子濃度較低，pH 值較大，產氣速率較慢。 |
+
+## 六、二選一決勝：C 與 D
+
+孩子最需要釐清的是「溶解」與「解離」的差異。
+
+<card gap={3}>
+  **鹽酸：強酸**
+
+  \[
+  \mathrm{HCl\rightarrow H^++Cl^-}
+  \]
+
+  在水中幾乎完全解離。
+
+  <box direction="row" wrap="wrap" gap={1}>
+    {#each Array.from({length:10}) as _}
+      <box background="#EF44441A" radius="full" size="27px" align="center" justify="center"><text color="#DC2626" size="xs">H⁺</text></box>
+      <box background="#3B82F61A" radius="full" size="27px" align="center" justify="center"><text color="#2563EB" size="xs">Cl⁻</text></box>
+    {/each}
+  </box>
+  <divider/>
+  **醋酸：弱酸**
+
+  \[
+  \mathrm{CH_3COOH\rightleftharpoons H^++CH_3COO^-}
+  \]
+
+  在水中僅部分解離。
+
+  <box direction="row" wrap="wrap" gap={1}>
+    {#each Array.from({length:8}) as _}
+      <box background="#D977061A" radius="md" padding={1}><text color="#D97706" size="xs">CH₃COOH</text></box>
+    {/each}
+    {#each Array.from({length:2}) as _}
+      <box background="#EF44441A" radius="full" size="27px" align="center" justify="center"><text color="#DC2626" size="xs">H⁺</text></box>
+      <box background="#3B82F61A" radius="md" padding={1}><text color="#2563EB" size="xs">CH₃COO⁻</text></box>
+    {/each}
+  </box>
+  <caption>僅用來示意完全解離與部分解離的差異，並非實際解離百分比。</caption>
+</card>
+
+## 七、會考必懂：pH 值與氫離子濃度
+
+<card gap={2}>
+  <svg viewBox="0 0 340 120" width="100%">
+    {#each Array.from({length:15},(_,i)=>i) as i}
+      <rect x={20+i*20} y="30" width="19" height="27" rx="2" fill={["#B91C1C","#DC2626","#EF4444","#F97316","#FB923C","#FACC15","#BECC39","#22C55E","#14B8A6","#06B6D4","#0EA5E9","#2563EB","#4F46E5","#7C3AED","#581C87"][i]}/>
+      <text x={29.5+i*20} y="72" fontSize="10" fill="currentColor" textAnchor="middle">{i}</text>
+    {/each}
+    <text x="20" y="17" fontSize="12" fill="currentColor">pH</text>
+    <text x="78" y="91" fontSize="12" fill="#DC2626" textAnchor="middle">酸性</text>
+    <text x="169" y="91" fontSize="12" fill="#16A34A" textAnchor="middle">中性</text>
+    <text x="265" y="91" fontSize="12" fill="#2563EB" textAnchor="middle">鹼性</text>
+    <text x="20" y="111" fontSize="11" fill="currentColor">H⁺濃度高</text>
+    <text x="320" y="111" fontSize="11" fill="currentColor" textAnchor="end">H⁺濃度低</text>
+  </svg>
+  **pH 愈小，氫離子濃度愈高。**
+
+  **pH 愈大，氫離子濃度愈低。**
+</card>
+
+## 八、本批錯題累積診斷
+
+目前已提供7道理化錯題。
+
+<card gap={3}>
+  {#each [{n:"反應速率與實驗資料判讀",v:2},{n:"動態平衡與密閉條件",v:2},{n:"化學平衡移動與催化劑",v:2},{n:"強酸、弱酸與氫離子濃度",v:1}] as d}
+    <box gap={1}>
+      <row>
+        <text size="sm">{d.n}</text>
+        <spacer/>
+        **{d.v} 題**
+      </row>
+      <box height={9} background="surface-tertiary" radius="full">
+        <box height={9} background="#D97706" width={`${d.v/7*100}%`} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <caption>僅為本批錯題分布，不代表各觀念的實際錯誤率。</caption>
+</card>
+
+本題需要特別檢核：
+
+| 核心觀念 | 診斷 |
+|---|---|
+| 強酸與弱酸的解離程度 | 優先補強 |
+| 酸的形式濃度與氫離子濃度的差異 | 優先補強 |
+| pH 與氫離子濃度的關係 | 需確認 |
+| 氫離子濃度與反應速率的關係 | 需確認 |
+
+<text color="warning" weight="medium">複習優先程度：高</text>
+
+本題可能涉及第四冊的反應速率與酸鹼鹽兩個單元的觀念整合。孩子誤選 C，可能是將強酸與弱酸的解離程度記反，但仍需透過解題理由確認。
+
+## 九、原題一句話訂正
+
+**相同形式濃度下，醋酸是弱酸，解離出的氫離子比鹽酸少，因此 pH 值較大，與鎂片反應產生氫氣的速率較慢，故選 D。**
+
+本題依原題照片、實驗條件與理化核心觀念核對，未另行查核教材 PDF 原頁，不增加額外練習題。
+
+[user 2026-12-06T16:09:31.925879+08:00]
+[使用者原卷附件 08]
+1@錯題A → C
+
+[assistant 2026-12-06T16:09:36.939896+08:00]
+# @錯題｜融合模式 v2.1
+理化｜P.159 素養培訓第1題｜催化劑的特性
+
+<row align="center">
+  <badge color="danger">誤選 A</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+## 一、原題核對
+
+血液當中的過氧化氫酶可以將雙氧水中的過氧化氫（H₂O₂）催化產生水和氧氣，而產生的氧氣可以殺死可能從傷口入侵我們身體的厭氧性細菌，例如：破傷風桿菌。請問過氧化氫酶在此化學反應中有哪些特性？
+
+- (A) 本身不參與反應
+- (B) 反應後質量變少
+- (C) 不會增加氧氣的產量
+- (D) 本身可以殺死細菌
+
+## 二、5 秒解題入口
+
+看到「酶」、「催化」，立即想到催化劑的三大特性：
+
+- 本身可以參與反應過程。
+- 反應前後本身的質量及化學性質不變（理想情況下）。
+- 改變反應速率，不改變理論最終產量。
+
+因此選 **C**。
+
+## 三、核心觀念圖解
+
+過氧化氫酶是一種生物催化劑，能加快雙氧水的分解。
+
+\[
+2H_2O_2\xrightarrow{\text{過氧化氫酶}}2H_2O+O_2
+\]
+
+<card gap={2}>
+  <svg viewBox="0 0 340 225" width="100%">
+    <path d="M38 22 V184 H320" stroke="currentColor" strokeWidth="1.5" fill="none"/>
+    <text x="38" y="13" fontSize="12" fill="currentColor">氧氣累積產量</text>
+    <path d="M39 184 C63 82 95 47 141 47 H315" fill="none" stroke="#16A34A" strokeWidth="3"/>
+    <path d="M39 184 C105 170 158 97 220 63 Q255 47 290 47 H315" fill="none" stroke="#D97706" strokeWidth="3"/>
+    <path d="M39 47 H315 M100 47 V184" stroke="currentColor" strokeDasharray="4 4" opacity=".35"/>
+    <text x="315" y="36" fontSize="12" textAnchor="end" fill="currentColor">相同的理論最終產量</text>
+    <text x="147" y="69" fontSize="12" fill="#16A34A">有過氧化氫酶</text>
+    <text x="177" y="130" fontSize="12" fill="#D97706">無過氧化氫酶</text>
+    <text x="100" y="201" fontSize="11" textAnchor="middle" fill="currentColor">相同時間</text>
+    <text x="320" y="201" fontSize="12" textAnchor="end" fill="currentColor">反應時間</text>
+  </svg>
+  <caption>觀念示意圖：假設雙氧水用量相同且最終完全分解。</caption>
+  <divider/>
+  <row align="center">
+    <icon name="check-circle" color="success"/>
+    相同時間內，可以產生較多氧氣。
+  </row>
+  <row align="center">
+    <icon name="equal" color="secondary"/>
+    反應完全後，理論氧氣總產量相同。
+  </row>
+</card>
+
+**產生得比較快，不代表最後產生得比較多。**
+
+## 四、四選項解析
+
+| 原題選項 | 判斷與原因 |
+|---|---|
+| (A) 本身不參與反應 | <text color="danger">錯誤。</text>催化劑可以參與反應過程，只是在催化循環結束後會再生。 |
+| (B) 反應後質量變少 | <text color="danger">錯誤。</text>理想情況下，催化劑不會被反應淨消耗。 |
+| (C) 不會增加氧氣的產量 | <text color="success">正確。</text>催化劑不會增加理論最終產量。 |
+| (D) 本身可以殺死細菌 | <text color="danger">錯誤。</text>依題幹敘述，具有殺菌作用的是產生的氧氣，而非過氧化氫酶本身。 |
+
+## 五、二選一決勝：A 與 C
+
+本題最重要的是分辨「不參與反應」與「不被反應消耗」。
+
+<card gap={2}>
+  <svg viewBox="0 0 340 165" width="100%">
+    <rect x="7" y="12" width="100" height="108" rx="8" stroke="#94A3B8" fill="none"/>
+    <rect x="120" y="12" width="100" height="108" rx="8" stroke="#94A3B8" fill="none"/>
+    <rect x="233" y="12" width="100" height="108" rx="8" stroke="#94A3B8" fill="none"/>
+    {#each [57,170,283] as x}
+      <path d={`M${x-30} 81 V57 Q${x-30} 42 ${x-15} 42 H${x-12} V61 H${x+12} V42 H${x+15} Q${x+30} 42 ${x+30} 57 V81 Q${x} 96 ${x-30} 81Z`} fill="#60A5FA" stroke="#2563EB"/>
+    {/each}
+    <circle cx="57" cy="29" r="11" fill="#F59E0B"/>
+    <circle cx="170" cy="51" r="11" fill="#F59E0B"/>
+    <circle cx="273" cy="27" r="6" fill="#F59E0B"/>
+    <circle cx="291" cy="32" r="6" fill="#F59E0B"/>
+    <text x="57" y="109" fontSize="11" textAnchor="middle" fill="currentColor">酶與反應物接觸</text>
+    <text x="170" y="109" fontSize="11" textAnchor="middle" fill="currentColor">參與反應過程</text>
+    <text x="283" y="109" fontSize="11" textAnchor="middle" fill="currentColor">生成物離開</text>
+    <text x="113" y="68" fontSize="17" fill="currentColor" textAnchor="middle">→</text>
+    <text x="226" y="68" fontSize="17" fill="currentColor" textAnchor="middle">→</text>
+    <path d="M283 126 V138 H57 V126 l-4 6 m4 -6 l4 6" stroke="#16A34A" strokeWidth="1.6" fill="none"/>
+    <text x="170" y="157" fontSize="12" textAnchor="middle" fill="#16A34A">酶再生，可繼續催化下一次反應</text>
+  </svg>
+  <caption>酵素催化循環的簡化示意圖，非實際分子構造。</caption>
+</card>
+
+| 容易混淆的敘述 | 正誤 |
+|---|---|
+| 催化劑不參與反應 | <text color="danger">錯誤</text> |
+| 催化劑不被反應淨消耗 | <text color="success">正確</text> |
+| 催化劑可以降低活化能 | <text color="success">正確</text> |
+| 催化劑會增加理論最終產量 | <text color="danger">錯誤</text> |
+
+## 六、跨題錯誤追蹤
+
+本批已有三道錯題涉及催化劑的相關觀念。
+
+| 題號 | 誤選紀錄 | 涉及觀念 |
+|---|---|---|
+| P.149 第1題 | C → A | 胡蘿蔔中的酵素、反應速率與實驗變因 |
+| P.156 第18題 | A → B | 催化劑降低活化能 |
+| P.159 第1題 | A → C | 催化劑參與反應，但不被淨消耗、不增加最終產量 |
+
+其中前兩題也涉及其他觀念，因此不能將三題全部歸因於催化劑觀念錯誤。
+
+## 七、本批錯題累積診斷
+
+<card gap={3}>
+  <title size="md">目前8道錯題的主要觀念分布</title>
+  {#each [{n:"反應速率與實驗資料判讀",v:2},{n:"動態平衡與密閉條件",v:2},{n:"化學平衡移動與催化劑",v:2},{n:"強酸、弱酸與氫離子濃度",v:1},{n:"催化劑的基本特性",v:1}] as d}
+    <box gap={1}>
+      <row>
+        <text size="sm">{d.n}</text>
+        <spacer/>
+        **{d.v} 題**
+      </row>
+      <box height={8} background="surface-tertiary" radius="full">
+        <box height={8} background="#D97706" width={`${d.v/8*100}%`} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <caption>依每題主要考點分類，不代表各觀念的實際錯誤率。</caption>
+</card>
+
+<text color="danger" weight="medium">催化劑觀念：高優先補強</text>
+
+建議將催化劑的四個核心觀念交由 @適性家教 V1.2 合併檢核：參與反應、反應後再生、降低活化能、不改變理論最終產量。
+
+本題誤選 A，較可能是將「不被消耗」誤認為「不參與反應」，但仍需確認孩子的實際解題理由。
+
+## 八、原題一句話訂正
+
+**過氧化氫酶是催化劑，可以參與反應過程，加快雙氧水分解，但不被反應淨消耗，也不增加氧氣的理論最終產量，因此選 C。**
+
+本題依原題照片及理化核心觀念解析，未另行查核教材 PDF 原頁，不增加額外練習題。題幹的殺菌敘述僅作為考題背景，不代表實際傷口處理建議。
+
+[user 2026-12-06T16:10:27.759715+08:00]
+[使用者原卷附件 09]
+4@錯題B → D
+
+[assistant 2026-12-06T16:10:32.560081+08:00]
+# @錯題｜融合模式 v2.1
+理化｜P.159 素養培訓第4題｜鐘乳石形成與化學平衡
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 D</badge>
+</row>
+
+## 一、原題核心
+
+鐘乳石是石灰岩地形因為水分滲入，碳酸鈣在水和二氧化碳的作用下生成碳酸氫鈣溶液。當水分蒸發、二氧化碳逸出，碳酸鈣就重新固化沉積形成下滴的形狀，形成我們看見的各種鐘乳石結構。
+
+其反應式：
+
+\[
+\mathrm{CaCO_{3(s)}+H_2O+CO_2}
+\]
+
+\[
+\mathrm{\rightleftharpoons Ca(HCO_3)_{2(aq)}}
+\]
+
+請問下列敘述何者正確？
+
+## 二、5 秒解題入口
+
+先辨認反應式兩邊的物質：
+
+- 左邊：碳酸鈣固體（鐘乳石）。
+- 右邊：碳酸氫鈣溶液。
+
+增加二氧化碳 → 平衡向右移動 → 碳酸鈣被消耗 → 鐘乳石可能縮小。
+
+因此選 **D**。
+
+## 三、核心觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 290" width="100%">
+    <rect x="8" y="8" width="156" height="243" rx="9" fill="#64748B" fillOpacity=".08" stroke="#94A3B8"/>
+    <rect x="176" y="8" width="156" height="243" rx="9" fill="#64748B" fillOpacity=".08" stroke="#94A3B8"/>
+    <text x="86" y="29" fontSize="14" textAnchor="middle" fontWeight="bold" fill="currentColor">正反應：溶解</text>
+    <text x="254" y="29" fontSize="14" textAnchor="middle" fontWeight="bold" fill="currentColor">逆反應：沉積</text>
+    {#each [20,188] as x}
+      <path d={`M${x} 54 L${x+22} 47 L${x+46} 54 L${x+82} 46 L${x+132} 54 V81 H${x}Z`} fill="#9B8876"/>
+    {/each}
+    <path d="M47 75 H126 L111 106 L103 142 L88 177 L77 135 L62 113Z" fill="#C4B49D" fillOpacity=".25" stroke="#A39178" strokeDasharray="4 3"/>
+    <path d="M57 75 H116 L100 104 L88 132 L76 103Z" fill="#C4B49D" stroke="#A39178"/>
+    <path d="M215 75 H294 L277 127 L265 160 L253 204 L242 164 L229 118Z" fill="#C4B49D" stroke="#A39178"/>
+    <path d="M236 77 H278 L264 106 L253 134 L244 105Z" stroke="#78634D" fill="none" strokeDasharray="4 3"/>
+    {#each [[46,102],[128,111],[53,157]] as p}
+      <circle cx={p[0]} cy={p[1]} r="15" fill="#60A5FA" fillOpacity=".17" stroke="#60A5FA"/>
+      <text x={p[0]} y={p[1]+4} textAnchor="middle" fontSize="10" fill="#2563EB">CO₂</text>
+    {/each}
+    <path d="M89 143 C78 159 78 165 89 167 C100 165 100 159 89 143Z" fill="#60A5FA"/>
+    <path d="M253 209 C244 222 244 227 253 229 C262 227 262 222 253 209Z" fill="#60A5FA"/>
+    <path d="M294 155 L309 124 l-9 3 m9 -3 l3 9" stroke="#64748B" strokeWidth="1.8" fill="none" strokeDasharray="4 3"/>
+    <text x="300" y="114" fontSize="10" textAnchor="middle" fill="currentColor">CO₂逸出</text>
+    <text x="86" y="195" fontSize="12" textAnchor="middle" fill="currentColor">二氧化碳增加</text>
+    <text x="86" y="215" fontSize="12" textAnchor="middle" fill="currentColor">碳酸鈣被消耗</text>
+    <text x="86" y="237" fontSize="14" fontWeight="bold" textAnchor="middle" fill="#D97706">鐘乳石縮小</text>
+    <text x="254" y="237" fontSize="14" fontWeight="bold" textAnchor="middle" fill="#16A34A">鐘乳石增長</text>
+    <text x="170" y="276" fontSize="12" textAnchor="middle" fill="currentColor">同一可逆反應，兩種不同的平衡移動方向</text>
+  </svg>
+  <caption>依原題反應式繪製的溶解與沉積示意圖，非實際洞穴生長比例。</caption>
+</card>
+
+## 四、四選項解析
+
+| 原題選項 | 判斷與原因 |
+|---|---|
+| (A) 當鐘乳石生成後，型態就不易發生改變，因為其生成為不可逆反應 | <text color="danger">錯誤。</text>反應式有可逆箭頭，鐘乳石可以溶解，也可以重新沉積。 |
+| (B) 如果環境乾燥，有助於 Ca(HCO₃)₂ 的生成 | <text color="danger">錯誤。</text>依題意，水分蒸發有利於碳酸鈣重新沉積，而非生成碳酸氫鈣。 |
+| (C) 當夏天溫度上升，正反應速率會增加，逆反應速率會減少 | <text color="danger">錯誤。</text>升溫通常使正、逆反應速率都增加，只是增加幅度可能不同。 |
+| (D) 如果長期遊客過多造成二氧化碳濃度上升，可能造成鐘乳石縮小 | <text color="success">正確。</text>二氧化碳增加，平衡趨向正反應，消耗碳酸鈣。 |
+
+## 五、二選一決勝：B 與 D
+
+<card gap={3}>
+  <box gap={1}>
+    **B：環境乾燥**
+    <svg viewBox="0 0 340 83" width="100%">
+      <text x="170" y="21" fontSize="15" textAnchor="middle" fill="currentColor">CaCO₃ + H₂O + CO₂ ⇌ Ca(HCO₃)₂</text>
+      <path d="M103 27 H139" stroke="#DC2626" strokeWidth="2.5"/>
+      <text x="120" y="43" fontSize="11" textAnchor="middle" fill="#DC2626">水分減少</text>
+      <path d="M286 59 H48 l10 -6 m-10 6 l10 6" stroke="#2563EB" strokeWidth="2.5" fill="none"/>
+      <text x="170" y="79" fontSize="12" textAnchor="middle" fill="#2563EB">依題意趨向逆反應、碳酸鈣沉積</text>
+    </svg>
+    <text color="danger">不是促進碳酸氫鈣生成。</text>
+  </box>
+  <divider/>
+  <box gap={1}>
+    **D：遊客增加二氧化碳**
+    <svg viewBox="0 0 340 83" width="100%">
+      <text x="170" y="21" fontSize="15" textAnchor="middle" fill="currentColor">CaCO₃ + H₂O + CO₂ ⇌ Ca(HCO₃)₂</text>
+      <path d="M147 27 H179" stroke="#D97706" strokeWidth="2.5"/>
+      <text x="163" y="43" fontSize="11" textAnchor="middle" fill="#D97706">CO₂增加</text>
+      <path d="M48 59 H286 l-10 -6 m10 6 l-10 6" stroke="#16A34A" strokeWidth="2.5" fill="none"/>
+      <text x="170" y="79" fontSize="12" textAnchor="middle" fill="#16A34A">趨向正反應、碳酸鈣溶解</text>
+    </svg>
+    <text color="success">鐘乳石可能縮小。</text>
+  </box>
+</card>
+
+本題最容易出錯的地方是沒有先確認：**鐘乳石究竟是反應物，還是生成物？**
+
+在這條反應式中，鐘乳石的主要成分 CaCO₃ 位於左邊。因此正反應會消耗鐘乳石，逆反應才有利於鐘乳石形成。
+
+## 六、會考解題技巧：平衡移動三步驟
+
+<card gap={1}>
+  <row align="center">
+    <box background="surface-tertiary" radius="full" size="28px" align="center" justify="center">1</box>
+    <box flex={1}>找出增加或減少的物質。</box>
+  </row>
+  <row align="center">
+    <box background="surface-tertiary" radius="full" size="28px" align="center" justify="center">2</box>
+    <box flex={1}>判斷平衡向左還是向右移動。</box>
+  </row>
+  <row align="center">
+    <box background="surface-tertiary" radius="full" size="28px" align="center" justify="center">3</box>
+    <box flex={1}>確認題目詢問的物質是增加還是減少。</box>
+  </row>
+</card>
+
+不只判斷方向，還要判斷最後造成的結果。
+
+## 七、跨題錯誤追蹤
+
+| 題號 | 誤選紀錄 | 涉及的平衡觀念 |
+|---|---|---|
+| P.156 第18題 | A → B | 消耗生成物與平衡移動 |
+| P.157 第23題 | D → C | 平衡移動與反應物減少 |
+| P.159 第4題 | B → D | 平衡移動與固體溶解、沉積 |
+
+這三題都涉及化學平衡移動，但第18題同時涉及催化劑，因此不能完全歸因於同一錯因。
+
+## 八、本批錯題累積診斷
+
+<card gap={3}>
+  <title size="md">目前9道理化錯題分布</title>
+  {#each [{n:"化學平衡移動與催化劑",v:3},{n:"動態平衡與密閉條件",v:2},{n:"反應速率與實驗資料判讀",v:2},{n:"強酸、弱酸與氫離子濃度",v:1},{n:"催化劑基本特性",v:1}] as d}
+    <box gap={1}>
+      <row>
+        <text size="sm">{d.n}</text>
+        <spacer/>
+        **{d.v} 題**
+      </row>
+      <box height={9} background="surface-tertiary" radius="full">
+        <box height={9} width={`${d.v/9*100}%`} background={d.v===3?"#DC2626":"#D97706"} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <caption>依本批9道錯題的主要考點分類，非整份試卷錯誤率。</caption>
+</card>
+
+**目前最值得優先補強的是化學平衡。** 尤其是平衡成立的條件、平衡移動方向，以及移動後各物質的增減。
+
+建議交由 @適性家教 V1.2 合併診斷，不必將相同觀念分開反覆教學。目前尚未驗證孩子的實際解題理由與訂正後的精熟程度。
+
+## 九、原題一句話訂正
+
+**遊客過多使二氧化碳濃度上升，平衡趨向正反應，碳酸鈣固體被消耗，因此鐘乳石可能縮小，故選 D。**
+
+本題依原題照片、反應式及國中理化核心觀念核對，未另行查核教材 PDF 原頁，不增加額外練習題。
+
+[user 2026-12-06T16:11:34.215421+08:00]
+[使用者原卷附件 10]
+6@錯題B → A
+
+[assistant 2026-12-06T16:11:38.818057+08:00]
+# @錯題｜融合模式 v2.1
+理化｜P.160 第6題｜壓力與化學平衡
+
+<row align="center">
+  <badge color="warning">答案標示疑義</badge>
+</row>
+
+你提供的訂正紀錄為 B → A，但我重新核對原題與四個選項後，發現**依照國中教材的化學平衡原理，正確答案應為 B，而非 A**。照片中的黑筆 A、紅筆 B，也似乎是 A → B 的訂正紀錄。
+
+## 一、原題核對
+
+大理石加入到鹽酸溶液的實驗中，其化學反應式如下：
+
+\[
+\mathrm{CaCO_3+2HCl\rightleftharpoons}
+\]
+
+\[
+\mathrm{CaCl_2+CO_2+H_2O}
+\]
+
+如果在一個密閉寶特瓶中進行此實驗，當達到反應平衡時，請問下列敘述何者正確？
+
+- (A) CaCO₃ 剩餘的莫耳數等於 CaCl₂ 的莫耳數
+- (B) 用力捏寶特瓶則反應會向左進行
+- (C) 平衡時 CaCO₃ 不再進行反應
+- (D) 產生的 CaCl₂、CO₂、H₂O 質量相同
+
+## 二、5 秒解題入口
+
+用力捏寶特瓶 → 氣體體積縮小 → 壓力增加 → 平衡趨向氣體莫耳數較少的一側。
+
+| 反應式 | 左側 | 右側 |
+|---|---|---|
+| 氣體 | 無 | CO₂ |
+| 氣體係數總和 | 0 | 1 |
+
+壓力增加，平衡向左移動。
+
+**因此依題意應選 B。**
+
+## 三、核心觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 250" width="100%">
+    <text x="81" y="19" fontSize="14" textAnchor="middle" fontWeight="bold" fill="currentColor">原本的寶特瓶</text>
+    <text x="256" y="19" fontSize="14" textAnchor="middle" fontWeight="bold" fill="currentColor">捏壓後的寶特瓶</text>
+    <path d="M64 45 V60 Q25 70 25 101 V202 Q25 214 40 214 H122 Q137 214 137 202 V101 Q137 70 98 60 V45Z" fill="#60A5FA" fillOpacity=".07" stroke="#8294A8" strokeWidth="2"/>
+    <rect x="61" y="35" width="40" height="13" rx="3" fill="#94A3B8"/>
+    <path d="M26 151 H136 V201 Q136 213 122 213 H40 Q26 213 26 201Z" fill="#60A5FA" fillOpacity=".27"/>
+    <path d="M239 45 V60 Q200 70 200 101 Q229 125 200 155 V202 Q200 214 215 214 H297 Q312 214 312 202 V155 Q283 125 312 101 Q312 70 273 60 V45Z" fill="#60A5FA" fillOpacity=".07" stroke="#8294A8" strokeWidth="2"/>
+    <rect x="236" y="35" width="40" height="13" rx="3" fill="#94A3B8"/>
+    <path d="M215 136 H297 Q302 147 311 155 V202 Q311 213 297 213 H215 Q201 213 201 202 V155 Q210 146 215 136Z" fill="#60A5FA" fillOpacity=".27"/>
+    {#each [[45,95],[98,90],[72,126],[113,133],[46,135]] as p}
+      <circle cx={p[0]} cy={p[1]} r="10" fill="#94A3B8" fillOpacity=".18" stroke="#64748B"/>
+      <text x={p[0]} y={p[1]+3} textAnchor="middle" fontSize="8" fill="currentColor">CO₂</text>
+    {/each}
+    {#each [[230,88],[280,90],[256,117],[241,109],[272,112]] as p}
+      <circle cx={p[0]} cy={p[1]} r="9" fill="#94A3B8" fillOpacity=".18" stroke="#64748B"/>
+      <text x={p[0]} y={p[1]+3} textAnchor="middle" fontSize="8" fill="currentColor">CO₂</text>
+    {/each}
+    {#each [45,62,79,96,113,220,237,254,271,288] as x}
+      <ellipse cx={x} cy="203" rx="8" ry="6" fill="#A1A1AA" stroke="#71717A"/>
+    {/each}
+    <path d="M165 125 H211 l-8 -6 m8 6 l-8 6 M339 125 H301 l8 -6 m-8 6 l8 6" stroke="#D97706" strokeWidth="2.5" fill="none"/>
+    <text x="81" y="236" textAnchor="middle" fontSize="13" fill="currentColor">原平衡狀態</text>
+    <text x="256" y="236" textAnchor="middle" fontSize="13" fill="#D97706" fontWeight="bold">體積縮小、壓力增加</text>
+  </svg>
+  <divider/>
+  <svg viewBox="0 0 340 90" width="100%">
+    <text x="170" y="21" textAnchor="middle" fontSize="13" fill="currentColor">CaCO₃ + 2HCl ⇌ CaCl₂ + CO₂ + H₂O</text>
+    <text x="67" y="44" textAnchor="middle" fontSize="12" fill="currentColor">氣體係數：0</text>
+    <text x="266" y="44" textAnchor="middle" fontSize="12" fill="currentColor">氣體係數：1</text>
+    <path d="M290 59 H45 l12 -7 m-12 7 l12 7" stroke="#16A34A" strokeWidth="3" fill="none"/>
+    <text x="170" y="83" fontSize="14" textAnchor="middle" fontWeight="bold" fill="#16A34A">平衡向左移動（逆反應）</text>
+  </svg>
+  <caption>依題設可逆反應模型繪製的壓力變化示意圖。</caption>
+</card>
+
+## 四、四選項解析
+
+| 選項 | 判斷與原因 |
+|---|---|
+| A | <text color="danger">錯誤。</text>達到平衡不代表反應物與生成物的莫耳數相等。 |
+| B | <text color="success">正確。</text>捏壓寶特瓶使氣體體積縮小、壓力增加，平衡趨向氣體係數較小的左側。 |
+| C | <text color="danger">錯誤。</text>動態平衡時，正、逆反應仍持續進行。 |
+| D | <text color="danger">錯誤。</text>生成物的化學反應莫耳數比例為 1：1：1，但質量並不相同。 |
+
+## 五、為什麼 A 不能選？
+
+化學反應式中，CaCO₃ 與 CaCl₂ 的係數都是 1，代表：
+
+每淨消耗 1 莫耳 CaCO₃，就淨生成 1 莫耳 CaCl₂。
+
+但是，**消耗量不等於剩餘量。**
+
+例如，假設原本有 5 莫耳碳酸鈣，淨反應消耗了 2 莫耳：
+
+<card gap={3}>
+  <box gap={1}>
+    **原有碳酸鈣：5 莫耳**
+    <row justify="center">
+      {#each Array.from({length:5}) as _}
+        <box background="#94A3B8" radius="md" size="43px" align="center" justify="center"><text size="xs" color="#FFFFFF">CaCO₃</text></box>
+      {/each}
+    </row>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary"/> 消耗 2 莫耳</row>
+  <grid columns={2}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <caption>剩餘 CaCO₃</caption>
+        <row>
+          {#each Array.from({length:3}) as _}
+            <box background="#94A3B8" size="30px" radius="md"/>
+          {/each}
+        </row>
+        <title size="xl">3 莫耳</title>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <caption>生成 CaCl₂</caption>
+        <row>
+          {#each Array.from({length:2}) as _}
+            <box background="#60A5FA" size="30px" radius="md"/>
+          {/each}
+        </row>
+        <title size="xl">2 莫耳</title>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <text textAlign="center" weight="medium">剩餘量 3 莫耳 ≠ 生成量 2 莫耳</text>
+  <caption>假設數值，僅用於解釋反應係數與剩餘量的差異。</caption>
+</card>
+
+## 六、會考必背：動態平衡的四個陷阱
+
+| 敘述 | 正誤 |
+|---|---|
+| 正、逆反應速率相等 | <text color="success">正確</text> |
+| 正、逆反應都停止 | <text color="danger">錯誤</text> |
+| 反應物與生成物濃度相等 | <text color="danger">錯誤</text> |
+| 反應物與生成物莫耳數相等 | <text color="danger">錯誤</text> |
+
+**平衡的是反應速率，不是物質的數量。**
+
+## 七、壓力與平衡移動速查表
+
+<card gap={2}>
+  <row align="center">
+    <icon name="arrow-up" color="#D97706" size="xl"/>
+    <box flex={1}>
+      **壓力增加（壓縮）**
+      <caption>趨向氣體係數總和較小的一側</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="arrow-down" color="#2563EB" size="xl"/>
+    <box flex={1}>
+      **壓力降低（膨脹）**
+      <caption>趨向氣體係數總和較大的一側</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="equal" color="secondary" size="xl"/>
+    <box flex={1}>
+      **兩側氣體係數總和相同**
+      <caption>單純改變體積造成的壓力變化，不使平衡移動。</caption>
+    </box>
+  </row>
+</card>
+
+## 八、原題一句話訂正
+
+**動態平衡不代表兩側物質莫耳數相等；捏壓寶特瓶使壓力增加，平衡朝氣體係數較小的左側移動，因此答案應為 B。**
+
+## 九、品質稽核
+
+本題暫不納入前面9道已確認的錯題統計，以免將正確答案誤判為錯誤，造成後續學習診斷失真。
+
+依原題、P.152 已提供的壓力與化學平衡觀念，以及反應係數重新核對，均支持 B。尚未核對本題官方解答頁。
+
+[user 2026-12-06T16:12:37.884744+08:00]
+[使用者原卷附件 11]
+13@錯題D → B
+
+[assistant 2026-12-06T16:12:42.634633+08:00]
+# @錯題｜融合模式 v2.1
+理化｜素養培訓第13題｜氧化還原與化學平衡
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">題示正解 B</badge>
+</row>
+
+## 一、原題核對
+
+題組說明：
+
+黃褐色的碘液遇到澱粉會呈藍黑色，是因為碘分子（I₂）與澱粉形成錯合物呈現藍黑色。維生素 C 可以將碘分子還原產生碘離子。
+
+題目提供的反應式：
+
+\[
+\mathrm{C_6H_8O_6+I_2\rightleftharpoons}
+\]
+
+\[
+\mathrm{C_6H_6O_6+2I^-+2H^+}
+\]
+
+第13題：如果阿民希望再次讓字變回原來的顏色，他可以怎麼做？
+
+- (A) 加熱
+- (B) 噴灑檸檬汁
+- (C) 噴灑氫氧化鈉水溶液
+- (D) 噴灑澱粉液
+
+## 二、5 秒解題入口
+
+依照題目提供的可逆反應式：
+
+要恢復藍黑色，就需要讓碘分子 I₂ 再次生成，也就是讓反應趨向左方。
+
+檸檬汁呈酸性，可增加右側的 H⁺，依題設平衡模型，反應趨向逆反應。
+
+因此本題預期答案為 **B**。
+
+不過，本題的理論模型與實際檸檬汁的化學性質存在限制，不能保證實驗中真的能恢復藍黑色。
+
+[assistant 2026-12-06T16:12:42.698815+08:00]
+# @錯題｜融合模式 v2.1
+理化｜素養培訓第13題｜氧化還原與化學平衡
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">題示正解 B</badge>
+</row>
+
+## 一、原題核對
+
+題組說明：
+
+黃褐色的碘液遇到澱粉會呈藍黑色，是因為碘分子（I₂）與澱粉形成錯合物呈現藍黑色。維生素 C 可以將碘分子還原產生碘離子。
+
+題目提供的反應式：
+
+\[
+\mathrm{C_6H_8O_6+I_2\rightleftharpoons}
+\]
+
+\[
+\mathrm{C_6H_6O_6+2I^-+2H^+}
+\]
+
+第13題：如果阿民希望再次讓字變回原來的顏色，他可以怎麼做？
+
+- (A) 加熱
+- (B) 噴灑檸檬汁
+- (C) 噴灑氫氧化鈉水溶液
+- (D) 噴灑澱粉液
+
+## 二、5 秒解題入口
+
+依照題目提供的可逆反應式：
+
+要恢復藍黑色，就需要讓碘分子 I₂ 再次生成，也就是讓反應趨向左方。
+
+檸檬汁呈酸性，可增加右側的 H⁺，依題設平衡模型，反應趨向逆反應。
+
+因此本題預期答案為 **B**。
+
+不過，本題的理論模型與實際檸檬汁的化學性質存在限制，不能保證實驗中真的能恢復藍黑色。
+
+## 三、核心觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 245" width="100%">
+    {#each [{x:12,c:"#27345D"},{x:130,c:"#FFFFFF"},{x:248,c:"#27345D"}] as d}
+      <rect x={d.x} y="43" width="80" height="103" rx="3" fill="#F8FAFC" stroke="#94A3B8"/>
+      <text x={d.x+40} y="109" fontSize="43" textAnchor="middle" fill={d.c} fontWeight="bold">字</text>
+    {/each}
+    <text x="52" y="28" fontSize="12" textAnchor="middle" fill="currentColor">原來的字</text>
+    <text x="170" y="28" fontSize="12" textAnchor="middle" fill="currentColor">加入維生素 C</text>
+    <text x="288" y="28" fontSize="12" textAnchor="middle" fill="currentColor">題目預期結果</text>
+    <path d="M97 92 H124 l-7 -5 m7 5 l-7 5 M215 92 H242 l-7 -5 m7 5 l-7 5" stroke="currentColor" strokeWidth="1.7" fill="none"/>
+    <text x="52" y="167" textAnchor="middle" fontSize="13" fill="currentColor">藍黑色</text>
+    <text x="170" y="167" textAnchor="middle" fontSize="13" fill="currentColor">無色</text>
+    <text x="288" y="167" textAnchor="middle" fontSize="13" fill="currentColor">藍黑色</text>
+    <text x="52" y="189" fontSize="12" textAnchor="middle" fill="currentColor">I₂＋澱粉</text>
+    <text x="170" y="189" fontSize="12" textAnchor="middle" fill="currentColor">I₂變成 I⁻</text>
+    <text x="288" y="189" fontSize="12" textAnchor="middle" fill="currentColor">需重新生成 I₂</text>
+    <path d="M14 204 H326" stroke="currentColor" opacity=".2"/>
+    <text x="170" y="224" fontSize="12" textAnchor="middle" fill="#D97706">關鍵是恢復碘分子，而不是增加澱粉</text>
+  </svg>
+  <caption>依題組設計繪製，第三階段為題目預期結果，並非實驗驗證結果。</caption>
+</card>
+
+## 四、四選項解析
+
+| 原題選項 | 判斷與原因 |
+|---|---|
+| (A) 加熱 | 錯誤。題目未提供吸熱或放熱資訊，無法判斷平衡移動方向。 |
+| (B) 噴灑檸檬汁 | 依題設模型正確。增加 H⁺，使平衡趨向逆反應。 |
+| (C) 噴灑氫氧化鈉水溶液 | 錯誤。消耗 H⁺，依題設模型反而有利於正反應。 |
+| (D) 噴灑澱粉液 | 錯誤。原本就有澱粉，缺少的是能與澱粉呈色的碘。 |
+
+## 五、二選一決勝：D 與 B
+
+<card gap={2}>
+  <row align="center">
+    <box flex={1}>
+      **原本呈色的條件**
+    </box>
+    <box background="#27345D" radius="md" padding={2}><text color="#FFFFFF">藍黑色</text></box>
+  </row>
+  <row justify="center" align="center">
+    <box border radius="md" padding={2}>碘分子</box>
+    <icon name="plus"/>
+    <box border radius="md" padding={2}>澱粉</box>
+  </row>
+  <divider/>
+  <row align="center">
+    <box flex={1}>
+      **加入維生素 C 後**
+    </box>
+    <box border radius="md" padding={2}>無色</box>
+  </row>
+  <row justify="center" align="center">
+    <box border radius="md" padding={2}><text color="danger">碘離子</text></box>
+    <icon name="plus"/>
+    <box border radius="md" padding={2}>澱粉</box>
+  </row>
+  <divider/>
+  **澱粉並沒有消失，改變的是碘的存在形式。**
+</card>
+
+孩子可能記得「碘液遇到澱粉會變藍黑色」，因此選擇增加澱粉，卻忽略碘分子已經被還原成碘離子。
+
+下次遇到類似題目，要先判斷究竟缺少哪一種物質，再決定如何恢復原來的狀態。
+
+## 六、跨題錯誤追蹤
+
+| 題號 | 誤選 | 涉及觀念 |
+|---|---|---|
+| P.156 第18題 | A → B | 消耗 H⁺ 與平衡移動 |
+| P.157 第23題 | D → C | 減少生成物與平衡移動 |
+| P.159 第4題 | B → D | 增加反應物與平衡移動 |
+| 本題第13題 | D → B | 增加生成物與逆反應 |
+
+這四題都涉及平衡移動的應用，值得合併進行觀念診斷。
+
+<text color="warning" weight="medium">複習優先程度：高</text>
+
+## 七、品質稽核：本題設計存在科學疑義
+
+我另外查核了英國皇家化學學會（RSC）與 Chemistry LibreTexts 的維生素 C 氧化還原實驗資料。
+
+實際上，維生素 C 會將碘還原成碘離子；當溶液中仍有足夠的維生素 C 時，碘會繼續被還原，難以維持藍黑色。<Cite refs={["turn723420search2","turn723420search0","turn723420search5"]}/>
+
+而檸檬汁本身也含有維生素 C，因此不能單純將它視為提供 H⁺ 的酸性溶液。
+
+| 評估層級 | 結論 |
+|---|---|
+| 依題目提供的平衡模型作答 | B |
+| 實際化學實驗 | 不保證噴灑檸檬汁能恢復藍黑色 |
+| 題目品質 | 存在科學疑義 |
+| 錯題統計 | 建議獨立標記，不直接認定孩子的化學平衡觀念不熟 |
+
+## 八、原題一句話訂正
+
+**依題設反應式，加入酸性檸檬汁可增加 H⁺，使平衡趨向逆反應；增加澱粉並不能補充已被還原的碘分子，因此依命題意圖選 B。**
+
+本題已核對原題照片並補充外部化學資料，未另行查核國中教材 PDF 原頁。維持 v2.1 品質稽核原則，不將有科學疑義的題目直接當成孩子觀念不熟的確定證據。
+
+[assistant 2026-12-06T16:12:56.403620+08:00]
+## 三、核心觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 245" width="100%">
+    {#each [{x:12,c:"#27345D"},{x:130,c:"#FFFFFF"},{x:248,c:"#27345D"}] as d}
+      <rect x={d.x} y="43" width="80" height="103" rx="3" fill="#F8FAFC" stroke="#94A3B8"/>
+      <text x={d.x+40} y="109" fontSize="43" textAnchor="middle" fill={d.c} fontWeight="bold">字</text>
+    {/each}
+    <text x="52" y="28" fontSize="12" textAnchor="middle" fill="currentColor">原來的字</text>
+    <text x="170" y="28" fontSize="12" textAnchor="middle" fill="currentColor">加入維生素 C</text>
+    <text x="288" y="28" fontSize="12" textAnchor="middle" fill="currentColor">題目預期結果</text>
+    <path d="M97 92 H124 l-7 -5 m7 5 l-7 5 M215 92 H242 l-7 -5 m7 5 l-7 5" stroke="currentColor" strokeWidth="1.7" fill="none"/>
+    <text x="52" y="167" textAnchor="middle" fontSize="13" fill="currentColor">藍黑色</text>
+    <text x="170" y="167" textAnchor="middle" fontSize="13" fill="currentColor">無色</text>
+    <text x="288" y="167" textAnchor="middle" fontSize="13" fill="currentColor">藍黑色</text>
+    <text x="52" y="189" fontSize="12" textAnchor="middle" fill="currentColor">I₂＋澱粉</text>
+    <text x="170" y="189" fontSize="12" textAnchor="middle" fill="currentColor">I₂變成 I⁻</text>
+    <text x="288" y="189" fontSize="12" textAnchor="middle" fill="currentColor">需重新生成 I₂</text>
+    <path d="M14 204 H326" stroke="currentColor" opacity=".2"/>
+    <text x="170" y="224" fontSize="12" textAnchor="middle" fill="#D97706">關鍵是恢復碘分子，而不是增加澱粉</text>
+  </svg>
+  <caption>依題組設計繪製，第三階段為題目預期結果，並非實驗驗證結果。</caption>
+</card>
+
+## 四、四選項解析
+
+| 原題選項 | 判斷與原因 |
+|---|---|
+| (A) 加熱 | 錯誤。題目未提供吸熱或放熱資訊，無法判斷平衡移動方向。 |
+| (B) 噴灑檸檬汁 | 依題設模型正確。增加 H⁺，使平衡趨向逆反應。 |
+| (C) 噴灑氫氧化鈉水溶液 | 錯誤。消耗 H⁺，依題設模型反而有利於正反應。 |
+| (D) 噴灑澱粉液 | 錯誤。原本就有澱粉，缺少的是能與澱粉呈色的碘。 |
+
+## 五、二選一決勝：D 與 B
+
+<card gap={2}>
+  <row align="center">
+    <box flex={1}>
+      **原本呈色的條件**
+    </box>
+    <box background="#27345D" radius="md" padding={2}><text color="#FFFFFF">藍黑色</text></box>
+  </row>
+  <row justify="center" align="center">
+    <box border radius="md" padding={2}>碘分子</box>
+    <icon name="plus"/>
+    <box border radius="md" padding={2}>澱粉</box>
+  </row>
+  <divider/>
+  <row align="center">
+    <box flex={1}>
+      **加入維生素 C 後**
+    </box>
+    <box border radius="md" padding={2}>無色</box>
+  </row>
+  <row justify="center" align="center">
+    <box border radius="md" padding={2}><text color="danger">碘離子</text></box>
+    <icon name="plus"/>
+    <box border radius="md" padding={2}>澱粉</box>
+  </row>
+  <divider/>
+  **澱粉並沒有消失，改變的是碘的存在形式。**
+</card>
+
+孩子可能記得「碘液遇到澱粉會變藍黑色」，因此選擇增加澱粉，卻忽略碘分子已經被還原成碘離子。
+
+下次遇到類似題目，要先判斷究竟缺少哪一種物質，再決定如何恢復原來的狀態。
+
+## 六、跨題錯誤追蹤
+
+| 題號 | 誤選 | 涉及觀念 |
+|---|---|---|
+| P.156 第18題 | A → B | 消耗 H⁺ 與平衡移動 |
+| P.157 第23題 | D → C | 減少生成物與平衡移動 |
+| P.159 第4題 | B → D | 增加反應物與平衡移動 |
+| 本題第13題 | D → B | 增加生成物與逆反應 |
+
+這四題都涉及平衡移動的應用，值得合併進行觀念診斷。
+
+<text color="warning" weight="medium">複習優先程度：高</text>
+
+## 七、品質稽核：本題設計存在科學疑義
+
+我另外查核了英國皇家化學學會（RSC）與 Chemistry LibreTexts 的維生素 C 氧化還原實驗資料。
+
+實際上，維生素 C 會將碘還原成碘離子；當溶液中仍有足夠的維生素 C 時，碘會繼續被還原，難以維持藍黑色。<Cite refs={["turn723420search2","turn723420search0","turn723420search5"]}/>
+
+而檸檬汁本身也含有維生素 C，因此不能單純將它視為提供 H⁺ 的酸性溶液。
+
+| 評估層級 | 結論 |
+|---|---|
+| 依題目提供的平衡模型作答 | B |
+| 實際化學實驗 | 不保證噴灑檸檬汁能恢復藍黑色 |
+| 題目品質 | 存在科學疑義 |
+| 錯題統計 | 建議獨立標記，不直接認定孩子的化學平衡觀念不熟 |
+
+## 八、原題一句話訂正
+
+**依題設反應式，加入酸性檸檬汁可增加 H⁺，使平衡趨向逆反應；增加澱粉並不能補充已被還原的碘分子，因此依命題意圖選 B。**
+
+本題已核對原題照片並補充外部化學資料，未另行查核國中教材 PDF 原頁。維持 v2.1 品質稽核原則，不將有科學疑義的題目直接當成孩子觀念不熟的確定證據。
+
+[user 2026-12-06T16:13:36.295312+08:00]
+[使用者原卷附件 12]
+1@錯題A → B
+
+[assistant 2026-12-06T16:13:41.532504+08:00]
+# @錯題｜融合模式 v2.1
+理化｜P.162 第1題｜影響反應速率的因素
+
+<row align="center">
+  <badge color="danger">誤選 A</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 B</badge>
+</row>
+
+## 一、原題核對
+
+根據上文，造成玉米粉快速燃燒的主要原因，是下列哪一種因素影響化學反應的速率？
+
+- (A) 催化劑太多
+- (B) 可燃物的接觸面積及濃度
+- (C) 現場的溫度和溼度太高
+- (D) 氧氣濃度太高
+
+## 二、5 秒解題入口
+
+題幹關鍵字：「彩色玉米粉瀰漫在空氣中」。
+
+本題主要考查可燃粉塵的接觸面積及濃度對反應速率的影響，而不是催化劑。
+
+因此選 **B**。
+
+## 三、核心觀念：影響反應速率的五大因素
+
+| 影響因素 | 判斷線索 |
+|---|---|
+| 物質本性 | 不同物質的化學活性不同 |
+| 溫度 | 加熱、冷卻 |
+| 濃度 | 反應物濃度改變 |
+| 接觸面積 | 固體的大小、形狀改變 |
+| 催化劑 | 加入能改變反應速率的物質 |
+
+本題應從題幹辨識實際涉及的因素，而不是看到反應速率加快，就直接聯想到催化劑。
+
+## 四、四選項解析
+
+| 選項 | 判斷與原因 |
+|---|---|
+| A 催化劑太多 | <text color="danger">錯誤。</text>題幹沒有提到使用催化劑。 |
+| B 可燃物的接觸面積及濃度 | <text color="success">正確。</text>符合題幹描述的粉塵燃燒情境。 |
+| C 現場的溫度和溼度太高 | <text color="danger">錯誤。</text>題幹並未指出現場溼度過高。 |
+| D 氧氣濃度太高 | <text color="danger">錯誤。</text>題幹沒有指出氧氣濃度高於一般空氣。 |
+
+## 五、二選一決勝：A 與 B
+
+| 比較項目 | A 催化劑 | B 接觸面積及濃度 |
+|---|---|---|
+| 能影響反應速率 | 可以 | 可以 |
+| 有原文證據支持 | 無 | 有 |
+| 符合本題情境 | 否 | 是 |
+
+**選項中的科學觀念即使正確，也必須符合題幹提供的證據，才能選為答案。**
+
+這是會考素養題非常重要的解題技巧。
+
+## 六、跨題錯誤追蹤
+
+| 題號 | 誤選紀錄 | 涉及觀念 |
+|---|---|---|
+| P.149 第1題 | C → A | 接觸面積與實驗變因 |
+| P.156 第18題 | A → B | 催化劑降低活化能 |
+| P.159 第1題 | A → C | 催化劑的基本特性 |
+| P.162 第1題 | A → B | 辨識影響反應速率的因素 |
+
+目前孩子在接觸面積、催化劑及反應速率的情境辨識上，已出現多次相關誤選。
+
+## 七、錯題診斷
+
+| 檢核能力 | 診斷 |
+|---|---|
+| 反應速率五大影響因素 | 優先補強 |
+| 催化劑與其他因素的區別 | 優先補強 |
+| 素養題關鍵字擷取 | 需加強 |
+| 選項與原文證據核對 | 需加強 |
+
+<text color="danger" weight="medium">複習優先程度：高</text>
+
+本題可能的錯因是過度依賴「催化劑能加快反應」的記憶，而沒有確認題幹是否真的出現催化劑。目前仍需由孩子的解題理由確認。
+
+建議將上述四題交由 @適性家教 V1.2 合併診斷，重點放在辨識反應速率的影響因素，而不是單純背誦五大因素。
+
+## 八、原題一句話訂正
+
+**題幹沒有催化劑的相關證據，依文章所描述的情境，主要影響因素為可燃物的接觸面積及濃度，因此選 B。**
+
+本題已依原題照片與理化核心觀念核對，未另行查核教材 PDF 原頁，不增加額外練習題。
+
+---
+
+If you want, I can:
+
+- 繼續分析錯選原因
+- 深入解釋動態平衡概念
+- 舉例說明密閉系統重要性

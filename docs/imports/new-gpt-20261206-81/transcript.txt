@@ -1,0 +1,1559 @@
+錯題解析 B到A
+https://chatgpt.com/share/6b1435f3-4c68-83e8-85e1-524fcda07d2e
+
+[user 2026-12-05T23:53:59.178316+08:00]
+[使用者原卷附件 01]
+1@錯題B → A
+
+[assistant 2026-12-05T23:54:02.272765+08:00]
+# 第1題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+考點：電解質、陰陽離子的移動方向與電池正負極判讀。
+
+## 一、原題
+
+柏迪在電解槽中裝入氯化鈣（CaCl₂）水溶液，實驗裝置如右圖，在電路通電後，水溶液中的鈣離子將如何移動？
+
+- (A) 往甲電極移動
+- (B) 往乙電極移動
+- (C) 往四面八方移動
+- (D) 在原處不動
+
+## 二、5 秒解題入口
+
+**先判斷離子帶什麼電，再找相反電性的電極。**
+
+氯化鈣的解離方程式：
+
+\[
+CaCl_2\rightarrow Ca^{2+}+2Cl^-
+\]
+
+鈣離子 Ca²⁺ 帶正電，因此往負極移動。
+
+## 三、觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 265" width="100%">
+    <rect x="119" y="14" width="102" height="42" rx="6" fill="#e5e7eb" stroke="#64748b"/>
+    <text x="170" y="40" fontSize="14" fill="#334155" textAnchor="middle">電池組</text>
+    <text x="109" y="40" fontSize="23" fill="#2563eb" textAnchor="middle">−</text>
+    <text x="232" y="40" fontSize="23" fill="#dc2626" textAnchor="middle">＋</text>
+    <path d="M119 34 H65 V115 M221 34 H275 V115" stroke="currentColor" strokeWidth="2.5" fill="none"/>
+    <path d="M37 109 V245 H303 V109" fill="none" stroke="#64748b" strokeWidth="2.5"/>
+    <rect x="39" y="135" width="262" height="108" fill="#bae6fd" opacity=".4"/>
+    <path d="M39 135 H301" stroke="#7dd3fc" strokeWidth="1.5"/>
+    <rect x="59" y="105" width="12" height="124" rx="3" fill="#2563eb"/>
+    <rect x="269" y="105" width="12" height="124" rx="3" fill="#dc2626"/>
+    <text x="65" y="87" textAnchor="middle" fontSize="14" fill="#2563eb" fontWeight="bold">甲（負極）</text>
+    <text x="275" y="87" textAnchor="middle" fontSize="14" fill="#dc2626" fontWeight="bold">乙（正極）</text>
+    {#each [[163,163],[213,215]] as p}
+      <circle cx={p[0]} cy={p[1]} r="19" fill="#ffedd5" stroke="#ea580c"/>
+      <text x={p[0]} y={p[1]+5} fontSize="13" fill="#9a3412" textAnchor="middle">Ca²⁺</text>
+      <path d={`M${p[0]-23} ${p[1]} H${p[0]-68}`} stroke="#ea580c" strokeWidth="2.5"/>
+      <path d={`M${p[0]-58} ${p[1]-6} L${p[0]-68} ${p[1]} L${p[0]-58} ${p[1]+6}`} stroke="#ea580c" strokeWidth="2.5" fill="none"/>
+    {/each}
+    {#each [[207,129],[125,200]] as p}
+      <circle cx={p[0]} cy={p[1]} r="14" fill="#dcfce7" stroke="#16a34a"/>
+      <text x={p[0]} y={p[1]+4} fontSize="12" fill="#166534" textAnchor="middle">Cl⁻</text>
+      <path d={`M${p[0]+17} ${p[1]} h30 m-8 -5 l8 5 -8 5`} stroke="#16a34a" strokeWidth="2" fill="none"/>
+    {/each}
+  </svg>
+  <row justify="center" wrap="wrap">
+    <row align="center"><box size="12px" radius="full" background="#ea580c"/> <text size="sm">鈣離子往負極</text></row>
+    <row align="center"><box size="12px" radius="full" background="#16a34a"/> <text size="sm">氯離子往正極</text></row>
+  </row>
+  <caption>依訂正答案重繪的離子移動示意圖。</caption>
+</card>
+
+## 四、四選項解析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="success">正確</text> | 鈣離子帶正電，往負極甲移動。 |
+| B | <text color="danger">錯誤</text> | 往正極乙移動的是氯離子。 |
+| C | 錯誤 | 通電後，離子具有定向移動的趨勢。 |
+| D | 錯誤 | 離子可以在水溶液中移動。 |
+
+## 五、B 與 A 二選一決勝
+
+可能的錯因是將離子帶電性與電極的吸引方向混淆，或是看反電池的正負極。
+
+| 比較項目 | 陽離子 | 陰離子 |
+|---|---|---|
+| 帶電性 | 正電 | 負電 |
+| 本題例子 | Ca²⁺ | Cl⁻ |
+| 移動方向 | 負極 | 正極 |
+
+**電池凸端是正極，平端是負極。異性相吸，同性相斥。**
+
+## 六、原題短訂正
+
+鈣離子 Ca²⁺ 帶正電，通電後受到負極吸引，往甲電極移動，所以選 A。
+
+## 七、品質查核
+
+- 離子帶電性及移動原理：已核對。
+- 原題照片右側電路略有裁切，甲、乙極性依你提供的訂正答案判定。
+- 國中教材外掛：本題尚未查核，不虛列教材頁碼。
+
+**會考必記口訣：陽離子找負極，陰離子找正極。**
+
+[user 2026-12-05T23:55:43.781530+08:00]
+[使用者原卷附件 02]
+1@錯題C → A
+
+[assistant 2026-12-05T23:55:47.366280+08:00]
+# 第1題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**考點：常見酸的化學性質、沉澱反應、實驗表格判讀。**
+
+## 一、原題
+
+實驗桌上有甲、乙、丙三支試管，標籤均已脫落，已知試管中分別裝有硫酸、鹽酸和硝酸三種水溶液，檢驗結果紀錄如右表，試問甲、乙、丙試管中分別裝的是何種溶液？
+
+| 試管 | 銅片 | 鎂帶 | 氫氧化鈣 |
+|---|---|---|---|
+| 甲 | 無反應 | 產生氣體 | 白色沉澱 |
+| 乙 | 產生紅棕色氣體 | 產生氣體 | 無沉澱 |
+| 丙 | 無反應 | 產生氣體 | 無沉澱 |
+
+(A) 硫酸、硝酸、鹽酸  
+(B) 硫酸、鹽酸、硝酸  
+(C) 鹽酸、硝酸、硫酸  
+(D) 硝酸、硫酸、鹽酸
+
+## 二、5 秒解題入口
+
+找出表格中**具有獨特性的反應**，不要從頭逐項分析。
+
+- 銅片產生紅棕色氣體 → 硝酸
+- 加入氫氧化鈣產生白色沉澱 → 硫酸
+- 剩下的就是鹽酸。
+
+## 三、實驗觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 250" width="100%">
+    {#each [65,170,275] as x,i}
+      <text x={x} y="20" textAnchor="middle" fontSize="16" fontWeight="bold" fill="currentColor">{["甲","乙","丙"][i]}</text>
+      <path d={`M${x-22} 45 V149 Q${x} 178 ${x+22} 149 V45`} fill="none" stroke="#94a3b8" strokeWidth="2.5"/>
+      <path d={`M${x-20} 96 V148 Q${x} 173 ${x+20} 148 V96 Z`} fill="#bae6fd" opacity=".6"/>
+      <text x={x} y="195" textAnchor="middle" fontWeight="bold" fontSize="16" fill="currentColor">{["硫酸","硝酸","鹽酸"][i]}</text>
+      <text x={x} y="213" textAnchor="middle" fontSize="13" fill="currentColor">{["H₂SO₄","HNO₃","HCl"][i]}</text>
+    {/each}
+    {#each [[51,143],[64,151],[77,140],[60,136],[72,153],[66,130],[78,149],[53,151]] as p}
+      <circle cx={p[0]} cy={p[1]} r="5.5" fill="#ffffff" stroke="#94a3b8" strokeWidth=".6"/>
+    {/each}
+    <rect x="157" y="121" width="25" height="10" rx="2" fill="#b87333" transform="rotate(-20 170 126)"/>
+    {#each [[166,108,5],[178,93,6],[164,76,7],[180,57,7],[165,43,9]] as p}
+      <circle cx={p[0]} cy={p[1]} r={p[2]} fill="#a64b2a" opacity=".65"/>
+    {/each}
+    <text x="65" y="235" textAnchor="middle" fontSize="12" fill="#16a34a" fontWeight="bold">白色沉澱</text>
+    <text x="170" y="235" textAnchor="middle" fontSize="12" fill="#b45309" fontWeight="bold">紅棕色氣體</text>
+    <text x="275" y="235" textAnchor="middle" fontSize="12" fill="currentColor">排除法確認</text>
+  </svg>
+  <caption>甲呈現氫氧化鈣檢驗結果；乙呈現銅片檢驗結果；丙以排除法確認。</caption>
+</card>
+
+### 關鍵觀念①：硝酸與銅片反應
+
+硝酸具有氧化性，在適當濃度下與銅反應可產生紅棕色的二氧化氮（NO₂）。
+
+所以乙是硝酸。
+
+### 關鍵觀念②：硫酸與氫氧化鈣反應
+
+\[
+H_2SO_4+Ca(OH)_2
+\rightarrow CaSO_4+2H_2O
+\]
+
+硫酸鈣（CaSO₄）微溶於水，在適當條件下會形成白色沉澱。
+
+所以甲是硫酸，剩下的丙是鹽酸。
+
+### 關鍵觀念③：鎂帶檢驗無法區分
+
+依照本題表格，三支試管加入鎂帶後都產生氣體，因此這一欄無法用來區分三種酸。也不能直接認定三者產生的氣體都是氫氣。
+
+## 四、四選項解析
+
+| 選項 | 判斷 | 理由 |
+|---|---|---|
+| A | <text color="success">正確</text> | 完全符合兩項特殊反應。 |
+| B | 錯誤 | 乙應為硝酸。 |
+| C | <text color="danger">誤選</text> | 甲、丙的硫酸與鹽酸位置顛倒。 |
+| D | 錯誤 | 乙應為硝酸，甲應為硫酸。 |
+
+## 五、C 與 A 二選一決勝
+
+<card gap={2}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>誤選 C</caption>
+      **甲：鹽酸**
+
+      <text color="danger">無法解釋白色沉澱</text>
+      \[
+      CaCl_2
+      \]
+      易溶於水。
+    </grid-item>
+    <grid-item>
+      <caption>正解 A</caption>
+      **甲：硫酸**
+
+      <text color="success">符合白色沉澱</text>
+      \[
+      CaSO_4
+      \]
+      微溶於水。
+    </grid-item>
+  </grid>
+</card>
+
+從誤選 C 來看，孩子可能已經知道乙是硝酸，但對硫酸與鹽酸的沉澱反應還不熟悉，或沒有充分利用表格最後一欄的證據。
+
+因此，優先補強的是**硫酸根離子與鈣離子形成微溶性硫酸鈣的觀念**，不必重新背誦整章。
+
+## 六、會考快速記憶
+
+| 特殊反應 | 判斷 |
+|---|---|
+| 銅片產生紅棕色氣體 | 硝酸 |
+| 氫氧化鈣產生白色沉澱（本題三種酸中） | 硫酸 |
+| 三者皆產生氣體 | 無法區分 |
+
+## 七、原題短訂正
+
+甲與氫氧化鈣反應產生白色硫酸鈣沉澱，故為硫酸；乙與銅片反應產生紅棕色氣體，故為硝酸；丙為鹽酸，因此選 A。
+
+---
+
+**品質查核：**原題、選項、表格及化學反應已核對；本題未另行查核國中教材外掛原頁，不虛列教材出處。錯因屬於依誤選選項推測，尚未經孩子獨立作答驗證。
+
+[user 2026-12-05T23:56:54.310886+08:00]
+[使用者原卷附件 03]
+1@錯題0.04M
+
+[assistant 2026-12-05T23:56:58.022653+08:00]
+# 範例1｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <badge color="danger">誤答 0.4 M</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 0.04 M</badge>
+</row>
+
+**考點：莫耳數、莫耳濃度、小數點計算。**
+
+## 一、原題
+
+鹽酸水溶液 5 公升中含有 7.3 g 的氯化氫，試問此水溶液莫耳濃度為多少 M？（HCl＝36.5）
+
+## 二、5 秒解題入口
+
+看到題目給「公克」卻要求「莫耳濃度」，就要想到：
+
+**先將公克換成莫耳，再除以溶液的公升數。**
+
+## 三、逐步解題
+
+### Step 1：求氯化氫的莫耳數
+
+\[
+莫耳數=\frac{質量}{莫耳質量}
+\]
+
+\[
+=\frac{7.3}{36.5}=\boxed{0.2\ mol}
+\]
+
+### Step 2：求莫耳濃度
+
+\[
+莫耳濃度=\frac{溶質莫耳數}{溶液體積（L）}
+\]
+
+\[
+=\frac{0.2}{5}=\boxed{0.04\ M}
+\]
+
+## 四、觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 243" width="100%">
+    <rect x="90" y="6" width="160" height="45" rx="8" fill="#dbeafe" stroke="#60a5fa"/>
+    <text x="170" y="24" fontSize="12" fill="#1e40af" textAnchor="middle">氯化氫質量</text>
+    <text x="170" y="43" fontSize="19" fontWeight="bold" fill="#1e40af" textAnchor="middle">7.3 g</text>
+    <path d="M170 51 V86 m-5 -7 l5 7 5 -7" stroke="currentColor" strokeWidth="1.8" fill="none"/>
+    <text x="182" y="74" fontSize="12" fill="currentColor">÷ 36.5</text>
+    <rect x="90" y="89" width="160" height="42" rx="8" fill="#ffedd5" stroke="#fb923c"/>
+    <text x="170" y="104" fontSize="11" fill="#9a3412" textAnchor="middle">總莫耳數</text>
+    <text x="170" y="124" fontSize="19" fontWeight="bold" fill="#9a3412" textAnchor="middle">0.2 mol</text>
+    <path d="M170 131 V158 m-5 -7 l5 7 5 -7" stroke="currentColor" strokeWidth="1.8" fill="none"/>
+    <text x="183" y="150" fontSize="12" fill="currentColor">÷ 5 公升</text>
+    {#each [0,1,2,3,4] as i}
+      <rect x={8+i*66} y="165" width="60" height="51" rx="5" fill="#dcfce7" stroke="#16a34a"/>
+      <text x={38+i*66} y="183" fontSize="12" textAnchor="middle" fill="#166534">1 L</text>
+      <text x={38+i*66} y="203" fontSize="12" fontWeight="bold" textAnchor="middle" fill="#166534">0.04 mol</text>
+    {/each}
+    <text x="170" y="237" fontSize="15" fontWeight="bold" fill="#16a34a" textAnchor="middle">每公升含 0.04 mol → 0.04 M</text>
+  </svg>
+  <caption>將總共 0.2 莫耳的氯化氫平均分配到 5 公升溶液中。</caption>
+</card>
+
+## 五、錯因精準診斷
+
+從孩子原本寫下的算式來看：
+
+<grid columns={2}>
+  <grid-item>
+    <card gap={1}>
+      <text color="danger" weight="medium">錯誤計算</text>
+      \[
+      \frac{2}{5}=0.4
+      \]
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <text color="success" weight="medium">正確計算</text>
+      \[
+      \frac{0.2}{5}=0.04
+      \]
+    </card>
+  </grid-item>
+</grid>
+
+孩子的第二步除法本身沒有算錯，問題出在第一步使用的莫耳數是 2，而不是 0.2。
+
+目前較可能是**莫耳數換算時的小數點錯誤**，尚不能判定是濃度公式不熟。
+
+## 六、考場快速驗算技巧
+
+已知 1 莫耳氯化氫重 36.5 g。
+
+題目只有 7.3 g，比 36.5 g 還少，因此莫耳數一定小於 1。
+
+\[
+36.5\times0.2=7.3
+\]
+
+再反向驗算濃度：
+
+\[
+0.04\times5\times36.5=7.3\ g
+\]
+
+完全符合題目。
+
+**養成先估算大小、再計算、最後反向驗算的習慣，就能有效防止這類小數點失分。**
+
+## 七、會考必記公式
+
+<card gap={2}>
+  \[
+  n=\frac{m}{分子量所對應的莫耳質量}
+  \]
+  <divider/>
+  \[
+  M=\frac{n}{V（L）}
+  \]
+  <divider/>
+  **合併公式**
+  \[
+  M=\frac{質量（g）}{莫耳質量（g/mol）\times體積（L）}
+  \]
+</card>
+
+## 八、原題短訂正
+
+\[
+\frac{7.3}{36.5}\div5
+=0.2\div5
+=\boxed{0.04\ M}
+\]
+
+---
+
+**錯題分類：**計算精確度／小數點位值，優先檢查莫耳數換算，不必增加額外作業。
+
+**品質查核：**已核對原題數據、公式及反向驗算，答案正確；尚未另行查核教材外掛原頁。
+
+[user 2026-12-05T23:57:56.951333+08:00]
+[使用者原卷附件 04]
+14@錯題C → B
+
+[assistant 2026-12-05T23:57:59.934547+08:00]
+# 第14題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 B</badge>
+</row>
+
+**考點：電解質解離方程式、陰陽離子莫耳數比例、座標圖判讀。**
+
+## 一、原題
+
+已知氯化鈣（CaCl₂）在水中是一種強電解質，請問下列何者是其水溶液解離後離子數目的情形？
+
+原題四個選項的橫軸皆為陽離子數目（莫耳），縱軸皆為陰離子數目（莫耳）。
+
+## 二、5 秒解題入口
+
+看到 CaCl₂，立刻寫出解離方程式：
+
+\[
+CaCl_2\rightarrow Ca^{2+}+2Cl^-
+\]
+
+- 陽離子 Ca²⁺：1 個
+- 陰離子 Cl⁻：2 個
+
+因此，**陰離子數目是陽離子的 2 倍。**
+
+## 三、解離觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 185" width="100%">
+    <rect x="89" y="8" width="162" height="42" rx="8" fill="#e2e8f0"/>
+    <text x="170" y="26" fontSize="12" textAnchor="middle" fill="#334155">1 莫耳氯化鈣</text>
+    <text x="170" y="43" fontSize="18" fontWeight="bold" textAnchor="middle" fill="#334155">CaCl₂</text>
+    <path d="M170 53 V78 M170 78 H65 V94 M170 78 H275 V94 M170 78 V94" fill="none" stroke="currentColor" strokeWidth="1.7"/>
+    <circle cx="65" cy="120" r="27" fill="#dbeafe" stroke="#2563eb" strokeWidth="1.5"/>
+    <text x="65" y="126" fontSize="19" fill="#1d4ed8" textAnchor="middle" fontWeight="bold">Ca²⁺</text>
+    {#each [170,275] as x}
+      <circle cx={x} cy="120" r="27" fill="#dcfce7" stroke="#16a34a" strokeWidth="1.5"/>
+      <text x={x} y="126" fontSize="19" fill="#166534" textAnchor="middle" fontWeight="bold">Cl⁻</text>
+    {/each}
+    <text x="65" y="164" fontSize="13" fontWeight="bold" textAnchor="middle" fill="#2563eb">陽離子 1 mol</text>
+    <path d="M143 151 V157 H302 V151" stroke="#16a34a" fill="none"/>
+    <text x="222" y="176" fontSize="13" fontWeight="bold" textAnchor="middle" fill="#16a34a">陰離子共 2 mol</text>
+  </svg>
+  <divider/>
+  | 氯化鈣 | 陽離子 Ca²⁺ | 陰離子 Cl⁻ |
+  |---|---:|---:|
+  | 1 mol | 1 mol | 2 mol |
+  | 2 mol | 2 mol | 4 mol |
+  | 3 mol | 3 mol | 6 mol |
+</card>
+
+## 四、四選項圖形比較
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    {#each [{name:"A",pts:[[2,1],[4,2],[6,3]],desc:"陰離子是陽離子的一半",color:"#94a3b8"},{name:"B",pts:[[1,2],[2,4],[3,6]],desc:"陰離子是陽離子的兩倍",color:"#16a34a"},{name:"C",pts:[[2,2],[4,4],[6,6]],desc:"陰陽離子數目相同",color:"#dc2626"},{name:"D",pts:[[2,6],[4,4],[6,2]],desc:"陰陽離子呈反向變化",color:"#94a3b8"}] as g}
+      <grid-item>
+        <box border={{size:1,color:g.color}} radius="lg" padding={2} gap={1}>
+          <row>
+            **（{g.name}）**
+            <spacer/>
+            {#if g.name==="B"}<icon name="check-circle" color="success"/>{:else if g.name==="C"}<icon name="x-circle" color="danger"/>{/if}
+          </row>
+          <svg viewBox="0 0 156 158" width="100%">
+            {#each [2,4,6] as t}
+              <path d={`M30 ${125-t*15} H120 M${30+t*15} 125 V35`} stroke="currentColor" opacity=".15" strokeDasharray="3 3"/>
+              <text x="24" y={129-t*15} fontSize="10" textAnchor="end" fill="currentColor">{t}</text>
+              <text x={30+t*15} y="138" fontSize="10" textAnchor="middle" fill="currentColor">{t}</text>
+            {/each}
+            <path d="M30 22 V125 H139 M26 28 L30 22 L34 28 M133 121 L139 125 L133 129" stroke="currentColor" fill="none" strokeWidth="1.4"/>
+            <text x="30" y="15" fontSize="10" fill="currentColor">陰離子</text>
+            <text x="139" y="153" fontSize="10" textAnchor="end" fill="currentColor">陽離子</text>
+            <text x="22" y="138" fontSize="10" fill="currentColor">0</text>
+            {#each g.pts as p}
+              <circle cx={30+p[0]*15} cy={125-p[1]*15} r="3.8" fill={g.color}/>
+            {/each}
+          </svg>
+          <text size="sm" color={g.name==="B"?"success":g.name==="C"?"danger":"secondary"}>{g.desc}</text>
+        </box>
+      </grid-item>
+    {/each}
+  </grid>
+  <caption>依原題四個選項的座標數據重繪，兩軸單位均為莫耳。</caption>
+</card>
+
+## 五、C 與 B 二選一決勝
+
+這題最容易混淆的是「電荷量相等」與「離子數目相等」。
+
+| 比較 | 誤選 C | 正解 B |
+|---|---|---|
+| 陽離子數目 | 1 份 | 1 份 |
+| 陰離子數目 | 1 份 | 2 份 |
+| 陰陽離子比例 | 1：1 | 2：1 |
+| 是否符合解離方程式 | 否 | 是 |
+
+<card gap={2}>
+  <svg viewBox="0 0 320 110" width="100%">
+    <circle cx="48" cy="44" r="28" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="48" y="50" fontSize="19" fill="#1d4ed8" fontWeight="bold" textAnchor="middle">＋2</text>
+    <text x="101" y="50" fontSize="22" fill="currentColor" textAnchor="middle">＋</text>
+    {#each [151,207] as x}
+      <circle cx={x} cy="44" r="23" fill="#dcfce7" stroke="#16a34a"/>
+      <text x={x} y="50" fontSize="19" fill="#166534" fontWeight="bold" textAnchor="middle">−1</text>
+    {/each}
+    <text x="251" y="50" fontSize="20" fill="currentColor">= 0</text>
+    <text x="48" y="91" fontSize="12" textAnchor="middle" fill="currentColor">1 個鈣離子</text>
+    <text x="179" y="91" fontSize="12" textAnchor="middle" fill="currentColor">2 個氯離子</text>
+  </svg>
+  **總電荷為零，不代表陰陽離子數目相等。**
+</card>
+
+從誤選 C 推測，孩子可能將水溶液呈電中性，誤認為陰、陽離子的數目必須相同；也可能是沒有先寫出解離方程式。實際錯因仍需確認。
+
+## 六、會考判斷技巧
+
+遇到這類圖表題，固定使用三個步驟：
+
+1. 寫出解離方程式。
+2. 找出陰、陽離子的係數比例。
+3. 核對圖表的橫軸與縱軸。
+
+**看係數判斷離子數目，看右上角判斷離子電荷。兩者不能混淆。**
+
+## 七、原題短訂正
+
+CaCl₂ 解離後，每 1 莫耳鈣離子會對應 2 莫耳氯離子，因此陰離子數目為陽離子的兩倍，故選 B。
+
+---
+
+**錯題分類：**電解質解離／離子數目與電荷量辨析。
+
+**品質查核：**已核對原題、四個選項座標、解離方程式及電荷守恆；尚未另行查核國中教材外掛原頁。
+
+[user 2026-12-05T23:59:01.811714+08:00]
+[使用者原卷附件 05]
+15@錯題B → D
+
+[assistant 2026-12-05T23:59:05.602756+08:00]
+# 第15題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 D</badge>
+</row>
+
+**考點：酸與碳酸鈣反應、氫離子消耗、質量守恆定律。**
+
+## 一、原題
+
+小菁將一個煮熟的雞蛋放入裝有白醋的燒杯中，發現雞蛋逐漸下沉，且有氣泡生成，如右圖。已知蛋殼主要成分與石灰岩主要成分相同。下列敘述何者**錯誤**？
+
+(A) 氣泡的成分為 CO₂  
+(B) 反應後，白醋的氫離子會減少  
+(C) 當蛋殼消失後，溶液能導電  
+(D) 當蛋殼消失後，溶液的總質量不變
+
+## 二、5 秒解題入口
+
+看到「蛋殼＋白醋＋氣泡」，立刻聯想到：
+
+**碳酸鈣＋酸 → 鹽＋水＋二氧化碳。**
+
+二氧化碳會逸散到空氣中，而且蛋殼也有物質進入溶液，因此不能直接認定溶液的質量不變。
+
+## 三、反應過程圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 245" width="100%">
+    {#each [0,1,2] as i}
+      <text x={56+i*114} y="20" fontSize="13" fontWeight="bold" fill="currentColor" textAnchor="middle">{["反應前","反應中","反應後"][i]}</text>
+      <path d={`M${13+i*114} 62 V191 Q${13+i*114} 199 ${21+i*114} 199 H${92+i*114} Q${100+i*114} 199 ${100+i*114} 191 V62`} stroke="#64748b" strokeWidth="2" fill="none"/>
+      <rect x={15+i*114} y="98" width="83" height="98" rx="3" fill="#fef3c7" opacity=".8"/>
+      <path d={`M${15+i*114} 98 h83`} stroke="#d97706" opacity=".5"/>
+      <ellipse cx={56+i*114} cy="151" rx="25" ry="37" fill={i===2?"#fff7ed":"#fffdf5"} stroke={i===2?"#fb923c":"#b59b72"} strokeWidth={i===0?4:i===1?2:1}/>
+    {/each}
+    {#each [[153,116],[175,103],[183,85],[157,72],[175,51],[163,36]] as p}
+      <circle cx={p[0]} cy={p[1]} r="5" stroke="#0284c7" fill="#e0f2fe"/>
+    {/each}
+    <path d="M195 81 V36 m-5 7 l5 -7 5 7" stroke="#0284c7" strokeWidth="2" fill="none"/>
+    <text x="217" y="45" fontSize="11" fill="#0284c7">CO₂ 逸散</text>
+    {#each [[27,113],[86,121],[29,177],[83,184],[139,181]] as p}
+      <text x={p[0]} y={p[1]} fontSize="11" fontWeight="bold" fill="#dc2626" textAnchor="middle">H⁺</text>
+    {/each}
+    <text x="244" y="111" fontSize="11" fill="#2563eb">Ca²⁺</text>
+    <text x="284" y="183" fontSize="11" fill="#2563eb">Ca²⁺</text>
+    <text x="243" y="182" fontSize="10" fill="#15803d">醋酸根</text>
+    <text x="56" y="216" fontSize="12" fill="currentColor" textAnchor="middle">蛋殼完整</text>
+    <text x="170" y="216" fontSize="12" fill="currentColor" textAnchor="middle">消耗氫離子</text>
+    <text x="284" y="216" fontSize="12" fill="currentColor" textAnchor="middle">蛋殼消失</text>
+    <text x="170" y="239" fontSize="13" fontWeight="bold" fill="currentColor" textAnchor="middle">氣體逸散，溶液中仍有離子</text>
+  </svg>
+  <caption>酸與蛋殼中的碳酸鈣反應示意圖，離子數量不代表實際濃度。</caption>
+</card>
+
+反應的離子方程式：
+
+\[
+\underbrace{CaCO_3}_{蛋殼}+2H^+
+\rightarrow Ca^{2+}+H_2O+CO_2\uparrow
+\]
+
+從方程式可以看出，氫離子是反應物，會在反應過程中被消耗。
+
+## 四、四選項解析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | 正確 | 碳酸鈣與酸反應產生二氧化碳。 |
+| B | <text color="success">敘述正確</text> | 氫離子參與反應而被消耗。 |
+| C | 正確 | 溶液中仍含有鈣離子、醋酸根離子等可移動的離子。 |
+| D | <text color="danger">敘述錯誤，本題答案</text> | 蛋殼物質進入溶液，且二氧化碳逸散，溶液質量不能直接視為不變。 |
+
+## 五、B 與 D 二選一決勝
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={1}>
+      <caption>誤選 B</caption>
+      **氫離子會減少**
+      <text color="danger">不能選</text>
+      氫離子是反應物，反應時會被消耗，因此敘述正確。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>正解 D</caption>
+      **溶液總質量不變**
+      <text color="success">應該選</text>
+      溶液與外界有物質交換，不能直接套用質量不變。
+    </card>
+  </grid-item>
+</grid>
+
+### 質量守恆到底守恆什麼？
+
+<card gap={2}>
+  <svg viewBox="0 0 330 150" width="100%">
+    <rect x="7" y="8" width="151" height="117" rx="8" stroke="#16a34a" strokeDasharray="5 3" fill="none"/>
+    <rect x="172" y="8" width="151" height="117" rx="8" stroke="#94a3b8" strokeDasharray="5 3" fill="none"/>
+    {#each [82,247] as x,i}
+      <path d={`M${x-35} 45 V102 H${x+35} V45`} stroke="#64748b" strokeWidth="2" fill="none"/>
+      <rect x={x-33} y="72" width="66" height="28" fill="#bae6fd"/>
+      {#each [0,1,2] as j}
+        <circle cx={x-8+j*8} cy={62-j*10} r="4.5" fill="#e0f2fe" stroke="#0284c7"/>
+      {/each}
+    {/each}
+    <path d="M42 44 H122" stroke="#16a34a" strokeWidth="4"/>
+    <path d="M258 41 V1 m-5 6 l5 -6 5 6" stroke="#0284c7" strokeWidth="2" fill="none"/>
+    <text x="82" y="23" fontSize="12" fontWeight="bold" fill="currentColor" textAnchor="middle">密閉系統</text>
+    <text x="247" y="23" fontSize="12" fontWeight="bold" fill="currentColor" textAnchor="middle">開放系統</text>
+    <text x="82" y="143" fontSize="12" fill="#16a34a" textAnchor="middle">系統總質量不變</text>
+    <text x="247" y="143" fontSize="12" fill="#dc2626" textAnchor="middle">氣體可逸散至外界</text>
+  </svg>
+</card>
+
+質量守恆定律並沒有失效，而是必須將所有反應物及生成物，包括逸散的二氧化碳，都納入計算。
+
+## 六、錯因診斷
+
+孩子可能存在以下兩個不穩定觀念：
+
+- 不清楚酸與碳酸鈣反應時，氫離子會被消耗。
+- 將「所有反應物與生成物的總質量守恆」誤認為「燒杯中的溶液質量不變」。
+
+這兩項為依誤選推測的錯因，尚未經獨立作答確認。
+
+## 七、原題短訂正
+
+蛋殼中的碳酸鈣與白醋反應會消耗氫離子，並產生二氧化碳逸散至空氣中，故不能認定溶液總質量不變，因此選 D。
+
+---
+
+**會考必記：酸遇碳酸鈣，消耗氫離子，產生二氧化碳；質量守恆必須計入所有生成物。**
+
+**品質查核：**已核對原題、四選項、反應方程式及質量守恆觀念；尚未另行查核國中教材外掛原頁。
+
+[user 2026-12-05T23:59:50.519838+08:00]
+[使用者原卷附件 06]
+1@錯題D → C
+
+[assistant 2026-12-05T23:59:53.301210+08:00]
+# 第1題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**考點：水垢的形成、碳酸鈣沉澱、二氧化碳的化學反應、潮解。**
+
+## 一、原題（P.143）
+
+熱水壺使用久了底部會出現白色水垢。如果要清除水垢，可以加入檸檬酸浸泡一個晚上，隔天清洗後，水壺就可以再次閃亮。請問水垢產生的原理和下列何者相同？
+
+(A) 大理石加熱得到生石灰  
+(B) 氫氧化鈉丟到水中產生熱  
+(C) 氫氧化鈣溶液接觸到空氣一陣子後，表面會有一層白色薄膜  
+(D) 氫氧化鈉遇到二氧化碳，會產生潮解
+
+## 二、5 秒解題入口
+
+**白色水垢 → 碳酸鈣（CaCO₃）→ 找出同樣會產生碳酸鈣的反應。**
+
+氫氧化鈣與空氣中的二氧化碳反應，會形成白色碳酸鈣，因此選 C。
+
+## 三、生活情境與化學原理圖解
+
+<card gap={3}>
+  <svg viewBox="0 0 340 280" width="100%">
+    <text x="85" y="20" fontSize="15" fontWeight="bold" textAnchor="middle" fill="currentColor">熱水壺的水垢</text>
+    <text x="255" y="20" fontSize="15" fontWeight="bold" textAnchor="middle" fill="currentColor">石灰水的白膜</text>
+    <rect x="24" y="49" width="113" height="127" rx="28" fill="#cbd5e1" stroke="#64748b" strokeWidth="2"/>
+    <path d="M27 66 L5 45 L5 82 L24 108" fill="#cbd5e1" stroke="#64748b" strokeWidth="2"/>
+    <path d="M137 65 Q173 55 167 112 Q165 141 136 138" stroke="#64748b" strokeWidth="8" fill="none"/>
+    <rect x="49" y="40" width="62" height="10" rx="4" fill="#64748b"/>
+    <rect x="37" y="91" width="87" height="70" rx="8" fill="#bae6fd" stroke="#7dd3fc"/>
+    {#each [[42,152],[55,155],[68,150],[81,155],[94,150],[110,153]] as p}
+      <circle cx={p[0]} cy={p[1]} r="7" fill="#fff" stroke="#94a3b8"/>
+    {/each}
+    <path d="M53 34 Q44 23 53 13 M83 34 Q74 23 83 13" fill="none" stroke="#94a3b8" strokeWidth="1.5" opacity=".5"/>
+    <path d="M200 65 V170 Q200 178 208 178 H305 Q313 178 313 170 V65" stroke="#64748b" strokeWidth="2" fill="none"/>
+    <rect x="202" y="98" width="109" height="77" fill="#bae6fd" opacity=".65"/>
+    <path d="M202 99 H311" stroke="#94a3b8" strokeWidth="7"/>
+    <path d="M203 98 H310" stroke="#ffffff" strokeWidth="4"/>
+    {#each [224,255,285] as x}
+      <text x={x} y="46" fontSize="11" fill="#64748b" textAnchor="middle">CO₂</text>
+      <path d={`M${x} 52 V86 m-4 -5 l4 5 4 -5`} stroke="#64748b" strokeWidth="1.5" fill="none"/>
+    {/each}
+    <text x="255" y="134" fontSize="13" fill="#0369a1" textAnchor="middle">Ca(OH)₂</text>
+    <text x="85" y="197" fontSize="12" fill="currentColor" textAnchor="middle">底部白色水垢</text>
+    <text x="255" y="197" fontSize="12" fill="currentColor" textAnchor="middle">表面白色薄膜</text>
+    <path d="M85 205 V221 H255 V205 M170 221 V234" stroke="#16a34a" strokeWidth="2" fill="none"/>
+    <rect x="70" y="235" width="200" height="36" rx="8" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="170" y="258" fontSize="16" fill="#166534" fontWeight="bold" textAnchor="middle">皆形成 CaCO₃</text>
+  </svg>
+  <caption>兩種情境的共同關鍵是形成難溶於水的白色碳酸鈣。</caption>
+</card>
+
+### 情境①：熱水壺形成水垢
+
+含有碳酸氫鈣的硬水受熱後，可形成碳酸鈣沉澱。
+
+\[
+Ca(HCO_3)_2\xrightarrow{\Delta}
+CaCO_3\downarrow+CO_2+H_2O
+\]
+
+### 情境②：石灰水形成白色薄膜
+
+氫氧化鈣與空氣中的二氧化碳反應：
+
+\[
+Ca(OH)_2+CO_2
+\rightarrow CaCO_3\downarrow+H_2O
+\]
+
+兩者反應途徑不同，但共同之處是**形成白色碳酸鈣沉澱**。
+
+## 四、四選項解析
+
+| 選項 | 化學現象 | 判斷 |
+|---|---|---|
+| A | 碳酸鈣受熱分解成氧化鈣 | 錯誤，是分解碳酸鈣 |
+| B | 氫氧化鈉溶於水放熱 | 錯誤，未產生碳酸鈣 |
+| C | 氫氧化鈣與二氧化碳形成碳酸鈣 | <text color="success">正確</text> |
+| D | 氫氧化鈉的潮解及吸收二氧化碳現象 | 錯誤，未產生碳酸鈣 |
+
+## 五、D 與 C 二選一決勝
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={2}>
+      <text color="danger" weight="medium">誤選 D｜潮解</text>
+      <svg viewBox="0 0 150 100" width="100%">
+        <ellipse cx="75" cy="79" rx="62" ry="15" fill="#bae6fd" stroke="#7dd3fc"/>
+        {#each [[46,67],[70,65],[91,70],[60,50],[83,52]] as p}
+          <rect x={p[0]} y={p[1]} width="18" height="14" rx="3" fill="#fff" stroke="#94a3b8"/>
+        {/each}
+        {#each [44,77,111] as x}
+          <path d={`M${x} 17 q-15 20 0 20 q15 0 0 -20`} fill="#7dd3fc"/>
+        {/each}
+      </svg>
+      氫氧化鈉吸收空氣中的水氣，逐漸變得潮濕，甚至形成溶液。
+
+      **固體吸水**
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={2}>
+      <text color="success" weight="medium">正解 C｜沉澱</text>
+      <svg viewBox="0 0 150 100" width="100%">
+        <path d="M25 15 V88 H125 V15" stroke="#64748b" strokeWidth="2" fill="none"/>
+        <rect x="27" y="43" width="96" height="43" fill="#bae6fd"/>
+        {#each [[36,48],[51,58],[66,50],[83,65],[100,47],[113,76],[43,79],[70,81],[94,81]] as p}
+          <circle cx={p[0]} cy={p[1]} r="6" fill="#fff" stroke="#94a3b8"/>
+        {/each}
+      </svg>
+      溶液中發生化學反應，生成難溶於水的白色碳酸鈣。
+
+      **生成固體**
+    </card>
+  </grid-item>
+</grid>
+
+氫氧化鈉也能吸收二氧化碳，但生成的是碳酸鈉（Na₂CO₃），不是碳酸鈣；而潮解的直接原因是吸收空氣中的水氣。
+
+## 六、為什麼檸檬酸可以清除水垢？
+
+這與前面訂正的第15題「白醋溶解雞蛋殼」是同一個核心觀念。
+
+| 比較 | 雞蛋殼 | 熱水壺水垢 |
+|---|---|---|
+| 主要討論成分 | 碳酸鈣 | 碳酸鈣 |
+| 使用的酸 | 白醋 | 檸檬酸 |
+| 反應結果 | 蛋殼逐漸消失 | 水垢逐漸消失 |
+| 產生氣體 | CO₂ | CO₂ |
+
+\[
+CaCO_3+2H^+
+\rightarrow Ca^{2+}+H_2O+CO_2\uparrow
+\]
+
+**碳酸鈣遇酸會反應，因此可以利用酸清除水垢。**
+
+## 七、錯因診斷
+
+從誤選 D 推測，孩子可能對下列觀念還不夠穩定：
+
+- 潮解與沉澱的差異。
+- 氫氧化鈉與氫氧化鈣的化學性質。
+- 碳酸鈉與碳酸鈣的區別。
+
+連同前面硫酸白色沉澱及蛋殼與白醋反應的錯題，建議將「常見酸鹼反應與生成物辨識」列為本批理化的優先觀察項目，但目前尚不能確定孩子的實際錯因。
+
+## 八、原題短訂正
+
+水垢的主要成分通常為碳酸鈣，氫氧化鈣與空氣中的二氧化碳反應也會形成白色碳酸鈣，因此選 C。
+
+---
+
+**會考必記口訣：**
+
+- 石灰水遇二氧化碳 → 白色碳酸鈣。
+- 碳酸鈣遇酸 → 二氧化碳。
+- 氫氧化鈉吸收水氣 → 潮解。
+
+**品質查核：**已核對原題、四選項、反應方程式及圖解；尚未另行查核國中教材外掛原頁。
+
+[user 2026-12-06T00:00:36.057764+08:00]
+[使用者原卷附件 07]
+2@錯題C → A
+
+[assistant 2026-12-06T00:00:41.016990+08:00]
+# 第2題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**考點：強弱電解質、解離程度、陰陽離子數目比例、座標圖判讀。**
+
+## 一、原題（P.143）
+
+里克電解莫耳濃度相同的四種不同水溶液，將得到的結果繪製成右圖。但在配置過程中卻忘記標示溶質種類，請依據實驗結果，推測甲、乙、丙、丁的溶質分別為何？
+
+| 選項 | 甲 | 乙 | 丙 | 丁 |
+|---|---|---|---|---|
+| A | CH₃COOH | CaCl₂ | NaCl | H₂SO₄ |
+| B | CH₃COOH | H₂SO₄ | NaCl | CaCl₂ |
+| C | NaCl | CH₃COOH | CaCl₂ | H₂SO₄ |
+| D | NaCl | H₂SO₄ | CH₃COOH | CaCl₂ |
+
+## 二、5 秒解題入口
+
+這題需要判斷兩件事：
+
+**離子比例看解離方程式，離子數量看解離程度。**
+
+- 陰離子是陽離子的兩倍 → CaCl₂。
+- 陽離子是陰離子的兩倍 → H₂SO₄（國中題目採完全解離模型）。
+- 陰陽離子數量相等 → 再比較強、弱電解質。
+
+## 三、原題座標圖精準解析
+
+<card gap={2}>
+  <svg viewBox="0 0 340 302" width="100%">
+    {#each [1,2,3,4,5,6] as n}
+      <path d={`M49 ${246-n*33} H247 M${49+n*33} 246 V48`} stroke="currentColor" opacity=".2" strokeDasharray="4 3"/>
+      <text x="38" y={250-n*33} fontSize="12" fill="currentColor" textAnchor="end">{n}</text>
+      <text x={49+n*33} y="262" fontSize="12" fill="currentColor" textAnchor="middle">{n}</text>
+    {/each}
+    <path d="M49 30 V246 H280 M44 37 L49 30 L54 37 M273 241 L280 246 L273 251" stroke="currentColor" strokeWidth="1.8" fill="none"/>
+    <text x="14" y="23" fontSize="12" fill="currentColor">陰離子數目（莫耳）</text>
+    <text x="280" y="289" textAnchor="end" fontSize="12" fill="currentColor">陽離子數目（莫耳）</text>
+    <text x="39" y="262" fontSize="12" fill="currentColor">0</text>
+    <path d="M49 246 L247 48" stroke="#94a3b8" strokeWidth="1.5" strokeDasharray="6 5"/>
+    {#each [{x:1,y:1,name:"甲",formula:"CH₃COOH",c:"#a855f7",dx:12,dy:4},{x:3,y:6,name:"乙",formula:"CaCl₂",c:"#ea580c",dx:12,dy:4},{x:3,y:3,name:"丙",formula:"NaCl",c:"#16a34a",dx:-76,dy:-12},{x:6,y:3,name:"丁",formula:"H₂SO₄",c:"#2563eb",dx:10,dy:4}] as p}
+      <circle cx={49+p.x*33} cy={246-p.y*33} r="5.5" fill={p.c}/>
+      <text x={49+p.x*33+p.dx} y={246-p.y*33+p.dy} fontSize="13" fontWeight="bold" fill={p.c}>{p.name}</text>
+      <text x={49+p.x*33+p.dx} y={246-p.y*33+p.dy+15} fontSize="11" fill={p.c}>{p.formula}</text>
+    {/each}
+  </svg>
+  <caption>依原題座標重繪，虛線表示陰、陽離子數目相等。</caption>
+</card>
+
+| 物質 | 陽離子 | 陰離子 | 陽：陰 |
+|---|---:|---:|---|
+| 甲 | 1 | 1 | 1：1 |
+| 乙 | 3 | 6 | 1：2 |
+| 丙 | 3 | 3 | 1：1 |
+| 丁 | 6 | 3 | 2：1 |
+
+## 四、逐步推理解題
+
+### Step 1：乙是氯化鈣
+
+\[
+CaCl_2\rightarrow Ca^{2+}+2Cl^-
+\]
+
+陽離子與陰離子的比例為 1：2，符合乙。
+
+### Step 2：丁是硫酸
+
+\[
+H_2SO_4\rightarrow2H^++SO_4^{2-}
+\]
+
+依國中題目的完全解離模型，陽離子與陰離子的比例為 2：1，符合丁。
+
+### Step 3：區分甲與丙
+
+甲與丙的陰陽離子比例都是 1：1，但是離子數量不同。
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      **甲｜醋酸**
+      <caption>弱電解質，部分解離</caption>
+      <svg viewBox="0 0 150 142" width="100%">
+        <path d="M13 10 V128 H137 V10" stroke="#64748b" strokeWidth="2" fill="none"/>
+        <rect x="15" y="32" width="120" height="94" fill="#e0f2fe" opacity=".7"/>
+        {#each [[43,55],[104,103]] as p}
+          <rect x={p[0]-28} y={p[1]-12} width="56" height="24" rx="12" fill="#f3e8ff" stroke="#a855f7"/>
+          <text x={p[0]} y={p[1]+4} textAnchor="middle" fontSize="9" fill="#7e22ce">CH₃COOH</text>
+        {/each}
+        <circle cx="40" cy="100" r="13" fill="#fee2e2" stroke="#dc2626"/>
+        <text x="40" y="104" fontSize="11" textAnchor="middle" fill="#991b1b">H⁺</text>
+        <ellipse cx="104" cy="55" rx="28" ry="14" fill="#dcfce7" stroke="#16a34a"/>
+        <text x="104" y="59" fontSize="9" textAnchor="middle" fill="#166534">CH₃COO⁻</text>
+      </svg>
+      <text color="secondary" size="sm">陽離子 1、陰離子 1</text>
+    </grid-item>
+    <grid-item>
+      **丙｜氯化鈉**
+      <caption>強電解質，完全解離</caption>
+      <svg viewBox="0 0 150 142" width="100%">
+        <path d="M13 10 V128 H137 V10" stroke="#64748b" strokeWidth="2" fill="none"/>
+        <rect x="15" y="32" width="120" height="94" fill="#e0f2fe" opacity=".7"/>
+        {#each [[40,51],[105,78],[41,106]] as p}
+          <circle cx={p[0]} cy={p[1]} r="14" fill="#fee2e2" stroke="#dc2626"/>
+          <text x={p[0]} y={p[1]+4} textAnchor="middle" fontSize="11" fill="#991b1b">Na⁺</text>
+        {/each}
+        {#each [[105,48],[40,78],[105,108]] as p}
+          <circle cx={p[0]} cy={p[1]} r="13" fill="#dcfce7" stroke="#16a34a"/>
+          <text x={p[0]} y={p[1]+4} textAnchor="middle" fontSize="11" fill="#166534">Cl⁻</text>
+        {/each}
+      </svg>
+      <text color="secondary" size="sm">陽離子 3、陰離子 3</text>
+    </grid-item>
+  </grid>
+  <caption>以等量溶質示意強弱電解質的解離差異，並非醋酸實際解離率。</caption>
+</card>
+
+醋酸為弱電解質：
+
+\[
+CH_3COOH\rightleftharpoons H^++CH_3COO^-
+\]
+
+氯化鈉為強電解質：
+
+\[
+NaCl\rightarrow Na^++Cl^-
+\]
+
+依本題預設的等量溶液比較，醋酸只有部分解離，因此甲是醋酸，丙是氯化鈉。
+
+## 五、四選項解析
+
+| 選項 | 判斷 | 關鍵理由 |
+|---|---|---|
+| A | <text color="success">正確</text> | 四種物質皆符合座標。 |
+| B | 錯誤 | 氯化鈣與硫酸的位置顛倒。 |
+| C | <text color="danger">誤選</text> | 甲、乙、丙均不符合題目預期的解離結果。 |
+| D | 錯誤 | 四種物質的位置均不符合。 |
+
+## 六、C 與 A 二選一決勝
+
+其實不需要判斷完四種物質，只要看乙的座標，就能排除 C。
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={1}>
+      <caption>誤選 C 的乙</caption>
+      **醋酸 CH₃COOH**
+
+      陽：陰＝1：1
+
+      <text color="danger">不符合乙的 1：2</text>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>正解 A 的乙</caption>
+      **氯化鈣 CaCl₂**
+
+      陽：陰＝1：2
+
+      <text color="success">完全符合乙的比例</text>
+    </card>
+  </grid-item>
+</grid>
+
+## 七、跨題錯因診斷
+
+這一題與前面訂正的第14題有明顯的觀念重疊。
+
+| 題目 | 誤選 → 正解 | 共同考點 |
+|---|---|---|
+| 第14題 | C → B | 氯化鈣解離的離子比例 |
+| P.143 第2題 | C → A | 離子比例與強弱電解質 |
+
+**本批已出現兩題相同核心觀念的錯題，值得優先補強。**
+
+目前需要確認孩子是否真正掌握以下三個觀念：
+
+- 解離方程式的係數代表離子數量。
+- 電中性不代表陰陽離子的數量相等。
+- 強弱電解質的差異在於解離程度，而不是溶液濃度。
+
+## 八、原題短訂正
+
+乙的陰離子是陽離子的兩倍，為氯化鈣；丁的陽離子是陰離子的兩倍，為硫酸；甲與丙比例相同，但甲的解離離子較少，依題意為弱電解質醋酸，丙為氯化鈉，故選 A。
+
+---
+
+**會考必記：先看比例，再看數量。**
+
+**品質查核：**已核對原題選項、座標與解離方程式。嚴格而言，原題只交代莫耳濃度相同，未交代溶液體積相同；區分甲與丙需要等體積等比較條件。本解析依命題預期作答，尚未另行查核國中教材外掛原頁。
+
+[user 2026-12-06T00:01:27.466253+08:00]
+[使用者原卷附件 08]
+3@錯題B → A
+
+[assistant 2026-12-06T00:01:34.002029+08:00]
+# 第3題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**考點：強電解質、弱電解質、非電解質與導電性。**
+
+## 一、原題（P.143）
+
+下表為四種不同物質的水溶液及濃度。請問在通電實驗中哪一組燈泡會最亮？（溶液中離子愈多，導電性愈好）
+
+|  | 甲 | 乙 | 丙 | 丁 |
+|---|---|---|---|---|
+| 物質 | NaOH | C₂H₅OH | CH₃COOH | HCl |
+| 濃度（mol/L） | 1 | 2 | 1 | 0.5 |
+
+(A) 甲　(B) 乙　(C) 丙　(D) 丁
+
+## 二、5 秒解題入口
+
+**濃度最高，不代表導電性最好！**
+
+先判斷物質能否解離，再比較解離後的離子濃度。
+
+乙是酒精，屬於非電解質，即使濃度最高，也幾乎不能導電。
+
+## 三、四種水溶液導電實驗圖解
+
+<card gap={3}>
+  <svg viewBox="0 0 360 270" width="100%">
+    {#each [{x:48,name:"甲",formula:"NaOH",m:"1 M",light:"#facc15",rays:8},{x:136,name:"乙",formula:"C₂H₅OH",m:"2 M",light:"#94a3b8",rays:0},{x:224,name:"丙",formula:"CH₃COOH",m:"1 M",light:"#e8dfa0",rays:2},{x:312,name:"丁",formula:"HCl",m:"0.5 M",light:"#fde68a",rays:4}] as a,i}
+      <text x={a.x} y="15" fill="currentColor" fontSize="14" fontWeight="bold" textAnchor="middle">{a.name}</text>
+      <path d={`M${a.x-23} 118 V45 H${a.x-13} M${a.x+13} 45 H${a.x+23} V118`} stroke="currentColor" strokeWidth="1.5" fill="none"/>
+      <circle cx={a.x} cy="45" r="13" fill={a.light} stroke="#64748b"/>
+      <path d={`M${a.x-6} 42 l6 6 6 -6 M${a.x-5} 59 h10`} stroke="#64748b" fill="none"/>
+      {#each Array.from({length:a.rays},(_,j)=>j) as j}
+        <path d={`M${a.x+19*Math.cos(j*Math.PI*2/a.rays)} ${45+19*Math.sin(j*Math.PI*2/a.rays)} L${a.x+26*Math.cos(j*Math.PI*2/a.rays)} ${45+26*Math.sin(j*Math.PI*2/a.rays)}`} stroke="#eab308" strokeWidth="2"/>
+      {/each}
+      <path d={`M${a.x-36} 94 V191 H${a.x+36} V94`} stroke="#64748b" strokeWidth="1.6" fill="none"/>
+      <rect x={a.x-34} y="119" width="68" height="70" fill="#bae6fd" opacity=".55"/>
+      <rect x={a.x-26} y="97" width="6" height="47" fill="#64748b"/>
+      <rect x={a.x+20} y="97" width="6" height="47" fill="#64748b"/>
+      {#each Array.from({length:[8,0,2,4][i]},(_,j)=>j) as j}
+        <circle cx={a.x-24+(j%4)*16} cy={151+Math.floor(j/4)*25} r="7" fill={j%2===0?"#fee2e2":"#dcfce7"} stroke={j%2===0?"#dc2626":"#16a34a"} strokeWidth=".8"/>
+        <text x={a.x-24+(j%4)*16} y={154+Math.floor(j/4)*25} textAnchor="middle" fontSize="10" fill={j%2===0?"#dc2626":"#166534"}>{j%2===0?"+":"−"}</text>
+      {/each}
+      {#each Array.from({length:[0,8,6,0][i]},(_,j)=>j) as j}
+        <ellipse cx={a.x-24+(j%4)*16} cy={i===2?126+Math.floor(j/4)*49:143+Math.floor(j/4)*29} rx="6" ry="4" fill="#c4b5fd" stroke="#8b5cf6" strokeWidth=".6"/>
+      {/each}
+      <text x={a.x} y="211" textAnchor="middle" fontSize="12" fontWeight="bold" fill="currentColor">{a.formula}</text>
+      <text x={a.x} y="228" textAnchor="middle" fontSize="12" fill="currentColor">{a.m}</text>
+      <text x={a.x} y="249" textAnchor="middle" fontSize="12" fill={i===0?"#16a34a":i===1?"#dc2626":"currentColor"} fontWeight="bold">{["最亮","不亮","微亮","較亮"][i]}</text>
+    {/each}
+  </svg>
+  <row justify="center" wrap="wrap">
+    <row align="center"><box size="10px" radius="full" background="#dc2626"/> 陽離子</row>
+    <row align="center"><box size="10px" radius="full" background="#16a34a"/> 陰離子</row>
+    <row align="center"><box size="10px" radius="full" background="#a78bfa"/> 未解離分子</row>
+  </row>
+  <caption>依題目提供的導電性簡化模型繪製，粒子數量為觀念示意，並非實際解離率。</caption>
+</card>
+
+## 四、逐一分析離子濃度
+
+### 甲：氫氧化鈉 NaOH
+
+強電解質，完全解離。
+
+\[
+NaOH\rightarrow Na^++OH^-
+\]
+
+\[
+1+1=\boxed{2\ M}
+\]
+
+### 乙：酒精 C₂H₅OH
+
+非電解質，溶於水後主要以分子形式存在，不解離成離子。
+
+\[
+離子濃度\approx 0
+\]
+
+### 丙：醋酸 CH₃COOH
+
+弱電解質，只有部分解離。
+
+\[
+CH_3COOH\rightleftharpoons H^++CH_3COO^-
+\]
+
+離子總濃度遠低於 2 M。
+
+### 丁：鹽酸 HCl
+
+強電解質，完全解離。
+
+\[
+HCl\rightarrow H^++Cl^-
+\]
+
+\[
+0.5+0.5=\boxed{1\ M}
+\]
+
+## 五、四選項比較
+
+| 選項 | 電解質種類 | 離子總濃度 | 判斷 |
+|---|---|---|---|
+| A 甲 | 強電解質 | 2 M | <text color="success">最亮，正解</text> |
+| B 乙 | 非電解質 | 約 0 M | <text color="danger">誤選</text> |
+| C 丙 | 弱電解質 | 遠低於 2 M | 錯誤 |
+| D 丁 | 強電解質 | 1 M | 錯誤 |
+
+<card gap={3}>
+  **離子總濃度比較**
+  {#each [{n:"甲 NaOH",v:100,t:"2 M",c:"#16a34a"},{n:"乙 酒精",v:0,t:"約 0 M",c:"#dc2626"},{n:"丙 醋酸",v:0,t:"少量，未提供確切數值",c:"#94a3b8"},{n:"丁 HCl",v:50,t:"1 M",c:"#64748b"}] as a}
+    <box gap={1}>
+      <row align="center">
+        <text size="sm">{a.n}</text>
+        <spacer/>
+        <text size="sm" color="secondary">{a.t}</text>
+      </row>
+      <box height={12} radius="sm" background="surface-tertiary" clip={true}>
+        {#if a.n==="丙 醋酸"}
+          <box height={12} width="12px" border={{size:1,color:"#94a3b8"}} radius="sm"/>
+        {:else}
+          <box height={12} width={`${a.v}%`} background={a.c} radius="sm"/>
+        {/if}
+      </box>
+    </box>
+  {/each}
+  <caption>醋酸以空心短條表示少量解離，不代表精確數值。</caption>
+</card>
+
+## 六、B 與 A 二選一決勝
+
+| 比較 | 誤選 B | 正解 A |
+|---|---|---|
+| 物質 | 酒精 | 氫氧化鈉 |
+| 溶質濃度 | 2 M | 1 M |
+| 能否解離 | 否 | 能 |
+| 可移動離子 | 幾乎沒有 | 大量 |
+| 導電性 | 極差 | 良好 |
+
+孩子可能只注意到乙的濃度 2 M 是表格中最高的數字，卻忽略了酒精是非電解質。
+
+**真正的決定性條件是可移動的離子濃度，而不是溶質濃度。**
+
+## 七、跨題錯因追蹤
+
+本批已有三題涉及電解質解離觀念：
+
+| 題目 | 錯誤 → 正解 | 需要補強的觀念 |
+|---|---|---|
+| 第14題 | C → B | 陰陽離子數量比例 |
+| P.143 第2題 | C → A | 強弱電解質及解離比例 |
+| P.143 第3題 | B → A | 解離程度與導電性 |
+
+<badge color="warning">優先補強觀念</badge>
+
+這三題不是完全獨立的知識點，而是共享「物質溶於水後如何解離」的核心觀念。建議利用這三道原題進行整合訂正，不必增加額外作業。
+
+## 八、原題短訂正
+
+酒精為非電解質，醋酸為弱電解質；氫氧化鈉與鹽酸為強電解質，而甲的離子總濃度最高，依題意燈泡最亮，故選 A。
+
+**會考必記：先辨電解質，再寫解離式，最後比離子濃度。**
+
+---
+
+**品質查核：**已核對原題、濃度數據及解離方程式。實際導電性還與離子遷移率、溫度等因素有關，本題依題目明示的簡化模型作答。尚未另行查核國中教材外掛原頁；錯因為推測，未經孩子獨立作答驗證。
+
+[user 2026-12-06T00:02:15.179896+08:00]
+[使用者原卷附件 09]
+6@錯題A → B
+
+[assistant 2026-12-06T00:02:20.600067+08:00]
+# 第6題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 A</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 B</badge>
+</row>
+
+**考點：溶液沸點上升、電解質解離、溶解度與粒子數量。**
+
+## 一、原題（P.144）
+
+科學家發現如果在水中加入少量不可揮發的溶質形成水溶液時，水溶液的沸點會隨著溶在水中粒子數量多寡而增加，而且沸點上升的量會和粒子的數量成正比。如果在三杯 1 公升的水中分別逐漸加入 0.1 莫耳的葡萄糖（甲）、氯化鈉（乙）和碳酸鈣（丙）。請問測量溶液的沸點對加入物質的添加量繪製出的關係圖，下列何者最為可能？
+
+## 二、5 秒解題入口
+
+圈出題目中的關鍵文字：**「溶在水中粒子數量」**。
+
+不是比較加入多少莫耳的物質，而是比較實際溶在水中的粒子數量。
+
+- 甲：葡萄糖 → 溶解但不解離。
+- 乙：氯化鈉 → 溶解且解離成兩種離子。
+- 丙：碳酸鈣 → 難溶於水。
+
+因此沸點上升程度：**乙＞甲＞丙。**
+
+## 三、微觀粒子圖解
+
+<card gap={3}>
+  <svg viewBox="0 0 340 230" width="100%">
+    {#each [57,170,283] as x,i}
+      <text x={x} y="18" fontSize="14" fontWeight="bold" textAnchor="middle" fill="currentColor">{["甲 葡萄糖","乙 氯化鈉","丙 碳酸鈣"][i]}</text>
+      <text x={x} y="38" fontSize="12" textAnchor="middle" fill="currentColor">{["C₆H₁₂O₆","NaCl","CaCO₃"][i]}</text>
+      <path d={`M${x-45} 53 V165 Q${x-45} 172 ${x-37} 172 H${x+37} Q${x+45} 172 ${x+45} 165 V53`} stroke="#64748b" strokeWidth="2" fill="none"/>
+      <rect x={x-43} y="79" width="86" height="91" fill="#bae6fd" opacity=".6"/>
+    {/each}
+    {#each [[35,102],[76,118],[36,146],[76,157]] as p}
+      <circle cx={p[0]} cy={p[1]} r="10" fill="#ddd6fe" stroke="#8b5cf6"/>
+    {/each}
+    {#each [[143,94],[191,119],[145,142],[188,159],[190,92],[145,118],[191,142],[168,157]] as p,i}
+      <circle cx={p[0]} cy={p[1]} r="9" fill={i<4?"#fee2e2":"#dcfce7"} stroke={i<4?"#dc2626":"#16a34a"}/>
+      <text x={p[0]} y={p[1]+3.5} fontSize="10" textAnchor="middle" fill={i<4?"#dc2626":"#166534"}>{i<4?"+":"−"}</text>
+    {/each}
+    {#each [[260,158],[276,159],[293,158],[307,159]] as p}
+      <circle cx={p[0]} cy={p[1]} r="9" fill="#ffffff" stroke="#94a3b8"/>
+    {/each}
+    <text x="57" y="193" fontSize="12" textAnchor="middle" fill="#8b5cf6">分子分散</text>
+    <text x="170" y="193" fontSize="12" textAnchor="middle" fill="#16a34a">解離成離子</text>
+    <text x="283" y="193" fontSize="12" textAnchor="middle" fill="currentColor">大多未溶解</text>
+    <text x="57" y="218" fontSize="13" fontWeight="bold" textAnchor="middle" fill="currentColor">沸點上升</text>
+    <text x="170" y="218" fontSize="13" fontWeight="bold" textAnchor="middle" fill="#16a34a">上升最多</text>
+    <text x="283" y="218" fontSize="13" fontWeight="bold" textAnchor="middle" fill="currentColor">幾乎不變</text>
+  </svg>
+  <caption>加入等莫耳數的三種物質，實際溶解的粒子數量不同。碳酸鈣的微量溶解在圖中省略。</caption>
+</card>
+
+## 四、逐步推理解題
+
+| 物質 | 在水中的情形 | 加入 0.1 mol 後的溶質粒子數量 |
+|---|---|---:|
+| 甲：葡萄糖 | 溶解、不解離 | 0.1 mol |
+| 乙：氯化鈉 | 溶解、完全解離 | 約 0.2 mol |
+| 丙：碳酸鈣 | 難溶於水 | 極少量 |
+
+氯化鈉的解離方程式：
+
+\[
+NaCl\rightarrow Na^++Cl^-
+\]
+
+所以乙的溶質粒子數量約為甲的兩倍。
+
+依題目提供的沸點上升與粒子數量成正比的模型，乙的沸點上升最多，甲次之，丙幾乎不變。
+
+## 五、四選項關係圖比較
+
+<card gap={3}>
+  <grid columns={2}>
+    {#each [{n:"A",ys:[35,35,35],d:"三者上升程度相同"},{n:"B",ys:[50,22,85],d:"乙＞甲＞丙"},{n:"C",ys:[85,22,119],d:"丙的沸點下降"},{n:"D",ys:[50,22,22],d:"乙、丙上升程度相同"}] as g}
+      <grid-item>
+        <box border={{size:1,color:g.n==="B"?"#16a34a":g.n==="A"?"#dc2626":"#94a3b8"}} radius="lg" padding={2} gap={1}>
+          <row>
+            **({g.n})**
+            <spacer/>
+            {#if g.n==="B"}<icon name="check-circle" color="success"/>{:else if g.n==="A"}<icon name="x-circle" color="danger"/>{/if}
+          </row>
+          <svg viewBox="0 0 160 160" width="100%">
+            <text x="8" y="12" fontSize="11" fill="currentColor">沸點（°C）</text>
+            <path d="M31 20 V126 H138 M27 25 L31 20 L35 25 M133 122 L138 126 L133 130" stroke="currentColor" strokeWidth="1.4" fill="none"/>
+            <text x="26" y="89" fontSize="10" textAnchor="end" fill="currentColor">100</text>
+            <text x="106" y="139" fontSize="10" textAnchor="middle" fill="currentColor">0.1</text>
+            <text x="145" y="154" fontSize="10" textAnchor="end" fill="currentColor">添加量(mol)</text>
+            {#each g.ys as y,i}
+              <path d={`M31 85 L106 ${y}`} stroke={["#2563eb","#7c3aed","#dc2626"][i]} strokeWidth="2" fill="none"/>
+            {/each}
+            {#if g.n==="A"}
+              <text x="109" y="39" fontSize="11" fill="currentColor">甲乙丙</text>
+            {:else if g.n==="D"}
+              <text x="110" y="25" fontSize="11" fill="currentColor">乙丙</text>
+              <text x="110" y="54" fontSize="11" fill="#2563eb">甲</text>
+            {:else}
+              {#each g.ys as y,i}
+                <text x="111" y={y+4} fontSize="11" fill={["#2563eb","#7c3aed","#dc2626"][i]}>{["甲","乙","丙"][i]}</text>
+              {/each}
+            {/if}
+          </svg>
+          <text size="sm" color={g.n==="B"?"success":g.n==="A"?"danger":"secondary"}>{g.d}</text>
+        </box>
+      </grid-item>
+    {/each}
+  </grid>
+  <caption>依原題四選項的變化趨勢重繪，非實際沸點測量數值。</caption>
+</card>
+
+| 選項 | 判斷 | 理由 |
+|---|---|---|
+| A | <text color="danger">誤選</text> | 忽略解離程度與溶解度的差異。 |
+| B | <text color="success">正確</text> | 乙上升最多，甲次之，丙幾乎不變。 |
+| C | 錯誤 | 加入難溶性碳酸鈣不會造成題圖所示的沸點下降。 |
+| D | 錯誤 | 碳酸鈣難溶於水，不能與氯化鈉等量比較。 |
+
+## 六、A 與 B 二選一決勝
+
+| 比較項目 | 誤選 A | 正解 B |
+|---|---|---|
+| 加入的莫耳數 | 相同 | 相同 |
+| 實際溶解的粒子數 | 誤認為相同 | 不同 |
+| 是否考慮電解質解離 | 否 | 是 |
+| 是否考慮溶解度 | 否 | 是 |
+
+孩子可能看見三種物質都是加入 0.1 莫耳，就直接判斷沸點上升程度相同，沒有進一步思考溶解與解離的差別。
+
+**相同的溶質莫耳數，不一定產生相同的溶解粒子數。**
+
+## 七、跨題錯因追蹤
+
+<badge color="warning">核心觀念反覆出錯</badge>
+
+本批理化已有四題涉及共同的解離觀念。
+
+| 題目 | 誤選 → 正解 | 觀念 |
+|---|---|---|
+| P.140 第14題 | C → B | 陰陽離子數量比例 |
+| P.143 第2題 | C → A | 強弱電解質與離子數量 |
+| P.143 第3題 | B → A | 離子數量與導電性 |
+| P.144 第6題 | A → B | 溶解粒子數量與沸點 |
+
+這四題雖然考查的現象不同，但都需要先判斷物質進入水中後的微觀粒子狀態。
+
+建議後續優先利用這四道原題進行適性家教，確認孩子能否區分「溶解、解離、粒子數量、離子數量」，而不是分別背誦四道題目的答案。
+
+## 八、原題短訂正
+
+氯化鈉溶於水後會解離，粒子數量最多；葡萄糖溶解但不解離，粒子數量次之；碳酸鈣難溶於水，因此沸點上升程度為乙＞甲＞丙，故選 B。
+
+**會考必記：**
+
+- 導電性 → 看可移動的離子。
+- 沸點上升 → 看溶解的所有溶質粒子，包括分子與離子。
+
+---
+
+**品質查核：**已核對原題、四選項圖形、溶解性及解離方程式；依題目簡化模型作答。尚未另行查核國中教材外掛原頁，實際錯因仍待孩子獨立作答驗證。
+
+[user 2026-12-06T00:03:12.472651+08:00]
+[使用者原卷附件 10]
+13@錯題A → B
+
+[assistant 2026-12-06T00:03:13.550500+08:00]
+# 第13題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 A</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 B</badge>
+</row>
+
+**考點：蛋白質變性、酸鹼性質、生活科學與網路謠言判讀。**
+
+## 一、原題
+
+網路流傳「牛奶和柳橙汁相剋，喝了可能產生腹痛甚至結石。」請問根據國中自然所學的相關知識判斷，上述說法是否正確？
+
+(A) 牛奶中的鈣質會和柳橙汁產生碳酸鈣沉澱，造成結石
+
+(B) 牛奶是蛋白質，遇到酸性物質會產生蛋白質變性而沉澱，但胃中本來就有胃酸，身體並不會造成腹痛或結石
+
+(C) 牛奶和柳橙在藥性上相剋，如果喝下去對身體會有不良的影響
+
+(D) 牛奶屬於鹼性物質，和酸性的柳橙汁酸鹼中和產熱而引發腹痛
+
+## 二、5 秒解題入口
+
+**牛奶遇酸形成凝塊，主要是蛋白質凝聚，不是碳酸鈣沉澱。**
+
+人體胃中本來就有胃酸，因此牛奶遇酸凝聚是正常的消化過程之一。
+
+## 三、情境觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 285" width="100%">
+    <path d="M31 39 L46 15 H94 L107 39 V121 H31 Z" fill="#ddd6fe" stroke="#7c3aed" strokeWidth="1.5"/>
+    <path d="M31 39 H107 M46 15 L60 39" fill="none" stroke="#7c3aed"/>
+    <rect x="42" y="57" width="54" height="42" rx="4" fill="#fff"/>
+    <text x="69" y="74" fontSize="14" fontWeight="bold" fill="#6d28d9" textAnchor="middle">牛奶</text>
+    <text x="69" y="89" fontSize="11" fill="#6d28d9" textAnchor="middle">蛋白質</text>
+    <text x="132" y="78" fontSize="24" fill="currentColor" textAnchor="middle">＋</text>
+    <path d="M156 45 H209 L202 121 H163 Z" fill="#fff7ed" stroke="#d97706" strokeWidth="1.5"/>
+    <path d="M159 62 H206 L201 119 H164 Z" fill="#fbbf24"/>
+    <text x="183" y="86" fontSize="12" fill="#92400e" textAnchor="middle">柳橙汁</text>
+    <text x="183" y="103" fontSize="11" fill="#92400e" textAnchor="middle">酸性</text>
+    <path d="M217 81 H241 m-7 -5 l7 5 -7 5" fill="none" stroke="currentColor" strokeWidth="2"/>
+    <path d="M253 45 H319 L311 121 H261 Z" stroke="#64748b" strokeWidth="1.7" fill="#fef3c7"/>
+    {#each [[274,75],[297,86],[278,105],[303,108]] as p}
+      <ellipse cx={p[0]} cy={p[1]} rx="9" ry="6" fill="#fff" stroke="#a8a29e"/>
+    {/each}
+    <text x="286" y="139" fontSize="12" fontWeight="bold" fill="currentColor" textAnchor="middle">蛋白質凝塊</text>
+    <path d="M159 139 V166 m-5 -7 l5 7 5 -7" stroke="currentColor" strokeWidth="2" fill="none"/>
+    <divider/>
+    <path d="M140 178 V199 C141 208 125 205 113 200 C83 190 67 211 79 237 C90 266 132 271 164 249 C188 232 188 199 159 204 V178 Z" fill="#fecaca" stroke="#be6464" strokeWidth="2"/>
+    {#each [[105,220],[134,240],[151,218]] as p}
+      <ellipse cx={p[0]} cy={p[1]} rx="7" ry="5" fill="#fff7ed" stroke="#d97706"/>
+    {/each}
+    <text x="210" y="207" fontSize="13" fontWeight="bold" fill="currentColor">胃中本來就有胃酸</text>
+    <text x="210" y="228" fontSize="12" fill="currentColor">蛋白質凝聚</text>
+    <text x="210" y="247" fontSize="12" fill="currentColor">再經消化酵素分解</text>
+    <text x="170" y="282" fontSize="13" fontWeight="bold" fill="#16a34a" textAnchor="middle">蛋白質凝塊不等於人體結石</text>
+  </svg>
+  <caption>牛奶中的酪蛋白遇酸後容易凝聚，形成肉眼可見的凝塊。</caption>
+</card>
+
+## 四、四選項解析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="danger">誤選</text> | 牛奶遇酸的凝塊主要是蛋白質，不是碳酸鈣。 |
+| B | <text color="success">正確</text> | 蛋白質遇酸會凝聚，胃中本來也有胃酸。 |
+| C | 錯誤 | 沒有科學根據證明兩者具有所謂的藥性相剋。 |
+| D | 錯誤 | 牛奶通常呈弱酸性，並非鹼性物質，不能如此解釋腹痛。 |
+
+## 五、A 與 B 二選一決勝
+
+兩個選項都提到沉澱，但形成的物質完全不同。
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={2}>
+      <text color="danger" weight="medium">A｜碳酸鈣沉澱</text>
+      <svg viewBox="0 0 150 100" width="100%">
+        <path d="M24 10 V88 H126 V10" stroke="#64748b" strokeWidth="2" fill="none"/>
+        <rect x="26" y="35" width="98" height="51" fill="#bae6fd" opacity=".6"/>
+        {#each [[40,79],[55,73],[70,80],[85,74],[100,80],[113,72]] as p}
+          <circle cx={p[0]} cy={p[1]} r="7" fill="#fff" stroke="#94a3b8"/>
+        {/each}
+        <text x="75" y="54" fontSize="13" textAnchor="middle" fill="#0369a1">CaCO₃</text>
+      </svg>
+      無機鹽類形成的沉澱。
+
+      例如水垢、石灰水白膜。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={2}>
+      <text color="success" weight="medium">B｜蛋白質凝聚</text>
+      <svg viewBox="0 0 150 100" width="100%">
+        <path d="M24 10 V88 H126 V10" stroke="#64748b" strokeWidth="2" fill="none"/>
+        <rect x="26" y="35" width="98" height="51" fill="#fef3c7"/>
+        {#each [[43,46],[91,51],[65,76],[110,78]] as p}
+          <path d={`M${p[0]-9} ${p[1]} q-5 -8 3 -10 q8 -7 15 2 q9 7 0 14 q-10 5 -18 -6`} fill="#fff" stroke="#a8a29e"/>
+        {/each}
+      </svg>
+      蛋白質受到酸的影響而凝聚。
+
+      例如牛奶遇酸形成凝塊。
+    </card>
+  </grid-item>
+</grid>
+
+**不能只因為兩種物質都是白色沉澱，就認定它們的成分相同。**
+
+## 六、跨題觀念整合
+
+本批錯題已經出現三種不同的沉澱或凝聚現象。
+
+| 實驗情境 | 生成物或現象 |
+|---|---|
+| 硫酸＋氫氧化鈣 | 白色硫酸鈣沉澱 |
+| 石灰水＋二氧化碳 | 白色碳酸鈣沉澱 |
+| 牛奶＋柳橙汁 | 蛋白質凝聚 |
+
+從誤選 A 推測，孩子可能看到牛奶含鈣及白色凝塊，就直接聯想到碳酸鈣沉澱。
+
+建議補強的解題能力是：**根據反應物與化學性質判斷生成物，而不是單憑外觀判斷。**
+
+## 七、原題短訂正
+
+牛奶中的蛋白質遇酸會凝聚，而人體胃中本來就有胃酸，因此牛奶與柳橙汁混合形成凝塊，並不代表會造成結石，故選 B。
+
+---
+
+**會考必記：白色沉澱不一定是碳酸鈣，必須先確認物質成分與反應原理。**
+
+**品質查核：**已核對原題及四選項。B 為最佳答案，但原文「牛奶是蛋白質」並不精確，應為「牛奶含有蛋白質」；乳糖不耐症或牛奶過敏者仍可能出現不適，不能保證所有人都不會腹痛。尚未另行查核國中教材外掛原頁。
+
+---
+
+If you want, I can:
+
+- 繼續解釋離子電荷與極性關係
+- 展開說明酸性溶液的測試反應
+- 講解莫耳濃度計算步驟

@@ -1,29 +1,27 @@
 {
   "id": "q-081",
-  "decision": "not_suitable",
-  "startedAt": "2026-10-28T22:20:29.917124+00:00",
-  "completedAt": "2026-10-28T22:22:19.759084+00:00",
-  "reviewedAt": "2026-10-28T22:22:19.759084+00:00",
+  "decision": "complete",
   "answer": "B",
-  "originals": [
+  "state": "closed",
+  "reason": "以伊拉克定位、宗派歧異等成因、其他選項地理位置及博物館閉館因果鏈完成四張新圖。",
+  "previousReview": "docs/comics/nonbiology-36-20261202/old-specs/q-081-review.json",
+  "reviewedAt": "2026-12-01T16:35:19.030994+00:00",
+  "originalMaterials": [
     {
-      "src": "site/dist/assets/questions/q-081-reading-source-c6df0faa29.jpg",
-      "sha256": "c6df0faa291d5321780fc081088be55ebfb89814d0ecff76ef31f65cbcfa0093",
-      "visualChecked": true
+      "path": "site/dist/assets/questions/q-081-reading-source-c6df0faa29.jpg",
+      "sha256": "c6df0faa291d5321780fc081088be55ebfb89814d0ecff76ef31f65cbcfa0093"
     },
     {
-      "src": "site/dist/assets/questions/q-081-source-913d70496e.jpg",
-      "sha256": "913d70496e8560d37cf576cc188a9df0105a81ff4021921d1b36dea63471058c",
-      "visualChecked": true
-    }
-  ],
-  "reason": "本題關鍵是將伊拉克與以巴等地情境區分，並理解「包含」只需一項成因。既有三步解說及逐項表已完整建立兩種對照。博物館關門或戰爭插畫只能重複文章背景；宗教對峙人物圖反會把多重政治社會因素簡化為信仰者天生敵對。依題不添未給地圖、宗教外貌或戰役情節，保留精確表格、既有B與「成因之一」限制。",
-  "officialReferences": [
+      "path": "site/dist/assets/questions/q-081-source-913d70496e.jpg",
+      "sha256": "913d70496e8560d37cf576cc188a9df0105a81ff4021921d1b36dea63471058c"
+    },
     {
-      "url": "https://dppa.un.org/zh/news/security-council-briefing-on-the-situation-in-iraq-special-representative-of-the",
-      "finding": "UNAMI指出未解政治社會經濟問題、宗派分歧與區域因素共同加劇伊拉克危機，支持宗派是成因之一而非唯一。"
+      "path": "site/dist/assets/originals/chatgpt-6ae054b6-4.png",
+      "sha256": "be69c22671528752ee7645e2df19cb7f55530e9fd3680cf45d0dbc5cd4df2749"
     }
   ],
+  "visualChecked": true,
   "validation": "docs/comics/q-081-validation.json",
-  "visualChecked": true
+  "questionUrl": "https://monitor-test.sibuzu.com/site/index.html#question/q-081",
+  "formalValidation": "docs/comics/nonbiology-36-20261202/formal-validation.json"
 }

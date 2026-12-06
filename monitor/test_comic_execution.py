@@ -43,6 +43,33 @@ class NonbiologyReworkScopeTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, '已停止'):
                 assert_work_allowed(root, 'q-2')
 
+    def test_separately_named_reassessment_is_limited_to_one_open_exemption(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            comics = root / 'docs/comics'
+            plan = comics / 'biology-rework-20261112/plan.json'
+            plan.parent.mkdir(parents=True)
+            control = dict(mode='nonbiology_limited', textOnlyReplacement='active',
+                           limitedBatch='docs/comics/batch.json', activeOriginalQuestionCount=1,
+                           activeOriginalQuestionIds=['q-2'], reassessQuestionId='q-81')
+            plan.write_text(json.dumps(dict(executionControl=control, entries=[
+                dict(id='q-2', subject='Civics', state='paused')])))
+            (comics / 'batch.json').write_text(json.dumps(dict(
+                kind='nonbiology', state='active', limit=1, questionIds=['q-2'],
+                reassessQuestionId='q-81')))
+            progress_file = comics / 'progress.json'
+            records = [dict(id=qid, subject='History', state='not_suitable')
+                       for qid in ('q-81', 'q-82')]
+            progress_file.write_text(json.dumps(dict(entries=records)))
+            assert_work_allowed(root, 'q-81')
+            with self.assertRaises(ValueError):
+                assert_work_allowed(root, 'q-82')
+            records[0]['state'] = 'complete'
+            progress_file.write_text(json.dumps(dict(entries=records)))
+            with self.assertRaises(ValueError):
+                assert_work_allowed(root, 'q-81')
+            assert_work_allowed(root, 'q-2')
+
 
 class ExplicitQuestionUpdateTests(unittest.TestCase):
     def fixture(self, directory):

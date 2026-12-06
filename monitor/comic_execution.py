@@ -192,6 +192,12 @@ def assert_limited_rework_allowed(root, control, qid, entries):
             or len(completed) >= limit
             or control.get('remainingActiveOriginalQuestions', limit) <= 0):
         raise ValueError(f'{name}限量批次已停止；本批驗收已結束。')
+    if nonbiology and qid == batch.get('reassessQuestionId') and qid == control.get('reassessQuestionId'):
+        if all(qid not in e.get('originalQuestionIds', [e['id']]) for e in entries):
+            progress = json.loads((root/'docs/comics/progress.json').read_text())
+            if any(e['id'] == qid and e.get('state') == 'not_suitable'
+                   and e.get('subject') and e['subject'] != 'Biology' for e in progress['entries']):
+                return
     if qid not in ids or qid in completed:
         raise ValueError(f'{qid}: 不在本批尚未完成的白名單；其他重製維持暫停。')
 

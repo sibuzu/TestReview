@@ -2,100 +2,56 @@
   "id": "q-1055",
   "subject": "History",
   "title": "以任期判斷上海發生的事件",
-  "art": "docs/comics/art/q-1055-reasoning.svg",
-  "generationMethod": "new native selectable HTML reasoning diagrams",
-  "sourceGeneratedArtUsed": false,
-  "originalMaterialsChecked": true,
-  "originalMaterials": [
-    "docs/imports/new-gpt-20261111/q-1055-original.jpg"
-  ],
-  "answerCheckedAgainst": "一、先從表格畫出時間範圍\n依原表，何豐林於1920年7月就職，下一任張允明於1924年10月14日就職。本題用表中前後任日期，判斷落在約1920～1924年間的事件；原印日期照留，不拿其他履歷版本改寫原表。\n\n二、把四件事放入年代\n宋教仁遇刺在1913年，中國宣布參加第一次世界大戰在1917年；袁世凱推動恢復帝制輿論主要在1915年，均早於表中任期。中國共產黨於1921年成立，第一次全國代表大會在上海召開，落在任期內，所以選C。\n\n三、讀表時的陷阱\n單看上海這個地名還不夠，宋教仁也在上海遇刺；必須同時檢查事件的年份。就職日提供的是判斷區間，不是要把事件日期猜成與就職同一天。",
-  "rationale": "依原題的時間、區域、語境或幾何條件設計三步教學圖，第四格保留完整結論；不沿用來源AI圖。",
+  "art": "docs/comics/nonbiology-36-20261202/art/q-1055-panel-1.svg",
   "panels": [
     {
-      "heading": "① 從任期畫出區間",
-      "text": "依原表何豐林1920年7月就職，下任於1924年10月就職。",
-      "alt": "從任期畫出區間",
-      "diagram": {
-        "kind": "flow",
-        "title": "從任期畫出區間",
-        "items": [
-          {
-            "label": "1920/07",
-            "detail": "何豐林就職",
-            "tone": "blue"
-          },
-          {
-            "label": "1924/10/14",
-            "detail": "下一任就職",
-            "tone": "gold"
-          }
-        ],
-        "arrow": "依序判讀"
-      }
+      "heading": "只框前後兩筆日期",
+      "text": "原表中何豐林 1920 年 7 月就職，下一任張允明於 1924 年 10 月 14 日就職。",
+      "alt": "原表最後兩筆由表格線框起，用上下兩個日期界出何豐林的判斷範圍。",
+      "image": "docs/comics/nonbiology-36-20261202/art/q-1055-panel-1.svg"
     },
     {
-      "heading": "② 將事件放入時間軸",
-      "text": "中共於1921年成立，落在1920～1924年間，且最初大會在上海召開。",
-      "alt": "將事件放入時間軸",
-      "diagram": {
-        "kind": "flow",
-        "title": "將事件放入時間軸",
-        "items": [
-          {
-            "label": "任期起點",
-            "detail": "1920年",
-            "tone": "blue"
-          },
-          {
-            "label": "中共成立",
-            "detail": "1921年",
-            "tone": "gold"
-          },
-          {
-            "label": "任期終點",
-            "detail": "1924年",
-            "tone": "green"
-          }
-        ],
-        "arrow": "依序判讀"
-      }
+      "heading": "把四個史事按年排序",
+      "text": "宋教仁遇刺在 1913、恢復帝制輿論在 1915、宣布參戰在 1917、中共成立在 1921。",
+      "alt": "四個日期依先後排序，在時間線上對應選項A、D、B、C。",
+      "image": "docs/comics/nonbiology-36-20261202/art/q-1055-panel-2.svg"
     },
     {
-      "heading": "③ 地點相同還要查時間",
-      "text": "宋教仁遇刺在1913年，參加一戰在1917年，袁世凱帝制宣傳在1915年前後。",
-      "alt": "地點相同還要查時間",
-      "diagram": {
-        "kind": "paths",
-        "title": "地點相同還要查時間",
-        "items": [
-          {
-            "label": "1913／1915／1917",
-            "detail": "早於何豐林任期",
-            "tone": "blue"
-          },
-          {
-            "label": "1921",
-            "detail": "落在任期內",
-            "tone": "gold"
-          }
-        ],
-        "arrow": "結合線索",
-        "target": "C 中共成立"
-      }
+      "heading": "把區間疊上時間軸",
+      "text": "用原表的前後任就職日畫一段時間帶。前三件依年份都在帶外，1921 年落在帶內。",
+      "alt": "比例時間軸用色帶標示約1920年7月至1924年10月，1921點落在色帶內。",
+      "image": "docs/comics/nonbiology-36-20261202/art/q-1055-panel-3.svg"
     }
   ],
   "fourth": {
     "answer": "(C) 中國共產黨的成立",
     "points": [
-      "依原表任期約1920～1924年。",
-      "1921年中共成立落在區間內。",
-      "不能只看同在上海，還要核年份。"
-    ]
+      "答案 C：中國共產黨的成立。",
+      "即使其他事件也在上海發生，仍要以題表確認年份。"
+    ],
+    "image": "docs/comics/nonbiology-36-20261202/art/q-1055-panel-4.svg",
+    "alt": "日曆1921與上海位置標記共同連到C，核對時間及事件地點。"
   },
-  "protectedWords": [],
-  "nativeArt": "assets/comics/q-1055-art-62f6de3cdc.svg",
-  "layoutVersion": "native-fluid-v6",
+  "originalMaterialsChecked": true,
+  "originalMaterials": [
+    "site/dist/assets/originals/q-1055-original-dadbc287133b.jpg"
+  ],
+  "sourceGeneratedArtUsed": false,
+  "sourceUrl": "https://chatgpt.com/share/6af486d9-3a1c-83e8-92b6-5fdcd05923e3",
+  "answerCheckedAgainst": "(C) 中國共產黨的成立",
+  "layoutVersion": "native-four-images-v7",
+  "generationMethod": "authored_svg",
+  "rationale": "從原表取兩個邊界，再把選項事件定位到時間軸。",
+  "checkedReferences": [
+    "https://art.archives.gov.tw/tw/art/1890.html",
+    "https://sunology.yatsen.gov.tw/detail/16aa0b214ee6279fa7a8c8d8ab2202ca/",
+    "https://sunology.yatsen.gov.tw/detail/25b81f8091a0fa5d253e2998525ae191/"
+  ],
+  "producerAgent": "/root",
+  "producerReviewPath": "docs/comics/nonbiology-36-20261202/isolated-qa.json",
+  "producerManifest": "docs/comics/nonbiology-36-20261202/artwork.json",
+  "visualChecked": true,
+  "nativeArt": "assets/comics/q-1055-art-c333d919e4.svg",
   "nativeLayout": {
     "width": "100%",
     "height": "auto",
@@ -109,19 +65,22 @@
   },
   "rootReview": {
     "reviewerAgent": "/root",
-    "checkedAt": "2026-11-11T15:42:17.766637+00:00",
     "visualChecked": true,
-    "originalVisualChecked": true,
+    "originalMaterialsChecked": true,
+    "desktopMobileActuallyViewed": true,
     "answerAndExplanationChecked": true,
-    "actualViewed": [
-      "docs/imports/new-gpt-20261111/qa/comics-1055-1056.jpg"
+    "fourActualIndependentImages": true,
+    "originalMaterials": [
+      "site/dist/assets/originals/q-1055-original-dadbc287133b.jpg"
     ],
-    "originalViewed": [
-      "docs/imports/new-gpt-20261111/q-1055-original.jpg"
+    "screenshots": [
+      "/tmp/weirugo-comic-checks/q-1055-app-1440.png",
+      "/tmp/weirugo-comic-checks/q-1055-app-390.png",
+      "/tmp/weirugo-comic-checks/q-1055-standalone-1440.png",
+      "/tmp/weirugo-comic-checks/q-1055-standalone-390.png"
     ],
-    "note": "實看正式app與單頁閱讀版的桌機/手機四格成品，逐題核對原卷完整裁切、題幹選項及推導。另實看長篇影評手機全頁及幾何桌機全頁；文字完整性與全部圖資解碼由72布局自動檢查。隔離3寬及正式6布局通過。"
+    "checkedAt": "2026-12-01T16:35:18.862772+00:00"
   },
-  "visualChecked": true,
-  "checkedAt": "2026-11-11T15:42:17.865772+00:00",
+  "checkedAt": "2026-12-01T16:35:18.883804+00:00",
   "validationFile": "docs/comics/q-1055-validation.json"
 }

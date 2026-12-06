@@ -78,7 +78,6 @@ class IndependentImageTests(unittest.TestCase):
                 dict(id='q-2',question='第二原問',answer='B',teachingComic={'art':'old-2'})])
             (root/'docs/question-groups.json').write_text(json.dumps({'q-1':{'members':['q-1','q-2']}}))
             (root/'docs/complete-questions/q-1.json').write_text(json.dumps(parent))
-            (root/'docs/complete-questions/q-2.json').write_text(json.dumps(parent['groupQuestions'][1]))
             (root/'site/dist/data.json').write_text(json.dumps({'questions':[]}))
             for qid in ['q-1','q-2']:(root/f'docs/comics/{qid}.json').write_text(json.dumps(comic_spec(qid)))
             with patch.object(module,'ROOT',root),patch.object(module,'optimize_payload',side_effect=lambda value:value):
@@ -88,7 +87,10 @@ class IndependentImageTests(unittest.TestCase):
             self.assertEqual(final['question'],'共同材料')
             self.assertEqual([(q['question'],q['answer']) for q in final['groupQuestions']],[('第一原問','A'),('第二原問','B')])
             self.assertTrue(all(c['teachingComic']['fourth']['image'] for c in final['groupQuestions']))
-            self.assertEqual(final['groupQuestions'][1]['teachingComic'],json.loads((root/'docs/complete-questions/q-2.json').read_text())['teachingComic'])
+            child_override = json.loads((root/'docs/complete-questions/q-2.json').read_text())
+            self.assertEqual(final['groupQuestions'][1]['teachingComic'], child_override['teachingComic'])
+            self.assertNotIn('explanationFigures', child_override)
+            self.assertNotIn('explanationFigures', final['groupQuestions'][1])
 
 
 if __name__ == '__main__':

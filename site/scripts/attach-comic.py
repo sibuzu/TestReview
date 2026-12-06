@@ -58,8 +58,10 @@ def attach(qid):
     if 'explanationFigures' not in override:
         data = json.loads((ROOT/'site/dist/data.json').read_text())
         baseline = next((q.get('explanationFigures', []) or []
-                         for q in data['questions'] if q['id'] == qid), [])
-    override['explanationFigures'] = retained_figures(qid, override, baseline)
+                         for page in data['questions'] for q in page.get('groupQuestions') or [page]
+                         if q['id'] == qid), [])
+    if 'explanationFigures' in override or baseline:
+        override['explanationFigures'] = retained_figures(qid, override, baseline)
     if override.get('groupQuestions'):
         child = next(child for child in override['groupQuestions'] if child['id'] == qid)
         child['teachingComic'] = comic
@@ -77,6 +79,8 @@ def attach(qid):
         parent = json.loads(parent_path.read_text())
         child = next(child for child in parent['groupQuestions'] if child['id'] == qid)
         child['teachingComic'] = comic
+        if 'explanationFigures' in override:
+            child['explanationFigures'] = override['explanationFigures']
         parent['teachingComic'] = None
         parent_path.write_text(json.dumps(parent, ensure_ascii=False, indent=2) + '\n')
     spec.update(nativeArt=asset, layoutVersion='native-four-images-v7' if all(p.get('image') for p in panels) and fourth.get('image') else 'native-fluid-v6',

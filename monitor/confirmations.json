@@ -15,6 +15,53 @@
       "createdAt": "2026-10-29T15:21:26.511125+00:00",
       "resolvedAt": "2026-10-29T15:24:32.978721+00:00",
       "resolution": "使用者已明確確認對這次新的 Chrome 提示按 Allow；程式接續驗證連線與取回原卷，尚不宣稱圖片已下載。"
+    },
+    {
+      "id": "gpt086-original-8-name",
+      "state": "pending",
+      "kind": "原卷文字核對",
+      "reviewScope": "source",
+      "sourceKey": "gpt086",
+      "sourceUrl": "https://chatgpt.com/share/6b16c2fb-2db0-83ee-9e90-427e6eb6c10c",
+      "title": "社會科第8題｜B選項人名辨識",
+      "questionText": "原卷第8題「間諜與特務」的B選項人名第一字為「宇」，第二字印刷較小。完整題目及選項見下方原卷截圖。",
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt86-question8-27533a1a024f.jpg",
+          "alt": "第8題原卷，含遊戲規則、四個選項及學生作答筆跡。",
+          "caption": "使用者上傳的第8題原卷裁切"
+        }
+      ],
+      "questions": [
+        "請查看原卷第8題B選項的人名，並在意見欄填寫完整人名後送出。其餘來源題目繼續整理。"
+      ],
+      "createdAt": "2026-12-07T15:54:44.588132+00:00"
+    },
+    {
+      "id": "correction-q-1485-bcd948d5878c",
+      "state": "pending",
+      "kind": "題目訂正確認",
+      "title": "理化第16題｜空心球在水中達到力平衡",
+      "questionId": "q-1485",
+      "questionText": "作答材料：\n一個未知材料製成的空心球，其重量為320gw。將其放入容積為2L、盛滿水的燒杯中，如右圖所示，溢出燒杯外的水為80gw。試回答下列問題：\n\n下列何者最可能為空心球達到力平衡的狀態？\n\n(A) 空心球完全沒入水中，且沉在燒杯的底部\n(B) 空心球完全沒入水中，但是空心球沒有接觸到燒杯的底部\n(C) 空心球浮在水面上，且在水中的體積比露出水面的體積少\n(D) 空心球浮在水面上，且在水中的體積比露出水面的體積多",
+      "questionUrl": "/site/index.html#question/q-1485",
+      "url": "/site/index.html#question/q-1485",
+      "sourceUrl": "https://chatgpt.com/share/6b16c318-6044-83ee-803d-0e9cafe1e444",
+      "questions": [
+        "原AI第一張沉底受力圖的重力箭頭設定為不可見，漏顯物體向下的重力；同回答後續文字和力比較圖則有正確說明。",
+        "修改前／原AI內容：原AI沉底圖沒有顯示向下重力箭頭。",
+        "目前處理：不採用原AI圖；新圖顯示向下重力，解說列出浮力與支持力，說明沉底平衡。"
+      ],
+      "before": "原AI沉底圖沒有顯示向下重力箭頭。",
+      "after": "不採用原AI圖；新圖顯示向下重力，解說列出浮力與支持力，說明沉底平衡。",
+      "createdAt": "2026-12-07T16:01:46.052247+00:00",
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt88-16-figure-39d277825bb1.jpg",
+          "alt": "空心球落入盛滿水的燒杯，燒杯位於水平桌面。",
+          "caption": "原卷作答附圖"
+        }
+      ]
     }
   ],
   "resolved": [

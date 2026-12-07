@@ -94,3 +94,9 @@ https://chatgpt.com/share/6b14d5e4-2c04-83ee-8a00-5c81f43452c2
 https://chatgpt.com/share/6b15195a-94a0-83e8-b978-e6959404058c
 
 https://chatgpt.com/share/6b169902-ebf0-83e8-a659-8c07363e4208
+
+https://chatgpt.com/share/6b16c2fb-2db0-83ee-9e90-427e6eb6c10c
+
+https://chatgpt.com/share/6b16c30a-5020-83ee-b514-c67bc9487827
+
+https://chatgpt.com/share/6b16c318-6044-83ee-803d-0e9cafe1e444

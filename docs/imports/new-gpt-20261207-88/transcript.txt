@@ -1,0 +1,2626 @@
+錯題解析14題
+https://chatgpt.com/share/6b16c318-6044-83ee-803d-0e9cafe1e444
+
+[user 2026-12-07T21:57:50.847731+08:00]
+[使用者原卷附件 01]
+14@錯題D → B
+
+[assistant 2026-12-07T21:58:11.526368+08:00]
+# 第14題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 B</badge>
+</row>
+
+**考點：莫耳、分子量、粒子數與質量的換算**
+
+## 一、原題完整重現
+
+二氧化碳的分子量為 44，則下列關於二氧化碳的敘述，何者正確？
+
+(A) 1 莫耳二氧化碳的質量為 6 × 10²³ g
+
+(B) 6 × 10²³ 個二氧化碳分子的質量為 44 g
+
+(C) 1 個二氧化碳分子的質量為 44 g
+
+(D) 1 g 二氧化碳含有 6 × 10²³ 個二氧化碳分子
+
+## 二、核心觀念
+
+必須將以下三個數值連結在一起：
+
+<card gap={2}>
+  <title size="lg" textAlign="center">二氧化碳 CO₂</title>
+  <svg viewBox="0 0 320 110" width="100%">
+    <line x1="86" y1="44" x2="234" y2="44" stroke="#888" strokeWidth="4"/>
+    <line x1="86" y1="55" x2="234" y2="55" stroke="#888" strokeWidth="4"/>
+    <circle cx="86" cy="50" r="31" fill="#dc5252"/>
+    <circle cx="234" cy="50" r="31" fill="#dc5252"/>
+    <circle cx="160" cy="50" r="31" fill="#424957"/>
+    {#each [[86,"O","16"],[160,"C","12"],[234,"O","16"]] as a}
+      <text x={a[0]} y="57" fontSize="23" fontWeight="bold" fill="white" textAnchor="middle">{a[1]}</text>
+      <text x={a[0]} y="101" fontSize="15" fill="currentColor" textAnchor="middle">{a[2]}</text>
+    {/each}
+  </svg>
+  <text textAlign="center">分子量＝16＋12＋16＝44</text>
+  <divider/>
+  <box background="#E6F0FB" radius="lg" padding={3} gap={1}>
+    <title size="2xl" color="#2358A0" textAlign="center">1 mol</title>
+    <text color="#2358A0" textAlign="center">1 莫耳二氧化碳</text>
+  </box>
+  <svg viewBox="0 0 320 32" width="100%">
+    <path d="M160 0 V12 H80 V27 M160 12 H240 V27" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+    <path d="M75 21 L80 28 L85 21 M235 21 L240 28 L245 21" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+  </svg>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="#E5F3EB" radius="lg" padding={3} align="center">
+        <icon name="scale" size="3xl" color="#22734B"/>
+        <title size="2xl" color="#22734B">44 g</title>
+        <text color="#22734B">質量</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="#FFF1DB" radius="lg" padding={3} align="center">
+        <icon name="atom" size="3xl" color="#A66A16"/>
+        <title size="xl" color="#A66A16">6 × 10²³ 個</title>
+        <text color="#A66A16">分子數（約）</text>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+**1 莫耳不是 1 公克，而是固定數量的粒子。**
+
+不同物質的 1 莫耳，粒子數相同，但質量不一定相同。
+
+[assistant 2026-12-07T21:58:11.539970+08:00]
+# 第14題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 B</badge>
+</row>
+
+**考點：莫耳、分子量、粒子數與質量的換算**
+
+## 一、原題完整重現
+
+二氧化碳的分子量為 44，則下列關於二氧化碳的敘述，何者正確？
+
+(A) 1 莫耳二氧化碳的質量為 6 × 10²³ g
+
+(B) 6 × 10²³ 個二氧化碳分子的質量為 44 g
+
+(C) 1 個二氧化碳分子的質量為 44 g
+
+(D) 1 g 二氧化碳含有 6 × 10²³ 個二氧化碳分子
+
+## 二、核心觀念
+
+必須將以下三個數值連結在一起：
+
+<card gap={2}>
+  <title size="lg" textAlign="center">二氧化碳 CO₂</title>
+  <svg viewBox="0 0 320 110" width="100%">
+    <line x1="86" y1="44" x2="234" y2="44" stroke="#888" strokeWidth="4"/>
+    <line x1="86" y1="55" x2="234" y2="55" stroke="#888" strokeWidth="4"/>
+    <circle cx="86" cy="50" r="31" fill="#dc5252"/>
+    <circle cx="234" cy="50" r="31" fill="#dc5252"/>
+    <circle cx="160" cy="50" r="31" fill="#424957"/>
+    {#each [[86,"O","16"],[160,"C","12"],[234,"O","16"]] as a}
+      <text x={a[0]} y="57" fontSize="23" fontWeight="bold" fill="white" textAnchor="middle">{a[1]}</text>
+      <text x={a[0]} y="101" fontSize="15" fill="currentColor" textAnchor="middle">{a[2]}</text>
+    {/each}
+  </svg>
+  <text textAlign="center">分子量＝16＋12＋16＝44</text>
+  <divider/>
+  <box background="#E6F0FB" radius="lg" padding={3} gap={1}>
+    <title size="2xl" color="#2358A0" textAlign="center">1 mol</title>
+    <text color="#2358A0" textAlign="center">1 莫耳二氧化碳</text>
+  </box>
+  <svg viewBox="0 0 320 32" width="100%">
+    <path d="M160 0 V12 H80 V27 M160 12 H240 V27" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+    <path d="M75 21 L80 28 L85 21 M235 21 L240 28 L245 21" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+  </svg>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="#E5F3EB" radius="lg" padding={3} align="center">
+        <icon name="scale" size="3xl" color="#22734B"/>
+        <title size="2xl" color="#22734B">44 g</title>
+        <text color="#22734B">質量</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="#FFF1DB" radius="lg" padding={3} align="center">
+        <icon name="atom" size="3xl" color="#A66A16"/>
+        <title size="xl" color="#A66A16">6 × 10²³ 個</title>
+        <text color="#A66A16">分子數（約）</text>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+**1 莫耳不是 1 公克，而是固定數量的粒子。**
+
+不同物質的 1 莫耳，粒子數相同，但質量不一定相同。
+
+## 三、選項逐一解析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="danger">錯誤</text> | 6 × 10²³ 是分子數，不是質量。 |
+| B | <text color="success">正確</text> | 1 莫耳二氧化碳約有 6 × 10²³ 個分子，質量為 44 g。 |
+| C | <text color="danger">錯誤</text> | 44 g 是 1 莫耳的質量，不是 1 個分子的質量。 |
+| D | <text color="danger">錯誤</text> | 44 g 才含有約 6 × 10²³ 個二氧化碳分子。 |
+
+## 四、二選一決勝辨析
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border={{size:1,color:"#DB7777"}} radius="lg" padding={3} align="center">
+      <text color="danger" weight="medium">誤選 D</text>
+      <title size="2xl">1 g</title>
+      <icon name="arrow-down" color="secondary" size="xl"/>
+      **6 × 10²³ 個**
+      <icon name="x-circle" color="danger" size="2xl"/>
+      <text size="sm">混淆公克與莫耳</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border={{size:1,color:"#65A884"}} radius="lg" padding={3} align="center">
+      <text color="success" weight="medium">正解 B</text>
+      <title size="2xl">44 g</title>
+      <icon name="arrow-down" color="secondary" size="xl"/>
+      **6 × 10²³ 個**
+      <icon name="check-circle" color="success" size="2xl"/>
+      <text size="sm">正確對應 1 莫耳</text>
+    </box>
+  </grid-item>
+</grid>
+
+決勝關鍵：**1 莫耳 ≠ 1 公克。**
+
+## 五、學生錯因診斷
+
+從 D 的誤選推測，孩子可能記得亞佛加厥數，卻尚未建立分子量、莫耳數及質量三者之間的關係。
+
+| 觀念 | 初步診斷 |
+|---|---|
+| 亞佛加厥數 | 需確認 |
+| 莫耳與公克的區別 | 優先補強 |
+| 分子量與莫耳質量的關係 | 優先補強 |
+| 質量與粒子數換算 | 待檢核 |
+
+目前只有誤選紀錄，尚不能確定孩子實際的思考過程。
+
+## 六、會考 5 秒解題入口
+
+看到「分子量為 44」，立即在腦中建立：
+
+\[
+\boxed{44\text{ g}=1\text{ mol}\approx6\times10^{23}\text{ 個分子}}
+\]
+
+直接選 B，不需要額外計算。
+
+## 七、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八下自然第一章
+- 檔案：自然2下課本PDF_CH1.pdf
+- 頁碼：PDF 第19頁（課本第26頁）
+- 依據：表1-3「物質的質量與莫耳數的關係」
+
+| 物質 | 原子量或分子量 | 1 莫耳的質量 |
+|---|---:|---:|
+| 碳 | 12 | 12 g |
+| 水 | 18 | 18 g |
+| 氧氣 | 32 | 32 g |
+| **二氧化碳** | **44** | **44 g** |
+| 葡萄糖 | 180 | 180 g |
+
+教材內容與家長提供的正解 B 一致。本次已取得原頁文字，未另行核對原頁圖像版面。
+
+## 八、原題短訂正
+
+**1 莫耳二氧化碳的質量為 44 g，約含有 6 × 10²³ 個二氧化碳分子，而非 1 g，故選 B。**
+
+---
+
+**學習追蹤標籤：** 八下理化｜莫耳與分子量｜單位混淆｜基礎觀念待確認。
+
+建議後續納入 @適性家教 V1.2 的莫耳換算專項補救，確認孩子換成水或氧氣時，是否仍能獨立判斷，而不只是記住本題答案。
+
+[assistant 2026-12-07T21:58:43.158027+08:00]
+## 三、選項逐一解析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="danger">錯誤</text> | 6 × 10²³ 是分子數，不是質量。 |
+| B | <text color="success">正確</text> | 1 莫耳二氧化碳約有 6 × 10²³ 個分子，質量為 44 g。 |
+| C | <text color="danger">錯誤</text> | 44 g 是 1 莫耳的質量，不是 1 個分子的質量。 |
+| D | <text color="danger">錯誤</text> | 44 g 才含有約 6 × 10²³ 個二氧化碳分子。 |
+
+## 四、二選一決勝辨析
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border={{size:1,color:"#DB7777"}} radius="lg" padding={3} align="center">
+      <text color="danger" weight="medium">誤選 D</text>
+      <title size="2xl">1 g</title>
+      <icon name="arrow-down" color="secondary" size="xl"/>
+      **6 × 10²³ 個**
+      <icon name="x-circle" color="danger" size="2xl"/>
+      <text size="sm">混淆公克與莫耳</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border={{size:1,color:"#65A884"}} radius="lg" padding={3} align="center">
+      <text color="success" weight="medium">正解 B</text>
+      <title size="2xl">44 g</title>
+      <icon name="arrow-down" color="secondary" size="xl"/>
+      **6 × 10²³ 個**
+      <icon name="check-circle" color="success" size="2xl"/>
+      <text size="sm">正確對應 1 莫耳</text>
+    </box>
+  </grid-item>
+</grid>
+
+決勝關鍵：**1 莫耳 ≠ 1 公克。**
+
+## 五、學生錯因診斷
+
+從 D 的誤選推測，孩子可能記得亞佛加厥數，卻尚未建立分子量、莫耳數及質量三者之間的關係。
+
+| 觀念 | 初步診斷 |
+|---|---|
+| 亞佛加厥數 | 需確認 |
+| 莫耳與公克的區別 | 優先補強 |
+| 分子量與莫耳質量的關係 | 優先補強 |
+| 質量與粒子數換算 | 待檢核 |
+
+目前只有誤選紀錄，尚不能確定孩子實際的思考過程。
+
+## 六、會考 5 秒解題入口
+
+看到「分子量為 44」，立即在腦中建立：
+
+\[
+\boxed{44\text{ g}=1\text{ mol}\approx6\times10^{23}\text{ 個分子}}
+\]
+
+直接選 B，不需要額外計算。
+
+## 七、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八下自然第一章
+- 檔案：自然2下課本PDF_CH1.pdf
+- 頁碼：PDF 第19頁（課本第26頁）
+- 依據：表1-3「物質的質量與莫耳數的關係」
+
+| 物質 | 原子量或分子量 | 1 莫耳的質量 |
+|---|---:|---:|
+| 碳 | 12 | 12 g |
+| 水 | 18 | 18 g |
+| 氧氣 | 32 | 32 g |
+| **二氧化碳** | **44** | **44 g** |
+| 葡萄糖 | 180 | 180 g |
+
+教材內容與家長提供的正解 B 一致。本次已取得原頁文字，未另行核對原頁圖像版面。
+
+## 八、原題短訂正
+
+**1 莫耳二氧化碳的質量為 44 g，約含有 6 × 10²³ 個二氧化碳分子，而非 1 g，故選 B。**
+
+---
+
+**學習追蹤標籤：** 八下理化｜莫耳與分子量｜單位混淆｜基礎觀念待確認。
+
+建議後續納入 @適性家教 V1.2 的莫耳換算專項補救，確認孩子換成水或氧氣時，是否仍能獨立判斷，而不只是記住本題答案。
+
+[user 2026-12-07T22:00:45.947335+08:00]
+[使用者原卷附件 02]
+16@錯題B → A
+
+[assistant 2026-12-07T22:00:48.605358+08:00]
+# 第16題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**考點：阿基米德原理、浮力與力平衡**
+
+## 一、原題完整重現
+
+一個未知材料製成的空心球，其重量為 320 gw。將其放入容積為 2 L、盛滿水的燒杯中，如右圖所示，溢出燒杯外的水為 80 gw。試回答下列問題：
+
+16. 下列何者最可能為空心球達到力平衡的狀態？
+
+(A) 空心球完全沒入水中，且沉在燒杯的底部
+
+(B) 空心球完全沒入水中，但是空心球沒有接觸到燒杯的底部
+
+(C) 空心球浮在水面上，且在水中的體積比露出水面的體積少
+
+(D) 空心球浮在水面上，且在水中的體積比露出水面的體積多
+
+## 二、核心觀念
+
+**阿基米德原理：浮力等於物體所排開液體的重量。**
+
+題目已經告訴我們：
+
+| 物理量 | 數值 |
+|---|---:|
+| 空心球重量 | 320 gw |
+| 排開的水重 | 80 gw |
+| 空心球受到的浮力 | 80 gw |
+
+因為重力大於浮力，所以空心球會下沉。
+
+但是，沉到杯底之後，為什麼能達到力平衡？
+
+因為杯底還會提供一個向上的**支持力**。
+
+\[
+支持力=320-80=240\text{ gw}
+\]
+
+## 三、精準圖解：B 與 A 的差異
+
+<card gap={2}>
+  <svg viewBox="0 0 340 290" width="100%">
+    {#each [0,1] as i}
+      <g transform={`translate(${i*170},0)`}>
+        <text x="85" y="19" fontSize="14" fontWeight="bold" textAnchor="middle" fill={i===0?"#DC5555":"#24935E"}>{i===0?"誤選 B：懸浮":"正解 A：沉底"}</text>
+        <rect x="15" y="54" width="140" height="166" fill="#70BBEB" opacity="0.21"/>
+        <path d="M15 38 V220 H155 V38" stroke="currentColor" strokeWidth="2.5" fill="none"/>
+        <path d="M15 54 H155" stroke="#3999D8" strokeWidth="2"/>
+        {#if i===0}
+          <circle cx="85" cy="115" r="20" fill="#B8C2CD" stroke="#586779" strokeWidth="2"/>
+          <path d="M85 115 V91" stroke="#248D61" strokeWidth="3"/>
+          <path d="M79 98 L85 90 L91 98" fill="none" stroke="#248D61" strokeWidth="3"/>
+          <path d="M85 115 V211" stroke="#D94A4A" strokeWidth="3"/>
+          <path d="M79 203 L85 212 L91 203" fill="none" stroke="#D94A4A" strokeWidth="3"/>
+          <text x="85" y="82" fontSize="11" fill="#248D61" textAnchor="middle">浮力 80 gw</text>
+          <text x="93" y="174" fontSize="11" fill="#D94A4A">320 gw</text>
+        {:else}
+          <circle cx="85" cy="200" r="20" fill="#B8C2CD" stroke="#586779" strokeWidth="2"/>
+          <path d="M85 200 V104" stroke="#D94A4A" strokeWidth="0" fill="none"/>
+          <path d="M77 200 V176" stroke="#248D61" strokeWidth="3"/>
+          <path d="M72 183 L77 175 L82 183" fill="none" stroke="#248D61" strokeWidth="3"/>
+          <path d="M93 200 V128" stroke="#A56A19" strokeWidth="3"/>
+          <path d="M87 136 L93 127 L99 136" fill="none" stroke="#A56A19" strokeWidth="3"/>
+          <path d="M85 200 V296" stroke="#D94A4A" strokeWidth="0"/>
+          <text x="20" y="168" fontSize="10.5" fill="#248D61">浮力 80 gw</text>
+          <text x="85" y="119" fontSize="11" fill="#A56A19" textAnchor="middle">支持力 240 gw</text>
+        {/if}
+      </g>
+    {/each}
+    <text x="85" y="244" fontSize="12" fill="#D94A4A" textAnchor="middle">向上 80 ≠ 向下 320</text>
+    <text x="255" y="244" fontSize="12" fill="#248D61" textAnchor="middle">向上 80＋240＝320</text>
+    <text x="85" y="269" fontSize="13" fill="#D94A4A" textAnchor="middle" fontWeight="bold">無法靜止，繼續下沉</text>
+    <text x="255" y="269" fontSize="13" fill="#248D61" textAnchor="middle" fontWeight="bold">達到力平衡</text>
+  </svg>
+  <divider/>
+  <caption>下方力箭頭比較（箭頭長度依力的大小呈比例）</caption>
+  <svg viewBox="0 0 340 125" width="100%">
+    <g strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M60 103 V83 M55 89 L60 83 L65 89" stroke="#248D61" fill="none"/>
+      <path d="M165 103 V43 M160 49 L165 43 L170 49" stroke="#A56A19" fill="none"/>
+      <path d="M276 23 V103 M271 97 L276 103 L281 97" stroke="#D94A4A" fill="none"/>
+    </g>
+    <g fontSize="11" textAnchor="middle" fill="currentColor">
+      <text x="60" y="71">浮力</text><text x="60" y="119">80 gw</text>
+      <text x="165" y="31">支持力</text><text x="165" y="119">240 gw</text>
+      <text x="276" y="13">重力</text><text x="276" y="119">320 gw</text>
+      <text x="110" y="80" fontSize="20">＋</text><text x="220" y="80" fontSize="20">＝</text>
+    </g>
+  </svg>
+</card>
+
+**力平衡不一定是浮力等於重力，而是所有向上的力等於所有向下的力。**
+
+[assistant 2026-12-07T22:00:48.618939+08:00]
+# 第16題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**考點：阿基米德原理、浮力與力平衡**
+
+## 一、原題完整重現
+
+一個未知材料製成的空心球，其重量為 320 gw。將其放入容積為 2 L、盛滿水的燒杯中，如右圖所示，溢出燒杯外的水為 80 gw。試回答下列問題：
+
+16. 下列何者最可能為空心球達到力平衡的狀態？
+
+(A) 空心球完全沒入水中，且沉在燒杯的底部
+
+(B) 空心球完全沒入水中，但是空心球沒有接觸到燒杯的底部
+
+(C) 空心球浮在水面上，且在水中的體積比露出水面的體積少
+
+(D) 空心球浮在水面上，且在水中的體積比露出水面的體積多
+
+## 二、核心觀念
+
+**阿基米德原理：浮力等於物體所排開液體的重量。**
+
+題目已經告訴我們：
+
+| 物理量 | 數值 |
+|---|---:|
+| 空心球重量 | 320 gw |
+| 排開的水重 | 80 gw |
+| 空心球受到的浮力 | 80 gw |
+
+因為重力大於浮力，所以空心球會下沉。
+
+但是，沉到杯底之後，為什麼能達到力平衡？
+
+因為杯底還會提供一個向上的**支持力**。
+
+\[
+支持力=320-80=240\text{ gw}
+\]
+
+## 三、精準圖解：B 與 A 的差異
+
+<card gap={2}>
+  <svg viewBox="0 0 340 290" width="100%">
+    {#each [0,1] as i}
+      <g transform={`translate(${i*170},0)`}>
+        <text x="85" y="19" fontSize="14" fontWeight="bold" textAnchor="middle" fill={i===0?"#DC5555":"#24935E"}>{i===0?"誤選 B：懸浮":"正解 A：沉底"}</text>
+        <rect x="15" y="54" width="140" height="166" fill="#70BBEB" opacity="0.21"/>
+        <path d="M15 38 V220 H155 V38" stroke="currentColor" strokeWidth="2.5" fill="none"/>
+        <path d="M15 54 H155" stroke="#3999D8" strokeWidth="2"/>
+        {#if i===0}
+          <circle cx="85" cy="115" r="20" fill="#B8C2CD" stroke="#586779" strokeWidth="2"/>
+          <path d="M85 115 V91" stroke="#248D61" strokeWidth="3"/>
+          <path d="M79 98 L85 90 L91 98" fill="none" stroke="#248D61" strokeWidth="3"/>
+          <path d="M85 115 V211" stroke="#D94A4A" strokeWidth="3"/>
+          <path d="M79 203 L85 212 L91 203" fill="none" stroke="#D94A4A" strokeWidth="3"/>
+          <text x="85" y="82" fontSize="11" fill="#248D61" textAnchor="middle">浮力 80 gw</text>
+          <text x="93" y="174" fontSize="11" fill="#D94A4A">320 gw</text>
+        {:else}
+          <circle cx="85" cy="200" r="20" fill="#B8C2CD" stroke="#586779" strokeWidth="2"/>
+          <path d="M85 200 V104" stroke="#D94A4A" strokeWidth="0" fill="none"/>
+          <path d="M77 200 V176" stroke="#248D61" strokeWidth="3"/>
+          <path d="M72 183 L77 175 L82 183" fill="none" stroke="#248D61" strokeWidth="3"/>
+          <path d="M93 200 V128" stroke="#A56A19" strokeWidth="3"/>
+          <path d="M87 136 L93 127 L99 136" fill="none" stroke="#A56A19" strokeWidth="3"/>
+          <path d="M85 200 V296" stroke="#D94A4A" strokeWidth="0"/>
+          <text x="20" y="168" fontSize="10.5" fill="#248D61">浮力 80 gw</text>
+          <text x="85" y="119" fontSize="11" fill="#A56A19" textAnchor="middle">支持力 240 gw</text>
+        {/if}
+      </g>
+    {/each}
+    <text x="85" y="244" fontSize="12" fill="#D94A4A" textAnchor="middle">向上 80 ≠ 向下 320</text>
+    <text x="255" y="244" fontSize="12" fill="#248D61" textAnchor="middle">向上 80＋240＝320</text>
+    <text x="85" y="269" fontSize="13" fill="#D94A4A" textAnchor="middle" fontWeight="bold">無法靜止，繼續下沉</text>
+    <text x="255" y="269" fontSize="13" fill="#248D61" textAnchor="middle" fontWeight="bold">達到力平衡</text>
+  </svg>
+  <divider/>
+  <caption>下方力箭頭比較（箭頭長度依力的大小呈比例）</caption>
+  <svg viewBox="0 0 340 125" width="100%">
+    <g strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M60 103 V83 M55 89 L60 83 L65 89" stroke="#248D61" fill="none"/>
+      <path d="M165 103 V43 M160 49 L165 43 L170 49" stroke="#A56A19" fill="none"/>
+      <path d="M276 23 V103 M271 97 L276 103 L281 97" stroke="#D94A4A" fill="none"/>
+    </g>
+    <g fontSize="11" textAnchor="middle" fill="currentColor">
+      <text x="60" y="71">浮力</text><text x="60" y="119">80 gw</text>
+      <text x="165" y="31">支持力</text><text x="165" y="119">240 gw</text>
+      <text x="276" y="13">重力</text><text x="276" y="119">320 gw</text>
+      <text x="110" y="80" fontSize="20">＋</text><text x="220" y="80" fontSize="20">＝</text>
+    </g>
+  </svg>
+</card>
+
+**力平衡不一定是浮力等於重力，而是所有向上的力等於所有向下的力。**
+
+## 四、選項逐一解析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="success">正確</text> | 浮力小於重力，沉至杯底，由支持力補足。 |
+| B | <text color="danger">錯誤</text> | 懸浮時浮力必須等於重力，但本題兩者不相等。 |
+| C | <text color="danger">錯誤</text> | 漂浮於水面時，浮力必須等於重力。 |
+| D | <text color="danger">錯誤</text> | 同樣屬於漂浮狀態，浮力不足以支撐球重。 |
+
+## 五、二選一決勝辨析
+
+| 比較 | 誤選 B | 正解 A |
+|---|---|---|
+| 完全沒入水中 | 是 | 是 |
+| 接觸杯底 | 否 | 是 |
+| 浮力 | 80 gw | 80 gw |
+| 重力 | 320 gw | 320 gw |
+| 支持力 | 0 | 240 gw |
+| 合力 | 向下 240 gw | 0 |
+| 力平衡 | ✗ | ✓ |
+
+**決勝關鍵：有沒有杯底提供的支持力。**
+
+## 六、學生錯因診斷
+
+根據誤選 B，可能存在以下觀念漏洞，但仍須透過互動作答才能確認。
+
+- 未能將溢出的水重直接轉換為浮力。
+- 混淆完全沒入水中與懸浮的差異。
+- 忽略支持力也是力平衡的一部分。
+
+尤其需要釐清：**完全沒入水中，不代表物體一定處於懸浮狀態。**
+
+## 七、會考 5 秒解題入口
+
+<box border radius="lg" padding={3} align="center" gap={1}>
+  <title size="lg">先比較浮力與物重</title>
+  <svg viewBox="0 0 320 180" width="100%">
+    {#each [0,1,2] as i}
+      <g transform={`translate(${i*106},0)`}>
+        <rect x="10" y="48" width="86" height="105" fill="#69B5E9" opacity=".22"/>
+        <path d="M10 32 V153 H96 V32" fill="none" stroke="currentColor" strokeWidth="2"/>
+        <path d="M10 48 H96" stroke="#3999D8" strokeWidth="2"/>
+        <circle cx="53" cy={[43,96,136][i]} r="17" fill={["#E7B65E","#94ADBF","#8693A2"][i]} stroke="#657583" strokeWidth="1.5"/>
+        <text x="53" y="19" fontSize="13" textAnchor="middle" fill="currentColor" fontWeight="bold">{["漂浮","懸浮","沉底"][i]}</text>
+        <text x="53" y="173" fontSize="13" textAnchor="middle" fill="currentColor">{["浮力＝物重","浮力＝物重","浮力＜物重"][i]}</text>
+      </g>
+    {/each}
+  </svg>
+  **80 gw ＜ 320 gw → 沉底 → 選 A**
+</box>
+
+不要被「空心球」三個字干擾，空心物體不一定能浮起來。
+
+## 八、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八下自然第六章「力與壓力」
+- 單元：6-4 浮力
+- 檔案：自然2下課本PDF_CH6.pdf
+- 頁碼：PDF 第25頁（課本第200頁）
+- 依據：阿基米德原理、圖6-34 浮體與沉體
+
+教材明確指出，物體受到的浮力等於排開液體的重量，當浮力小於物重時，物體會下沉。
+
+教材文字與正解 A 一致，本次未另行核對原頁圖像版面。
+
+## 九、原題短訂正
+
+**空心球的浮力為80 gw，小於物重320 gw，因此沉至杯底，藉由杯底240 gw的支持力達到力平衡，故選A。**
+
+---
+
+**學習追蹤標籤：** 八下理化｜浮力｜力平衡｜支持力｜觀念整合待檢核。
+
+**補救優先度：高。** 建議後續透過 @適性家教 V1.2 確認孩子是否能獨立分析物體受到的全部作用力，而不只是比較浮力與重力。
+
+[assistant 2026-12-07T22:01:27.918690+08:00]
+## 四、選項逐一解析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="success">正確</text> | 浮力小於重力，沉至杯底，由支持力補足。 |
+| B | <text color="danger">錯誤</text> | 懸浮時浮力必須等於重力，但本題兩者不相等。 |
+| C | <text color="danger">錯誤</text> | 漂浮於水面時，浮力必須等於重力。 |
+| D | <text color="danger">錯誤</text> | 同樣屬於漂浮狀態，浮力不足以支撐球重。 |
+
+## 五、二選一決勝辨析
+
+| 比較 | 誤選 B | 正解 A |
+|---|---|---|
+| 完全沒入水中 | 是 | 是 |
+| 接觸杯底 | 否 | 是 |
+| 浮力 | 80 gw | 80 gw |
+| 重力 | 320 gw | 320 gw |
+| 支持力 | 0 | 240 gw |
+| 合力 | 向下 240 gw | 0 |
+| 力平衡 | ✗ | ✓ |
+
+**決勝關鍵：有沒有杯底提供的支持力。**
+
+## 六、學生錯因診斷
+
+根據誤選 B，可能存在以下觀念漏洞，但仍須透過互動作答才能確認。
+
+- 未能將溢出的水重直接轉換為浮力。
+- 混淆完全沒入水中與懸浮的差異。
+- 忽略支持力也是力平衡的一部分。
+
+尤其需要釐清：**完全沒入水中，不代表物體一定處於懸浮狀態。**
+
+## 七、會考 5 秒解題入口
+
+<box border radius="lg" padding={3} align="center" gap={1}>
+  <title size="lg">先比較浮力與物重</title>
+  <svg viewBox="0 0 320 180" width="100%">
+    {#each [0,1,2] as i}
+      <g transform={`translate(${i*106},0)`}>
+        <rect x="10" y="48" width="86" height="105" fill="#69B5E9" opacity=".22"/>
+        <path d="M10 32 V153 H96 V32" fill="none" stroke="currentColor" strokeWidth="2"/>
+        <path d="M10 48 H96" stroke="#3999D8" strokeWidth="2"/>
+        <circle cx="53" cy={[43,96,136][i]} r="17" fill={["#E7B65E","#94ADBF","#8693A2"][i]} stroke="#657583" strokeWidth="1.5"/>
+        <text x="53" y="19" fontSize="13" textAnchor="middle" fill="currentColor" fontWeight="bold">{["漂浮","懸浮","沉底"][i]}</text>
+        <text x="53" y="173" fontSize="13" textAnchor="middle" fill="currentColor">{["浮力＝物重","浮力＝物重","浮力＜物重"][i]}</text>
+      </g>
+    {/each}
+  </svg>
+  **80 gw ＜ 320 gw → 沉底 → 選 A**
+</box>
+
+不要被「空心球」三個字干擾，空心物體不一定能浮起來。
+
+## 八、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八下自然第六章「力與壓力」
+- 單元：6-4 浮力
+- 檔案：自然2下課本PDF_CH6.pdf
+- 頁碼：PDF 第25頁（課本第200頁）
+- 依據：阿基米德原理、圖6-34 浮體與沉體
+
+教材明確指出，物體受到的浮力等於排開液體的重量，當浮力小於物重時，物體會下沉。
+
+教材文字與正解 A 一致，本次未另行核對原頁圖像版面。
+
+## 九、原題短訂正
+
+**空心球的浮力為80 gw，小於物重320 gw，因此沉至杯底，藉由杯底240 gw的支持力達到力平衡，故選A。**
+
+---
+
+**學習追蹤標籤：** 八下理化｜浮力｜力平衡｜支持力｜觀念整合待檢核。
+
+**補救優先度：高。** 建議後續透過 @適性家教 V1.2 確認孩子是否能獨立分析物體受到的全部作用力，而不只是比較浮力與重力。
+
+[user 2026-12-07T22:05:34.695417+08:00]
+[使用者原卷附件 03]
+19@錯題B → D
+
+[assistant 2026-12-07T22:05:37.260898+08:00]
+# 第19題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 D</badge>
+</row>
+
+**考點：凸透鏡成像、物距與像距、成像大小**
+
+## 一、原題完整重現
+
+阿才進行凸透鏡成像的實驗。實驗裝置如右圖所示，F 處是透鏡的焦點。
+
+第19題：阿才將蠟燭移至 2F 與 F 間，則紙屏應如何移動才可得清楚的像？又新的成像與上題成像的大小相比為何？
+
+(A) 紙屏移至 F～2F 間，且成像變小
+
+(B) 紙屏移至 F～2F 間，且成像變大
+
+(C) 紙屏移至 2F 外，且成像變小
+
+(D) 紙屏移至 2F 外，且成像變大
+
+## 二、核心觀念
+
+凸透鏡形成實像時，物體越靠近焦點（但仍在焦點外），像距越大，成像也越大。
+
+| 蠟燭位置（物距） | 成像位置（像距） | 成像性質 |
+|---|---|---|
+| 2F 之外 | F 與 2F 之間 | 倒立、縮小實像 |
+| 2F 處 | 2F 處 | 倒立、等大實像 |
+| F 與 2F 之間 | 2F 之外 | 倒立、放大實像 |
+| F 處 | 無有限距離的成像 | 紙屏無法承接 |
+| F 以內 | 物體同側 | 正立、放大虛像 |
+
+## 三、精準光路圖解
+
+<card gap={3}>
+  **第18題：蠟燭位於 2F 之外**
+  <svg viewBox="0 0 340 168" width="100%">
+    <path d="M8 80 H332" stroke="currentColor" opacity=".6"/>
+    <path d="M170 8 Q142 80 170 152 Q198 80 170 8Z" fill="#9DD7F5" fillOpacity=".5" stroke="#4387BA" strokeWidth="1.5"/>
+    {#each [70,120,220,270] as x}
+      <path d={`M${x} 76 v8`} stroke="currentColor" strokeWidth="1.5"/>
+      <text x={x} y="96" fontSize="11" textAnchor="middle" fill="currentColor">{x===70||x===270?"2F":"F"}</text>
+    {/each}
+    <path d="M20 80 V35 M14 43 L20 34 L26 43" fill="none" stroke="#D58B22" strokeWidth="3"/>
+    <path d="M20 35 H170 L245 102.5 M20 35 L245 102.5" stroke="#D58B22" strokeWidth="1.5" fill="none"/>
+    <path d="M245 80 V102.5 M239 95 L245 103 L251 95" fill="none" stroke="#238C61" strokeWidth="3"/>
+    <path d="M245 20 V150" stroke="#238C61" strokeDasharray="4 3"/>
+    <text x="20" y="23" fontSize="11" fill="#D58B22" textAnchor="middle">物體</text>
+    <text x="245" y="13" fontSize="11" fill="#238C61" textAnchor="middle">紙屏</text>
+    <text x="245" y="128" fontSize="12" fill="#238C61" textAnchor="middle">縮小實像</text>
+  </svg>
+  <divider/>
+  **第19題：蠟燭移至 F 與 2F 之間**
+  <svg viewBox="0 0 340 190" width="100%">
+    <path d="M8 80 H332" stroke="currentColor" opacity=".6"/>
+    <path d="M170 8 Q142 80 170 152 Q198 80 170 8Z" fill="#9DD7F5" fillOpacity=".5" stroke="#4387BA" strokeWidth="1.5"/>
+    {#each [70,120,220,270] as x}
+      <path d={`M${x} 76 v8`} stroke="currentColor" strokeWidth="1.5"/>
+      <text x={x} y="96" fontSize="11" textAnchor="middle" fill="currentColor">{x===70||x===270?"2F":"F"}</text>
+    {/each}
+    <path d="M95 80 V35 M89 43 L95 34 L101 43" fill="none" stroke="#D58B22" strokeWidth="3"/>
+    <path d="M95 35 H170 L320 170 M95 35 L320 170" stroke="#D58B22" strokeWidth="1.5" fill="none"/>
+    <path d="M320 80 V170 M314 162 L320 171 L326 162" fill="none" stroke="#238C61" strokeWidth="3"/>
+    <path d="M320 20 V180" stroke="#238C61" strokeDasharray="4 3"/>
+    <path d="M25 20 H90 M83 15 L91 20 L83 25" stroke="#D58B22" strokeWidth="1.5" strokeDasharray="3 2" fill="none"/>
+    <text x="56" y="12" fontSize="11" fill="#D58B22" textAnchor="middle">蠟燭靠近</text>
+    <path d="M245 16 H318 M310 11 L319 16 L310 21" stroke="#238C61" strokeWidth="1.5" fill="none"/>
+    <text x="281" y="10" fontSize="11" fill="#238C61" textAnchor="middle">紙屏遠離</text>
+    <text x="280" y="185" fontSize="12" fill="#238C61" textAnchor="middle">放大實像</text>
+  </svg>
+  <row justify="center" align="center">
+    <text color="#D58B22" weight="medium">物距變小</text>
+    <icon name="arrow-right"/>
+    <text color="#238C61" weight="medium">像距變大</text>
+    <icon name="arrow-right"/>
+    <text color="#238C61" weight="medium">成像變大</text>
+  </row>
+</card>
+
+[assistant 2026-12-07T22:05:37.265871+08:00]
+# 第19題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 D</badge>
+</row>
+
+**考點：凸透鏡成像、物距與像距、成像大小**
+
+## 一、原題完整重現
+
+阿才進行凸透鏡成像的實驗。實驗裝置如右圖所示，F 處是透鏡的焦點。
+
+第19題：阿才將蠟燭移至 2F 與 F 間，則紙屏應如何移動才可得清楚的像？又新的成像與上題成像的大小相比為何？
+
+(A) 紙屏移至 F～2F 間，且成像變小
+
+(B) 紙屏移至 F～2F 間，且成像變大
+
+(C) 紙屏移至 2F 外，且成像變小
+
+(D) 紙屏移至 2F 外，且成像變大
+
+## 二、核心觀念
+
+凸透鏡形成實像時，物體越靠近焦點（但仍在焦點外），像距越大，成像也越大。
+
+| 蠟燭位置（物距） | 成像位置（像距） | 成像性質 |
+|---|---|---|
+| 2F 之外 | F 與 2F 之間 | 倒立、縮小實像 |
+| 2F 處 | 2F 處 | 倒立、等大實像 |
+| F 與 2F 之間 | 2F 之外 | 倒立、放大實像 |
+| F 處 | 無有限距離的成像 | 紙屏無法承接 |
+| F 以內 | 物體同側 | 正立、放大虛像 |
+
+## 三、精準光路圖解
+
+<card gap={3}>
+  **第18題：蠟燭位於 2F 之外**
+  <svg viewBox="0 0 340 168" width="100%">
+    <path d="M8 80 H332" stroke="currentColor" opacity=".6"/>
+    <path d="M170 8 Q142 80 170 152 Q198 80 170 8Z" fill="#9DD7F5" fillOpacity=".5" stroke="#4387BA" strokeWidth="1.5"/>
+    {#each [70,120,220,270] as x}
+      <path d={`M${x} 76 v8`} stroke="currentColor" strokeWidth="1.5"/>
+      <text x={x} y="96" fontSize="11" textAnchor="middle" fill="currentColor">{x===70||x===270?"2F":"F"}</text>
+    {/each}
+    <path d="M20 80 V35 M14 43 L20 34 L26 43" fill="none" stroke="#D58B22" strokeWidth="3"/>
+    <path d="M20 35 H170 L245 102.5 M20 35 L245 102.5" stroke="#D58B22" strokeWidth="1.5" fill="none"/>
+    <path d="M245 80 V102.5 M239 95 L245 103 L251 95" fill="none" stroke="#238C61" strokeWidth="3"/>
+    <path d="M245 20 V150" stroke="#238C61" strokeDasharray="4 3"/>
+    <text x="20" y="23" fontSize="11" fill="#D58B22" textAnchor="middle">物體</text>
+    <text x="245" y="13" fontSize="11" fill="#238C61" textAnchor="middle">紙屏</text>
+    <text x="245" y="128" fontSize="12" fill="#238C61" textAnchor="middle">縮小實像</text>
+  </svg>
+  <divider/>
+  **第19題：蠟燭移至 F 與 2F 之間**
+  <svg viewBox="0 0 340 190" width="100%">
+    <path d="M8 80 H332" stroke="currentColor" opacity=".6"/>
+    <path d="M170 8 Q142 80 170 152 Q198 80 170 8Z" fill="#9DD7F5" fillOpacity=".5" stroke="#4387BA" strokeWidth="1.5"/>
+    {#each [70,120,220,270] as x}
+      <path d={`M${x} 76 v8`} stroke="currentColor" strokeWidth="1.5"/>
+      <text x={x} y="96" fontSize="11" textAnchor="middle" fill="currentColor">{x===70||x===270?"2F":"F"}</text>
+    {/each}
+    <path d="M95 80 V35 M89 43 L95 34 L101 43" fill="none" stroke="#D58B22" strokeWidth="3"/>
+    <path d="M95 35 H170 L320 170 M95 35 L320 170" stroke="#D58B22" strokeWidth="1.5" fill="none"/>
+    <path d="M320 80 V170 M314 162 L320 171 L326 162" fill="none" stroke="#238C61" strokeWidth="3"/>
+    <path d="M320 20 V180" stroke="#238C61" strokeDasharray="4 3"/>
+    <path d="M25 20 H90 M83 15 L91 20 L83 25" stroke="#D58B22" strokeWidth="1.5" strokeDasharray="3 2" fill="none"/>
+    <text x="56" y="12" fontSize="11" fill="#D58B22" textAnchor="middle">蠟燭靠近</text>
+    <path d="M245 16 H318 M310 11 L319 16 L310 21" stroke="#238C61" strokeWidth="1.5" fill="none"/>
+    <text x="281" y="10" fontSize="11" fill="#238C61" textAnchor="middle">紙屏遠離</text>
+    <text x="280" y="185" fontSize="12" fill="#238C61" textAnchor="middle">放大實像</text>
+  </svg>
+  <row justify="center" align="center">
+    <text color="#D58B22" weight="medium">物距變小</text>
+    <icon name="arrow-right"/>
+    <text color="#238C61" weight="medium">像距變大</text>
+    <icon name="arrow-right"/>
+    <text color="#238C61" weight="medium">成像變大</text>
+  </row>
+</card>
+
+## 四、選項逐一解析
+
+| 選項 | 紙屏位置 | 成像大小 | 判斷 |
+|---|---|---|---|
+| A | F～2F 間 ✗ | 變小 ✗ | <text color="danger">錯誤</text> |
+| B | F～2F 間 ✗ | 變大 ✓ | <text color="danger">錯誤</text> |
+| C | 2F 外 ✓ | 變小 ✗ | <text color="danger">錯誤</text> |
+| D | 2F 外 ✓ | 變大 ✓ | <text color="success">正確</text> |
+
+## 五、二選一決勝辨析
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border={{size:1,color:"#DB7777"}} radius="lg" padding={3} gap={2}>
+      <text color="danger" weight="medium">誤選 B</text>
+      <text color="danger">✗ 紙屏在 F～2F 間</text>
+      <text color="success">✓ 成像變大</text>
+      <divider/>
+      <text size="sm">成像大小判斷正確，但位置錯誤。</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border={{size:1,color:"#65A884"}} radius="lg" padding={3} gap={2}>
+      <text color="success" weight="medium">正解 D</text>
+      <text color="success">✓ 紙屏在 2F 外</text>
+      <text color="success">✓ 成像變大</text>
+      <divider/>
+      <text size="sm">成像位置與大小皆正確。</text>
+    </box>
+  </grid-item>
+</grid>
+
+**決勝關鍵：物體由 2F 外移入 F～2F 間，成像位置就會由 F～2F 間移至 2F 外。**
+
+## 六、學生錯因診斷
+
+值得注意的是，孩子第18題答對 B，但第19題答錯 B。
+
+| 觀念 | 初步診斷 |
+|---|---|
+| 物體在 2F 外的成像位置 | 第18題答對 |
+| 物體靠近透鏡，成像變大 | 第19題選項部分正確 |
+| 物距與像距的連動關係 | 優先補強 |
+| 物體跨越 2F 後的成像變化 | 優先補強 |
+
+孩子可能記住了個別成像規則，卻還不能靈活運用於物體移動的情境。這是根據作答結果的初步推測，並非已確認的錯因。
+
+## 七、互動圖解｜移動蠟燭觀察成像
+
+{@body const [u,setU]=DIL.useState(3)}
+{@body const f=48}
+{@body const v=u/(u-1)}
+{@body const ox=180-u*f}
+{@body const ix=180+v*f}
+{@body const ih=28/(u-1)}
+<card gap={3}>
+  <svg viewBox="0 0 410 225" width="100%">
+    <path d="M8 100 H402" stroke="currentColor" opacity=".65"/>
+    <path d="M180 22 Q151 100 180 178 Q209 100 180 22Z" fill="#9DD7F5" fillOpacity=".45" stroke="#4387BA" strokeWidth="1.6"/>
+    {#each [84,132,228,276] as x}
+      <path d={`M${x} 96 V104`} stroke="currentColor" strokeWidth="2"/>
+      <text x={x} y="116" textAnchor="middle" fontSize="11" fill="currentColor">{x===84||x===276?"2F":"F"}</text>
+    {/each}
+    <path d={`M${ox} 100 V72 M${ox-5} 79 L${ox} 72 L${ox+5} 79`} stroke="#D58B22" strokeWidth="3" fill="none"/>
+    <path d={`M${ox} 72 H180 L${ix} ${100+ih} M${ox} 72 L${ix} ${100+ih}`} stroke="#D58B22" strokeWidth="1.5" fill="none"/>
+    <path d={`M${ix} 100 V${100+ih} M${ix-5} ${93+ih} L${ix} ${100+ih} L${ix+5} ${93+ih}`} stroke="#238C61" strokeWidth="3" fill="none"/>
+    <path d={`M${ix} 30 V208`} stroke="#238C61" strokeDasharray="4 3" strokeWidth="1.5"/>
+    <text x={ox} y="60" textAnchor="middle" fontSize="12" fill="#D58B22">物體</text>
+    <text x={ix} y="22" textAnchor="middle" fontSize="12" fill="#238C61">紙屏</text>
+    <text x={ix} y="221" textAnchor="middle" fontSize="12" fill="#238C61">倒立實像</text>
+  </svg>
+  <slider min={1.3} max={3.4} step={0.1} value={u} onChange={setU} marks={[{"value":1.3,"label":"靠近"},{"value":2,"label":"2F"},{"value":3.4,"label":"遠離"}]}/>
+  <grid columns={3}>
+    <grid-item>
+      <caption>物距</caption>
+      <title size="xl" color="#D58B22">{u.toFixed(1)}F</title>
+    </grid-item>
+    <grid-item>
+      <caption>像距</caption>
+      <title size="xl" color="#238C61">{v.toFixed(2)}F</title>
+    </grid-item>
+    <grid-item>
+      <caption>成像大小</caption>
+      <title size="xl">{(1/(u-1)).toFixed(2)} 倍</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  <grid columns={2}>
+    <grid-item>
+      <button block variant="outline" onClick={()=>setU(3)}>第18題情境</button>
+    </grid-item>
+    <grid-item>
+      <button block variant="outline" onClick={()=>setU(1.5)}>第19題情境</button>
+    </grid-item>
+  </grid>
+  <text textAlign="center" weight="medium">{u>2?"倒立、縮小實像":u===2?"倒立、等大實像":"倒立、放大實像"}</text>
+  <caption>拖動滑桿，觀察物距、像距及成像大小的連動變化。採理想薄透鏡模型，距離為教學示範值。</caption>
+</card>
+
+## 八、會考 5 秒解題入口
+
+形成實像時，記住六個字：
+
+<box border radius="lg" padding={3} align="center">
+  <title size="2xl">物近、像遠、像大</title>
+  <divider/>
+  <title size="2xl">物遠、像近、像小</title>
+</box>
+
+適用條件：物體位於凸透鏡焦距之外。
+
+## 九、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八上自然第四章「光」
+- 檔案：自然2上課本PDF_CH4.pdf
+- 頁碼：PDF 第23頁（課本第122頁）
+- 依據：透鏡成像位置與性質、圖4-24、凸透鏡三條主要光線的行進規則。
+
+本題光路依教材規則繪製，推導結果與正解 D 一致。已核對原頁文字層，未另行核對原頁圖像版面。
+
+## 十、原題短訂正
+
+**蠟燭由 2F 外移至 F 與 2F 之間，像距增加，成像變大，因此紙屏應移至 2F 外，故選 D。**
+
+---
+
+**學習追蹤標籤：** 八上理化｜凸透鏡成像｜物距與像距｜動態觀念整合。
+
+**補救優先度：高。** 建議納入 @適性家教 V1.2，重點檢核物體移動時，孩子能否同時正確判斷成像位置與大小，而非單純背誦成像表。
+
+[assistant 2026-12-07T22:06:09.736761+08:00]
+## 四、選項逐一解析
+
+| 選項 | 紙屏位置 | 成像大小 | 判斷 |
+|---|---|---|---|
+| A | F～2F 間 ✗ | 變小 ✗ | <text color="danger">錯誤</text> |
+| B | F～2F 間 ✗ | 變大 ✓ | <text color="danger">錯誤</text> |
+| C | 2F 外 ✓ | 變小 ✗ | <text color="danger">錯誤</text> |
+| D | 2F 外 ✓ | 變大 ✓ | <text color="success">正確</text> |
+
+## 五、二選一決勝辨析
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border={{size:1,color:"#DB7777"}} radius="lg" padding={3} gap={2}>
+      <text color="danger" weight="medium">誤選 B</text>
+      <text color="danger">✗ 紙屏在 F～2F 間</text>
+      <text color="success">✓ 成像變大</text>
+      <divider/>
+      <text size="sm">成像大小判斷正確，但位置錯誤。</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border={{size:1,color:"#65A884"}} radius="lg" padding={3} gap={2}>
+      <text color="success" weight="medium">正解 D</text>
+      <text color="success">✓ 紙屏在 2F 外</text>
+      <text color="success">✓ 成像變大</text>
+      <divider/>
+      <text size="sm">成像位置與大小皆正確。</text>
+    </box>
+  </grid-item>
+</grid>
+
+**決勝關鍵：物體由 2F 外移入 F～2F 間，成像位置就會由 F～2F 間移至 2F 外。**
+
+## 六、學生錯因診斷
+
+值得注意的是，孩子第18題答對 B，但第19題答錯 B。
+
+| 觀念 | 初步診斷 |
+|---|---|
+| 物體在 2F 外的成像位置 | 第18題答對 |
+| 物體靠近透鏡，成像變大 | 第19題選項部分正確 |
+| 物距與像距的連動關係 | 優先補強 |
+| 物體跨越 2F 後的成像變化 | 優先補強 |
+
+孩子可能記住了個別成像規則，卻還不能靈活運用於物體移動的情境。這是根據作答結果的初步推測，並非已確認的錯因。
+
+## 七、互動圖解｜移動蠟燭觀察成像
+
+{@body const [u,setU]=DIL.useState(3)}
+{@body const f=48}
+{@body const v=u/(u-1)}
+{@body const ox=180-u*f}
+{@body const ix=180+v*f}
+{@body const ih=28/(u-1)}
+<card gap={3}>
+  <svg viewBox="0 0 410 225" width="100%">
+    <path d="M8 100 H402" stroke="currentColor" opacity=".65"/>
+    <path d="M180 22 Q151 100 180 178 Q209 100 180 22Z" fill="#9DD7F5" fillOpacity=".45" stroke="#4387BA" strokeWidth="1.6"/>
+    {#each [84,132,228,276] as x}
+      <path d={`M${x} 96 V104`} stroke="currentColor" strokeWidth="2"/>
+      <text x={x} y="116" textAnchor="middle" fontSize="11" fill="currentColor">{x===84||x===276?"2F":"F"}</text>
+    {/each}
+    <path d={`M${ox} 100 V72 M${ox-5} 79 L${ox} 72 L${ox+5} 79`} stroke="#D58B22" strokeWidth="3" fill="none"/>
+    <path d={`M${ox} 72 H180 L${ix} ${100+ih} M${ox} 72 L${ix} ${100+ih}`} stroke="#D58B22" strokeWidth="1.5" fill="none"/>
+    <path d={`M${ix} 100 V${100+ih} M${ix-5} ${93+ih} L${ix} ${100+ih} L${ix+5} ${93+ih}`} stroke="#238C61" strokeWidth="3" fill="none"/>
+    <path d={`M${ix} 30 V208`} stroke="#238C61" strokeDasharray="4 3" strokeWidth="1.5"/>
+    <text x={ox} y="60" textAnchor="middle" fontSize="12" fill="#D58B22">物體</text>
+    <text x={ix} y="22" textAnchor="middle" fontSize="12" fill="#238C61">紙屏</text>
+    <text x={ix} y="221" textAnchor="middle" fontSize="12" fill="#238C61">倒立實像</text>
+  </svg>
+  <slider min={1.3} max={3.4} step={0.1} value={u} onChange={setU} marks={[{"value":1.3,"label":"靠近"},{"value":2,"label":"2F"},{"value":3.4,"label":"遠離"}]}/>
+  <grid columns={3}>
+    <grid-item>
+      <caption>物距</caption>
+      <title size="xl" color="#D58B22">{u.toFixed(1)}F</title>
+    </grid-item>
+    <grid-item>
+      <caption>像距</caption>
+      <title size="xl" color="#238C61">{v.toFixed(2)}F</title>
+    </grid-item>
+    <grid-item>
+      <caption>成像大小</caption>
+      <title size="xl">{(1/(u-1)).toFixed(2)} 倍</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  <grid columns={2}>
+    <grid-item>
+      <button block variant="outline" onClick={()=>setU(3)}>第18題情境</button>
+    </grid-item>
+    <grid-item>
+      <button block variant="outline" onClick={()=>setU(1.5)}>第19題情境</button>
+    </grid-item>
+  </grid>
+  <text textAlign="center" weight="medium">{u>2?"倒立、縮小實像":u===2?"倒立、等大實像":"倒立、放大實像"}</text>
+  <caption>拖動滑桿，觀察物距、像距及成像大小的連動變化。採理想薄透鏡模型，距離為教學示範值。</caption>
+</card>
+
+## 八、會考 5 秒解題入口
+
+形成實像時，記住六個字：
+
+<box border radius="lg" padding={3} align="center">
+  <title size="2xl">物近、像遠、像大</title>
+  <divider/>
+  <title size="2xl">物遠、像近、像小</title>
+</box>
+
+適用條件：物體位於凸透鏡焦距之外。
+
+## 九、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八上自然第四章「光」
+- 檔案：自然2上課本PDF_CH4.pdf
+- 頁碼：PDF 第23頁（課本第122頁）
+- 依據：透鏡成像位置與性質、圖4-24、凸透鏡三條主要光線的行進規則。
+
+本題光路依教材規則繪製，推導結果與正解 D 一致。已核對原頁文字層，未另行核對原頁圖像版面。
+
+## 十、原題短訂正
+
+**蠟燭由 2F 外移至 F 與 2F 之間，像距增加，成像變大，因此紙屏應移至 2F 外，故選 D。**
+
+---
+
+**學習追蹤標籤：** 八上理化｜凸透鏡成像｜物距與像距｜動態觀念整合。
+
+**補救優先度：高。** 建議納入 @適性家教 V1.2，重點檢核物體移動時，孩子能否同時正確判斷成像位置與大小，而非單純背誦成像表。
+
+[user 2026-12-07T22:06:38.468794+08:00]
+[使用者原卷附件 04]
+6@錯題B → A
+
+[assistant 2026-12-07T22:06:42.798524+08:00]
+# 第6題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**考點：有機化合物、酯化反應與皂化反應的辨別**
+
+## 一、原題完整重現
+
+甲. 酒精；乙. 椰子油；丙. 濃硫酸；丁. 醋酸；戊. 濃食鹽水溶液；己. 氫氧化鈉水溶液，欲製造乙酸乙酯時，應選擇上述哪些化學藥品？
+
+(A) 甲丙丁
+
+(B) 甲乙己
+
+(C) 甲乙戊己
+
+(D) 乙戊己
+
+## 二、核心觀念
+
+本題將「酯化反應」與「皂化反應」的藥品混在一起，考驗學生能否正確區分。
+
+| 比較項目 | 酯化反應 | 皂化反應 |
+|---|---|---|
+| 目的 | 製造酯類 | 製造肥皂 |
+| 主要反應物 | 有機酸＋醇 | 油脂＋強鹼 |
+| 本題使用藥品 | 醋酸、酒精 | 椰子油、氫氧化鈉 |
+| 其他藥品 | 濃硫酸（催化劑） | 濃食鹽水（鹽析） |
+| 產物 | 酯＋水 | 肥皂＋甘油 |
+
+## 三、精準圖解
+
+<card gap={3}>
+  <title size="lg" color="#21865C">酯化反應：製造乙酸乙酯</title>
+  <grid columns={3} gap={1}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 90 94" width="80px">
+          <rect x="30" y="8" width="30" height="13" rx="2" fill="#789CB5"/>
+          <rect x="17" y="21" width="56" height="67" rx="9" fill="#B8DCF0" fillOpacity=".5" stroke="#789CB5" strokeWidth="1.8"/>
+          <rect x="21" y="46" width="48" height="38" rx="5" fill="#95C8E9" opacity=".65"/>
+          <rect x="20" y="39" width="50" height="25" rx="3" fill="#FAFAFA"/>
+          <text x="45" y="55" textAnchor="middle" fontSize="13" fill="#223B55">酒精</text>
+        </svg>
+        **甲：酒精**
+        <caption>乙醇</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 90 94" width="80px">
+          <rect x="30" y="8" width="30" height="13" rx="2" fill="#A78A58"/>
+          <rect x="17" y="21" width="56" height="67" rx="9" fill="#FAE8BD" stroke="#A78A58" strokeWidth="1.8"/>
+          <rect x="20" y="39" width="50" height="25" rx="3" fill="#FAFAFA"/>
+          <text x="45" y="55" textAnchor="middle" fontSize="13" fill="#5B4421">醋酸</text>
+        </svg>
+        **丁：醋酸**
+        <caption>乙酸</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 90 94" width="80px">
+          <rect x="30" y="8" width="30" height="13" rx="2" fill="#795B43"/>
+          <rect x="17" y="21" width="56" height="67" rx="9" fill="#C59A65" stroke="#795B43" strokeWidth="1.8"/>
+          <rect x="20" y="38" width="50" height="28" rx="3" fill="#FAFAFA"/>
+          <text x="45" y="55" textAnchor="middle" fontSize="12" fill="#68401F">濃硫酸</text>
+        </svg>
+        **丙：濃硫酸**
+        <caption>催化劑</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <row justify="center"><icon name="arrow-down" size="2xl" color="#21865C"/></row>
+  <box background="#E5F3EB" radius="lg" padding={3} align="center">
+    <title color="#21865C" size="xl">乙酸乙酯＋水</title>
+    <text color="#21865C">甲＋丙＋丁 → 選 A</text>
+  </box>
+  <divider/>
+  <title size="lg">皂化反應：製造肥皂</title>
+  <row align="center" justify="center">
+    <svg viewBox="0 0 85 75" width="65px">
+      <path d="M7 43 Q7 11 42 10 Q77 11 77 43 Q42 82 7 43" fill="#916034" stroke="#684326" strokeWidth="2"/>
+      <ellipse cx="42" cy="38" rx="32" ry="19" fill="#FFF3D8"/>
+      <ellipse cx="42" cy="38" rx="23" ry="12" fill="#EAD5B0"/>
+    </svg>
+    **椰子油**
+    <icon name="plus"/>
+    **氫氧化鈉**
+  </row>
+  <row justify="center"><icon name="arrow-down" size="xl"/></row>
+  <row justify="center" align="center">
+    <svg viewBox="0 0 100 65" width="82px">
+      <path d="M9 26 L70 9 L91 25 L91 46 L32 62 L9 46Z" fill="#82C9B3" stroke="#398F77" strokeWidth="1.5"/>
+      <path d="M9 26 L32 42 L91 25 M32 42 V62" fill="none" stroke="#398F77" strokeWidth="1.5"/>
+      <path d="M28 25 L65 15 L78 25 L43 34Z" fill="#B7E5D7"/>
+    </svg>
+    **肥皂＋甘油**
+  </row>
+  <caption textAlign="center">濃食鹽水用於鹽析，使肥皂較容易分離。</caption>
+</card>
+
+濃硫酸與氫氧化鈉在這兩種反應中的用途完全不同，不能互相替代。
+
+[assistant 2026-12-07T22:06:42.843622+08:00]
+# 第6題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**考點：有機化合物、酯化反應與皂化反應的辨別**
+
+## 一、原題完整重現
+
+甲. 酒精；乙. 椰子油；丙. 濃硫酸；丁. 醋酸；戊. 濃食鹽水溶液；己. 氫氧化鈉水溶液，欲製造乙酸乙酯時，應選擇上述哪些化學藥品？
+
+(A) 甲丙丁
+
+(B) 甲乙己
+
+(C) 甲乙戊己
+
+(D) 乙戊己
+
+## 二、核心觀念
+
+本題將「酯化反應」與「皂化反應」的藥品混在一起，考驗學生能否正確區分。
+
+| 比較項目 | 酯化反應 | 皂化反應 |
+|---|---|---|
+| 目的 | 製造酯類 | 製造肥皂 |
+| 主要反應物 | 有機酸＋醇 | 油脂＋強鹼 |
+| 本題使用藥品 | 醋酸、酒精 | 椰子油、氫氧化鈉 |
+| 其他藥品 | 濃硫酸（催化劑） | 濃食鹽水（鹽析） |
+| 產物 | 酯＋水 | 肥皂＋甘油 |
+
+## 三、精準圖解
+
+<card gap={3}>
+  <title size="lg" color="#21865C">酯化反應：製造乙酸乙酯</title>
+  <grid columns={3} gap={1}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 90 94" width="80px">
+          <rect x="30" y="8" width="30" height="13" rx="2" fill="#789CB5"/>
+          <rect x="17" y="21" width="56" height="67" rx="9" fill="#B8DCF0" fillOpacity=".5" stroke="#789CB5" strokeWidth="1.8"/>
+          <rect x="21" y="46" width="48" height="38" rx="5" fill="#95C8E9" opacity=".65"/>
+          <rect x="20" y="39" width="50" height="25" rx="3" fill="#FAFAFA"/>
+          <text x="45" y="55" textAnchor="middle" fontSize="13" fill="#223B55">酒精</text>
+        </svg>
+        **甲：酒精**
+        <caption>乙醇</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 90 94" width="80px">
+          <rect x="30" y="8" width="30" height="13" rx="2" fill="#A78A58"/>
+          <rect x="17" y="21" width="56" height="67" rx="9" fill="#FAE8BD" stroke="#A78A58" strokeWidth="1.8"/>
+          <rect x="20" y="39" width="50" height="25" rx="3" fill="#FAFAFA"/>
+          <text x="45" y="55" textAnchor="middle" fontSize="13" fill="#5B4421">醋酸</text>
+        </svg>
+        **丁：醋酸**
+        <caption>乙酸</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 90 94" width="80px">
+          <rect x="30" y="8" width="30" height="13" rx="2" fill="#795B43"/>
+          <rect x="17" y="21" width="56" height="67" rx="9" fill="#C59A65" stroke="#795B43" strokeWidth="1.8"/>
+          <rect x="20" y="38" width="50" height="28" rx="3" fill="#FAFAFA"/>
+          <text x="45" y="55" textAnchor="middle" fontSize="12" fill="#68401F">濃硫酸</text>
+        </svg>
+        **丙：濃硫酸**
+        <caption>催化劑</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <row justify="center"><icon name="arrow-down" size="2xl" color="#21865C"/></row>
+  <box background="#E5F3EB" radius="lg" padding={3} align="center">
+    <title color="#21865C" size="xl">乙酸乙酯＋水</title>
+    <text color="#21865C">甲＋丙＋丁 → 選 A</text>
+  </box>
+  <divider/>
+  <title size="lg">皂化反應：製造肥皂</title>
+  <row align="center" justify="center">
+    <svg viewBox="0 0 85 75" width="65px">
+      <path d="M7 43 Q7 11 42 10 Q77 11 77 43 Q42 82 7 43" fill="#916034" stroke="#684326" strokeWidth="2"/>
+      <ellipse cx="42" cy="38" rx="32" ry="19" fill="#FFF3D8"/>
+      <ellipse cx="42" cy="38" rx="23" ry="12" fill="#EAD5B0"/>
+    </svg>
+    **椰子油**
+    <icon name="plus"/>
+    **氫氧化鈉**
+  </row>
+  <row justify="center"><icon name="arrow-down" size="xl"/></row>
+  <row justify="center" align="center">
+    <svg viewBox="0 0 100 65" width="82px">
+      <path d="M9 26 L70 9 L91 25 L91 46 L32 62 L9 46Z" fill="#82C9B3" stroke="#398F77" strokeWidth="1.5"/>
+      <path d="M9 26 L32 42 L91 25 M32 42 V62" fill="none" stroke="#398F77" strokeWidth="1.5"/>
+      <path d="M28 25 L65 15 L78 25 L43 34Z" fill="#B7E5D7"/>
+    </svg>
+    **肥皂＋甘油**
+  </row>
+  <caption textAlign="center">濃食鹽水用於鹽析，使肥皂較容易分離。</caption>
+</card>
+
+濃硫酸與氫氧化鈉在這兩種反應中的用途完全不同，不能互相替代。
+
+## 四、選項逐一解析
+
+| 選項 | 藥品組合 | 判斷 |
+|---|---|---|
+| A | 酒精＋濃硫酸＋醋酸 | <text color="success">正確，酯化反應</text> |
+| B | 酒精＋椰子油＋氫氧化鈉 | <text color="danger">錯誤，混入皂化反應藥品</text> |
+| C | 酒精＋椰子油＋濃食鹽水＋氫氧化鈉 | <text color="danger">錯誤，與製造肥皂有關</text> |
+| D | 椰子油＋濃食鹽水＋氫氧化鈉 | <text color="danger">錯誤，製造及分離肥皂</text> |
+
+## 五、二選一決勝辨析
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border={{size:1,color:"#DB7777"}} radius="lg" padding={3} gap={1}>
+      <text color="danger" weight="medium">誤選 B</text>
+      酒精 ✓
+
+      椰子油 ✗
+
+      氫氧化鈉 ✗
+      <divider/>
+      <text color="danger">混淆酯化與皂化</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border={{size:1,color:"#65A884"}} radius="lg" padding={3} gap={1}>
+      <text color="success" weight="medium">正解 A</text>
+      酒精 ✓
+
+      濃硫酸 ✓
+
+      醋酸 ✓
+      <divider/>
+      <text color="success">正確的酯化反應</text>
+    </box>
+  </grid-item>
+</grid>
+
+**決勝關鍵：製造乙酸乙酯一定要有乙酸與乙醇。**
+
+## 六、學生錯因診斷
+
+| 觀念 | 初步診斷 |
+|---|---|
+| 酒精就是乙醇 | 待確認 |
+| 醋酸就是乙酸 | 待確認 |
+| 酯化反應的反應物 | 優先補強 |
+| 酯化與皂化的區別 | 優先補強 |
+| 濃硫酸的催化作用 | 待檢核 |
+
+孩子可能對兩種有機化學實驗的藥品記憶產生混淆，或者不會從產物名稱反推反應物。目前僅能根據誤選推測，尚未確認實際錯因。
+
+## 七、會考 5 秒解題入口
+
+看到酯類名稱，直接拆解！
+
+<card gap={2}>
+  <row justify="center" gap={1}>
+    <box background="#E0EEFC" radius="md" padding={3}>
+      <title size="2xl" color="#2861A3">乙酸</title>
+    </box>
+    <box background="#FFF0D8" radius="md" padding={3}>
+      <title size="2xl" color="#A66A16">乙酯</title>
+    </box>
+  </row>
+  <grid columns={2}>
+    <grid-item>
+      <box align="center">
+        <icon name="arrow-down"/>
+        <title color="#2861A3">乙酸（醋酸）</title>
+        丁
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center">
+        <icon name="arrow-down"/>
+        <title color="#A66A16">乙醇（酒精）</title>
+        甲
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <box align="center">
+    加上催化劑：丙（濃硫酸）
+
+    <title size="xl" color="success">甲丙丁 → A</title>
+  </box>
+</card>
+
+記憶口訣：
+
+- **酸＋醇 → 酯化**
+- **油＋鹼 → 皂化**
+
+## 八、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八下自然第五章「有機化合物」
+- 檔案：自然2下課本PDF_CH5.pdf
+- 頁碼：PDF 第26頁（課本第167頁）
+- 查核內容：酯化反應、皂化反應、食鹽水分離肥皂的原理。
+
+教材內容與正解 A 一致。本次未另行核對原頁圖像版面。
+
+## 九、原題短訂正
+
+**乙酸乙酯由乙酸（醋酸）與乙醇（酒精）在濃硫酸催化下進行酯化反應而生成，因此選甲丙丁，答案為 A。**
+
+---
+
+**學習追蹤標籤：** 八下理化｜有機化合物｜酯化反應｜皂化反應｜相似觀念混淆。
+
+**補救優先度：高。** 後續可透過 @適性家教 V1.2 檢核孩子是否能從陌生的酯類名稱反推出正確反應物，確認真正理解命名與反應的關係，而非只背誦藥品組合。
+
+[assistant 2026-12-07T22:07:12.670775+08:00]
+## 四、選項逐一解析
+
+| 選項 | 藥品組合 | 判斷 |
+|---|---|---|
+| A | 酒精＋濃硫酸＋醋酸 | <text color="success">正確，酯化反應</text> |
+| B | 酒精＋椰子油＋氫氧化鈉 | <text color="danger">錯誤，混入皂化反應藥品</text> |
+| C | 酒精＋椰子油＋濃食鹽水＋氫氧化鈉 | <text color="danger">錯誤，與製造肥皂有關</text> |
+| D | 椰子油＋濃食鹽水＋氫氧化鈉 | <text color="danger">錯誤，製造及分離肥皂</text> |
+
+## 五、二選一決勝辨析
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border={{size:1,color:"#DB7777"}} radius="lg" padding={3} gap={1}>
+      <text color="danger" weight="medium">誤選 B</text>
+      酒精 ✓
+
+      椰子油 ✗
+
+      氫氧化鈉 ✗
+      <divider/>
+      <text color="danger">混淆酯化與皂化</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border={{size:1,color:"#65A884"}} radius="lg" padding={3} gap={1}>
+      <text color="success" weight="medium">正解 A</text>
+      酒精 ✓
+
+      濃硫酸 ✓
+
+      醋酸 ✓
+      <divider/>
+      <text color="success">正確的酯化反應</text>
+    </box>
+  </grid-item>
+</grid>
+
+**決勝關鍵：製造乙酸乙酯一定要有乙酸與乙醇。**
+
+## 六、學生錯因診斷
+
+| 觀念 | 初步診斷 |
+|---|---|
+| 酒精就是乙醇 | 待確認 |
+| 醋酸就是乙酸 | 待確認 |
+| 酯化反應的反應物 | 優先補強 |
+| 酯化與皂化的區別 | 優先補強 |
+| 濃硫酸的催化作用 | 待檢核 |
+
+孩子可能對兩種有機化學實驗的藥品記憶產生混淆，或者不會從產物名稱反推反應物。目前僅能根據誤選推測，尚未確認實際錯因。
+
+## 七、會考 5 秒解題入口
+
+看到酯類名稱，直接拆解！
+
+<card gap={2}>
+  <row justify="center" gap={1}>
+    <box background="#E0EEFC" radius="md" padding={3}>
+      <title size="2xl" color="#2861A3">乙酸</title>
+    </box>
+    <box background="#FFF0D8" radius="md" padding={3}>
+      <title size="2xl" color="#A66A16">乙酯</title>
+    </box>
+  </row>
+  <grid columns={2}>
+    <grid-item>
+      <box align="center">
+        <icon name="arrow-down"/>
+        <title color="#2861A3">乙酸（醋酸）</title>
+        丁
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center">
+        <icon name="arrow-down"/>
+        <title color="#A66A16">乙醇（酒精）</title>
+        甲
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <box align="center">
+    加上催化劑：丙（濃硫酸）
+
+    <title size="xl" color="success">甲丙丁 → A</title>
+  </box>
+</card>
+
+記憶口訣：
+
+- **酸＋醇 → 酯化**
+- **油＋鹼 → 皂化**
+
+## 八、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八下自然第五章「有機化合物」
+- 檔案：自然2下課本PDF_CH5.pdf
+- 頁碼：PDF 第26頁（課本第167頁）
+- 查核內容：酯化反應、皂化反應、食鹽水分離肥皂的原理。
+
+教材內容與正解 A 一致。本次未另行核對原頁圖像版面。
+
+## 九、原題短訂正
+
+**乙酸乙酯由乙酸（醋酸）與乙醇（酒精）在濃硫酸催化下進行酯化反應而生成，因此選甲丙丁，答案為 A。**
+
+---
+
+**學習追蹤標籤：** 八下理化｜有機化合物｜酯化反應｜皂化反應｜相似觀念混淆。
+
+**補救優先度：高。** 後續可透過 @適性家教 V1.2 檢核孩子是否能從陌生的酯類名稱反推出正確反應物，確認真正理解命名與反應的關係，而非只背誦藥品組合。
+
+[user 2026-12-07T22:07:34.859767+08:00]
+[使用者原卷附件 05]
+7@錯題B → C
+
+[assistant 2026-12-07T22:07:37.337492+08:00]
+# 第7題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**考點：橫波、波長、振幅與頻率的圖形判讀**
+
+## 一、原題完整重現
+
+思瑤將繩子的一端固定，手持另外一端上下振動，經過2秒後得到下圖的波形，有關此波的敘述下列何者**錯誤**？
+
+(A) 此波形屬於橫波
+
+(B) 振動頻率為2赫
+
+(C) 振幅為10公分
+
+(D) 波長為10公分
+
+## 二、精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 225" width="100%">
+    <rect x="10" y="32" width="320" height="154" rx="8" fill="#888888" opacity=".04"/>
+    <path d="M15 110 H307" stroke="currentColor" strokeDasharray="4 4" opacity=".65"/>
+    <path d="M18 110 C30 110 29 155 53 155 S76 110 89 110 S100 65 124 65 S147 110 160 110 S171 155 195 155 S218 110 231 110 S242 65 266 65 S289 110 302 110" fill="none" stroke="#438DCF" strokeWidth="2.6"/>
+    {#each [124,266] as x}
+      <circle cx={x} cy="65" r="3.5" fill="#438DCF"/>
+      <path d={`M${x} 65 V32`} stroke="#438DCF" strokeDasharray="3 3"/>
+    {/each}
+    <path d="M124 39 H266 M131 34 L124 39 L131 44 M259 34 L266 39 L259 44" stroke="#438DCF" strokeWidth="1.5" fill="none"/>
+    <text x="195" y="29" fontSize="13" fill="#438DCF" textAnchor="middle" fontWeight="bold">波長 10 cm</text>
+    <path d="M310 65 H325 M310 155 H325 M318 65 V155 M313 72 L318 65 L323 72 M313 148 L318 155 L323 148" fill="none" stroke="#D65656" strokeWidth="1.6"/>
+    <text x="310" y="180" textAnchor="end" fontSize="12" fill="#D65656">波峰至波谷 10 cm</text>
+    <path d="M104 110 V65 M99 72 L104 65 L109 72 M99 103 L104 110 L109 103" fill="none" stroke="#239361" strokeWidth="2"/>
+    <text x="96" y="87" textAnchor="end" fontSize="12" fill="#239361" fontWeight="bold">振幅</text>
+    <text x="96" y="102" textAnchor="end" fontSize="12" fill="#239361">5 cm</text>
+    <text x="18" y="101" fontSize="10" fill="currentColor">平衡位置</text>
+    <text x="170" y="212" textAnchor="middle" fontWeight="bold" fontSize="16" fill="#239361">振幅＝10 ÷ 2＝5 cm</text>
+  </svg>
+  <caption>依原題數據繪製的局部波形示意圖，呈現兩個完整波長。</caption>
+</card>
+
+**振幅是平衡位置到波峰或波谷的最大距離，不是波峰到波谷的距離。**
+
+## 三、三項物理量的計算
+
+### ① 波長
+
+原圖標示的20 cm，橫跨兩個完整波長。
+
+\[
+\lambda=\frac{20}{2}=10\text{ cm}
+\]
+
+### ② 振幅
+
+原圖右側標示的10 cm，是波峰到波谷的高度差。
+
+\[
+A=\frac{10}{2}=5\text{ cm}
+\]
+
+### ③ 頻率
+
+原圖共有4個完整波形，經過時間為2秒。
+
+\[
+f=\frac{振動次數}{時間}=\frac{4}{2}=2\text{ Hz}
+\]
+
+因此 B 的敘述正確，C 的敘述錯誤。
+
+[assistant 2026-12-07T22:07:37.452148+08:00]
+# 第7題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**考點：橫波、波長、振幅與頻率的圖形判讀**
+
+## 一、原題完整重現
+
+思瑤將繩子的一端固定，手持另外一端上下振動，經過2秒後得到下圖的波形，有關此波的敘述下列何者**錯誤**？
+
+(A) 此波形屬於橫波
+
+(B) 振動頻率為2赫
+
+(C) 振幅為10公分
+
+(D) 波長為10公分
+
+## 二、精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 225" width="100%">
+    <rect x="10" y="32" width="320" height="154" rx="8" fill="#888888" opacity=".04"/>
+    <path d="M15 110 H307" stroke="currentColor" strokeDasharray="4 4" opacity=".65"/>
+    <path d="M18 110 C30 110 29 155 53 155 S76 110 89 110 S100 65 124 65 S147 110 160 110 S171 155 195 155 S218 110 231 110 S242 65 266 65 S289 110 302 110" fill="none" stroke="#438DCF" strokeWidth="2.6"/>
+    {#each [124,266] as x}
+      <circle cx={x} cy="65" r="3.5" fill="#438DCF"/>
+      <path d={`M${x} 65 V32`} stroke="#438DCF" strokeDasharray="3 3"/>
+    {/each}
+    <path d="M124 39 H266 M131 34 L124 39 L131 44 M259 34 L266 39 L259 44" stroke="#438DCF" strokeWidth="1.5" fill="none"/>
+    <text x="195" y="29" fontSize="13" fill="#438DCF" textAnchor="middle" fontWeight="bold">波長 10 cm</text>
+    <path d="M310 65 H325 M310 155 H325 M318 65 V155 M313 72 L318 65 L323 72 M313 148 L318 155 L323 148" fill="none" stroke="#D65656" strokeWidth="1.6"/>
+    <text x="310" y="180" textAnchor="end" fontSize="12" fill="#D65656">波峰至波谷 10 cm</text>
+    <path d="M104 110 V65 M99 72 L104 65 L109 72 M99 103 L104 110 L109 103" fill="none" stroke="#239361" strokeWidth="2"/>
+    <text x="96" y="87" textAnchor="end" fontSize="12" fill="#239361" fontWeight="bold">振幅</text>
+    <text x="96" y="102" textAnchor="end" fontSize="12" fill="#239361">5 cm</text>
+    <text x="18" y="101" fontSize="10" fill="currentColor">平衡位置</text>
+    <text x="170" y="212" textAnchor="middle" fontWeight="bold" fontSize="16" fill="#239361">振幅＝10 ÷ 2＝5 cm</text>
+  </svg>
+  <caption>依原題數據繪製的局部波形示意圖，呈現兩個完整波長。</caption>
+</card>
+
+**振幅是平衡位置到波峰或波谷的最大距離，不是波峰到波谷的距離。**
+
+## 三、三項物理量的計算
+
+### ① 波長
+
+原圖標示的20 cm，橫跨兩個完整波長。
+
+\[
+\lambda=\frac{20}{2}=10\text{ cm}
+\]
+
+### ② 振幅
+
+原圖右側標示的10 cm，是波峰到波谷的高度差。
+
+\[
+A=\frac{10}{2}=5\text{ cm}
+\]
+
+### ③ 頻率
+
+原圖共有4個完整波形，經過時間為2秒。
+
+\[
+f=\frac{振動次數}{時間}=\frac{4}{2}=2\text{ Hz}
+\]
+
+因此 B 的敘述正確，C 的敘述錯誤。
+
+## 四、選項逐一解析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="success">正確</text> | 繩子上下振動，波向水平方向傳播，兩方向互相垂直，屬於橫波。 |
+| B | <text color="success">正確</text> | 2秒振動4次，頻率為2 Hz。 |
+| C | <text color="danger">錯誤</text> | 振幅為10÷2＝5公分。 |
+| D | <text color="success">正確</text> | 波長為20÷2＝10公分。 |
+
+題目問的是「錯誤」，因此選 C。
+
+## 五、二選一決勝辨析
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border radius="lg" padding={3} align="center">
+      <text color="danger" weight="medium">誤選 B</text>
+      <title size="xl">頻率</title>
+      <math value="\\frac{4}{2}=2\\text{ Hz}"/>
+      <icon name="check-circle" color="success" size="2xl"/>
+      敘述正確
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} align="center">
+      <text color="success" weight="medium">正解 C</text>
+      <title size="xl">振幅</title>
+      <math value="\\frac{10}{2}=5\\text{ cm}"/>
+      <icon name="x-circle" color="danger" size="2xl"/>
+      原敘述錯誤
+    </box>
+  </grid-item>
+</grid>
+
+**決勝關鍵：數完整波形計算頻率，從平衡位置量起計算振幅。**
+
+## 六、學生錯因診斷
+
+| 觀念 | 初步診斷 |
+|---|---|
+| 完整波形的計數 | 優先檢核 |
+| 頻率的計算 | 優先檢核 |
+| 振幅的定義 | 優先檢核 |
+| 波長的判讀 | 待確認 |
+| 正反題意辨識 | 待確認 |
+
+孩子可能有以下兩種觀念漏洞：
+
+- 將波峰數、波谷數與完整振動次數混淆。
+- 將波峰至波谷的高度直接當成振幅。
+
+目前沒有完整作答過程，尚不能確定是哪一種錯因。
+
+## 七、會考 5 秒解題入口
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="center">
+    <svg viewBox="0 0 100 65" width="100px">
+      <path d="M3 32 H97" stroke="currentColor" strokeDasharray="3 3"/>
+      <path d="M5 32 Q17 -16 29 32 T53 32 T77 32 T101 32" stroke="#438DCF" strokeWidth="2" fill="none"/>
+      <path d="M17 8 H65 M22 4 L17 8 L22 12 M60 4 L65 8 L60 12" stroke="#D58B22" strokeWidth="1.7" fill="none"/>
+    </svg>
+    <box flex={1}>
+      **波長：橫著看**
+      <caption>相鄰波峰到波峰</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <svg viewBox="0 0 100 65" width="100px">
+      <path d="M3 32 H97" stroke="currentColor" strokeDasharray="3 3"/>
+      <path d="M5 32 Q17 -16 29 32 T53 32 T77 32 T101 32" stroke="#438DCF" strokeWidth="2" fill="none"/>
+      <path d="M65 8 V32 M61 13 L65 8 L69 13 M61 27 L65 32 L69 27" stroke="#239361" strokeWidth="2" fill="none"/>
+    </svg>
+    <box flex={1}>
+      **振幅：直著看，只量一半**
+      <caption>平衡位置到波峰或波谷</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <box width="100px" align="center">
+      <icon name="timer" size="3xl" color="#438DCF"/>
+    </box>
+    <box flex={1}>
+      **頻率：數次數，再除時間**
+      <caption>每秒完整振動的次數</caption>
+    </box>
+  </row>
+</box>
+
+## 八、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八上自然第三章「波動與聲音」
+- 檔案：自然2上課本PDF_CH3.pdf
+- 頁碼：PDF 第7頁（課本第78頁）
+- 依據：圖3-4「橫波的各部位名稱」、週期與頻率。
+
+教材定義與正解 C 一致。本次未另行核對原頁圖像版面。
+
+## 九、原題短訂正
+
+**振幅為平衡位置至波峰或波谷的距離，因此振幅為10÷2＝5公分，而非10公分，故選C。**
+
+---
+
+**學習追蹤標籤：** 八上理化｜波動｜振幅｜頻率｜圖形數據判讀。
+
+**補救優先度：高。** 建議納入 @適性家教 V1.2，確認孩子能否在同一張陌生波形圖中，獨立判斷波長、振幅、頻率及週期。
+
+[assistant 2026-12-07T22:07:59.596942+08:00]
+## 四、選項逐一解析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="success">正確</text> | 繩子上下振動，波向水平方向傳播，兩方向互相垂直，屬於橫波。 |
+| B | <text color="success">正確</text> | 2秒振動4次，頻率為2 Hz。 |
+| C | <text color="danger">錯誤</text> | 振幅為10÷2＝5公分。 |
+| D | <text color="success">正確</text> | 波長為20÷2＝10公分。 |
+
+題目問的是「錯誤」，因此選 C。
+
+## 五、二選一決勝辨析
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border radius="lg" padding={3} align="center">
+      <text color="danger" weight="medium">誤選 B</text>
+      <title size="xl">頻率</title>
+      <math value="\\frac{4}{2}=2\\text{ Hz}"/>
+      <icon name="check-circle" color="success" size="2xl"/>
+      敘述正確
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} align="center">
+      <text color="success" weight="medium">正解 C</text>
+      <title size="xl">振幅</title>
+      <math value="\\frac{10}{2}=5\\text{ cm}"/>
+      <icon name="x-circle" color="danger" size="2xl"/>
+      原敘述錯誤
+    </box>
+  </grid-item>
+</grid>
+
+**決勝關鍵：數完整波形計算頻率，從平衡位置量起計算振幅。**
+
+## 六、學生錯因診斷
+
+| 觀念 | 初步診斷 |
+|---|---|
+| 完整波形的計數 | 優先檢核 |
+| 頻率的計算 | 優先檢核 |
+| 振幅的定義 | 優先檢核 |
+| 波長的判讀 | 待確認 |
+| 正反題意辨識 | 待確認 |
+
+孩子可能有以下兩種觀念漏洞：
+
+- 將波峰數、波谷數與完整振動次數混淆。
+- 將波峰至波谷的高度直接當成振幅。
+
+目前沒有完整作答過程，尚不能確定是哪一種錯因。
+
+## 七、會考 5 秒解題入口
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="center">
+    <svg viewBox="0 0 100 65" width="100px">
+      <path d="M3 32 H97" stroke="currentColor" strokeDasharray="3 3"/>
+      <path d="M5 32 Q17 -16 29 32 T53 32 T77 32 T101 32" stroke="#438DCF" strokeWidth="2" fill="none"/>
+      <path d="M17 8 H65 M22 4 L17 8 L22 12 M60 4 L65 8 L60 12" stroke="#D58B22" strokeWidth="1.7" fill="none"/>
+    </svg>
+    <box flex={1}>
+      **波長：橫著看**
+      <caption>相鄰波峰到波峰</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <svg viewBox="0 0 100 65" width="100px">
+      <path d="M3 32 H97" stroke="currentColor" strokeDasharray="3 3"/>
+      <path d="M5 32 Q17 -16 29 32 T53 32 T77 32 T101 32" stroke="#438DCF" strokeWidth="2" fill="none"/>
+      <path d="M65 8 V32 M61 13 L65 8 L69 13 M61 27 L65 32 L69 27" stroke="#239361" strokeWidth="2" fill="none"/>
+    </svg>
+    <box flex={1}>
+      **振幅：直著看，只量一半**
+      <caption>平衡位置到波峰或波谷</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <box width="100px" align="center">
+      <icon name="timer" size="3xl" color="#438DCF"/>
+    </box>
+    <box flex={1}>
+      **頻率：數次數，再除時間**
+      <caption>每秒完整振動的次數</caption>
+    </box>
+  </row>
+</box>
+
+## 八、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八上自然第三章「波動與聲音」
+- 檔案：自然2上課本PDF_CH3.pdf
+- 頁碼：PDF 第7頁（課本第78頁）
+- 依據：圖3-4「橫波的各部位名稱」、週期與頻率。
+
+教材定義與正解 C 一致。本次未另行核對原頁圖像版面。
+
+## 九、原題短訂正
+
+**振幅為平衡位置至波峰或波谷的距離，因此振幅為10÷2＝5公分，而非10公分，故選C。**
+
+---
+
+**學習追蹤標籤：** 八上理化｜波動｜振幅｜頻率｜圖形數據判讀。
+
+**補救優先度：高。** 建議納入 @適性家教 V1.2，確認孩子能否在同一張陌生波形圖中，獨立判斷波長、振幅、頻率及週期。
+
+[user 2026-12-07T22:08:19.060057+08:00]
+[使用者原卷附件 06]
+9@錯題C → B
+
+[assistant 2026-12-07T22:08:23.764488+08:00]
+# 第9題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 C（4：3）</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 B（12：1）</badge>
+</row>
+
+**考點：熱量公式、比熱、熱源交換與溫度變化**
+
+## 一、原題完整重現
+
+利用甲熱源對 X 液體加熱、乙熱源對 Y 液體加熱，其溫度與加熱時間如右圖所示。假設甲、乙兩個熱源所供給的熱量均被液體吸收，且 X 液體的質量為20公克、比熱為0.2卡／（公克・℃），Y 液體的質量為60公克、比熱為0.4卡／（公克・℃）。
+
+第9題：若改以乙熱源加熱 X 液體、甲熱源加熱 Y 液體，則在加熱相同時間後，X 液體與 Y 液體溫度上升的比應為下列何者？
+
+(A) 1：12
+
+(B) 12：1
+
+(C) 4：3
+
+(D) 3：4
+
+<card gap={2}>
+  **原題溫度與加熱時間關係圖**
+  <svg viewBox="0 0 330 235" width="100%">
+    {#each [0,10,20,30,40] as n}
+      <path d={`M48 ${190-n*4} H300`} stroke="currentColor" opacity=".09"/>
+      <text x="39" y={194-n*4} fontSize="11" textAnchor="end" fill="currentColor">{n}</text>
+    {/each}
+    {#each [0,2,4,6] as n}
+      <text x={48+n*40} y="207" fontSize="12" textAnchor="middle" fill="currentColor">{n}</text>
+    {/each}
+    <path d="M48 20 V190 H310 M44 26 L48 18 L52 26 M303 185 L311 190 L303 195" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+    <path d="M48 70 H288 V190 M128 70 V190" stroke="currentColor" strokeDasharray="4 4" opacity=".55" fill="none"/>
+    <path d="M48 110 L208 30" stroke="#D58B22" strokeWidth="3"/>
+    <path d="M48 110 L288 70" stroke="#418DCC" strokeWidth="3"/>
+    <circle cx="128" cy="70" r="4" fill="#D58B22"/>
+    <circle cx="288" cy="70" r="4" fill="#418DCC"/>
+    <text x="215" y="29" fontSize="13" fill="#D58B22" fontWeight="bold">X（甲）</text>
+    <text x="292" y="62" fontSize="12" fill="#418DCC" fontWeight="bold">Y（乙）</text>
+    <text x="8" y="13" fontSize="11" fill="currentColor">溫度（℃）</text>
+    <text x="178" y="229" textAnchor="middle" fontSize="12" fill="currentColor">時間（分鐘）</text>
+  </svg>
+  <caption>依原題數據重繪：X 加熱2分鐘升高10℃；Y 加熱6分鐘升高10℃。</caption>
+</card>
+
+## 二、核心觀念
+
+熱量公式：
+
+\[
+\boxed{H=ms\Delta T}
+\]
+
+| 符號 | 代表意義 |
+|---|---|
+| H | 吸收的熱量 |
+| m | 質量 |
+| s | 比熱 |
+| ΔT | 溫度變化量 |
+
+本題要求的是溫度變化，因此必須轉換公式：
+
+\[
+\boxed{\Delta T=\frac{H}{ms}}
+\]
+
+吸收熱量越多，升溫越多；質量或比熱越大，則越不容易升溫。
+
+## 三、逐步解題
+
+### 步驟①：先求甲、乙熱源每分鐘提供的熱量
+
+| 項目 | X 液體（甲熱源） | Y 液體（乙熱源） |
+|---|---:|---:|
+| 質量 | 20 g | 60 g |
+| 比熱 | 0.2 | 0.4 |
+| 溫度上升 | 10℃ | 10℃ |
+| 加熱時間 | 2分鐘 | 6分鐘 |
+| 吸收熱量 | 40卡 | 240卡 |
+| 每分鐘供熱 | **20卡** | **40卡** |
+
+所以甲、乙熱源每分鐘提供的熱量比為：
+
+\[
+20:40=1:2
+\]
+
+這就是第8題的答案。
+
+### 步驟②：交換熱源
+
+注意第9題的關鍵字是「改以」。
+
+<card gap={3}>
+  <svg viewBox="0 0 320 270" width="100%">
+    <text x="160" y="17" textAnchor="middle" fontSize="13" fontWeight="bold" fill="currentColor">第8題：原本的加熱方式</text>
+    {#each [0,1] as i}
+      <g transform={`translate(${i*160},0)`}>
+        <rect x="24" y="29" width="112" height="37" rx="7" fill={i===0?"#E7AF58":"#66A9DC"}/>
+        <text x="80" y="44" fontSize="12" textAnchor="middle" fill="#17202A">{i===0?"甲熱源":"乙熱源"}</text>
+        <text x="80" y="58" fontSize="12" textAnchor="middle" fontWeight="bold" fill="#17202A">{i===0?"20 卡／分":"40 卡／分"}</text>
+        <path d="M80 70 V86 M75 80 L80 87 L85 80" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+        <rect x="24" y="92" width="112" height="36" rx="7" stroke="currentColor" strokeOpacity=".3" fill="none"/>
+        <text x="80" y="107" textAnchor="middle" fontSize="12" fill="currentColor">{i===0?"X 液體":"Y 液體"}</text>
+        <text x="80" y="121" textAnchor="middle" fontSize="11" fill="currentColor">{i===0?"ms＝4":"ms＝24"}</text>
+      </g>
+    {/each}
+    <path d="M10 139 H310" stroke="currentColor" strokeOpacity=".2"/>
+    <text x="160" y="158" textAnchor="middle" fontSize="13" fontWeight="bold" fill="currentColor">第9題：交換熱源後</text>
+    <rect x="24" y="170" width="112" height="34" rx="7" fill="#E7AF58"/>
+    <rect x="184" y="170" width="112" height="34" rx="7" fill="#66A9DC"/>
+    <text x="80" y="183" fontSize="12" textAnchor="middle" fill="#17202A">甲熱源</text>
+    <text x="80" y="197" fontSize="12" textAnchor="middle" fill="#17202A">20 卡／分</text>
+    <text x="240" y="183" fontSize="12" textAnchor="middle" fill="#17202A">乙熱源</text>
+    <text x="240" y="197" fontSize="12" textAnchor="middle" fill="#17202A">40 卡／分</text>
+    <path d="M80 205 L240 233 M231 225 L241 233 L229 236" fill="none" stroke="#D58B22" strokeWidth="2.5"/>
+    <path d="M240 205 L80 233 M91 224 L79 233 L91 236" fill="none" stroke="#418DCC" strokeWidth="2.5"/>
+    <rect x="24" y="237" width="112" height="29" rx="6" fill="none" stroke="#418DCC" strokeWidth="1.5"/>
+    <rect x="184" y="237" width="112" height="29" rx="6" fill="none" stroke="#D58B22" strokeWidth="1.5"/>
+    <text x="80" y="256" fontSize="12" textAnchor="middle" fill="currentColor">X 液體</text>
+    <text x="240" y="256" fontSize="12" textAnchor="middle" fill="currentColor">Y 液體</text>
+  </svg>
+  <caption>熱源交換，但液體本身的質量與比熱不變。</caption>
+</card>
+
+### 步驟③：重新計算每分鐘升高的溫度
+
+X 液體改用乙熱源：
+
+\[
+\Delta T_X=\frac{40}{20\times0.2}=10℃
+\]
+
+Y 液體改用甲熱源：
+
+\[
+\Delta T_Y=\frac{20}{60\times0.4}=\frac56℃
+\]
+
+因此相同加熱時間下：
+
+\[
+10:\frac56=12:1
+\]
+
+**答案為 B。**
+
+[assistant 2026-12-07T22:08:23.774251+08:00]
+# 第9題｜@錯題 v2.1
+
+<row align="center">
+  <badge color="danger">誤選 C（4：3）</badge>
+  <icon name="arrow-right" color="secondary"/>
+  <badge color="success">正解 B（12：1）</badge>
+</row>
+
+**考點：熱量公式、比熱、熱源交換與溫度變化**
+
+## 一、原題完整重現
+
+利用甲熱源對 X 液體加熱、乙熱源對 Y 液體加熱，其溫度與加熱時間如右圖所示。假設甲、乙兩個熱源所供給的熱量均被液體吸收，且 X 液體的質量為20公克、比熱為0.2卡／（公克・℃），Y 液體的質量為60公克、比熱為0.4卡／（公克・℃）。
+
+第9題：若改以乙熱源加熱 X 液體、甲熱源加熱 Y 液體，則在加熱相同時間後，X 液體與 Y 液體溫度上升的比應為下列何者？
+
+(A) 1：12
+
+(B) 12：1
+
+(C) 4：3
+
+(D) 3：4
+
+<card gap={2}>
+  **原題溫度與加熱時間關係圖**
+  <svg viewBox="0 0 330 235" width="100%">
+    {#each [0,10,20,30,40] as n}
+      <path d={`M48 ${190-n*4} H300`} stroke="currentColor" opacity=".09"/>
+      <text x="39" y={194-n*4} fontSize="11" textAnchor="end" fill="currentColor">{n}</text>
+    {/each}
+    {#each [0,2,4,6] as n}
+      <text x={48+n*40} y="207" fontSize="12" textAnchor="middle" fill="currentColor">{n}</text>
+    {/each}
+    <path d="M48 20 V190 H310 M44 26 L48 18 L52 26 M303 185 L311 190 L303 195" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+    <path d="M48 70 H288 V190 M128 70 V190" stroke="currentColor" strokeDasharray="4 4" opacity=".55" fill="none"/>
+    <path d="M48 110 L208 30" stroke="#D58B22" strokeWidth="3"/>
+    <path d="M48 110 L288 70" stroke="#418DCC" strokeWidth="3"/>
+    <circle cx="128" cy="70" r="4" fill="#D58B22"/>
+    <circle cx="288" cy="70" r="4" fill="#418DCC"/>
+    <text x="215" y="29" fontSize="13" fill="#D58B22" fontWeight="bold">X（甲）</text>
+    <text x="292" y="62" fontSize="12" fill="#418DCC" fontWeight="bold">Y（乙）</text>
+    <text x="8" y="13" fontSize="11" fill="currentColor">溫度（℃）</text>
+    <text x="178" y="229" textAnchor="middle" fontSize="12" fill="currentColor">時間（分鐘）</text>
+  </svg>
+  <caption>依原題數據重繪：X 加熱2分鐘升高10℃；Y 加熱6分鐘升高10℃。</caption>
+</card>
+
+## 二、核心觀念
+
+熱量公式：
+
+\[
+\boxed{H=ms\Delta T}
+\]
+
+| 符號 | 代表意義 |
+|---|---|
+| H | 吸收的熱量 |
+| m | 質量 |
+| s | 比熱 |
+| ΔT | 溫度變化量 |
+
+本題要求的是溫度變化，因此必須轉換公式：
+
+\[
+\boxed{\Delta T=\frac{H}{ms}}
+\]
+
+吸收熱量越多，升溫越多；質量或比熱越大，則越不容易升溫。
+
+## 三、逐步解題
+
+### 步驟①：先求甲、乙熱源每分鐘提供的熱量
+
+| 項目 | X 液體（甲熱源） | Y 液體（乙熱源） |
+|---|---:|---:|
+| 質量 | 20 g | 60 g |
+| 比熱 | 0.2 | 0.4 |
+| 溫度上升 | 10℃ | 10℃ |
+| 加熱時間 | 2分鐘 | 6分鐘 |
+| 吸收熱量 | 40卡 | 240卡 |
+| 每分鐘供熱 | **20卡** | **40卡** |
+
+所以甲、乙熱源每分鐘提供的熱量比為：
+
+\[
+20:40=1:2
+\]
+
+這就是第8題的答案。
+
+### 步驟②：交換熱源
+
+注意第9題的關鍵字是「改以」。
+
+<card gap={3}>
+  <svg viewBox="0 0 320 270" width="100%">
+    <text x="160" y="17" textAnchor="middle" fontSize="13" fontWeight="bold" fill="currentColor">第8題：原本的加熱方式</text>
+    {#each [0,1] as i}
+      <g transform={`translate(${i*160},0)`}>
+        <rect x="24" y="29" width="112" height="37" rx="7" fill={i===0?"#E7AF58":"#66A9DC"}/>
+        <text x="80" y="44" fontSize="12" textAnchor="middle" fill="#17202A">{i===0?"甲熱源":"乙熱源"}</text>
+        <text x="80" y="58" fontSize="12" textAnchor="middle" fontWeight="bold" fill="#17202A">{i===0?"20 卡／分":"40 卡／分"}</text>
+        <path d="M80 70 V86 M75 80 L80 87 L85 80" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+        <rect x="24" y="92" width="112" height="36" rx="7" stroke="currentColor" strokeOpacity=".3" fill="none"/>
+        <text x="80" y="107" textAnchor="middle" fontSize="12" fill="currentColor">{i===0?"X 液體":"Y 液體"}</text>
+        <text x="80" y="121" textAnchor="middle" fontSize="11" fill="currentColor">{i===0?"ms＝4":"ms＝24"}</text>
+      </g>
+    {/each}
+    <path d="M10 139 H310" stroke="currentColor" strokeOpacity=".2"/>
+    <text x="160" y="158" textAnchor="middle" fontSize="13" fontWeight="bold" fill="currentColor">第9題：交換熱源後</text>
+    <rect x="24" y="170" width="112" height="34" rx="7" fill="#E7AF58"/>
+    <rect x="184" y="170" width="112" height="34" rx="7" fill="#66A9DC"/>
+    <text x="80" y="183" fontSize="12" textAnchor="middle" fill="#17202A">甲熱源</text>
+    <text x="80" y="197" fontSize="12" textAnchor="middle" fill="#17202A">20 卡／分</text>
+    <text x="240" y="183" fontSize="12" textAnchor="middle" fill="#17202A">乙熱源</text>
+    <text x="240" y="197" fontSize="12" textAnchor="middle" fill="#17202A">40 卡／分</text>
+    <path d="M80 205 L240 233 M231 225 L241 233 L229 236" fill="none" stroke="#D58B22" strokeWidth="2.5"/>
+    <path d="M240 205 L80 233 M91 224 L79 233 L91 236" fill="none" stroke="#418DCC" strokeWidth="2.5"/>
+    <rect x="24" y="237" width="112" height="29" rx="6" fill="none" stroke="#418DCC" strokeWidth="1.5"/>
+    <rect x="184" y="237" width="112" height="29" rx="6" fill="none" stroke="#D58B22" strokeWidth="1.5"/>
+    <text x="80" y="256" fontSize="12" textAnchor="middle" fill="currentColor">X 液體</text>
+    <text x="240" y="256" fontSize="12" textAnchor="middle" fill="currentColor">Y 液體</text>
+  </svg>
+  <caption>熱源交換，但液體本身的質量與比熱不變。</caption>
+</card>
+
+### 步驟③：重新計算每分鐘升高的溫度
+
+X 液體改用乙熱源：
+
+\[
+\Delta T_X=\frac{40}{20\times0.2}=10℃
+\]
+
+Y 液體改用甲熱源：
+
+\[
+\Delta T_Y=\frac{20}{60\times0.4}=\frac56℃
+\]
+
+因此相同加熱時間下：
+
+\[
+10:\frac56=12:1
+\]
+
+**答案為 B。**
+
+## 四、選項逐一解析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A（1：12） | <text color="danger">錯誤</text> | 將 X、Y 的升溫比例顛倒。 |
+| B（12：1） | <text color="success">正確</text> | 正確交換熱源，並依質量及比熱計算。 |
+| C（4：3） | <text color="danger">錯誤</text> | 不符合交換熱源後的升溫比例。 |
+| D（3：4） | <text color="danger">錯誤</text> | 不符合熱量公式的計算結果。 |
+
+## 五、二選一決勝辨析
+
+本題其實可以不用算出每分鐘的實際熱量，只要利用比例就能快速解題。
+
+| 比較項目 | X 液體 | Y 液體 |
+|---|---:|---:|
+| 交換後的供熱比例 | 2 | 1 |
+| 質量 × 比熱 | 4 | 24 |
+| 熱容量比例 | 1 | 6 |
+| 升溫比例 | 2 ÷ 1 | 1 ÷ 6 |
+
+\[
+\frac21:\frac16=\boxed{12:1}
+\]
+
+<card gap={2}>
+  **交換熱源後，每分鐘的溫度變化**
+  <row align="center">
+    <text weight="medium" width="24px">X</text>
+    <box flex={1}>
+      <box background="#418DCC" height="30px" radius="sm" width="100%"/>
+    </box>
+    **10℃**
+  </row>
+  <row align="center">
+    <text weight="medium" width="24px">Y</text>
+    <box flex={1}>
+      <box background="#D58B22" height="30px" radius="sm" width="8.333%"/>
+    </box>
+    **5/6℃**
+  </row>
+  <divider/>
+  <title size="2xl" textAlign="center">12：1</title>
+  <caption textAlign="center">X 得到較多熱量，本身又比較容易升溫，兩項因素共同作用。</caption>
+</card>
+
+## 六、學生錯因診斷
+
+這題值得特別注意，因為孩子第8題及第10題均答對，只有涉及交換熱源的第9題答錯。
+
+| 題號 | 作答結果 | 檢核觀念 |
+|---|---|---|
+| 第8題 | <text color="success">答對 A</text> | 由溫度圖求供熱比例 |
+| 第9題 | <text color="danger">答錯 C→B</text> | 交換條件後重新計算 |
+| 第10題 | <text color="success">答對 C</text> | 熱量與加熱時間換算 |
+
+此外，孩子在第9題旁邊有寫出「2：1」及「1：6」的計算紀錄。
+
+這兩個比例恰好符合：
+
+- 交換後的供熱量比＝2：1。
+- X、Y 液體的熱容量比＝1：6。
+
+因此，**孩子可能不是不懂比熱公式，而是不熟悉兩組比例如何整合運算。**
+
+這是目前較有依據的錯因推測，但仍須確認孩子當時的計算過程。
+
+## 七、會考 5 秒解題入口
+
+<box border radius="lg" padding={3} align="center" gap={2}>
+  <title size="lg">熱源交換題</title>
+  <math block value="\\boxed{\\Delta T=\\frac{H}{ms}}"/>
+  <divider/>
+  <text weight="medium">供熱量比：2：1</text>
+  <text weight="medium">熱容量比：1：6</text>
+  <icon name="arrow-down" size="xl"/>
+  <math block value="\\frac{2}{1}\\times\\frac{6}{1}=12"/>
+  <title size="xl" color="success">12：1 → 選 B</title>
+</box>
+
+記憶原則：**熱量成正比，熱容量成反比。**
+
+## 八、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八上自然第五章「冷暖天地」
+- 單元：5-2 熱量與比熱
+- 檔案：自然2上課本PDF_CH5.pdf
+- 頁碼：PDF 第10頁（課本第157頁）
+- 依據：熱量公式 H＝M×S×ΔT。
+
+教材公式與本題推導結果一致，正解為 B。本次未另行核對原頁圖像版面。
+
+## 九、原題短訂正
+
+交換熱源後，X、Y 的吸熱量比為2：1，熱容量比為1：6。
+
+\[
+\Delta T_X:\Delta T_Y
+=\frac21:\frac16=12:1
+\]
+
+故選 B。
+
+---
+
+**學習追蹤標籤：** 八上理化｜熱量與比熱｜正反比運算｜條件交換｜多變因整合。
+
+**補救優先度：高。** 建議後續使用 @適性家教 V1.2，針對比例整合及條件改變進行檢核，不必從比熱的基本定義重新教起，先確認孩子真正卡住的環節。
+
+[assistant 2026-12-07T22:08:59.606747+08:00]
+## 四、選項逐一解析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A（1：12） | <text color="danger">錯誤</text> | 將 X、Y 的升溫比例顛倒。 |
+| B（12：1） | <text color="success">正確</text> | 正確交換熱源，並依質量及比熱計算。 |
+| C（4：3） | <text color="danger">錯誤</text> | 不符合交換熱源後的升溫比例。 |
+| D（3：4） | <text color="danger">錯誤</text> | 不符合熱量公式的計算結果。 |
+
+## 五、二選一決勝辨析
+
+本題其實可以不用算出每分鐘的實際熱量，只要利用比例就能快速解題。
+
+| 比較項目 | X 液體 | Y 液體 |
+|---|---:|---:|
+| 交換後的供熱比例 | 2 | 1 |
+| 質量 × 比熱 | 4 | 24 |
+| 熱容量比例 | 1 | 6 |
+| 升溫比例 | 2 ÷ 1 | 1 ÷ 6 |
+
+\[
+\frac21:\frac16=\boxed{12:1}
+\]
+
+<card gap={2}>
+  **交換熱源後，每分鐘的溫度變化**
+  <row align="center">
+    <text weight="medium" width="24px">X</text>
+    <box flex={1}>
+      <box background="#418DCC" height="30px" radius="sm" width="100%"/>
+    </box>
+    **10℃**
+  </row>
+  <row align="center">
+    <text weight="medium" width="24px">Y</text>
+    <box flex={1}>
+      <box background="#D58B22" height="30px" radius="sm" width="8.333%"/>
+    </box>
+    **5/6℃**
+  </row>
+  <divider/>
+  <title size="2xl" textAlign="center">12：1</title>
+  <caption textAlign="center">X 得到較多熱量，本身又比較容易升溫，兩項因素共同作用。</caption>
+</card>
+
+## 六、學生錯因診斷
+
+這題值得特別注意，因為孩子第8題及第10題均答對，只有涉及交換熱源的第9題答錯。
+
+| 題號 | 作答結果 | 檢核觀念 |
+|---|---|---|
+| 第8題 | <text color="success">答對 A</text> | 由溫度圖求供熱比例 |
+| 第9題 | <text color="danger">答錯 C→B</text> | 交換條件後重新計算 |
+| 第10題 | <text color="success">答對 C</text> | 熱量與加熱時間換算 |
+
+此外，孩子在第9題旁邊有寫出「2：1」及「1：6」的計算紀錄。
+
+這兩個比例恰好符合：
+
+- 交換後的供熱量比＝2：1。
+- X、Y 液體的熱容量比＝1：6。
+
+因此，**孩子可能不是不懂比熱公式，而是不熟悉兩組比例如何整合運算。**
+
+這是目前較有依據的錯因推測，但仍須確認孩子當時的計算過程。
+
+## 七、會考 5 秒解題入口
+
+<box border radius="lg" padding={3} align="center" gap={2}>
+  <title size="lg">熱源交換題</title>
+  <math block value="\\boxed{\\Delta T=\\frac{H}{ms}}"/>
+  <divider/>
+  <text weight="medium">供熱量比：2：1</text>
+  <text weight="medium">熱容量比：1：6</text>
+  <icon name="arrow-down" size="xl"/>
+  <math block value="\\frac{2}{1}\\times\\frac{6}{1}=12"/>
+  <title size="xl" color="success">12：1 → 選 B</title>
+</box>
+
+記憶原則：**熱量成正比，熱容量成反比。**
+
+## 八、教材證據查核
+
+<row align="center">
+  <icon name="check-circle" color="success"/>
+  **已核對教材 PDF 原頁文字層**
+</row>
+
+- 教材：八上自然第五章「冷暖天地」
+- 單元：5-2 熱量與比熱
+- 檔案：自然2上課本PDF_CH5.pdf
+- 頁碼：PDF 第10頁（課本第157頁）
+- 依據：熱量公式 H＝M×S×ΔT。
+
+教材公式與本題推導結果一致，正解為 B。本次未另行核對原頁圖像版面。
+
+## 九、原題短訂正
+
+交換熱源後，X、Y 的吸熱量比為2：1，熱容量比為1：6。
+
+\[
+\Delta T_X:\Delta T_Y
+=\frac21:\frac16=12:1
+\]
+
+故選 B。
+
+---
+
+**學習追蹤標籤：** 八上理化｜熱量與比熱｜正反比運算｜條件交換｜多變因整合。
+
+**補救優先度：高。** 建議後續使用 @適性家教 V1.2，針對比例整合及條件改變進行檢核，不必從比熱的基本定義重新教起，先確認孩子真正卡住的環節。
+
+[user 2026-12-07T22:11:55.316000+08:00]
+@適性家教 V1.2 針對6題錯題進行教學
+
+[assistant 2026-12-07T22:12:02.053631+08:00]
+# @適性家教 V1.2｜理化六題專項補救教學
+
+啟動「先考後教｜延遲回饋模式」。孩子已完成學校試卷，因此直接進入錯題互動補救，不必重新完成整份試卷。
+
+## 一、本次六題教學追蹤
+
+{@body const topics=[["14","莫耳、分子量與粒子數","D → B"],["16","浮力、支持力與力平衡","B → A"],["19","凸透鏡成像與物距、像距","B → D"],["6","酯化反應與皂化反應","B → A"],["7","波長、振幅與頻率","B → C"],["9","比熱、熱源交換與比例運算","C → B"]]}
+<card gap={2}>
+  <row align="center">
+    <title size="xl">精熟檢核進度</title>
+    <spacer/>
+    <title size="xl" color="secondary">0 / 6</title>
+  </row>
+  <box height="8px" radius="full" background="#88888822"/>
+  {#each topics as t,i}
+    <row align="center">
+      <icon name={i===0?"play-circle":"circle"} color={i===0?"#D58B22":"secondary"} size="xl"/>
+      <box flex={1} gap=0>
+        **第{t[0]}題｜{t[1]}**
+        <caption>首次作答：{t[2]}</caption>
+      </box>
+      {#if i===0}<badge color="warning">進行中</badge>{:else}<caption>待檢核</caption>{/if}
+    </row>
+    {#if i<5}<divider color="subtle"/>{/if}
+  {/each}
+</card>
+
+## 二、適性教學流程
+
+<box border radius="lg" padding={3} gap={1}>
+  {#each ["L2 關鍵觀念檢核","依作答結果進行適性補救","完整原題重新作答","陌生新題精熟檢核","原題最終驗證"] as s,i}
+    <row align="center">
+      <box background="surface-tertiary" radius="full" size="28px" align="center" justify="center">
+        **{i+1}**
+      </box>
+      <text weight="medium">{s}</text>
+    </row>
+    {#if i<4}<row><box width="28px" align="center"><icon name="arrow-down" color="secondary"/></box></row>{/if}
+  {/each}
+</box>
+
+每次只進行一道題目，依孩子的回答調整教學深度。若觀念已經理解，就快速通過；若仍然答錯，則深入釐清，不以背出原題答案作為精熟標準。
+
+六題完成後，會整理觀念掌握程度、實際錯因、改善情形及尚未通過的觀念。
+
+---
+
+# 第14題｜第一階段：L2 關鍵觀念檢核
+
+<caption>第1／6題・莫耳與分子量</caption>
+
+<card gap={3}>
+  已知水的分子量為18，二氧化碳的分子量為44。現有各1莫耳的水與二氧化碳。
+
+  <svg viewBox="0 0 320 150" width="100%">
+    <rect x="12" y="10" width="140" height="130" rx="12" fill="#529BD8" fillOpacity=".08" stroke="#529BD8" strokeOpacity=".5"/>
+    <rect x="168" y="10" width="140" height="130" rx="12" fill="#E1A14B" fillOpacity=".08" stroke="#E1A14B" strokeOpacity=".5"/>
+    <g stroke="#8793A0" strokeWidth="6">
+      <path d="M53 70 L82 45 L111 70" fill="none"/>
+      <path d="M196 57 H280"/>
+    </g>
+    <circle cx="82" cy="45" r="20" fill="#D95B5B"/>
+    <circle cx="53" cy="70" r="13" fill="#D7E0E9" stroke="#8B99A9"/>
+    <circle cx="111" cy="70" r="13" fill="#D7E0E9" stroke="#8B99A9"/>
+    <circle cx="196" cy="57" r="20" fill="#D95B5B"/>
+    <circle cx="280" cy="57" r="20" fill="#D95B5B"/>
+    <circle cx="238" cy="57" r="19" fill="#465261"/>
+    {#each [[82,45,"O","white"],[53,70,"H","#364152"],[111,70,"H","#364152"],[196,57,"O","white"],[238,57,"C","white"],[280,57,"O","white"]] as a}
+      <text x={a[0]} y={a[1]+5} textAnchor="middle" fontSize="13" fontWeight="bold" fill={a[3]}>{a[2]}</text>
+    {/each}
+    <g fill="currentColor" fontSize="12" textAnchor="middle">
+      <text x="82" y="102" fontWeight="bold">水 H₂O</text>
+      <text x="238" y="102" fontWeight="bold">二氧化碳 CO₂</text>
+      <text x="82" y="119">分子量 18</text>
+      <text x="238" y="119">分子量 44</text>
+      <text x="82" y="134">1 mol</text>
+      <text x="238" y="134">1 mol</text>
+    </g>
+  </svg>
+
+  **下列關於兩者的比較，何者正確？**
+
+  {@body const [ans,setAns]=DIL.useState("")}
+  <radio-group direction="col" value={ans} onChange={setAns}>
+    <radio value="A">（A）兩者質量相同，分子數也相同。</radio>
+    <radio value="B">（B）二氧化碳的質量較大，分子數也較多。</radio>
+    <radio value="C">（C）水的質量較小，但分子數與二氧化碳相同。</radio>
+    <radio value="D">（D）兩者質量相同，但水的分子數較多。</radio>
+  </radio-group>
+  <button block disabled={!ans} onClick={()=>GenUI.issueNewTurn("第14題關鍵觀念檢核，我選 "+ans)}>確認作答</button>
+</card>
+
+請孩子獨立作答，不查閱前面的解析。這一題主要確認是否真正理解莫耳、質量與分子數的關係。

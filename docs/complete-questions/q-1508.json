@@ -1,0 +1,67 @@
+{
+  "id": "q-1508",
+  "sourceId": "src-more-089",
+  "subject": "Math",
+  "title": "數學第15題｜矩形面積平分與直線斜率",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-08",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-09",
+  "question": "設 A(0，0)、B(10，0)、C(10，6)、D(0，6) 為平面上的四個點。若直線 y＝a(x－7)＋4 將四邊形 ABCD 分成面積相等的兩塊，則 a＝？\n\n(A) －1\n(B) －0.5\n(C) 0.5\n(D) 1",
+  "answer": "(C) 0.5",
+  "explanation": "ABCD 是長10、寬6的矩形，對角線交點為中心 (5，3)。面積平分直線必通過矩形中心；代入直線得 3＝a(5－7)＋4，故 －1＝－2a，a＝0.5，選 C。直線也通過 (7，4)，因此斜率為 (4－3)÷(7－5)＝0.5。",
+  "trap": "",
+  "verification": "原卷逐題核對",
+  "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
+  "diagram": "",
+  "notes": "",
+  "status": "todo",
+  "starred": false,
+  "tags": [
+    "數學第15題｜矩形面積平分與直線斜率"
+  ],
+  "images": [
+    "assets/originals/gpt89-math-15-math-15-b8219a3eb3d2.jpg"
+  ],
+  "sourceLabel": "分享原卷｜第15題",
+  "studentAnswer": "原卷圈選 D，來源對話訂正 C。",
+  "contentStatus": "完整原題",
+  "correctOption": "C",
+  "passage": "",
+  "tables": [],
+  "questionFigures": [],
+  "explanationFigures": [],
+  "teachingComic": {
+    "title": "數學第15題｜矩形面積平分與直線斜率",
+    "art": "assets/comics/q-1508-art-8c0c10a754.svg",
+    "panels": [
+      {
+        "heading": "辨認矩形中心",
+        "text": "矩形長 10、寬 6；兩條對角線交於中心 (5, 3)。",
+        "alt": "矩形對角線與中心示意圖。",
+        "image": "assets/comics/q-1508-art-8c0c10a754.svg"
+      },
+      {
+        "heading": "利用面積平分",
+        "text": "任何通過矩形中心的直線都平分矩形面積；本題平分線須通過中心。",
+        "alt": "直線通過矩形中心且兩側等面積。",
+        "image": "assets/comics/q-1508-panel-2-art-2caf29a713.svg"
+      },
+      {
+        "heading": "找出兩點",
+        "text": "方程 y＝a(x－7)＋4 表示直線通過 (7, 4)，並且通過中心 (5, 3)。",
+        "alt": "座標平面中兩點及水平與垂直位移。",
+        "image": "assets/comics/q-1508-panel-3-art-4f1397a124.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(C) 0.5",
+      "points": [
+        "斜率 a＝(4－3)÷(7－5)＝0.5，選 C。"
+      ],
+      "image": "assets/comics/q-1508-panel-4-art-1c4c8d01bb.svg",
+      "alt": "中心點與指定點連線、斜率計算。"
+    }
+  }
+}

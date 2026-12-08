@@ -1,0 +1,73 @@
+{
+  "id": "q-1507",
+  "sourceId": "src-more-089",
+  "subject": "Math",
+  "title": "數學第5題｜六邊形內角和與平行線",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-08",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-09",
+  "question": "如右圖，P 為六邊形 ABCDEF 內部一點，且 AP∥BC、AP∥EF。若 ∠FAB＝118°、∠BCD＝115°、∠DEF＝123°，則 ∠D＝？\n\n(A) 118°\n(B) 119°\n(C) 122°\n(D) 123°",
+  "answer": "(C) 122°",
+  "explanation": "設 ∠FAP＝x、∠PAB＝y，則 x＋y＝118°。由 AP∥EF 得 ∠F＝180°－x；由 AP∥BC 得 ∠B＝180°－y。因此 ∠B＋∠F＝360°－118°＝242°。六邊形內角和為720°，所以 ∠D＝720°－118°－115°－123°－242°＝122°，選 C。",
+  "trap": "",
+  "verification": "原卷逐題核對",
+  "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
+  "diagram": "",
+  "notes": "",
+  "status": "todo",
+  "starred": false,
+  "tags": [
+    "數學第5題｜六邊形內角和與平行線"
+  ],
+  "images": [
+    "assets/originals/gpt89-math-5-math-5-5f10a5c4e882.jpg"
+  ],
+  "sourceLabel": "分享原卷｜第5題",
+  "studentAnswer": "來源對話記錄原選 A、訂正 C；原卷保留圈畫。",
+  "contentStatus": "完整原題",
+  "correctOption": "C",
+  "passage": "",
+  "tables": [],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt89-math-5-math5-figure-3c75d5602b97.jpg",
+      "alt": "數學第5題｜六邊形內角和與平行線原卷附圖",
+      "caption": "原卷附圖，保留原有筆跡。"
+    }
+  ],
+  "explanationFigures": [],
+  "teachingComic": {
+    "title": "數學第5題｜六邊形內角和與平行線",
+    "art": "assets/comics/q-1507-art-f87ebb4636.svg",
+    "panels": [
+      {
+        "heading": "標示平行條件",
+        "text": "AP、BC 與 EF 彼此平行；將 A 角拆成 x 和 y。",
+        "alt": "標示平行條件的教學示意圖。",
+        "image": "assets/comics/q-1507-art-f87ebb4636.svg"
+      },
+      {
+        "heading": "利用同側內角",
+        "text": "由平行線關係，B＝180°－y，F＝180°－x。",
+        "alt": "利用同側內角的教學示意圖。",
+        "image": "assets/comics/q-1507-panel-2-art-11771f2e38.svg"
+      },
+      {
+        "heading": "合併兩角",
+        "text": "因 x＋y＝118°，所以 B＋F＝360°－118°＝242°。",
+        "alt": "合併兩角的教學示意圖。",
+        "image": "assets/comics/q-1507-panel-3-art-b5fc7367f0.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(C) 122°",
+      "points": [
+        "六邊形內角和 720°；D＝720°－118°－115°－123°－242°＝122°。"
+      ],
+      "image": "assets/comics/q-1507-panel-4-art-09cb149274.svg",
+      "alt": "本題推導與答案的教學示意圖。"
+    }
+  }
+}

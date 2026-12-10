@@ -1,0 +1,6105 @@
+
+--- user ---
+5@錯題D → C
+
+--- assistant ---
+<caption>中央規格 PM-00 V1.0 已讀取｜@錯題 融合模式 v2.1｜PM-01 V1.0 已載入 <FileCite ref="turn0file0" line_range_start={7} line_range_end={16}/></caption>
+
+## 第5題｜數學：線對稱與坐標平面
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">D（−3，12）</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C（−3，11）</title>
+  </box>
+</row>
+
+### 一、原題
+
+如右圖，在坐標平面上，已知 \(x=-3\) 為箏形 \(ABCD\) 的對稱軸。若 D 點的坐標為（2，−1），\(\overline{AD}=13\)，則 A 點的坐標為何？
+
+- (A)（−3，9）
+- (B)（−3，10）
+- (C)（−3，11）
+- (D)（−3，12）
+
+### 二、核心觀念
+
+1. 對稱軸為 \(x=-3\)，所以 A 點的 x 坐標為 −3。
+2. 利用畢氏定理求出垂直距離。
+3. **垂直距離不一定等於 y 坐標，必須考慮起始位置。**
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+<caption>中央規格 PM-00 V1.0 已讀取｜@錯題 融合模式 v2.1｜PM-01 V1.0 已載入 <FileCite ref="turn0file0" line_range_start={7} line_range_end={16}/></caption>
+
+## 第5題｜數學：線對稱與坐標平面
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">D（−3，12）</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C（−3，11）</title>
+  </box>
+</row>
+
+### 一、原題
+
+如右圖，在坐標平面上，已知 \(x=-3\) 為箏形 \(ABCD\) 的對稱軸。若 D 點的坐標為（2，−1），\(\overline{AD}=13\)，則 A 點的坐標為何？
+
+- (A)（−3，9）
+- (B)（−3，10）
+- (C)（−3，11）
+- (D)（−3，12）
+
+### 二、核心觀念
+
+1. 對稱軸為 \(x=-3\)，所以 A 點的 x 坐標為 −3。
+2. 利用畢氏定理求出垂直距離。
+3. **垂直距離不一定等於 y 坐標，必須考慮起始位置。**
+
+### 三、逐步解題與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 280" width="100%">
+    <path d="M112 36 L32 228 L112 260 L192 228 Z" fill="#60a5fa" fillOpacity="0.09" stroke="currentColor" strokeWidth="1.8"/>
+    <path d="M112 36 L112 228 L192 228 Z" fill="#f59e0b" fillOpacity="0.15"/>
+    <path d="M112 15 V269" stroke="#64748b" strokeWidth="1.5" strokeDasharray="5 4"/>
+    <path d="M112 36 L192 228" stroke="#2563eb" strokeWidth="3"/>
+    <path d="M112 36 V228" stroke="#e68a15" strokeWidth="3"/>
+    <path d="M112 228 H192" stroke="#16a34a" strokeWidth="3"/>
+    <path d="M112 216 H124 V228" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+    {#each [[112,36],[32,228],[112,260],[192,228],[112,228]] as p}<circle cx={p[0]} cy={p[1]} r="3.2" fill="currentColor"/>{/each}
+    <g fontSize="13" fill="currentColor">
+      <text x="112" y="10" textAnchor="middle">x = −3</text>
+      <text x="122" y="31" fontWeight="bold">A (−3, 11)</text>
+      <text x="18" y="223">B</text>
+      <text x="121" y="269">C</text>
+      <text x="202" y="232">D (2, −1)</text>
+      <text x="101" y="245" textAnchor="end">H (−3, −1)</text>
+      <text x="169" y="128" fill="#2563eb" fontSize="17" fontWeight="bold">13</text>
+      <text x="101" y="135" fill="#e68a15" textAnchor="end" fontSize="17" fontWeight="bold">12</text>
+      <text x="152" y="219" fill="#16a34a" textAnchor="middle" fontSize="16" fontWeight="bold">5</text>
+    </g>
+  </svg>
+  <divider/>
+  <grid columns={3}>
+    <grid-item>
+      <caption>水平距離</caption>
+      <title color="#16a34a" size="xl">5</title>
+    </grid-item>
+    <grid-item>
+      <caption>垂直距離</caption>
+      <title color="#e68a15" size="xl">12</title>
+    </grid-item>
+    <grid-item>
+      <caption>斜邊長度</caption>
+      <title color="#2563eb" size="xl">13</title>
+    </grid-item>
+  </grid>
+  <caption>依原題重建，H 為輔助點；未指定的 B、C 坐標不另作假設。</caption>
+</card>
+
+**步驟①：求水平距離**
+
+\[
+\overline{HD}=2-(-3)=5
+\]
+
+**步驟②：利用畢氏定理求垂直距離**
+
+\[
+\begin{aligned}
+AH^2+5^2&=13^2\\
+AH^2&=169-25\\
+AH^2&=144\\
+AH&=12
+\end{aligned}
+\]
+
+**步驟③：求 A 點真正的 y 坐標**
+
+由原圖可知，A 在 D 的上方，而 D 的 y 坐標為 −1。
+
+\[
+y_A=-1+12=\boxed{11}
+\]
+
+所以 A 點的坐標為 **（−3，11）**。
+
+### 四、四選一選項辨析
+
+| 選項 | 垂直距離 | 判斷 |
+|---|---:|---|
+| A（−3，9） | 10 | 不符合畢氏定理 |
+| B（−3，10） | 11 | 不符合畢氏定理 |
+| C（−3，11） | 12 | <text color="success">正確</text> |
+| D（−3，12） | 13 | 將垂直距離誤當坐標 |
+
+驗算 C 選項：
+
+\[
+\sqrt{5^2+12^2}=\sqrt{169}=13
+\]
+
+符合題意。
+
+### 五、孩子的錯因診斷
+
+從原卷上的手寫紀錄，可以看出孩子已標示對稱軸 \(x=-3\)、垂直距離 12，以及斜邊長 13。
+
+因此，這題較可能不是不懂畢氏定理，而是最後一步的**距離與坐標轉換疏漏**。由於沒有完整的作答算式，仍不能完全確定實際錯因。
+
+<card gap={2}>
+  **D 與 C 的決勝差異**
+  <grid columns={2}>
+    <grid-item>
+      <box gap={1}>
+        <text color="danger" weight="medium">錯誤觀念 D</text>
+        <math value="y_A=12" block={true}/>
+        把距離當成坐標
+      </box>
+    </grid-item>
+    <grid-item>
+      <box gap={1}>
+        <text color="success" weight="medium">正確觀念 C</text>
+        <math value="y_A=-1+12=11" block={true}/>
+        起始坐標加上距離
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <svg viewBox="0 0 320 108" width="100%">
+    <path d="M24 58 H300" stroke="currentColor" strokeWidth="1.5"/>
+    {#each Array.from({length:14},(_,i)=>i-1) as n}
+      <path d={`M${30+(n+1)*19} 53 v10`} stroke="currentColor"/>
+      <text x={30+(n+1)*19} y="79" fontSize="11" fill={n===11?"#16a34a":n===12?"#dc2626":"currentColor"} textAnchor="middle">{n}</text>
+    {/each}
+    <path d="M30 43 V25 H258 V43" stroke="#16a34a" strokeWidth="2" fill="none"/>
+    <path d="M252 36 L258 44 L264 36" stroke="#16a34a" strokeWidth="2" fill="none"/>
+    <text x="144" y="17" fontSize="13" textAnchor="middle" fill="#16a34a" fontWeight="bold">向正方向移動 12</text>
+    <circle cx="30" cy="58" r="4" fill="#64748b"/>
+    <circle cx="258" cy="58" r="5" fill="#16a34a"/>
+    <circle cx="277" cy="58" r="5" fill="#dc2626"/>
+    <text x="30" y="100" fontSize="11" textAnchor="middle" fill="currentColor">起點</text>
+    <text x="250" y="100" fontSize="11" textAnchor="end" fill="#16a34a">正解 C</text>
+    <text x="277" y="100" fontSize="11" textAnchor="middle" fill="#dc2626">D</text>
+  </svg>
+</card>
+
+### 六、5 秒解題入口
+
+看到 **5、13**，立即想到畢氏數 **5、12、13**。
+
+再確認起始坐標：
+
+\[
+-1+12=11\quad\Rightarrow\quad C
+\]
+
+**一句話記住：距離是移動多少，坐標是最後到哪裡。**
+
+---
+
+<caption>教材查證：唯讀教材庫《115 國中數學3上課本》書末［5］幾何性質總表，PDF 第1頁，已取得畢氏定理及線對稱性質的原頁文字層，尚未核對教材版面。答案已依家長提供的正解與獨立計算交叉確認。本題觀念列入 PM-01 批次追蹤，學生是否真正掌握仍待後續獨立作答驗證，不額外增加練習題。</caption>
+
+--- assistant ---
+### 三、逐步解題與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 280" width="100%">
+    <path d="M112 36 L32 228 L112 260 L192 228 Z" fill="#60a5fa" fillOpacity="0.09" stroke="currentColor" strokeWidth="1.8"/>
+    <path d="M112 36 L112 228 L192 228 Z" fill="#f59e0b" fillOpacity="0.15"/>
+    <path d="M112 15 V269" stroke="#64748b" strokeWidth="1.5" strokeDasharray="5 4"/>
+    <path d="M112 36 L192 228" stroke="#2563eb" strokeWidth="3"/>
+    <path d="M112 36 V228" stroke="#e68a15" strokeWidth="3"/>
+    <path d="M112 228 H192" stroke="#16a34a" strokeWidth="3"/>
+    <path d="M112 216 H124 V228" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+    {#each [[112,36],[32,228],[112,260],[192,228],[112,228]] as p}<circle cx={p[0]} cy={p[1]} r="3.2" fill="currentColor"/>{/each}
+    <g fontSize="13" fill="currentColor">
+      <text x="112" y="10" textAnchor="middle">x = −3</text>
+      <text x="122" y="31" fontWeight="bold">A (−3, 11)</text>
+      <text x="18" y="223">B</text>
+      <text x="121" y="269">C</text>
+      <text x="202" y="232">D (2, −1)</text>
+      <text x="101" y="245" textAnchor="end">H (−3, −1)</text>
+      <text x="169" y="128" fill="#2563eb" fontSize="17" fontWeight="bold">13</text>
+      <text x="101" y="135" fill="#e68a15" textAnchor="end" fontSize="17" fontWeight="bold">12</text>
+      <text x="152" y="219" fill="#16a34a" textAnchor="middle" fontSize="16" fontWeight="bold">5</text>
+    </g>
+  </svg>
+  <divider/>
+  <grid columns={3}>
+    <grid-item>
+      <caption>水平距離</caption>
+      <title color="#16a34a" size="xl">5</title>
+    </grid-item>
+    <grid-item>
+      <caption>垂直距離</caption>
+      <title color="#e68a15" size="xl">12</title>
+    </grid-item>
+    <grid-item>
+      <caption>斜邊長度</caption>
+      <title color="#2563eb" size="xl">13</title>
+    </grid-item>
+  </grid>
+  <caption>依原題重建，H 為輔助點；未指定的 B、C 坐標不另作假設。</caption>
+</card>
+
+**步驟①：求水平距離**
+
+\[
+\overline{HD}=2-(-3)=5
+\]
+
+**步驟②：利用畢氏定理求垂直距離**
+
+\[
+\begin{aligned}
+AH^2+5^2&=13^2\\
+AH^2&=169-25\\
+AH^2&=144\\
+AH&=12
+\end{aligned}
+\]
+
+**步驟③：求 A 點真正的 y 坐標**
+
+由原圖可知，A 在 D 的上方，而 D 的 y 坐標為 −1。
+
+\[
+y_A=-1+12=\boxed{11}
+\]
+
+所以 A 點的坐標為 **（−3，11）**。
+
+### 四、四選一選項辨析
+
+| 選項 | 垂直距離 | 判斷 |
+|---|---:|---|
+| A（−3，9） | 10 | 不符合畢氏定理 |
+| B（−3，10） | 11 | 不符合畢氏定理 |
+| C（−3，11） | 12 | <text color="success">正確</text> |
+| D（−3，12） | 13 | 將垂直距離誤當坐標 |
+
+驗算 C 選項：
+
+\[
+\sqrt{5^2+12^2}=\sqrt{169}=13
+\]
+
+符合題意。
+
+### 五、孩子的錯因診斷
+
+從原卷上的手寫紀錄，可以看出孩子已標示對稱軸 \(x=-3\)、垂直距離 12，以及斜邊長 13。
+
+因此，這題較可能不是不懂畢氏定理，而是最後一步的**距離與坐標轉換疏漏**。由於沒有完整的作答算式，仍不能完全確定實際錯因。
+
+<card gap={2}>
+  **D 與 C 的決勝差異**
+  <grid columns={2}>
+    <grid-item>
+      <box gap={1}>
+        <text color="danger" weight="medium">錯誤觀念 D</text>
+        <math value="y_A=12" block={true}/>
+        把距離當成坐標
+      </box>
+    </grid-item>
+    <grid-item>
+      <box gap={1}>
+        <text color="success" weight="medium">正確觀念 C</text>
+        <math value="y_A=-1+12=11" block={true}/>
+        起始坐標加上距離
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <svg viewBox="0 0 320 108" width="100%">
+    <path d="M24 58 H300" stroke="currentColor" strokeWidth="1.5"/>
+    {#each Array.from({length:14},(_,i)=>i-1) as n}
+      <path d={`M${30+(n+1)*19} 53 v10`} stroke="currentColor"/>
+      <text x={30+(n+1)*19} y="79" fontSize="11" fill={n===11?"#16a34a":n===12?"#dc2626":"currentColor"} textAnchor="middle">{n}</text>
+    {/each}
+    <path d="M30 43 V25 H258 V43" stroke="#16a34a" strokeWidth="2" fill="none"/>
+    <path d="M252 36 L258 44 L264 36" stroke="#16a34a" strokeWidth="2" fill="none"/>
+    <text x="144" y="17" fontSize="13" textAnchor="middle" fill="#16a34a" fontWeight="bold">向正方向移動 12</text>
+    <circle cx="30" cy="58" r="4" fill="#64748b"/>
+    <circle cx="258" cy="58" r="5" fill="#16a34a"/>
+    <circle cx="277" cy="58" r="5" fill="#dc2626"/>
+    <text x="30" y="100" fontSize="11" textAnchor="middle" fill="currentColor">起點</text>
+    <text x="250" y="100" fontSize="11" textAnchor="end" fill="#16a34a">正解 C</text>
+    <text x="277" y="100" fontSize="11" textAnchor="middle" fill="#dc2626">D</text>
+  </svg>
+</card>
+
+### 六、5 秒解題入口
+
+看到 **5、13**，立即想到畢氏數 **5、12、13**。
+
+再確認起始坐標：
+
+\[
+-1+12=11\quad\Rightarrow\quad C
+\]
+
+**一句話記住：距離是移動多少，坐標是最後到哪裡。**
+
+---
+
+<caption>教材查證：唯讀教材庫《115 國中數學3上課本》書末［5］幾何性質總表，PDF 第1頁，已取得畢氏定理及線對稱性質的原頁文字層，尚未核對教材版面。答案已依家長提供的正解與獨立計算交叉確認。本題觀念列入 PM-01 批次追蹤，學生是否真正掌握仍待後續獨立作答驗證，不額外增加練習題。</caption>
+
+--- user ---
+10@錯題B → C
+
+--- assistant ---
+## 第10題｜數學：摺疊、線對稱與平行線
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">B．60°</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C．65°</title>
+  </box>
+</row>
+
+### 一、原題
+
+如右圖，△ABC 中，\(DE\parallel BC\)，沿 DE 摺疊，使 A 點落在 BC 上的 A′ 點，∠1＝45°，∠2＝70°，求 ∠A 的度數為何？
+
+(A) 55　(B) 60　(C) 65　(D) 75
+
+### 二、核心觀念
+
+- **摺疊：**摺疊前後的圖形全等，對應角相等。
+- **平行線：**兩直線平行，內錯角相等。
+- **平角：**一直線上的相鄰角度總和為 180°。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第10題｜數學：摺疊、線對稱與平行線
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">B．60°</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C．65°</title>
+  </box>
+</row>
+
+### 一、原題
+
+如右圖，△ABC 中，\(DE\parallel BC\)，沿 DE 摺疊，使 A 點落在 BC 上的 A′ 點，∠1＝45°，∠2＝70°，求 ∠A 的度數為何？
+
+(A) 55　(B) 60　(C) 65　(D) 75
+
+### 二、核心觀念
+
+- **摺疊：**摺疊前後的圖形全等，對應角相等。
+- **平行線：**兩直線平行，內錯角相等。
+- **平角：**一直線上的相鄰角度總和為 180°。
+
+### 三、精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 320 240" width="100%">
+    <path d="M45 195 L195 45 L249.6 195 Z" fill="none" stroke="currentColor" strokeWidth="1.6" strokeDasharray="5 4"/>
+    <path d="M45 195 L120 120 L222.3 120 L249.6 195 Z" fill="#94a3b8" fillOpacity="0.07" stroke="currentColor" strokeWidth="1.7"/>
+    <path d="M120 120 L195 195 L222.3 120 Z" fill="#fbbf24" fillOpacity="0.22" stroke="#d97706" strokeWidth="2"/>
+    <path d="M120 120 L195 45 L222.3 120 Z" fill="#3b82f6" fillOpacity="0.09"/>
+    <path d="M195 45 V195" stroke="#64748b" strokeDasharray="4 4"/>
+    <path d="M110 120 H232" stroke="#64748b" strokeWidth="2.5"/>
+    <path d="M145 120 A25 25 0 0 1 137.68 137.68" fill="none" stroke="#2563eb" strokeWidth="2"/>
+    <path d="M169 195 A26 26 0 0 1 176.62 176.62" fill="none" stroke="#2563eb" strokeWidth="2"/>
+    <path d="M176.62 176.62 A26 26 0 0 1 203.89 170.57" fill="none" stroke="#16a34a" strokeWidth="2.5"/>
+    <path d="M203.89 170.57 A26 26 0 0 1 221 195" fill="none" stroke="#dc2626" strokeWidth="2"/>
+    <path d="M178.03 61.97 A24 24 0 0 0 203.21 67.55" fill="none" stroke="#16a34a" strokeWidth="2"/>
+    <g fill="currentColor" fontSize="14" fontWeight="bold">
+      <text x="195" y="32" textAnchor="middle">A</text>
+      <text x="34" y="208">B</text>
+      <text x="254" y="209">C</text>
+      <text x="103" y="115">D</text>
+      <text x="229" y="115">E</text>
+      <text x="195" y="213" textAnchor="middle">A′</text>
+    </g>
+    <g fontSize="13" fontWeight="bold">
+      <text x="157" y="137" fill="#2563eb">45°</text>
+      <text x="142" y="185" fill="#2563eb">45°</text>
+      <text x="184" y="153" fill="#16a34a">65°</text>
+      <text x="224" y="182" fill="#dc2626">70°</text>
+      <text x="190" y="85" fill="#16a34a">65°</text>
+    </g>
+    <text x="240" y="123" fontSize="11" fill="currentColor">摺線</text>
+    <text x="150" y="232" fontSize="12" textAnchor="middle" fill="currentColor">B、A′、C 在同一直線上</text>
+    <path d="M165 115 l5 5 -5 5 M95 190 l5 5 -5 5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
+  </svg>
+  <row justify="center" wrap="wrap">
+    <text color="#2563eb" size="sm">● 內錯角 45°</text>
+    <text color="#dc2626" size="sm">● 已知角 70°</text>
+    <text color="#16a34a" size="sm">● 所求角 65°</text>
+  </row>
+  <divider/>
+  <box align="center" gap={1}>
+    <math value="45°+65°+70°=180°" block={true}/>
+    <caption>平角上的三個角</caption>
+  </box>
+</card>
+
+### 四、逐步解題
+
+**步驟①：利用平行線找內錯角**
+
+因為 \(DE\parallel BC\)，所以
+
+\[
+\angle BA'D=\angle EDA'=45°
+\]
+
+**步驟②：利用平角求出中間的角**
+
+B、A′、C 在同一直線上，因此：
+
+\[
+\begin{aligned}
+\angle DA'E&=180°-45°-70°\\
+&=\boxed{65°}
+\end{aligned}
+\]
+
+**步驟③：利用摺疊的全等性質**
+
+\[
+\triangle ADE\cong\triangle A'DE
+\]
+
+所以對應角相等：
+
+\[
+\angle A=\angle DA'E=65°
+\]
+
+答案為 **(C)**。
+
+### 五、四選一選項辨析
+
+| 選項 | 三角合計 | 判斷 |
+|---|---:|---|
+| A．55° | 170° | 錯誤 |
+| B．60° | 175° | 錯誤 |
+| C．65° | 180° | <text color="success">正確</text> |
+| D．75° | 190° | 錯誤 |
+
+### 六、孩子的錯因診斷
+
+原卷上已經寫出兩個 45°，表示孩子有找到平行線的內錯角關係。
+
+但最後選擇 60°，可能是角度加減計算疏漏，或未正確利用平角的關係。手寫算式不完整，暫時無法確認是哪一種錯因。
+
+<box border radius="lg" padding={3} gap={2}>
+  **B 與 C 的決勝差異**
+  <row>
+    <box flex={1} gap={1}>
+      <text color="danger">誤選 B</text>
+      <title size="xl" color="danger">60°</title>
+      45＋60＋70＝175
+      <caption>不符合平角</caption>
+    </box>
+    <divider color="subtle"/>
+    <box flex={1} gap={1}>
+      <text color="success">正解 C</text>
+      <title size="xl" color="success">65°</title>
+      45＋65＋70＝180
+      <caption>符合平角</caption>
+    </box>
+  </row>
+</box>
+
+### 七、5 秒解題入口
+
+**平行找等角 → 平角求未知角 → 摺疊找對應角。**
+
+\[
+180°-45°-70°=65°
+\]
+
+以後遇到摺疊題，優先尋找摺疊前後的對應角，不必重新計算所有角度。
+
+---
+
+<caption>教材查證：已取得《115 國中數學3上課本》書末［5］幾何性質總表 PDF 第1、2頁文字層，核對線對稱、全等及內錯角性質，尚未核對教材原頁版面。答案與獨立推導一致。本題納入 PM-01 追蹤，精熟程度待後續學校原題驗證。</caption>
+
+--- assistant ---
+### 三、精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 320 240" width="100%">
+    <path d="M45 195 L195 45 L249.6 195 Z" fill="none" stroke="currentColor" strokeWidth="1.6" strokeDasharray="5 4"/>
+    <path d="M45 195 L120 120 L222.3 120 L249.6 195 Z" fill="#94a3b8" fillOpacity="0.07" stroke="currentColor" strokeWidth="1.7"/>
+    <path d="M120 120 L195 195 L222.3 120 Z" fill="#fbbf24" fillOpacity="0.22" stroke="#d97706" strokeWidth="2"/>
+    <path d="M120 120 L195 45 L222.3 120 Z" fill="#3b82f6" fillOpacity="0.09"/>
+    <path d="M195 45 V195" stroke="#64748b" strokeDasharray="4 4"/>
+    <path d="M110 120 H232" stroke="#64748b" strokeWidth="2.5"/>
+    <path d="M145 120 A25 25 0 0 1 137.68 137.68" fill="none" stroke="#2563eb" strokeWidth="2"/>
+    <path d="M169 195 A26 26 0 0 1 176.62 176.62" fill="none" stroke="#2563eb" strokeWidth="2"/>
+    <path d="M176.62 176.62 A26 26 0 0 1 203.89 170.57" fill="none" stroke="#16a34a" strokeWidth="2.5"/>
+    <path d="M203.89 170.57 A26 26 0 0 1 221 195" fill="none" stroke="#dc2626" strokeWidth="2"/>
+    <path d="M178.03 61.97 A24 24 0 0 0 203.21 67.55" fill="none" stroke="#16a34a" strokeWidth="2"/>
+    <g fill="currentColor" fontSize="14" fontWeight="bold">
+      <text x="195" y="32" textAnchor="middle">A</text>
+      <text x="34" y="208">B</text>
+      <text x="254" y="209">C</text>
+      <text x="103" y="115">D</text>
+      <text x="229" y="115">E</text>
+      <text x="195" y="213" textAnchor="middle">A′</text>
+    </g>
+    <g fontSize="13" fontWeight="bold">
+      <text x="157" y="137" fill="#2563eb">45°</text>
+      <text x="142" y="185" fill="#2563eb">45°</text>
+      <text x="184" y="153" fill="#16a34a">65°</text>
+      <text x="224" y="182" fill="#dc2626">70°</text>
+      <text x="190" y="85" fill="#16a34a">65°</text>
+    </g>
+    <text x="240" y="123" fontSize="11" fill="currentColor">摺線</text>
+    <text x="150" y="232" fontSize="12" textAnchor="middle" fill="currentColor">B、A′、C 在同一直線上</text>
+    <path d="M165 115 l5 5 -5 5 M95 190 l5 5 -5 5" stroke="currentColor" strokeWidth="1.5" fill="none"/>
+  </svg>
+  <row justify="center" wrap="wrap">
+    <text color="#2563eb" size="sm">● 內錯角 45°</text>
+    <text color="#dc2626" size="sm">● 已知角 70°</text>
+    <text color="#16a34a" size="sm">● 所求角 65°</text>
+  </row>
+  <divider/>
+  <box align="center" gap={1}>
+    <math value="45°+65°+70°=180°" block={true}/>
+    <caption>平角上的三個角</caption>
+  </box>
+</card>
+
+### 四、逐步解題
+
+**步驟①：利用平行線找內錯角**
+
+因為 \(DE\parallel BC\)，所以
+
+\[
+\angle BA'D=\angle EDA'=45°
+\]
+
+**步驟②：利用平角求出中間的角**
+
+B、A′、C 在同一直線上，因此：
+
+\[
+\begin{aligned}
+\angle DA'E&=180°-45°-70°\\
+&=\boxed{65°}
+\end{aligned}
+\]
+
+**步驟③：利用摺疊的全等性質**
+
+\[
+\triangle ADE\cong\triangle A'DE
+\]
+
+所以對應角相等：
+
+\[
+\angle A=\angle DA'E=65°
+\]
+
+答案為 **(C)**。
+
+### 五、四選一選項辨析
+
+| 選項 | 三角合計 | 判斷 |
+|---|---:|---|
+| A．55° | 170° | 錯誤 |
+| B．60° | 175° | 錯誤 |
+| C．65° | 180° | <text color="success">正確</text> |
+| D．75° | 190° | 錯誤 |
+
+### 六、孩子的錯因診斷
+
+原卷上已經寫出兩個 45°，表示孩子有找到平行線的內錯角關係。
+
+但最後選擇 60°，可能是角度加減計算疏漏，或未正確利用平角的關係。手寫算式不完整，暫時無法確認是哪一種錯因。
+
+<box border radius="lg" padding={3} gap={2}>
+  **B 與 C 的決勝差異**
+  <row>
+    <box flex={1} gap={1}>
+      <text color="danger">誤選 B</text>
+      <title size="xl" color="danger">60°</title>
+      45＋60＋70＝175
+      <caption>不符合平角</caption>
+    </box>
+    <divider color="subtle"/>
+    <box flex={1} gap={1}>
+      <text color="success">正解 C</text>
+      <title size="xl" color="success">65°</title>
+      45＋65＋70＝180
+      <caption>符合平角</caption>
+    </box>
+  </row>
+</box>
+
+### 七、5 秒解題入口
+
+**平行找等角 → 平角求未知角 → 摺疊找對應角。**
+
+\[
+180°-45°-70°=65°
+\]
+
+以後遇到摺疊題，優先尋找摺疊前後的對應角，不必重新計算所有角度。
+
+---
+
+<caption>教材查證：已取得《115 國中數學3上課本》書末［5］幾何性質總表 PDF 第1、2頁文字層，核對線對稱、全等及內錯角性質，尚未核對教材原頁版面。答案與獨立推導一致。本題納入 PM-01 追蹤，精熟程度待後續學校原題驗證。</caption>
+
+--- user ---
+12@錯題A → D
+
+--- assistant ---
+## 第12題｜數學：特殊四邊形的判別
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">A．平行四邊形</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D．菱形</title>
+  </box>
+</row>
+
+### 一、原題
+
+小安將兩塊長為 24、寬為 8 的長方形紙片重疊如右圖，形成一個多邊形區域，其重疊部分為四邊形 ABCD。
+
+請問四邊形 ABCD 是什麼四邊形？
+
+(A) 平行四邊形  
+(B) 長方形  
+(C) 正方形  
+(D) 菱形
+
+### 二、核心觀念
+
+這題的關鍵不只是兩組對邊平行，而是**兩張長方形紙片的寬度相同，都是 8**。
+
+- 兩組對邊分別平行，可以判定為平行四邊形。
+- 平行四邊形的兩條鄰邊相等，可以進一步判定為菱形。
+- 菱形也是平行四邊形，但本題應選擇更精確的分類。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第12題｜數學：特殊四邊形的判別
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">A．平行四邊形</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D．菱形</title>
+  </box>
+</row>
+
+### 一、原題
+
+小安將兩塊長為 24、寬為 8 的長方形紙片重疊如右圖，形成一個多邊形區域，其重疊部分為四邊形 ABCD。
+
+請問四邊形 ABCD 是什麼四邊形？
+
+(A) 平行四邊形  
+(B) 長方形  
+(C) 正方形  
+(D) 菱形
+
+### 二、核心觀念
+
+這題的關鍵不只是兩組對邊平行，而是**兩張長方形紙片的寬度相同，都是 8**。
+
+- 兩組對邊分別平行，可以判定為平行四邊形。
+- 平行四邊形的兩條鄰邊相等，可以進一步判定為菱形。
+- 菱形也是平行四邊形，但本題應選擇更精確的分類。
+
+### 三、精準圖解：為什麼四條邊等長？
+
+<card gap={2}>
+  <svg viewBox="0 0 310 305" width="100%">
+    <path d="M30 100 H270 V180 H30 Z" fill="#60a5fa" fillOpacity="0.17" stroke="#2563eb" strokeWidth="1.8"/>
+    <path d="M40 220 L184 28 L248 76 L104 268 Z" fill="#fbbf24" fillOpacity="0.18" stroke="#d97706" strokeWidth="1.8"/>
+    <path d="M130 100 L70 180 L170 180 L230 100 Z" fill="#22c55e" fillOpacity="0.22" stroke="#16a34a" strokeWidth="2.5"/>
+    <path d="M130 100 V180" stroke="#2563eb" strokeWidth="2.2" strokeDasharray="5 3"/>
+    <path d="M130 100 L194 148" stroke="#d97706" strokeWidth="2.2" strokeDasharray="5 3"/>
+    <path d="M130 170 H140 V180" stroke="#2563eb" fill="none" strokeWidth="1.5"/>
+    <path d="M198.8 141.6 L192.4 136.8 L187.6 143.2" stroke="#d97706" fill="none" strokeWidth="1.5"/>
+    <path d="M175 94 V106 M115 174 V186 M175.2 136.4 L184.8 143.6 M95.2 136.4 L104.8 143.6" stroke="#16a34a" strokeWidth="2.6"/>
+    <g fontSize="15" fill="currentColor" fontWeight="bold">
+      <text x="116" y="92">A</text>
+      <text x="56" y="196">B</text>
+      <text x="175" y="196">C</text>
+      <text x="235" y="94">D</text>
+    </g>
+    <g fontSize="15" fontWeight="bold">
+      <text x="115" y="156" fill="#2563eb">8</text>
+      <text x="163" y="115" fill="#d97706">8</text>
+      <text x="43" y="137" fill="#2563eb" fontSize="12">紙片①</text>
+      <text x="194" y="64" fill="#d97706" fontSize="12">紙片②</text>
+      <text x="155" y="290" fill="#16a34a" textAnchor="middle">重疊部分：四邊等長</text>
+    </g>
+  </svg>
+  <row justify="center" wrap="wrap">
+    <text color="#2563eb" size="sm">● 藍色紙片：寬 8</text>
+    <text color="#d97706" size="sm">● 橘色紙片：寬 8</text>
+    <text color="#16a34a" size="sm">● 重疊區域：菱形</text>
+  </row>
+  <divider/>
+  <math value="AD\\times8=CD\\times8" block={true}/>
+  <math value="\\therefore AD=CD" block={true}/>
+  <caption>依原題幾何條件重建示意圖。兩條虛線分別代表以 AD、CD 為底時的高。</caption>
+</card>
+
+### 四、逐步推導
+
+**步驟①：確認為平行四邊形**
+
+兩張長方形紙片各自的對邊平行，因此：
+
+\[
+AD\parallel BC,\quad AB\parallel CD
+\]
+
+所以 ABCD 為平行四邊形。
+
+**步驟②：利用面積證明鄰邊相等**
+
+同一個平行四邊形，可以選擇不同的邊當作底。
+
+| 選擇的底 | 對應的高 | 面積 |
+|---|---:|---|
+| AD | 8 | AD × 8 |
+| CD | 8 | CD × 8 |
+
+因為是同一個圖形，面積必定相等。
+
+\[
+AD\times8=CD\times8
+\]
+
+兩邊同除以 8：
+
+\[
+AD=CD
+\]
+
+**步驟③：判定為菱形**
+
+平行四邊形本身的對邊等長，因此：
+
+\[
+AB=BC=CD=DA
+\]
+
+四邊等長，所以是**菱形**。
+
+### 五、四選一選項辨析
+
+| 選項 | 判別條件 | 結果 |
+|---|---|---|
+| A．平行四邊形 | 兩組對邊平行 | 成立，但不夠精確 |
+| B．長方形 | 四個角都是直角 | 不符合原圖 |
+| C．正方形 | 四邊等長、四角為直角 | 不符合原圖 |
+| D．菱形 | 四邊等長 | <text color="success" weight="medium">最佳答案</text> |
+
+### 六、A 與 D 的決勝差異
+
+<card gap={2}>
+  <grid columns={2}>
+    <grid-item>
+      <svg viewBox="0 0 150 95" width="100%">
+        <path d="M46 15 H136 L105 77 H15 Z" fill="#94a3b8" fillOpacity="0.12" stroke="currentColor" strokeWidth="2"/>
+        <path d="M84 9 V21 M54 71 V83 M25 44 L35 49 M29 36 L39 41 M115 44 L125 49 M119 36 L129 41" stroke="currentColor" strokeWidth="2"/>
+      </svg>
+      <text textAlign="center" weight="medium">A．平行四邊形</text>
+      <caption textAlign="center">對邊相等</caption>
+    </grid-item>
+    <grid-item>
+      <svg viewBox="0 0 150 95" width="100%">
+        <path d="M49 15 H119 L84 75.62 H14 Z" fill="#22c55e" fillOpacity="0.12" stroke="#16a34a" strokeWidth="2"/>
+        <path d="M84 9 V21 M49 69.62 V81.62 M26.3 42.3 L36.7 48.3 M96.3 42.3 L106.7 48.3" stroke="#16a34a" strokeWidth="2"/>
+      </svg>
+      <text textAlign="center" color="success" weight="medium">D．菱形</text>
+      <caption textAlign="center">四邊全部相等</caption>
+    </grid-item>
+  </grid>
+  <divider/>
+  <box align="center" gap={1}>
+    <box border radius="md" padding={2} width="95%" align="center">
+      **平行四邊形**
+      <icon name="arrow-down" color="secondary"/>
+      <caption>再加上鄰邊相等</caption>
+      <box background="rgba(22,163,74,0.09)" radius="md" padding={2} width="85%" align="center">
+        <text color="success" weight="medium">菱形</text>
+        <icon name="arrow-down" color="secondary"/>
+        <caption>再加上一個直角</caption>
+        <box border radius="md" padding={2} width="80%" align="center">正方形</box>
+      </box>
+    </box>
+  </box>
+</card>
+
+孩子選 A，並不是完全判斷錯誤，而是可能只注意到平行四邊形的基本性質，沒有進一步使用「兩張紙片等寬」的條件。
+
+目前沒有完整作答過程，因此列為可能錯因，尚未確認。
+
+### 七、5 秒解題入口
+
+**等寬長方形交叉，若重疊區域由兩張紙片的四條長邊圍成，就是菱形。**
+
+記憶方式：
+
+兩組對邊平行 → 平行四邊形  
+兩個方向的高相等 → 鄰邊相等 → 菱形
+
+**短訂正：同面積、等高，所以底相等；四邊等長，故為菱形。**
+
+---
+
+<caption>教材查證：已查閱《115 國中數學3上課本》書末［5］幾何性質總表 PDF 第2頁文字層，核對平行四邊形判別性質；菱形部分採數學定義與面積獨立推導，尚未完成對應教材原頁查證。答案與家長提供的正解一致，納入 PM-01 批次追蹤。</caption>
+
+--- assistant ---
+### 三、精準圖解：為什麼四條邊等長？
+
+<card gap={2}>
+  <svg viewBox="0 0 310 305" width="100%">
+    <path d="M30 100 H270 V180 H30 Z" fill="#60a5fa" fillOpacity="0.17" stroke="#2563eb" strokeWidth="1.8"/>
+    <path d="M40 220 L184 28 L248 76 L104 268 Z" fill="#fbbf24" fillOpacity="0.18" stroke="#d97706" strokeWidth="1.8"/>
+    <path d="M130 100 L70 180 L170 180 L230 100 Z" fill="#22c55e" fillOpacity="0.22" stroke="#16a34a" strokeWidth="2.5"/>
+    <path d="M130 100 V180" stroke="#2563eb" strokeWidth="2.2" strokeDasharray="5 3"/>
+    <path d="M130 100 L194 148" stroke="#d97706" strokeWidth="2.2" strokeDasharray="5 3"/>
+    <path d="M130 170 H140 V180" stroke="#2563eb" fill="none" strokeWidth="1.5"/>
+    <path d="M198.8 141.6 L192.4 136.8 L187.6 143.2" stroke="#d97706" fill="none" strokeWidth="1.5"/>
+    <path d="M175 94 V106 M115 174 V186 M175.2 136.4 L184.8 143.6 M95.2 136.4 L104.8 143.6" stroke="#16a34a" strokeWidth="2.6"/>
+    <g fontSize="15" fill="currentColor" fontWeight="bold">
+      <text x="116" y="92">A</text>
+      <text x="56" y="196">B</text>
+      <text x="175" y="196">C</text>
+      <text x="235" y="94">D</text>
+    </g>
+    <g fontSize="15" fontWeight="bold">
+      <text x="115" y="156" fill="#2563eb">8</text>
+      <text x="163" y="115" fill="#d97706">8</text>
+      <text x="43" y="137" fill="#2563eb" fontSize="12">紙片①</text>
+      <text x="194" y="64" fill="#d97706" fontSize="12">紙片②</text>
+      <text x="155" y="290" fill="#16a34a" textAnchor="middle">重疊部分：四邊等長</text>
+    </g>
+  </svg>
+  <row justify="center" wrap="wrap">
+    <text color="#2563eb" size="sm">● 藍色紙片：寬 8</text>
+    <text color="#d97706" size="sm">● 橘色紙片：寬 8</text>
+    <text color="#16a34a" size="sm">● 重疊區域：菱形</text>
+  </row>
+  <divider/>
+  <math value="AD\\times8=CD\\times8" block={true}/>
+  <math value="\\therefore AD=CD" block={true}/>
+  <caption>依原題幾何條件重建示意圖。兩條虛線分別代表以 AD、CD 為底時的高。</caption>
+</card>
+
+### 四、逐步推導
+
+**步驟①：確認為平行四邊形**
+
+兩張長方形紙片各自的對邊平行，因此：
+
+\[
+AD\parallel BC,\quad AB\parallel CD
+\]
+
+所以 ABCD 為平行四邊形。
+
+**步驟②：利用面積證明鄰邊相等**
+
+同一個平行四邊形，可以選擇不同的邊當作底。
+
+| 選擇的底 | 對應的高 | 面積 |
+|---|---:|---|
+| AD | 8 | AD × 8 |
+| CD | 8 | CD × 8 |
+
+因為是同一個圖形，面積必定相等。
+
+\[
+AD\times8=CD\times8
+\]
+
+兩邊同除以 8：
+
+\[
+AD=CD
+\]
+
+**步驟③：判定為菱形**
+
+平行四邊形本身的對邊等長，因此：
+
+\[
+AB=BC=CD=DA
+\]
+
+四邊等長，所以是**菱形**。
+
+### 五、四選一選項辨析
+
+| 選項 | 判別條件 | 結果 |
+|---|---|---|
+| A．平行四邊形 | 兩組對邊平行 | 成立，但不夠精確 |
+| B．長方形 | 四個角都是直角 | 不符合原圖 |
+| C．正方形 | 四邊等長、四角為直角 | 不符合原圖 |
+| D．菱形 | 四邊等長 | <text color="success" weight="medium">最佳答案</text> |
+
+### 六、A 與 D 的決勝差異
+
+<card gap={2}>
+  <grid columns={2}>
+    <grid-item>
+      <svg viewBox="0 0 150 95" width="100%">
+        <path d="M46 15 H136 L105 77 H15 Z" fill="#94a3b8" fillOpacity="0.12" stroke="currentColor" strokeWidth="2"/>
+        <path d="M84 9 V21 M54 71 V83 M25 44 L35 49 M29 36 L39 41 M115 44 L125 49 M119 36 L129 41" stroke="currentColor" strokeWidth="2"/>
+      </svg>
+      <text textAlign="center" weight="medium">A．平行四邊形</text>
+      <caption textAlign="center">對邊相等</caption>
+    </grid-item>
+    <grid-item>
+      <svg viewBox="0 0 150 95" width="100%">
+        <path d="M49 15 H119 L84 75.62 H14 Z" fill="#22c55e" fillOpacity="0.12" stroke="#16a34a" strokeWidth="2"/>
+        <path d="M84 9 V21 M49 69.62 V81.62 M26.3 42.3 L36.7 48.3 M96.3 42.3 L106.7 48.3" stroke="#16a34a" strokeWidth="2"/>
+      </svg>
+      <text textAlign="center" color="success" weight="medium">D．菱形</text>
+      <caption textAlign="center">四邊全部相等</caption>
+    </grid-item>
+  </grid>
+  <divider/>
+  <box align="center" gap={1}>
+    <box border radius="md" padding={2} width="95%" align="center">
+      **平行四邊形**
+      <icon name="arrow-down" color="secondary"/>
+      <caption>再加上鄰邊相等</caption>
+      <box background="rgba(22,163,74,0.09)" radius="md" padding={2} width="85%" align="center">
+        <text color="success" weight="medium">菱形</text>
+        <icon name="arrow-down" color="secondary"/>
+        <caption>再加上一個直角</caption>
+        <box border radius="md" padding={2} width="80%" align="center">正方形</box>
+      </box>
+    </box>
+  </box>
+</card>
+
+孩子選 A，並不是完全判斷錯誤，而是可能只注意到平行四邊形的基本性質，沒有進一步使用「兩張紙片等寬」的條件。
+
+目前沒有完整作答過程，因此列為可能錯因，尚未確認。
+
+### 七、5 秒解題入口
+
+**等寬長方形交叉，若重疊區域由兩張紙片的四條長邊圍成，就是菱形。**
+
+記憶方式：
+
+兩組對邊平行 → 平行四邊形  
+兩個方向的高相等 → 鄰邊相等 → 菱形
+
+**短訂正：同面積、等高，所以底相等；四邊等長，故為菱形。**
+
+---
+
+<caption>教材查證：已查閱《115 國中數學3上課本》書末［5］幾何性質總表 PDF 第2頁文字層，核對平行四邊形判別性質；菱形部分採數學定義與面積獨立推導，尚未完成對應教材原頁查證。答案與家長提供的正解一致，納入 PM-01 批次追蹤。</caption>
+
+--- user ---
+13@錯題B → A
+
+--- assistant ---
+## 第13題｜數學：重疊圖形的面積與周長
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">B．78</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A．68</title>
+  </box>
+</row>
+
+### 一、原題
+
+承接第12題，將兩塊長為24、寬為8的長方形紙片重疊，重疊部分為四邊形 ABCD。
+
+若兩塊紙片重疊所形成的多邊形區域的面積為264，求此多邊形區域的周長為何？
+
+(A) 68　(B) 78　(C) 88　(D) 98
+
+### 二、核心觀念
+
+- **面積：**兩張紙片的面積相加，扣除一次重疊面積。
+- **菱形：**利用第12題的結論，重疊部分四邊等長。
+- **周長：**只計算最外圍的邊界，內部重疊的四條邊都要扣除。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第13題｜數學：重疊圖形的面積與周長
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">B．78</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A．68</title>
+  </box>
+</row>
+
+### 一、原題
+
+承接第12題，將兩塊長為24、寬為8的長方形紙片重疊，重疊部分為四邊形 ABCD。
+
+若兩塊紙片重疊所形成的多邊形區域的面積為264，求此多邊形區域的周長為何？
+
+(A) 68　(B) 78　(C) 88　(D) 98
+
+### 二、核心觀念
+
+- **面積：**兩張紙片的面積相加，扣除一次重疊面積。
+- **菱形：**利用第12題的結論，重疊部分四邊等長。
+- **周長：**只計算最外圍的邊界，內部重疊的四條邊都要扣除。
+
+### 三、逐步解題
+
+**步驟①：求兩張紙片的重疊面積**
+
+每張長方形紙片的面積：
+
+\[
+24\times8=192
+\]
+
+兩張紙片面積合計：
+
+\[
+192\times2=384
+\]
+
+扣除合併後的面積，即為重疊面積：
+
+\[
+384-264=\boxed{120}
+\]
+
+**步驟②：求重疊菱形的邊長**
+
+由第12題可知，重疊部分為菱形，高為8。
+
+\[
+底\times高=面積
+\]
+
+\[
+120\div8=\boxed{15}
+\]
+
+所以依題目預設的圖形關係，菱形每一邊長為15。
+
+**步驟③：求外圍周長**
+
+每張長方形的周長：
+
+\[
+(24+8)\times2=64
+\]
+
+兩張紙片的周長合計為128，但重疊部分的四條邊已經位於內部，不能計入外圍周長。
+
+\[
+128-15\times4=\boxed{68}
+\]
+
+答案為 **(A)**。
+
+### 四、精準圖解：哪些邊要扣除？
+
+<card gap={2}>
+  <svg viewBox="0 0 320 265" width="100%">
+    <g fontSize="13" fill="currentColor">
+      <text x="160" y="17" fontWeight="bold" textAnchor="middle">紙片① 周長 64</text>
+      <text x="160" y="140" fontWeight="bold" textAnchor="middle">紙片② 周長 64</text>
+    </g>
+    {#each [37,160] as y}
+      <rect x="52" y={y} width="216" height="72" fill="#60a5fa" fillOpacity="0.08"/>
+      <path d={`M92.5 ${y} H52 V${y+72} H92.5 M227.5 ${y} H268 V${y+72} H227.5`} fill="none" stroke="#16a34a" strokeWidth="3.5"/>
+      <path d={`M92.5 ${y} H227.5 M92.5 ${y+72} H227.5`} stroke="#dc2626" strokeWidth="3.5" strokeDasharray="6 4"/>
+      <g fontSize="13" fontWeight="bold">
+        <text x="160" y={y-6} fill="#dc2626" textAnchor="middle">扣除 15</text>
+        <text x="160" y={y+89} fill="#dc2626" textAnchor="middle">扣除 15</text>
+        <text x="39" y={y+40} fill="currentColor" textAnchor="middle">8</text>
+        <text x="281" y={y+40} fill="currentColor" textAnchor="middle">8</text>
+        <text x="160" y={y+40} fill="currentColor" textAnchor="middle">長 24</text>
+      </g>
+    {/each}
+  </svg>
+  <row justify="center" wrap="wrap">
+    <text color="#16a34a" size="sm">━ 保留的外圍邊界</text>
+    <text color="#dc2626" size="sm">┄ 扣除的內部邊界</text>
+  </row>
+  <divider/>
+  <row align="center">
+    <box flex={1} align="center">
+      <caption>原周長合計</caption>
+      <title size="2xl">128</title>
+    </box>
+    <title size="xl">−</title>
+    <box flex={1} align="center">
+      <caption>內部四邊</caption>
+      <title size="2xl" color="danger">60</title>
+    </box>
+    <title size="xl">＝</title>
+    <box flex={1} align="center">
+      <caption>外圍周長</caption>
+      <title size="2xl" color="success">68</title>
+    </box>
+  </row>
+  <caption>周長分段計算示意，並非紙片實際重疊位置的比例圖。</caption>
+</card>
+
+### 五、四選一選項辨析
+
+| 選項 | 相當於扣除的長度 | 判斷 |
+|---|---:|---|
+| A．68 | 60 | <text color="success">正確</text> |
+| B．78 | 50 | 錯誤 |
+| C．88 | 40 | 錯誤 |
+| D．98 | 30 | 錯誤 |
+
+### 六、孩子的錯因診斷
+
+原卷上可以看到孩子寫了：
+
+\[
+264\div8=33
+\]
+
+這是值得注意的作答證據，顯示孩子曾嘗試直接使用264除以8。
+
+但264是整個合併圖形的面積，並不是中間菱形的面積。
+
+<box border radius="lg" padding={3} gap={2}>
+  **本題最重要的觀念差異**
+  <grid columns={2}>
+    <grid-item>
+      <text color="danger" weight="medium">錯誤計算</text>
+      <math value="264\\div8=33" block={true}/>
+      使用整體面積
+    </grid-item>
+    <grid-item>
+      <text color="success" weight="medium">正確計算</text>
+      <math value="120\\div8=15" block={true}/>
+      使用重疊面積
+    </grid-item>
+  </grid>
+</box>
+
+目前可確認上述計算曾出現在作答過程中，但無法確認孩子最後如何得到78。
+
+### 七、5 秒解題入口
+
+**先扣面積，再求邊長，最後扣周長。**
+
+<box gap={1} align="center">
+  <box border radius="md" padding={2} width="90%" align="center">
+    重疊面積
+
+    **384 − 264＝120**
+  </box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">
+    菱形邊長
+
+    **120 ÷ 8＝15**
+  </box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">
+    外圍周長
+
+    <title color="success" size="lg">128 − 60＝68</title>
+  </box>
+</box>
+
+**短訂正：面積扣一次重疊區，周長扣掉內部四條邊。**
+
+---
+
+### 教育團隊品質稽核補充（家長參閱）
+
+本題依命題者預設的菱形重疊關係，可算出正解 A。不過，嚴格檢查幾何尺寸後，邊長15、高8的菱形沿紙片長邊方向的總跨度為：
+
+\[
+15+\sqrt{15^2-8^2}\approx27.69
+\]
+
+已超過紙片長度24。因此，題目數值與原圖所示的完整菱形重疊條件實際上存在矛盾。
+
+建議孩子先掌握命題者預期的解題方法即可，不必增加訂正負擔。
+
+<caption>教材查證：已使用唯讀教材庫搜尋面積公式，未取得對應教材頁面；本題採獨立數學推導，答案與家長提供的正解一致，但題目本身存在幾何尺寸瑕疵，已標記待核，納入 PM-01 批次追蹤。</caption>
+
+--- assistant ---
+### 三、逐步解題
+
+**步驟①：求兩張紙片的重疊面積**
+
+每張長方形紙片的面積：
+
+\[
+24\times8=192
+\]
+
+兩張紙片面積合計：
+
+\[
+192\times2=384
+\]
+
+扣除合併後的面積，即為重疊面積：
+
+\[
+384-264=\boxed{120}
+\]
+
+**步驟②：求重疊菱形的邊長**
+
+由第12題可知，重疊部分為菱形，高為8。
+
+\[
+底\times高=面積
+\]
+
+\[
+120\div8=\boxed{15}
+\]
+
+所以依題目預設的圖形關係，菱形每一邊長為15。
+
+**步驟③：求外圍周長**
+
+每張長方形的周長：
+
+\[
+(24+8)\times2=64
+\]
+
+兩張紙片的周長合計為128，但重疊部分的四條邊已經位於內部，不能計入外圍周長。
+
+\[
+128-15\times4=\boxed{68}
+\]
+
+答案為 **(A)**。
+
+### 四、精準圖解：哪些邊要扣除？
+
+<card gap={2}>
+  <svg viewBox="0 0 320 265" width="100%">
+    <g fontSize="13" fill="currentColor">
+      <text x="160" y="17" fontWeight="bold" textAnchor="middle">紙片① 周長 64</text>
+      <text x="160" y="140" fontWeight="bold" textAnchor="middle">紙片② 周長 64</text>
+    </g>
+    {#each [37,160] as y}
+      <rect x="52" y={y} width="216" height="72" fill="#60a5fa" fillOpacity="0.08"/>
+      <path d={`M92.5 ${y} H52 V${y+72} H92.5 M227.5 ${y} H268 V${y+72} H227.5`} fill="none" stroke="#16a34a" strokeWidth="3.5"/>
+      <path d={`M92.5 ${y} H227.5 M92.5 ${y+72} H227.5`} stroke="#dc2626" strokeWidth="3.5" strokeDasharray="6 4"/>
+      <g fontSize="13" fontWeight="bold">
+        <text x="160" y={y-6} fill="#dc2626" textAnchor="middle">扣除 15</text>
+        <text x="160" y={y+89} fill="#dc2626" textAnchor="middle">扣除 15</text>
+        <text x="39" y={y+40} fill="currentColor" textAnchor="middle">8</text>
+        <text x="281" y={y+40} fill="currentColor" textAnchor="middle">8</text>
+        <text x="160" y={y+40} fill="currentColor" textAnchor="middle">長 24</text>
+      </g>
+    {/each}
+  </svg>
+  <row justify="center" wrap="wrap">
+    <text color="#16a34a" size="sm">━ 保留的外圍邊界</text>
+    <text color="#dc2626" size="sm">┄ 扣除的內部邊界</text>
+  </row>
+  <divider/>
+  <row align="center">
+    <box flex={1} align="center">
+      <caption>原周長合計</caption>
+      <title size="2xl">128</title>
+    </box>
+    <title size="xl">−</title>
+    <box flex={1} align="center">
+      <caption>內部四邊</caption>
+      <title size="2xl" color="danger">60</title>
+    </box>
+    <title size="xl">＝</title>
+    <box flex={1} align="center">
+      <caption>外圍周長</caption>
+      <title size="2xl" color="success">68</title>
+    </box>
+  </row>
+  <caption>周長分段計算示意，並非紙片實際重疊位置的比例圖。</caption>
+</card>
+
+### 五、四選一選項辨析
+
+| 選項 | 相當於扣除的長度 | 判斷 |
+|---|---:|---|
+| A．68 | 60 | <text color="success">正確</text> |
+| B．78 | 50 | 錯誤 |
+| C．88 | 40 | 錯誤 |
+| D．98 | 30 | 錯誤 |
+
+### 六、孩子的錯因診斷
+
+原卷上可以看到孩子寫了：
+
+\[
+264\div8=33
+\]
+
+這是值得注意的作答證據，顯示孩子曾嘗試直接使用264除以8。
+
+但264是整個合併圖形的面積，並不是中間菱形的面積。
+
+<box border radius="lg" padding={3} gap={2}>
+  **本題最重要的觀念差異**
+  <grid columns={2}>
+    <grid-item>
+      <text color="danger" weight="medium">錯誤計算</text>
+      <math value="264\\div8=33" block={true}/>
+      使用整體面積
+    </grid-item>
+    <grid-item>
+      <text color="success" weight="medium">正確計算</text>
+      <math value="120\\div8=15" block={true}/>
+      使用重疊面積
+    </grid-item>
+  </grid>
+</box>
+
+目前可確認上述計算曾出現在作答過程中，但無法確認孩子最後如何得到78。
+
+### 七、5 秒解題入口
+
+**先扣面積，再求邊長，最後扣周長。**
+
+<box gap={1} align="center">
+  <box border radius="md" padding={2} width="90%" align="center">
+    重疊面積
+
+    **384 − 264＝120**
+  </box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">
+    菱形邊長
+
+    **120 ÷ 8＝15**
+  </box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">
+    外圍周長
+
+    <title color="success" size="lg">128 − 60＝68</title>
+  </box>
+</box>
+
+**短訂正：面積扣一次重疊區，周長扣掉內部四條邊。**
+
+---
+
+### 教育團隊品質稽核補充（家長參閱）
+
+本題依命題者預設的菱形重疊關係，可算出正解 A。不過，嚴格檢查幾何尺寸後，邊長15、高8的菱形沿紙片長邊方向的總跨度為：
+
+\[
+15+\sqrt{15^2-8^2}\approx27.69
+\]
+
+已超過紙片長度24。因此，題目數值與原圖所示的完整菱形重疊條件實際上存在矛盾。
+
+建議孩子先掌握命題者預期的解題方法即可，不必增加訂正負擔。
+
+<caption>教材查證：已使用唯讀教材庫搜尋面積公式，未取得對應教材頁面；本題採獨立數學推導，答案與家長提供的正解一致，但題目本身存在幾何尺寸瑕疵，已標記待核，納入 PM-01 批次追蹤。</caption>
+
+--- user ---
+3@錯題C → D
+
+--- assistant ---
+## 第3題｜地理：南亞農業與氣候判讀
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C．橡膠</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D．小麥</title>
+  </box>
+</row>
+
+### 一、原題
+
+2022年6月以來，圖（二）中的國家多處地區遭遇季風帶來的強降雨，導致該國境內引發洪災，約1/3土地被洪水淹沒。根據報導顯示，這場持續兩個多月的暴雨打破了一個世紀以來的紀錄，部分地區降水量是該國30年間平均降水量的五倍多，超過200萬英畝農田被大水淹沒，當地農民無法及時種植該國主要農作物。上文中提及的農作物最可能為下列何者？
+
+(A) 橄欖　(B) 葡萄  
+(C) 橡膠　(D) 小麥
+
+### 二、題幹關鍵線索
+
+| 原題線索 | 地理判斷 |
+|---|---|
+| 位於印度西北方 | 巴基斯坦 |
+| 鄰近阿富汗、中國 | 確認國家位置 |
+| 南方鄰接阿拉伯海 | 南亞地區 |
+| 季風造成異常洪災 | 不代表平時全年高溫多雨 |
+
+**最重要的陷阱：不能因為發生洪災，就認為當地適合種植熱帶雨林作物。**
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第3題｜地理：南亞農業與氣候判讀
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C．橡膠</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D．小麥</title>
+  </box>
+</row>
+
+### 一、原題
+
+2022年6月以來，圖（二）中的國家多處地區遭遇季風帶來的強降雨，導致該國境內引發洪災，約1/3土地被洪水淹沒。根據報導顯示，這場持續兩個多月的暴雨打破了一個世紀以來的紀錄，部分地區降水量是該國30年間平均降水量的五倍多，超過200萬英畝農田被大水淹沒，當地農民無法及時種植該國主要農作物。上文中提及的農作物最可能為下列何者？
+
+(A) 橄欖　(B) 葡萄  
+(C) 橡膠　(D) 小麥
+
+### 二、題幹關鍵線索
+
+| 原題線索 | 地理判斷 |
+|---|---|
+| 位於印度西北方 | 巴基斯坦 |
+| 鄰近阿富汗、中國 | 確認國家位置 |
+| 南方鄰接阿拉伯海 | 南亞地區 |
+| 季風造成異常洪災 | 不代表平時全年高溫多雨 |
+
+**最重要的陷阱：不能因為發生洪災，就認為當地適合種植熱帶雨林作物。**
+
+### 三、精準圖解：南亞農作物與降水分布
+
+<card gap={2}>
+  <svg viewBox="0 0 340 250" width="100%">
+    <defs>
+      <linearGradient id="rainfall" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stopColor="#eab308" stopOpacity="0.6"/>
+        <stop offset="50%" stopColor="#a3e635" stopOpacity="0.5"/>
+        <stop offset="100%" stopColor="#38bdf8" stopOpacity="0.65"/>
+      </linearGradient>
+    </defs>
+    <rect x="14" y="30" width="312" height="139" rx="8" fill="url(#rainfall)"/>
+    <g fill="currentColor" fontSize="12" textAnchor="middle">
+      <text x="66" y="49" fontWeight="bold">巴基斯坦</text>
+      <text x="168" y="49" fontWeight="bold">印度北部</text>
+      <text x="275" y="49" fontWeight="bold">孟加拉</text>
+      <text x="66" y="154">較乾燥</text>
+      <text x="168" y="154">過渡地帶</text>
+      <text x="275" y="154">較溼潤</text>
+    </g>
+    {#each [44,65,86,147,168,189] as x}
+      <g stroke="#a16207" strokeWidth="1.5" fill="#eab308">
+        <path d={`M${x} 128 V76`} fill="none"/>
+        {#each [0,1,2,3] as j}
+          <ellipse cx={x-4} cy={82+j*8} rx="3" ry="6" transform={`rotate(-38 ${x-4} ${82+j*8})`}/>
+          <ellipse cx={x+4} cy={82+j*8} rx="3" ry="6" transform={`rotate(38 ${x+4} ${82+j*8})`}/>
+        {/each}
+      </g>
+    {/each}
+    {#each [252,275,298] as x}
+      <g fill="none" stroke="#15803d" strokeWidth="1.7">
+        <path d={`M${x} 131 Q${x-5} 103 ${x-13} 77 M${x} 131 V69 M${x} 131 Q${x+6} 103 ${x+14} 83`}/>
+        <path d={`M${x-5} 111 l-13 -8 M${x+1} 107 l13 -12 M${x} 95 l-13 -12`}/>
+      </g>
+      <g fill="#ca8a04">
+        {#each [0,1,2,3] as j}
+          <ellipse cx={x-13+j*2} cy={79+j*5} rx="2.5" ry="3.5"/>
+          <ellipse cx={x+1} cy={71+j*6} rx="2.5" ry="3.5"/>
+        {/each}
+      </g>
+    {/each}
+    <path d="M28 192 H312" stroke="#0284c7" strokeWidth="3"/>
+    <path d="M302 185 L314 192 L302 199" fill="none" stroke="#0284c7" strokeWidth="3"/>
+    <text x="170" y="185" fill="#0284c7" textAnchor="middle" fontSize="12">降水量由西向東大致增加</text>
+    <rect x="20" y="211" width="135" height="30" rx="6" fill="#eab308" fillOpacity="0.17"/>
+    <rect x="185" y="211" width="135" height="30" rx="6" fill="#22c55e" fillOpacity="0.14"/>
+    <text x="87" y="231" textAnchor="middle" fontSize="14" fontWeight="bold" fill="currentColor">西部：小麥</text>
+    <text x="252" y="231" textAnchor="middle" fontSize="14" fontWeight="bold" fill="currentColor">東部：稻米</text>
+  </svg>
+  <caption>南亞北部農業分布趨勢示意，並非精確產區地圖；西部也有稻米種植。</caption>
+  <divider/>
+  <row align="center">
+    <box flex={1} align="center">
+      <caption>巴基斯坦喀拉蚩</caption>
+      <title size="xl" color="#ca8a04">168 mm</title>
+    </box>
+    <box flex={1} align="center">
+      <caption>印度加爾各答</caption>
+      <title size="xl" color="#0284c7">1,800 mm</title>
+    </box>
+  </row>
+  <caption>年降水量資料：八下地理課本第25頁。</caption>
+</card>
+
+巴基斯坦氣候普遍較乾燥，農業仰賴印度河流域的灌溉，小麥為重要糧食作物。當地通常在10～12月播種小麥，2022年的洪災確實影響了後續播種作業。<Cite refs={["turn759686search0","turn759686search17","turn759686search1"]}/>
+
+### 四、四選一選項辨析
+
+| 選項 | 適合的生長環境 | 常見產區 |
+|---|---|---|
+| A．橄欖 | 地中海型氣候 | 南歐 |
+| B．葡萄 | 溫暖、日照充足 | 地中海沿岸等 |
+| C．橡膠 | 全年高溫、降水充足 | 東南亞熱帶地區 |
+| D．小麥 | 生長季較涼爽，適度水分 | <text color="success">巴基斯坦、印度西北部</text> |
+
+### 五、C 與 D 的決勝差異
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="natural rubber plantation rubber tapping latex collection Southeast Asia" aspectRatio="4:3"/>
+    <text color="danger" weight="medium">C．橡膠</text>
+    <text size="sm">熱帶經濟作物</text>
+    <text size="sm">需要長期高溫多雨</text>
+    <caption>泰國、馬來西亞、印尼</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="golden wheat field Punjab Pakistan agriculture wheat ears" aspectRatio="4:3"/>
+    <text color="success" weight="medium">D．小麥</text>
+    <text size="sm">重要糧食作物</text>
+    <text size="sm">適合較涼爽的生長季</text>
+    <caption>巴基斯坦、印度西北部</caption>
+  </grid-item>
+</grid>
+
+**可能錯因：**孩子可能看到季風、暴雨、洪災，就聯想到高溫多雨的熱帶農業，卻忽略巴基斯坦平時的氣候特徵。只有選項紀錄，尚不能確認實際錯因。
+
+### 六、5 秒解題入口
+
+<box gap={1} align="center">
+  <box border radius="md" padding={2} width="90%" align="center">印度西北方、阿拉伯海沿岸</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">巴基斯坦</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">印度河灌溉農業、氣候較乾燥</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">
+    <title color="success">D．小麥</title>
+  </box>
+</box>
+
+**一眼記住：南亞西乾多麥、東溼多稻；橡膠主要在溼熱的東南亞。**
+
+**短訂正：**洪災是短期異常天氣，不代表當地長期氣候。巴基斯坦的重要糧食作物為小麥。
+
+---
+
+<caption>教材查證：已取得《114國中地理2下課本》第2課〈南亞〉第25頁（PDF第4頁）原頁文字層，確認降水量由東向西遞減的觀念，尚未核對原頁版面。另以 FAO 2022年洪災資料及聯合國糧食危機報告交叉查證小麥答案。本題納入 PM-01 批次追蹤，學習成效待驗證。</caption>
+
+--- assistant ---
+### 三、精準圖解：南亞農作物與降水分布
+
+<card gap={2}>
+  <svg viewBox="0 0 340 250" width="100%">
+    <defs>
+      <linearGradient id="rainfall" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stopColor="#eab308" stopOpacity="0.6"/>
+        <stop offset="50%" stopColor="#a3e635" stopOpacity="0.5"/>
+        <stop offset="100%" stopColor="#38bdf8" stopOpacity="0.65"/>
+      </linearGradient>
+    </defs>
+    <rect x="14" y="30" width="312" height="139" rx="8" fill="url(#rainfall)"/>
+    <g fill="currentColor" fontSize="12" textAnchor="middle">
+      <text x="66" y="49" fontWeight="bold">巴基斯坦</text>
+      <text x="168" y="49" fontWeight="bold">印度北部</text>
+      <text x="275" y="49" fontWeight="bold">孟加拉</text>
+      <text x="66" y="154">較乾燥</text>
+      <text x="168" y="154">過渡地帶</text>
+      <text x="275" y="154">較溼潤</text>
+    </g>
+    {#each [44,65,86,147,168,189] as x}
+      <g stroke="#a16207" strokeWidth="1.5" fill="#eab308">
+        <path d={`M${x} 128 V76`} fill="none"/>
+        {#each [0,1,2,3] as j}
+          <ellipse cx={x-4} cy={82+j*8} rx="3" ry="6" transform={`rotate(-38 ${x-4} ${82+j*8})`}/>
+          <ellipse cx={x+4} cy={82+j*8} rx="3" ry="6" transform={`rotate(38 ${x+4} ${82+j*8})`}/>
+        {/each}
+      </g>
+    {/each}
+    {#each [252,275,298] as x}
+      <g fill="none" stroke="#15803d" strokeWidth="1.7">
+        <path d={`M${x} 131 Q${x-5} 103 ${x-13} 77 M${x} 131 V69 M${x} 131 Q${x+6} 103 ${x+14} 83`}/>
+        <path d={`M${x-5} 111 l-13 -8 M${x+1} 107 l13 -12 M${x} 95 l-13 -12`}/>
+      </g>
+      <g fill="#ca8a04">
+        {#each [0,1,2,3] as j}
+          <ellipse cx={x-13+j*2} cy={79+j*5} rx="2.5" ry="3.5"/>
+          <ellipse cx={x+1} cy={71+j*6} rx="2.5" ry="3.5"/>
+        {/each}
+      </g>
+    {/each}
+    <path d="M28 192 H312" stroke="#0284c7" strokeWidth="3"/>
+    <path d="M302 185 L314 192 L302 199" fill="none" stroke="#0284c7" strokeWidth="3"/>
+    <text x="170" y="185" fill="#0284c7" textAnchor="middle" fontSize="12">降水量由西向東大致增加</text>
+    <rect x="20" y="211" width="135" height="30" rx="6" fill="#eab308" fillOpacity="0.17"/>
+    <rect x="185" y="211" width="135" height="30" rx="6" fill="#22c55e" fillOpacity="0.14"/>
+    <text x="87" y="231" textAnchor="middle" fontSize="14" fontWeight="bold" fill="currentColor">西部：小麥</text>
+    <text x="252" y="231" textAnchor="middle" fontSize="14" fontWeight="bold" fill="currentColor">東部：稻米</text>
+  </svg>
+  <caption>南亞北部農業分布趨勢示意，並非精確產區地圖；西部也有稻米種植。</caption>
+  <divider/>
+  <row align="center">
+    <box flex={1} align="center">
+      <caption>巴基斯坦喀拉蚩</caption>
+      <title size="xl" color="#ca8a04">168 mm</title>
+    </box>
+    <box flex={1} align="center">
+      <caption>印度加爾各答</caption>
+      <title size="xl" color="#0284c7">1,800 mm</title>
+    </box>
+  </row>
+  <caption>年降水量資料：八下地理課本第25頁。</caption>
+</card>
+
+巴基斯坦氣候普遍較乾燥，農業仰賴印度河流域的灌溉，小麥為重要糧食作物。當地通常在10～12月播種小麥，2022年的洪災確實影響了後續播種作業。<Cite refs={["turn759686search0","turn759686search17","turn759686search1"]}/>
+
+### 四、四選一選項辨析
+
+| 選項 | 適合的生長環境 | 常見產區 |
+|---|---|---|
+| A．橄欖 | 地中海型氣候 | 南歐 |
+| B．葡萄 | 溫暖、日照充足 | 地中海沿岸等 |
+| C．橡膠 | 全年高溫、降水充足 | 東南亞熱帶地區 |
+| D．小麥 | 生長季較涼爽，適度水分 | <text color="success">巴基斯坦、印度西北部</text> |
+
+### 五、C 與 D 的決勝差異
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="natural rubber plantation rubber tapping latex collection Southeast Asia" aspectRatio="4:3"/>
+    <text color="danger" weight="medium">C．橡膠</text>
+    <text size="sm">熱帶經濟作物</text>
+    <text size="sm">需要長期高溫多雨</text>
+    <caption>泰國、馬來西亞、印尼</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="golden wheat field Punjab Pakistan agriculture wheat ears" aspectRatio="4:3"/>
+    <text color="success" weight="medium">D．小麥</text>
+    <text size="sm">重要糧食作物</text>
+    <text size="sm">適合較涼爽的生長季</text>
+    <caption>巴基斯坦、印度西北部</caption>
+  </grid-item>
+</grid>
+
+**可能錯因：**孩子可能看到季風、暴雨、洪災，就聯想到高溫多雨的熱帶農業，卻忽略巴基斯坦平時的氣候特徵。只有選項紀錄，尚不能確認實際錯因。
+
+### 六、5 秒解題入口
+
+<box gap={1} align="center">
+  <box border radius="md" padding={2} width="90%" align="center">印度西北方、阿拉伯海沿岸</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">巴基斯坦</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">印度河灌溉農業、氣候較乾燥</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">
+    <title color="success">D．小麥</title>
+  </box>
+</box>
+
+**一眼記住：南亞西乾多麥、東溼多稻；橡膠主要在溼熱的東南亞。**
+
+**短訂正：**洪災是短期異常天氣，不代表當地長期氣候。巴基斯坦的重要糧食作物為小麥。
+
+---
+
+<caption>教材查證：已取得《114國中地理2下課本》第2課〈南亞〉第25頁（PDF第4頁）原頁文字層，確認降水量由東向西遞減的觀念，尚未核對原頁版面。另以 FAO 2022年洪災資料及聯合國糧食危機報告交叉查證小麥答案。本題納入 PM-01 批次追蹤，學習成效待驗證。</caption>
+
+--- user ---
+9@錯題D → C
+
+--- assistant ---
+## 第9題｜歷史：新文化運動與婦女解放
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">D．1950年代</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C．1920年代</title>
+  </box>
+</row>
+
+### 一、原題
+
+創立於上海的商務印書館，其出版的《婦女雜誌》是當時發行最廣的婦女期刊，創刊之初重視女子教育，鼓吹將新女性培養成有獨立生活能力的賢妻良母。後來該期刊轉型以「謀婦女地位的向上和家庭的革新」為辦刊新主旨，改文言文為白話文，並翻譯介紹世界各國婦女狀況，不斷削減女性家庭生活、育兒等方面的條目，倡導婦女解放和婚姻自由，期望婦女能走出家庭、吸收新知。
+
+根據內容判斷，上述期刊轉型的時期最可能為下列何者？
+
+(A) 1860年代  
+(B) 1890年代  
+(C) 1920年代  
+(D) 1950年代
+
+### 二、核心觀念與題幹證據
+
+| 題幹關鍵詞 | 對應歷史觀念 |
+|---|---|
+| 文言文改為白話文 | 文學革命 |
+| 婦女解放 | 反對傳統禮教 |
+| 婚姻自由 | 追求個人自主 |
+| 介紹世界各國新知 | 思想革新 |
+
+這些線索共同指向 **1915年開始的新文化運動，以及1919年五四運動前後的思想革新風潮**，因此應選1920年代。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第9題｜歷史：新文化運動與婦女解放
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">D．1950年代</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C．1920年代</title>
+  </box>
+</row>
+
+### 一、原題
+
+創立於上海的商務印書館，其出版的《婦女雜誌》是當時發行最廣的婦女期刊，創刊之初重視女子教育，鼓吹將新女性培養成有獨立生活能力的賢妻良母。後來該期刊轉型以「謀婦女地位的向上和家庭的革新」為辦刊新主旨，改文言文為白話文，並翻譯介紹世界各國婦女狀況，不斷削減女性家庭生活、育兒等方面的條目，倡導婦女解放和婚姻自由，期望婦女能走出家庭、吸收新知。
+
+根據內容判斷，上述期刊轉型的時期最可能為下列何者？
+
+(A) 1860年代  
+(B) 1890年代  
+(C) 1920年代  
+(D) 1950年代
+
+### 二、核心觀念與題幹證據
+
+| 題幹關鍵詞 | 對應歷史觀念 |
+|---|---|
+| 文言文改為白話文 | 文學革命 |
+| 婦女解放 | 反對傳統禮教 |
+| 婚姻自由 | 追求個人自主 |
+| 介紹世界各國新知 | 思想革新 |
+
+這些線索共同指向 **1915年開始的新文化運動，以及1919年五四運動前後的思想革新風潮**，因此應選1920年代。
+
+### 三、歷史時間軸：四個年代的改革差異
+
+<card gap={3}>
+  <row align="start">
+    <box width="66px" gap={1}>
+      **1860年代**
+      <caption>清朝晚期</caption>
+    </box>
+    <box width="88px">
+      <AsyncImage query="晚清 洋務運動 江南製造總局 歷史照片" aspectRatio="4:3"/>
+    </box>
+    <box flex={1} gap={1}>
+      **洋務運動**
+      <text size="sm">學習西方軍事與工業技術。</text>
+      <caption>改革重點：器物</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <box width="66px" gap={1}>
+      **1890年代**
+      <caption>清朝晚期</caption>
+    </box>
+    <box width="88px">
+      <AsyncImage query="戊戌變法 康有為 梁啟超 歷史照片" aspectRatio="4:3"/>
+    </box>
+    <box flex={1} gap={1}>
+      **戊戌變法**
+      <text size="sm">推動政治、教育與制度改革。</text>
+      <caption>改革重點：制度</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <box width="66px" gap={1}>
+      <text color="success" weight="medium">1920年代</text>
+      <caption>民國初年</caption>
+    </box>
+    <box width="88px">
+      <AsyncImage query="民國1921年 婦女雜誌 商務印書館 封面" aspectRatio="4:3"/>
+    </box>
+    <box flex={1} gap={1}>
+      <text color="success" weight="medium">新文化運動的影響</text>
+      <text size="sm">白話文、思想解放、男女平等、婚姻自由。</text>
+      <caption>改革重點：思想與文化</caption>
+      <text color="success" size="sm">✓ 本題正解</text>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <box width="66px" gap={1}>
+      **1950年代**
+      <caption>中共建政後</caption>
+    </box>
+    <box width="88px">
+      <AsyncImage query="1950年 中華人民共和國 婚姻法 宣傳海報" aspectRatio="4:3"/>
+    </box>
+    <box flex={1} gap={1}>
+      **社會主義改造**
+      <text size="sm">土地改革、婚姻法、農業集體化。</text>
+      <caption>改革重點：社會與經濟制度</caption>
+    </box>
+  </row>
+</card>
+
+### 四、四選一選項辨析
+
+| 選項 | 代表事件 | 判斷 |
+|---|---|---|
+| A．1860年代 | 洋務運動 | 以西方技術為改革重點 |
+| B．1890年代 | 戊戌變法 | 以政治制度改革為重點 |
+| C．1920年代 | 新文化運動影響 | <text color="success">符合白話文與思想解放</text> |
+| D．1950年代 | 中共建政、社會主義改造 | 並非該期刊轉型時期 |
+
+### 五、D 與 C 的決勝差異
+
+1950年代也有提倡男女平等及婚姻自由的政策，因此不能只憑「婦女解放」四個字判斷年代。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box gap={1}>
+      <text color="danger" weight="medium">D．1950年代</text>
+      **法律與制度改革**
+      - 婚姻法
+      - 土地改革
+      - 社會主義改造
+    </box>
+  </grid-item>
+  <grid-item>
+    <box gap={1}>
+      <text color="success" weight="medium">C．1920年代</text>
+      **思想與文化改革**
+      - 提倡白話文
+      - 批判傳統禮教
+      - 婦女思想解放
+    </box>
+  </grid-item>
+</grid>
+
+**真正的決勝詞是「改文言文為白話文」。**
+
+孩子可能只注意到婦女解放與婚姻自由，沒有同時利用白話文改革的線索。目前缺少作答過程，尚無法確認實際錯因。
+
+### 六、史料交叉驗證
+
+中央研究院近代史研究所的《近代中國婦女史研究》指出，《婦女雜誌》在1919年底已出現改革跡象，直到 **1921年章錫琛出任主編後，轉型才日益明顯**。<Cite refs={["turn560259search12","turn560259search15"]}/>
+
+因此，本題不僅能由課本觀念推論，也有實際歷史研究支持答案 C。
+
+### 七、5 秒解題入口
+
+<box align="center" gap={1}>
+  <box border radius="md" padding={2} width="90%" align="center">白話文＋反傳統禮教＋婦女解放</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">新文化運動（1915年起）</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">
+    <title color="success">C．1920年代</title>
+  </box>
+</box>
+
+**一眼記住：洋務學技術、戊戌改制度、新文化改思想。**
+
+---
+
+<caption>教材查證：已取得《114國中歷史2下課本》第2課〈舊傳統與新思潮〉第90頁（PDF第1頁）原頁文字層，確認新文化運動背景及1915年起始時間，尚未核對教材原頁版面。另有中研院歷史研究支持1921年期刊轉型。答案已交叉確認，納入 PM-01 批次追蹤。</caption>
+
+--- assistant ---
+### 三、歷史時間軸：四個年代的改革差異
+
+<card gap={3}>
+  <row align="start">
+    <box width="66px" gap={1}>
+      **1860年代**
+      <caption>清朝晚期</caption>
+    </box>
+    <box width="88px">
+      <AsyncImage query="晚清 洋務運動 江南製造總局 歷史照片" aspectRatio="4:3"/>
+    </box>
+    <box flex={1} gap={1}>
+      **洋務運動**
+      <text size="sm">學習西方軍事與工業技術。</text>
+      <caption>改革重點：器物</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <box width="66px" gap={1}>
+      **1890年代**
+      <caption>清朝晚期</caption>
+    </box>
+    <box width="88px">
+      <AsyncImage query="戊戌變法 康有為 梁啟超 歷史照片" aspectRatio="4:3"/>
+    </box>
+    <box flex={1} gap={1}>
+      **戊戌變法**
+      <text size="sm">推動政治、教育與制度改革。</text>
+      <caption>改革重點：制度</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <box width="66px" gap={1}>
+      <text color="success" weight="medium">1920年代</text>
+      <caption>民國初年</caption>
+    </box>
+    <box width="88px">
+      <AsyncImage query="民國1921年 婦女雜誌 商務印書館 封面" aspectRatio="4:3"/>
+    </box>
+    <box flex={1} gap={1}>
+      <text color="success" weight="medium">新文化運動的影響</text>
+      <text size="sm">白話文、思想解放、男女平等、婚姻自由。</text>
+      <caption>改革重點：思想與文化</caption>
+      <text color="success" size="sm">✓ 本題正解</text>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <box width="66px" gap={1}>
+      **1950年代**
+      <caption>中共建政後</caption>
+    </box>
+    <box width="88px">
+      <AsyncImage query="1950年 中華人民共和國 婚姻法 宣傳海報" aspectRatio="4:3"/>
+    </box>
+    <box flex={1} gap={1}>
+      **社會主義改造**
+      <text size="sm">土地改革、婚姻法、農業集體化。</text>
+      <caption>改革重點：社會與經濟制度</caption>
+    </box>
+  </row>
+</card>
+
+### 四、四選一選項辨析
+
+| 選項 | 代表事件 | 判斷 |
+|---|---|---|
+| A．1860年代 | 洋務運動 | 以西方技術為改革重點 |
+| B．1890年代 | 戊戌變法 | 以政治制度改革為重點 |
+| C．1920年代 | 新文化運動影響 | <text color="success">符合白話文與思想解放</text> |
+| D．1950年代 | 中共建政、社會主義改造 | 並非該期刊轉型時期 |
+
+### 五、D 與 C 的決勝差異
+
+1950年代也有提倡男女平等及婚姻自由的政策，因此不能只憑「婦女解放」四個字判斷年代。
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box gap={1}>
+      <text color="danger" weight="medium">D．1950年代</text>
+      **法律與制度改革**
+      - 婚姻法
+      - 土地改革
+      - 社會主義改造
+    </box>
+  </grid-item>
+  <grid-item>
+    <box gap={1}>
+      <text color="success" weight="medium">C．1920年代</text>
+      **思想與文化改革**
+      - 提倡白話文
+      - 批判傳統禮教
+      - 婦女思想解放
+    </box>
+  </grid-item>
+</grid>
+
+**真正的決勝詞是「改文言文為白話文」。**
+
+孩子可能只注意到婦女解放與婚姻自由，沒有同時利用白話文改革的線索。目前缺少作答過程，尚無法確認實際錯因。
+
+### 六、史料交叉驗證
+
+中央研究院近代史研究所的《近代中國婦女史研究》指出，《婦女雜誌》在1919年底已出現改革跡象，直到 **1921年章錫琛出任主編後，轉型才日益明顯**。<Cite refs={["turn560259search12","turn560259search15"]}/>
+
+因此，本題不僅能由課本觀念推論，也有實際歷史研究支持答案 C。
+
+### 七、5 秒解題入口
+
+<box align="center" gap={1}>
+  <box border radius="md" padding={2} width="90%" align="center">白話文＋反傳統禮教＋婦女解放</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">新文化運動（1915年起）</box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="90%" align="center">
+    <title color="success">C．1920年代</title>
+  </box>
+</box>
+
+**一眼記住：洋務學技術、戊戌改制度、新文化改思想。**
+
+---
+
+<caption>教材查證：已取得《114國中歷史2下課本》第2課〈舊傳統與新思潮〉第90頁（PDF第1頁）原頁文字層，確認新文化運動背景及1915年起始時間，尚未核對教材原頁版面。另有中研院歷史研究支持1921年期刊轉型。答案已交叉確認，納入 PM-01 批次追蹤。</caption>
+
+--- user ---
+20@錯題C → B
+
+--- assistant ---
+## 第20題｜地理：澳洲的產業與國際貿易
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C．日本</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B．澳洲</title>
+  </box>
+</row>
+
+### 一、原題
+
+中國因某國堅持國際社會應針對新型冠狀病毒疫情的源頭進行調查，而與該國發生貿易衝突。由於該國出口貿易嚴重依賴中國市場，因此中國自2020年起展開對該國煤炭、鐵礦、葡萄酒和牛肉等一系列產品的進口禁令，欲藉此打擊該國的出口貿易及經濟。依上述判斷，中國採取進口禁令的國家最可能為下列何者？
+
+(A) 印尼　(B) 澳洲  
+(C) 日本　(D) 紐西蘭
+
+### 二、核心觀念
+
+本題即使不知道2020年的國際新聞，也可以利用各國的**主要出口商品**判斷答案。
+
+題幹中最有辨識力的線索是「煤炭＋鐵礦」，再搭配葡萄酒與牛肉，就能判斷為澳洲。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第20題｜地理：澳洲的產業與國際貿易
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C．日本</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B．澳洲</title>
+  </box>
+</row>
+
+### 一、原題
+
+中國因某國堅持國際社會應針對新型冠狀病毒疫情的源頭進行調查，而與該國發生貿易衝突。由於該國出口貿易嚴重依賴中國市場，因此中國自2020年起展開對該國煤炭、鐵礦、葡萄酒和牛肉等一系列產品的進口禁令，欲藉此打擊該國的出口貿易及經濟。依上述判斷，中國採取進口禁令的國家最可能為下列何者？
+
+(A) 印尼　(B) 澳洲  
+(C) 日本　(D) 紐西蘭
+
+### 二、核心觀念
+
+本題即使不知道2020年的國際新聞，也可以利用各國的**主要出口商品**判斷答案。
+
+題幹中最有辨識力的線索是「煤炭＋鐵礦」，再搭配葡萄酒與牛肉，就能判斷為澳洲。
+
+### 三、精準圖解：澳洲出口商品的四大線索
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <AsyncImage query="Australia Queensland open pit black coal mine" aspectRatio="16:9"/>
+      **煤炭**
+      <caption>東部礦產資源豐富</caption>
+    </grid-item>
+    <grid-item>
+      <AsyncImage query="Western Australia Pilbara red iron ore open pit mine" aspectRatio="16:9"/>
+      **鐵礦**
+      <caption>西部重要礦產資源</caption>
+    </grid-item>
+    <grid-item>
+      <AsyncImage query="South Australia Barossa Valley vineyard grapes" aspectRatio="16:9"/>
+      **葡萄酒**
+      <caption>南部適合葡萄栽培</caption>
+    </grid-item>
+    <grid-item>
+      <AsyncImage query="Australian extensive cattle ranch beef cattle grassland" aspectRatio="16:9"/>
+      **牛肉**
+      <caption>大規模農牧業</caption>
+    </grid-item>
+  </grid>
+  <divider/>
+  <box align="center" gap={1}>
+    <text weight="medium">礦產豐富＋農牧業發達</text>
+    <icon name="arrow-down" color="secondary"/>
+    <title size="xl" color="success">🇦🇺 澳洲</title>
+  </box>
+</card>
+
+### 四、四選一選項辨析
+
+| 國家 | 代表性出口商品 | 判斷 |
+|---|---|---|
+| A．印尼 | 煤炭、棕櫚油、鎳 | 商品組合不符 |
+| B．澳洲 | 鐵礦、煤炭、牛肉、小麥、葡萄酒 | <text color="success">符合題意</text> |
+| C．日本 | 汽車、機械、電子產品 | 以工業製品為主 |
+| D．紐西蘭 | 乳製品、羊肉、牛肉、奇異果 | 農牧業符合，但礦產線索不符 |
+
+### 五、C 與 B 的決勝差異
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="Japanese automobile manufacturing factory robotic assembly line" aspectRatio="4:3"/>
+    <text color="danger" weight="medium">🇯🇵 C．日本</text>
+    <text size="sm">礦產資源相對不足</text>
+    <text size="sm">進口原料</text>
+    <icon name="arrow-down" color="secondary"/>
+    **出口工業製品**
+    <caption>汽車、機械</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="Australia Port Hedland iron ore bulk carrier loading mineral exports" aspectRatio="4:3"/>
+    <text color="success" weight="medium">🇦🇺 B．澳洲</text>
+    <text size="sm">礦產資源豐富</text>
+    <text size="sm">開採天然資源</text>
+    <icon name="arrow-down" color="secondary"/>
+    **出口礦產及農牧產品**
+    <caption>鐵礦、煤炭、牛肉</caption>
+  </grid-item>
+</grid>
+
+**可能錯因：**孩子可能只注意到中國與其他國家的貿易衝突，沒有利用出口商品辨識國家的產業特色。由於缺少作答過程，暫不判定實際錯因。
+
+### 六、亞洲與大洋洲產業速記表
+
+| 國家 | 會考重要產業關鍵詞 |
+|---|---|
+| 🇯🇵 日本 | 汽車、機械、進口原料 |
+| 🇰🇷 南韓 | 半導體、汽車、造船 |
+| 🇹🇼 臺灣 | 半導體、電子資訊 |
+| 🇮🇩 印尼 | 棕櫚油、煤炭、鎳 |
+| 🇲🇾 馬來西亞 | 棕櫚油、電子產業 |
+| 🇹🇭 泰國 | 稻米、橡膠 |
+| 🇦🇺 澳洲 | **鐵礦、煤炭、羊毛、牛肉** |
+| 🇳🇿 紐西蘭 | 乳製品、羊肉、奇異果 |
+
+### 七、5 秒解題入口
+
+- 煤炭＋鐵礦＋農牧業 → 澳洲
+- 牛羊＋乳製品 → 紐西蘭
+- 汽車＋機械＋進口原料 → 日本
+
+**一眼記住：澳洲賣資源，日本賣工業製品，紐西蘭以農牧產品聞名。**
+
+---
+
+### 教材查證與品質稽核
+
+<row align="start">
+  <icon name="book-open" color="success" size="xl"/>
+  <box flex={1} gap={1}>
+    **教材證據已取得**
+    <text size="sm">《115國中地理3上課本》</text>
+    <text size="sm">第5課〈大洋洲〉第69頁（PDF第10頁）</text>
+    <text size="sm">確認澳洲礦產資源豐富，鐵礦為重要出口商品，農牧業亦相當發達。</text>
+    <caption>已核對原頁文字層，尚未核對原頁版面。</caption>
+  </box>
+</row>
+
+<row align="start">
+  <icon name="alert-triangle" color="warning" size="xl"/>
+  <box flex={1} gap={1}>
+    **原題存在時事敘述瑕疵**
+    澳洲國會資料顯示，2020年中國確實對澳洲煤炭、葡萄酒、牛肉等商品採取貿易限制，但鐵礦並未受到同類制裁，當時鐵礦出口反而增加。<Cite refs={["turn857149search3","turn857149search4"]}/>
+    <text size="sm">此瑕疵不影響本題正解 B，但不應讓孩子記住錯誤的歷史事實。</text>
+  </box>
+</row>
+
+<caption>PM-01 追蹤觀念：國家與代表性出口商品的連結。答案已核對，題幹瑕疵已標記；學生掌握程度待後續獨立作答驗證。</caption>
+
+--- assistant ---
+### 三、精準圖解：澳洲出口商品的四大線索
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <AsyncImage query="Australia Queensland open pit black coal mine" aspectRatio="16:9"/>
+      **煤炭**
+      <caption>東部礦產資源豐富</caption>
+    </grid-item>
+    <grid-item>
+      <AsyncImage query="Western Australia Pilbara red iron ore open pit mine" aspectRatio="16:9"/>
+      **鐵礦**
+      <caption>西部重要礦產資源</caption>
+    </grid-item>
+    <grid-item>
+      <AsyncImage query="South Australia Barossa Valley vineyard grapes" aspectRatio="16:9"/>
+      **葡萄酒**
+      <caption>南部適合葡萄栽培</caption>
+    </grid-item>
+    <grid-item>
+      <AsyncImage query="Australian extensive cattle ranch beef cattle grassland" aspectRatio="16:9"/>
+      **牛肉**
+      <caption>大規模農牧業</caption>
+    </grid-item>
+  </grid>
+  <divider/>
+  <box align="center" gap={1}>
+    <text weight="medium">礦產豐富＋農牧業發達</text>
+    <icon name="arrow-down" color="secondary"/>
+    <title size="xl" color="success">🇦🇺 澳洲</title>
+  </box>
+</card>
+
+### 四、四選一選項辨析
+
+| 國家 | 代表性出口商品 | 判斷 |
+|---|---|---|
+| A．印尼 | 煤炭、棕櫚油、鎳 | 商品組合不符 |
+| B．澳洲 | 鐵礦、煤炭、牛肉、小麥、葡萄酒 | <text color="success">符合題意</text> |
+| C．日本 | 汽車、機械、電子產品 | 以工業製品為主 |
+| D．紐西蘭 | 乳製品、羊肉、牛肉、奇異果 | 農牧業符合，但礦產線索不符 |
+
+### 五、C 與 B 的決勝差異
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <AsyncImage query="Japanese automobile manufacturing factory robotic assembly line" aspectRatio="4:3"/>
+    <text color="danger" weight="medium">🇯🇵 C．日本</text>
+    <text size="sm">礦產資源相對不足</text>
+    <text size="sm">進口原料</text>
+    <icon name="arrow-down" color="secondary"/>
+    **出口工業製品**
+    <caption>汽車、機械</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="Australia Port Hedland iron ore bulk carrier loading mineral exports" aspectRatio="4:3"/>
+    <text color="success" weight="medium">🇦🇺 B．澳洲</text>
+    <text size="sm">礦產資源豐富</text>
+    <text size="sm">開採天然資源</text>
+    <icon name="arrow-down" color="secondary"/>
+    **出口礦產及農牧產品**
+    <caption>鐵礦、煤炭、牛肉</caption>
+  </grid-item>
+</grid>
+
+**可能錯因：**孩子可能只注意到中國與其他國家的貿易衝突，沒有利用出口商品辨識國家的產業特色。由於缺少作答過程，暫不判定實際錯因。
+
+### 六、亞洲與大洋洲產業速記表
+
+| 國家 | 會考重要產業關鍵詞 |
+|---|---|
+| 🇯🇵 日本 | 汽車、機械、進口原料 |
+| 🇰🇷 南韓 | 半導體、汽車、造船 |
+| 🇹🇼 臺灣 | 半導體、電子資訊 |
+| 🇮🇩 印尼 | 棕櫚油、煤炭、鎳 |
+| 🇲🇾 馬來西亞 | 棕櫚油、電子產業 |
+| 🇹🇭 泰國 | 稻米、橡膠 |
+| 🇦🇺 澳洲 | **鐵礦、煤炭、羊毛、牛肉** |
+| 🇳🇿 紐西蘭 | 乳製品、羊肉、奇異果 |
+
+### 七、5 秒解題入口
+
+- 煤炭＋鐵礦＋農牧業 → 澳洲
+- 牛羊＋乳製品 → 紐西蘭
+- 汽車＋機械＋進口原料 → 日本
+
+**一眼記住：澳洲賣資源，日本賣工業製品，紐西蘭以農牧產品聞名。**
+
+---
+
+### 教材查證與品質稽核
+
+<row align="start">
+  <icon name="book-open" color="success" size="xl"/>
+  <box flex={1} gap={1}>
+    **教材證據已取得**
+    <text size="sm">《115國中地理3上課本》</text>
+    <text size="sm">第5課〈大洋洲〉第69頁（PDF第10頁）</text>
+    <text size="sm">確認澳洲礦產資源豐富，鐵礦為重要出口商品，農牧業亦相當發達。</text>
+    <caption>已核對原頁文字層，尚未核對原頁版面。</caption>
+  </box>
+</row>
+
+<row align="start">
+  <icon name="alert-triangle" color="warning" size="xl"/>
+  <box flex={1} gap={1}>
+    **原題存在時事敘述瑕疵**
+    澳洲國會資料顯示，2020年中國確實對澳洲煤炭、葡萄酒、牛肉等商品採取貿易限制，但鐵礦並未受到同類制裁，當時鐵礦出口反而增加。<Cite refs={["turn857149search3","turn857149search4"]}/>
+    <text size="sm">此瑕疵不影響本題正解 B，但不應讓孩子記住錯誤的歷史事實。</text>
+  </box>
+</row>
+
+<caption>PM-01 追蹤觀念：國家與代表性出口商品的連結。答案已核對，題幹瑕疵已標記；學生掌握程度待後續獨立作答驗證。</caption>
+
+--- user ---
+35@錯題B → D
+
+--- assistant ---
+## 第35題｜歷史：明代朝貢體制
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">B．唐代</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D．明代</title>
+  </box>
+</row>
+
+### 一、原題
+
+表（七）是某書中分析中國古代某種對外關係模式的優點。根據表中內容判斷，此種模式應為下列哪一時期所採取的對外政策？
+
+| 優點 | 說明 |
+|---|---|
+| 安全保障 | 以中國為中心，透過冊封方式，與周邊國家建立友善往來關係，以保障國家安全 |
+| 外交優勢 | 中國的派外使節可以為朝廷蒐集情報，幫助了解各國資源 |
+| 貿易往來 | 來到中國的外國使節因藉進貢的名義通商，雙方互惠交流 |
+
+(A) 秦代　(B) 唐代  
+(C) 宋代　(D) 明代
+
+### 二、核心觀念
+
+本題有三個重要線索：
+
+- **冊封：**中國皇帝授予外國統治者封號。
+- **進貢：**外國派遣使節攜帶貢品前往中國。
+- **通商：**藉由朝貢進行官方貿易。
+
+三項線索結合，就是明代課程中強調的**朝貢體制與朝貢貿易**。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第35題｜歷史：明代朝貢體制
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">B．唐代</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D．明代</title>
+  </box>
+</row>
+
+### 一、原題
+
+表（七）是某書中分析中國古代某種對外關係模式的優點。根據表中內容判斷，此種模式應為下列哪一時期所採取的對外政策？
+
+| 優點 | 說明 |
+|---|---|
+| 安全保障 | 以中國為中心，透過冊封方式，與周邊國家建立友善往來關係，以保障國家安全 |
+| 外交優勢 | 中國的派外使節可以為朝廷蒐集情報，幫助了解各國資源 |
+| 貿易往來 | 來到中國的外國使節因藉進貢的名義通商，雙方互惠交流 |
+
+(A) 秦代　(B) 唐代  
+(C) 宋代　(D) 明代
+
+### 二、核心觀念
+
+本題有三個重要線索：
+
+- **冊封：**中國皇帝授予外國統治者封號。
+- **進貢：**外國派遣使節攜帶貢品前往中國。
+- **通商：**藉由朝貢進行官方貿易。
+
+三項線索結合，就是明代課程中強調的**朝貢體制與朝貢貿易**。
+
+### 三、精準圖解：朝貢體制如何運作？
+
+<card gap={2}>
+  <svg viewBox="0 0 340 245" width="100%">
+    <rect x="9" y="12" width="129" height="210" rx="10" fill="#eab308" fillOpacity="0.09" stroke="#ca8a04" strokeOpacity="0.5"/>
+    <rect x="202" y="12" width="129" height="210" rx="10" fill="#3b82f6" fillOpacity="0.08" stroke="#3b82f6" strokeOpacity="0.5"/>
+    <g stroke="#a16207" strokeWidth="1.4">
+      <path d="M24 83 Q74 74 74 47 Q74 74 124 83 L24 83Z" fill="#eab308"/>
+      <rect x="37" y="86" width="74" height="34" fill="#fef3c7"/>
+      <path d="M47 86 V120 M64 86 V120 M84 86 V120 M101 86 V120" strokeWidth="5"/>
+      <rect x="28" y="121" width="92" height="7" fill="#d6a561"/>
+    </g>
+    <g stroke="#2563eb" strokeWidth="1.5">
+      <path d="M217 115 Q266 125 316 115 L304 130 H230 Z" fill="#b78a59"/>
+      <path d="M266 47 V116 M240 59 V115 M292 69 V115" fill="none"/>
+      <path d="M266 48 L266 108 L226 108 Q245 76 266 48 Z" fill="#dbeafe"/>
+      <path d="M292 70 V110 H267 Q279 87 292 70Z" fill="#bfdbfe"/>
+    </g>
+    <g fill="currentColor" textAnchor="middle" fontSize="14" fontWeight="bold">
+      <text x="74" y="35">明朝皇帝</text>
+      <text x="266" y="35">周邊國家</text>
+    </g>
+    <path d="M208 151 H129" stroke="#2563eb" strokeWidth="2.5"/>
+    <path d="M138 145 L127 151 L138 157" fill="none" stroke="#2563eb" strokeWidth="2.5"/>
+    <text x="170" y="141" fontSize="12" fontWeight="bold" fill="#2563eb" textAnchor="middle">進貢</text>
+    <path d="M130 190 H210" stroke="#b45309" strokeWidth="2.5"/>
+    <path d="M200 184 L211 190 L200 196" fill="none" stroke="#b45309" strokeWidth="2.5"/>
+    <text x="170" y="180" fontSize="12" fontWeight="bold" fill="#b45309" textAnchor="middle">冊封、賞賜</text>
+    <g fill="currentColor" fontSize="12" textAnchor="middle">
+      <text x="73" y="155">維護天朝地位</text>
+      <text x="73" y="174">建立外交關係</text>
+      <text x="73" y="193">維護國家安全</text>
+      <text x="267" y="155">取得通商機會</text>
+      <text x="267" y="174">獲得皇帝賞賜</text>
+      <text x="267" y="193">取得政治承認</text>
+    </g>
+    <text x="170" y="239" fontSize="13" fontWeight="bold" fill="#16a34a" textAnchor="middle">外交關係結合官方貿易</text>
+  </svg>
+  <divider/>
+  <row align="center">
+    <AsyncImage query="明成祖 鄭和下西洋 寶船 船隊 歷史插畫" aspectRatio="4:3" maxWidth="116px"/>
+    <box flex={1} gap={1}>
+      **代表事件：鄭和下西洋**
+      <text size="sm">明成祖派遣鄭和遠航，促進明朝與海外各國的朝貢貿易。</text>
+      <caption>1405～1433年，共七次遠航</caption>
+    </box>
+  </row>
+</card>
+
+### 四、四選一選項辨析
+
+| 朝代 | 對外關係與政策特色 | 判斷 |
+|---|---|---|
+| A．秦代 | 統一六國、抵禦匈奴 | 非本題重點 |
+| B．唐代 | 國際交流、冊封、朝貢、絲路貿易 | 部分符合 |
+| C．宋代 | 海上貿易、市舶司 | 以海外商貿發展為代表 |
+| D．明代 | 天朝體制、冊封、朝貢貿易、鄭和下西洋 | <text color="success">最符合課本描述</text> |
+
+### 五、B 與 D 的決勝差異
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box gap={1}>
+      <text color="danger" weight="medium">B．唐代</text>
+      **國際交流興盛**
+      - 絲路貿易
+      - 遣唐使
+      - 長安國際都市
+      - 冊封與朝貢
+    </box>
+  </grid-item>
+  <grid-item>
+    <box gap={1}>
+      <text color="success" weight="medium">D．明代</text>
+      **天朝與朝貢體制**
+      - 以中國為中心
+      - 冊封周邊國家
+      - 藉朝貢名義通商
+      - 鄭和下西洋
+    </box>
+  </grid-item>
+</grid>
+
+孩子選唐代，其實具有一定的歷史依據，因為唐代也有冊封及朝貢制度。
+
+但本題的決勝句是：
+
+**「外國使節藉進貢的名義通商。」**
+
+這與八上歷史課本「明清帝國與天朝體制」中的朝貢貿易描述高度吻合。
+
+可能錯因是未能區分一般國際交流與制度化朝貢貿易；缺少作答過程，尚不能確認。
+
+### 六、教材原文查證
+
+<box border radius="lg" padding={3} gap={1}>
+  <row>
+    <icon name="book-open" color="success" size="lg"/>
+    **八上歷史第106頁**
+  </row>
+  <caption>第4課〈明清帝國與天朝體制〉｜4-2 商貿活動的發展</caption>
+  「明清帝國以『天朝』自居，建立以中國為中心的世界觀，只有接受冊封的國家，才能以朝貢的名義到中國通商，稱為『朝貢貿易』。」
+  <divider/>
+  <text color="success" size="sm">與原題的冊封、進貢、通商三項線索完全對應。</text>
+</box>
+
+### 七、5 秒解題入口
+
+| 看到關鍵詞 | 優先聯想到 |
+|---|---|
+| 遣唐使、長安、絲路 | 唐代 |
+| 市舶司、海外商貿 | 宋代 |
+| 天朝、冊封、朝貢通商 | **明清時期** |
+| 鄭和下西洋 | **明代** |
+
+**短訂正：冊封＋進貢＋通商＝朝貢貿易，本題選明代。**
+
+---
+
+<caption>品質稽核：已取得《114國中歷史2上課本》第106頁（PDF第3頁）原頁文字層，尚未核對教材版面。唐代亦存在朝貢體制，因此本題的年代辨識具有一定歧義，但依國中教材脈絡，D 為最佳答案。已納入 PM-01 批次追蹤，不將此題直接認定為孩子歷史觀念完全錯誤。</caption>
+
+--- assistant ---
+### 三、精準圖解：朝貢體制如何運作？
+
+<card gap={2}>
+  <svg viewBox="0 0 340 245" width="100%">
+    <rect x="9" y="12" width="129" height="210" rx="10" fill="#eab308" fillOpacity="0.09" stroke="#ca8a04" strokeOpacity="0.5"/>
+    <rect x="202" y="12" width="129" height="210" rx="10" fill="#3b82f6" fillOpacity="0.08" stroke="#3b82f6" strokeOpacity="0.5"/>
+    <g stroke="#a16207" strokeWidth="1.4">
+      <path d="M24 83 Q74 74 74 47 Q74 74 124 83 L24 83Z" fill="#eab308"/>
+      <rect x="37" y="86" width="74" height="34" fill="#fef3c7"/>
+      <path d="M47 86 V120 M64 86 V120 M84 86 V120 M101 86 V120" strokeWidth="5"/>
+      <rect x="28" y="121" width="92" height="7" fill="#d6a561"/>
+    </g>
+    <g stroke="#2563eb" strokeWidth="1.5">
+      <path d="M217 115 Q266 125 316 115 L304 130 H230 Z" fill="#b78a59"/>
+      <path d="M266 47 V116 M240 59 V115 M292 69 V115" fill="none"/>
+      <path d="M266 48 L266 108 L226 108 Q245 76 266 48 Z" fill="#dbeafe"/>
+      <path d="M292 70 V110 H267 Q279 87 292 70Z" fill="#bfdbfe"/>
+    </g>
+    <g fill="currentColor" textAnchor="middle" fontSize="14" fontWeight="bold">
+      <text x="74" y="35">明朝皇帝</text>
+      <text x="266" y="35">周邊國家</text>
+    </g>
+    <path d="M208 151 H129" stroke="#2563eb" strokeWidth="2.5"/>
+    <path d="M138 145 L127 151 L138 157" fill="none" stroke="#2563eb" strokeWidth="2.5"/>
+    <text x="170" y="141" fontSize="12" fontWeight="bold" fill="#2563eb" textAnchor="middle">進貢</text>
+    <path d="M130 190 H210" stroke="#b45309" strokeWidth="2.5"/>
+    <path d="M200 184 L211 190 L200 196" fill="none" stroke="#b45309" strokeWidth="2.5"/>
+    <text x="170" y="180" fontSize="12" fontWeight="bold" fill="#b45309" textAnchor="middle">冊封、賞賜</text>
+    <g fill="currentColor" fontSize="12" textAnchor="middle">
+      <text x="73" y="155">維護天朝地位</text>
+      <text x="73" y="174">建立外交關係</text>
+      <text x="73" y="193">維護國家安全</text>
+      <text x="267" y="155">取得通商機會</text>
+      <text x="267" y="174">獲得皇帝賞賜</text>
+      <text x="267" y="193">取得政治承認</text>
+    </g>
+    <text x="170" y="239" fontSize="13" fontWeight="bold" fill="#16a34a" textAnchor="middle">外交關係結合官方貿易</text>
+  </svg>
+  <divider/>
+  <row align="center">
+    <AsyncImage query="明成祖 鄭和下西洋 寶船 船隊 歷史插畫" aspectRatio="4:3" maxWidth="116px"/>
+    <box flex={1} gap={1}>
+      **代表事件：鄭和下西洋**
+      <text size="sm">明成祖派遣鄭和遠航，促進明朝與海外各國的朝貢貿易。</text>
+      <caption>1405～1433年，共七次遠航</caption>
+    </box>
+  </row>
+</card>
+
+### 四、四選一選項辨析
+
+| 朝代 | 對外關係與政策特色 | 判斷 |
+|---|---|---|
+| A．秦代 | 統一六國、抵禦匈奴 | 非本題重點 |
+| B．唐代 | 國際交流、冊封、朝貢、絲路貿易 | 部分符合 |
+| C．宋代 | 海上貿易、市舶司 | 以海外商貿發展為代表 |
+| D．明代 | 天朝體制、冊封、朝貢貿易、鄭和下西洋 | <text color="success">最符合課本描述</text> |
+
+### 五、B 與 D 的決勝差異
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box gap={1}>
+      <text color="danger" weight="medium">B．唐代</text>
+      **國際交流興盛**
+      - 絲路貿易
+      - 遣唐使
+      - 長安國際都市
+      - 冊封與朝貢
+    </box>
+  </grid-item>
+  <grid-item>
+    <box gap={1}>
+      <text color="success" weight="medium">D．明代</text>
+      **天朝與朝貢體制**
+      - 以中國為中心
+      - 冊封周邊國家
+      - 藉朝貢名義通商
+      - 鄭和下西洋
+    </box>
+  </grid-item>
+</grid>
+
+孩子選唐代，其實具有一定的歷史依據，因為唐代也有冊封及朝貢制度。
+
+但本題的決勝句是：
+
+**「外國使節藉進貢的名義通商。」**
+
+這與八上歷史課本「明清帝國與天朝體制」中的朝貢貿易描述高度吻合。
+
+可能錯因是未能區分一般國際交流與制度化朝貢貿易；缺少作答過程，尚不能確認。
+
+### 六、教材原文查證
+
+<box border radius="lg" padding={3} gap={1}>
+  <row>
+    <icon name="book-open" color="success" size="lg"/>
+    **八上歷史第106頁**
+  </row>
+  <caption>第4課〈明清帝國與天朝體制〉｜4-2 商貿活動的發展</caption>
+  「明清帝國以『天朝』自居，建立以中國為中心的世界觀，只有接受冊封的國家，才能以朝貢的名義到中國通商，稱為『朝貢貿易』。」
+  <divider/>
+  <text color="success" size="sm">與原題的冊封、進貢、通商三項線索完全對應。</text>
+</box>
+
+### 七、5 秒解題入口
+
+| 看到關鍵詞 | 優先聯想到 |
+|---|---|
+| 遣唐使、長安、絲路 | 唐代 |
+| 市舶司、海外商貿 | 宋代 |
+| 天朝、冊封、朝貢通商 | **明清時期** |
+| 鄭和下西洋 | **明代** |
+
+**短訂正：冊封＋進貢＋通商＝朝貢貿易，本題選明代。**
+
+---
+
+<caption>品質稽核：已取得《114國中歷史2上課本》第106頁（PDF第3頁）原頁文字層，尚未核對教材版面。唐代亦存在朝貢體制，因此本題的年代辨識具有一定歧義，但依國中教材脈絡，D 為最佳答案。已納入 PM-01 批次追蹤，不將此題直接認定為孩子歷史觀念完全錯誤。</caption>
+
+--- user ---
+40@錯題A → D
+
+--- assistant ---
+## 第40題｜公民：地方政府的組成與職權
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">A．縣議會</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D．直轄市</title>
+  </box>
+</row>
+
+### 一、原題
+
+圖（十一）為我國某地方政府機關開會時的對話，根據圖中內容和地方政府組成、職權判斷，下列敘述何者最正確？
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      <text size="sm">本區人口劇增，區公所因設備老舊，早已不敷使用，盼重建區公所，負責研擬的區公所重建計畫案已完成，後續所需經費審核，懇請貴會通過。</text>
+      <row align="center">
+        <icon name="user-round" size="2xl" color="#2563eb"/>
+        **大智**
+      </row>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      <text size="sm">區公所重建案跟所需預算，我們會針對內容仔細審議後，在會議中決定是否通過。</text>
+      <row align="center">
+        <icon name="user-round" size="2xl" color="#d97706"/>
+        **佑昌**
+      </row>
+    </box>
+  </grid-item>
+</grid>
+
+(A) 圖中兩人對話內容可能出現在縣議會  
+(B) 佑昌應為行政機關首長負責編列經費  
+(C) 大智可能擔任市民代表監督政府施政  
+(D) 圖中的重建案所在地可能位於直轄市
+
+### 二、核心觀念
+
+本題同時考查兩個重要觀念：
+
+- **地方政府層級：**區公所隸屬於直轄市或市的行政體系，不是縣所轄的鄉、鎮、市公所。
+- **行政與立法分工：**行政機關研擬計畫、編列預算；立法機關審議預算、監督施政。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第40題｜公民：地方政府的組成與職權
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">A．縣議會</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D．直轄市</title>
+  </box>
+</row>
+
+### 一、原題
+
+圖（十一）為我國某地方政府機關開會時的對話，根據圖中內容和地方政府組成、職權判斷，下列敘述何者最正確？
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      <text size="sm">本區人口劇增，區公所因設備老舊，早已不敷使用，盼重建區公所，負責研擬的區公所重建計畫案已完成，後續所需經費審核，懇請貴會通過。</text>
+      <row align="center">
+        <icon name="user-round" size="2xl" color="#2563eb"/>
+        **大智**
+      </row>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      <text size="sm">區公所重建案跟所需預算，我們會針對內容仔細審議後，在會議中決定是否通過。</text>
+      <row align="center">
+        <icon name="user-round" size="2xl" color="#d97706"/>
+        **佑昌**
+      </row>
+    </box>
+  </grid-item>
+</grid>
+
+(A) 圖中兩人對話內容可能出現在縣議會  
+(B) 佑昌應為行政機關首長負責編列經費  
+(C) 大智可能擔任市民代表監督政府施政  
+(D) 圖中的重建案所在地可能位於直轄市
+
+### 二、核心觀念
+
+本題同時考查兩個重要觀念：
+
+- **地方政府層級：**區公所隸屬於直轄市或市的行政體系，不是縣所轄的鄉、鎮、市公所。
+- **行政與立法分工：**行政機關研擬計畫、編列預算；立法機關審議預算、監督施政。
+
+### 三、精準圖解：誰提案？誰審查？
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 145 105" width="100%">
+          <path d="M14 32 L72 7 L131 32 Z" fill="#60a5fa" stroke="#2563eb" strokeWidth="1.5"/>
+          <rect x="23" y="33" width="99" height="62" rx="2" fill="#dbeafe" stroke="#2563eb" strokeWidth="1.5"/>
+          {#each [34,64,94] as x}
+            <rect x={x} y="43" width="17" height="19" fill="#93c5fd" stroke="#2563eb"/>
+          {/each}
+          <rect x="59" y="71" width="27" height="24" fill="#2563eb"/>
+          <path d="M13 96 H132" stroke="#2563eb" strokeWidth="3"/>
+        </svg>
+        <text color="#2563eb" weight="medium">行政機關</text>
+        **大智**
+        <caption>研擬重建計畫</caption>
+        <caption>編列所需預算</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 145 105" width="100%">
+          <path d="M15 32 L72 8 L130 32 Z" fill="#fbbf24" stroke="#b45309" strokeWidth="1.5"/>
+          <rect x="20" y="34" width="105" height="59" fill="#fef3c7" stroke="#b45309"/>
+          {#each [31,54,78,102] as x}
+            <rect x={x} y="39" width="11" height="48" fill="#fcd34d" stroke="#b45309"/>
+          {/each}
+          <path d="M12 94 H133 M8 99 H137" stroke="#b45309" strokeWidth="3"/>
+        </svg>
+        <text color="#d97706" weight="medium">立法機關</text>
+        **佑昌**
+        <caption>審議重建計畫及預算</caption>
+        <caption>監督政府施政</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <svg viewBox="0 0 320 92" width="100%">
+    <rect x="5" y="10" width="104" height="68" rx="7" fill="#3b82f6" fillOpacity="0.1" stroke="#2563eb"/>
+    <rect x="211" y="10" width="104" height="68" rx="7" fill="#f59e0b" fillOpacity="0.1" stroke="#d97706"/>
+    <g fill="currentColor" textAnchor="middle" fontSize="13">
+      <text x="57" y="37" fontWeight="bold">市政府</text>
+      <text x="57" y="57">編列預算</text>
+      <text x="263" y="37" fontWeight="bold">市議會</text>
+      <text x="263" y="57">議決預算</text>
+    </g>
+    <path d="M116 29 H202 L194 23 M202 29 L194 35" fill="none" stroke="#2563eb" strokeWidth="2"/>
+    <text x="160" y="21" fill="#2563eb" textAnchor="middle" fontSize="11">提出預算</text>
+    <path d="M202 65 H116 L124 59 M116 65 L124 71" fill="none" stroke="#d97706" strokeWidth="2"/>
+    <text x="160" y="56" fill="#d97706" textAnchor="middle" fontSize="11">審議監督</text>
+  </svg>
+</card>
+
+### 四、地方政府層級比較表
+
+這題最重要的是看見「區公所」，就要知道它可能屬於哪一種地方政府。
+
+| 行政區 | 行政機關 | 立法機關 |
+|---|---|---|
+| 直轄市 | 市政府 | 市議會 |
+| 縣 | 縣政府 | 縣議會 |
+| 市（省轄市） | 市政府 | 市議會 |
+| 鄉、鎮、縣轄市 | 公所 | 民代表會 |
+| 一般區 | 區公所 | 無獨立立法機關 |
+| 直轄市山地原住民區 | 區公所 | 區民代表會 |
+
+依《地方制度法》第3條，直轄市及市均劃分為區；縣則劃分為鄉、鎮、縣轄市。<Cite refs={["turn757097search0","turn757097search1"]}/>
+
+### 五、四選一選項辨析
+
+| 選項 | 判斷原因 |
+|---|---|
+| A | ❌ 縣下設鄉、鎮、縣轄市，不是區 |
+| B | ❌ 佑昌負責審議預算，屬於立法機關 |
+| C | ❌ 大智負責研擬計畫，屬於行政機關 |
+| D | ✅ 直轄市設有區公所，符合題意 |
+
+### 六、A 與 D 的決勝差異
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <text color="danger" weight="medium">A．縣</text>
+        <box border radius="md" padding={2} width="100%" align="center">新竹縣</box>
+        <icon name="arrow-down" color="secondary"/>
+        <box border radius="md" padding={2} width="100%" align="center">竹北市</box>
+        <icon name="arrow-down" color="secondary"/>
+        <box border radius="md" padding={2} width="100%" align="center">竹北市公所</box>
+        <caption>不是區公所</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <text color="success" weight="medium">D．直轄市</text>
+        <box border radius="md" padding={2} width="100%" align="center">新北市</box>
+        <icon name="arrow-down" color="secondary"/>
+        <box border radius="md" padding={2} width="100%" align="center">板橋區</box>
+        <icon name="arrow-down" color="secondary"/>
+        <box border={{size:1,color:"#16a34a"}} radius="md" padding={2} width="100%" align="center">
+          <text color="success" weight="medium">板橋區公所</text>
+        </box>
+        <caption>符合題意</caption>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+### 七、孩子的錯因與學習弱點
+
+原卷上 B、C 選項有刪除痕跡，可能已經排除行政與立法職權錯置的選項，最後在 A、D 之間判斷失誤。不過，仍需孩子確認才能認定為實際的二選一過程。
+
+這題與之前訂正過的板橋區、竹北市、新竹市及和平區行政層級題目屬於相關考點。
+
+**建議列為優先追蹤觀念：地方行政區名稱與地方自治層級的對應。** 目前尚不能判定為補救通過後的重複犯錯。
+
+### 八、5 秒解題入口
+
+- 看見「區公所」→ 直轄市或市。
+- 看見「編列預算」→ 行政機關。
+- 看見「審議預算」→ 立法機關。
+
+**一眼記住：行政編預算，立法審預算；縣下有鄉鎮市，直轄市及市下有區。**
+
+---
+
+<caption>教材查證：已取得《114國中公民2上課本》第5課〈我國的地方政府〉第182、183頁（PDF第7、8頁）原頁文字層，尚未核對教材版面；另以全國法規資料庫《地方制度法》交叉確認。答案 D 已確認，納入 PM-01 批次追蹤。</caption>
+
+<MemoryCite />
+
+--- assistant ---
+### 三、精準圖解：誰提案？誰審查？
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 145 105" width="100%">
+          <path d="M14 32 L72 7 L131 32 Z" fill="#60a5fa" stroke="#2563eb" strokeWidth="1.5"/>
+          <rect x="23" y="33" width="99" height="62" rx="2" fill="#dbeafe" stroke="#2563eb" strokeWidth="1.5"/>
+          {#each [34,64,94] as x}
+            <rect x={x} y="43" width="17" height="19" fill="#93c5fd" stroke="#2563eb"/>
+          {/each}
+          <rect x="59" y="71" width="27" height="24" fill="#2563eb"/>
+          <path d="M13 96 H132" stroke="#2563eb" strokeWidth="3"/>
+        </svg>
+        <text color="#2563eb" weight="medium">行政機關</text>
+        **大智**
+        <caption>研擬重建計畫</caption>
+        <caption>編列所需預算</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 145 105" width="100%">
+          <path d="M15 32 L72 8 L130 32 Z" fill="#fbbf24" stroke="#b45309" strokeWidth="1.5"/>
+          <rect x="20" y="34" width="105" height="59" fill="#fef3c7" stroke="#b45309"/>
+          {#each [31,54,78,102] as x}
+            <rect x={x} y="39" width="11" height="48" fill="#fcd34d" stroke="#b45309"/>
+          {/each}
+          <path d="M12 94 H133 M8 99 H137" stroke="#b45309" strokeWidth="3"/>
+        </svg>
+        <text color="#d97706" weight="medium">立法機關</text>
+        **佑昌**
+        <caption>審議重建計畫及預算</caption>
+        <caption>監督政府施政</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <svg viewBox="0 0 320 92" width="100%">
+    <rect x="5" y="10" width="104" height="68" rx="7" fill="#3b82f6" fillOpacity="0.1" stroke="#2563eb"/>
+    <rect x="211" y="10" width="104" height="68" rx="7" fill="#f59e0b" fillOpacity="0.1" stroke="#d97706"/>
+    <g fill="currentColor" textAnchor="middle" fontSize="13">
+      <text x="57" y="37" fontWeight="bold">市政府</text>
+      <text x="57" y="57">編列預算</text>
+      <text x="263" y="37" fontWeight="bold">市議會</text>
+      <text x="263" y="57">議決預算</text>
+    </g>
+    <path d="M116 29 H202 L194 23 M202 29 L194 35" fill="none" stroke="#2563eb" strokeWidth="2"/>
+    <text x="160" y="21" fill="#2563eb" textAnchor="middle" fontSize="11">提出預算</text>
+    <path d="M202 65 H116 L124 59 M116 65 L124 71" fill="none" stroke="#d97706" strokeWidth="2"/>
+    <text x="160" y="56" fill="#d97706" textAnchor="middle" fontSize="11">審議監督</text>
+  </svg>
+</card>
+
+### 四、地方政府層級比較表
+
+這題最重要的是看見「區公所」，就要知道它可能屬於哪一種地方政府。
+
+| 行政區 | 行政機關 | 立法機關 |
+|---|---|---|
+| 直轄市 | 市政府 | 市議會 |
+| 縣 | 縣政府 | 縣議會 |
+| 市（省轄市） | 市政府 | 市議會 |
+| 鄉、鎮、縣轄市 | 公所 | 民代表會 |
+| 一般區 | 區公所 | 無獨立立法機關 |
+| 直轄市山地原住民區 | 區公所 | 區民代表會 |
+
+依《地方制度法》第3條，直轄市及市均劃分為區；縣則劃分為鄉、鎮、縣轄市。<Cite refs={["turn757097search0","turn757097search1"]}/>
+
+### 五、四選一選項辨析
+
+| 選項 | 判斷原因 |
+|---|---|
+| A | ❌ 縣下設鄉、鎮、縣轄市，不是區 |
+| B | ❌ 佑昌負責審議預算，屬於立法機關 |
+| C | ❌ 大智負責研擬計畫，屬於行政機關 |
+| D | ✅ 直轄市設有區公所，符合題意 |
+
+### 六、A 與 D 的決勝差異
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <text color="danger" weight="medium">A．縣</text>
+        <box border radius="md" padding={2} width="100%" align="center">新竹縣</box>
+        <icon name="arrow-down" color="secondary"/>
+        <box border radius="md" padding={2} width="100%" align="center">竹北市</box>
+        <icon name="arrow-down" color="secondary"/>
+        <box border radius="md" padding={2} width="100%" align="center">竹北市公所</box>
+        <caption>不是區公所</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <text color="success" weight="medium">D．直轄市</text>
+        <box border radius="md" padding={2} width="100%" align="center">新北市</box>
+        <icon name="arrow-down" color="secondary"/>
+        <box border radius="md" padding={2} width="100%" align="center">板橋區</box>
+        <icon name="arrow-down" color="secondary"/>
+        <box border={{size:1,color:"#16a34a"}} radius="md" padding={2} width="100%" align="center">
+          <text color="success" weight="medium">板橋區公所</text>
+        </box>
+        <caption>符合題意</caption>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+### 七、孩子的錯因與學習弱點
+
+原卷上 B、C 選項有刪除痕跡，可能已經排除行政與立法職權錯置的選項，最後在 A、D 之間判斷失誤。不過，仍需孩子確認才能認定為實際的二選一過程。
+
+這題與之前訂正過的板橋區、竹北市、新竹市及和平區行政層級題目屬於相關考點。
+
+**建議列為優先追蹤觀念：地方行政區名稱與地方自治層級的對應。** 目前尚不能判定為補救通過後的重複犯錯。
+
+### 八、5 秒解題入口
+
+- 看見「區公所」→ 直轄市或市。
+- 看見「編列預算」→ 行政機關。
+- 看見「審議預算」→ 立法機關。
+
+**一眼記住：行政編預算，立法審預算；縣下有鄉鎮市，直轄市及市下有區。**
+
+---
+
+<caption>教材查證：已取得《114國中公民2上課本》第5課〈我國的地方政府〉第182、183頁（PDF第7、8頁）原頁文字層，尚未核對教材版面；另以全國法規資料庫《地方制度法》交叉確認。答案 D 已確認，納入 PM-01 批次追蹤。</caption>
+
+<MemoryCite />
+
+--- user ---
+45@錯題B → C
+
+--- assistant ---
+## 第45題｜地理：茄萣濕地的土地利用變遷
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">B．乙甲丙</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C．乙丙甲</title>
+  </box>
+</row>
+
+### 一、原題
+
+圖（十二）為清帝國時期至今日茄萣濕地及周邊地區地圖，依上文中茄萣濕地的土地利用變化說明判斷，甲～丙三張地圖依時間先後的排序應為下列何者？
+
+(A) 甲乙丙  
+(B) 乙甲丙  
+(C) 乙丙甲  
+(D) 丙乙甲
+
+### 二、核心觀念
+
+這題考的是**同一地區在不同時期的土地利用變化**，需要觀察地圖上的地名、圖例及人為開發設施，而不是單憑水域面積大小判斷年代。
+
+本題最重要的辨識線索是鹽田與濕地的先後順序。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第45題｜地理：茄萣濕地的土地利用變遷
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">B．乙甲丙</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C．乙丙甲</title>
+  </box>
+</row>
+
+### 一、原題
+
+圖（十二）為清帝國時期至今日茄萣濕地及周邊地區地圖，依上文中茄萣濕地的土地利用變化說明判斷，甲～丙三張地圖依時間先後的排序應為下列何者？
+
+(A) 甲乙丙  
+(B) 乙甲丙  
+(C) 乙丙甲  
+(D) 丙乙甲
+
+### 二、核心觀念
+
+這題考的是**同一地區在不同時期的土地利用變化**，需要觀察地圖上的地名、圖例及人為開發設施，而不是單憑水域面積大小判斷年代。
+
+本題最重要的辨識線索是鹽田與濕地的先後順序。
+
+### 三、原圖判讀與精準圖解
+
+<card gap={2}>
+  <row align="center">
+    <svg viewBox="0 0 105 94" width="105px">
+      <rect x="2" y="2" width="101" height="90" rx="5" fill="#86efac" fillOpacity="0.2" stroke="#64748b"/>
+      <path d="M24 7 Q65 1 68 27 Q95 39 76 61 Q64 86 29 76 Q5 58 23 38 Q10 24 24 7Z" fill="#7dd3fc" stroke="#0284c7"/>
+      <path d="M79 6 H97 V27 H79Z M81 69 H98 V85 H81Z" fill="#84cc16" fillOpacity="0.4" stroke="#65a30d"/>
+      <text x="48" y="49" textAnchor="middle" fontSize="13" fill="#075985">潟湖</text>
+    </svg>
+    <box flex={1} gap={1}>
+      <title size="lg">乙｜最早期</title>
+      **潟湖、稻田**
+      <text size="sm">保留大片水域，尚未出現竹滬鹽田及興達漁港。</text>
+    </box>
+  </row>
+  <row>
+    <box width="105px" align="center">
+      <icon name="arrow-down" color="secondary" size="xl"/>
+    </box>
+    <caption>人為開發、興建鹽田</caption>
+  </row>
+  <row align="center">
+    <svg viewBox="0 0 105 94" width="105px">
+      <rect x="2" y="2" width="101" height="90" rx="5" fill="#fef3c7" stroke="#64748b"/>
+      {#each [0,1,2,3] as i}
+        {#each [0,1,2] as j}
+          <rect x={9+i*19} y={9+j*20} width="16" height="17" fill="#cbd5e1" stroke="#64748b" strokeWidth="0.8"/>
+        {/each}
+      {/each}
+      <path d="M53 92 V74 H96 V48 H84 V67 H38 V92" fill="#7dd3fc" stroke="#0284c7"/>
+      <text x="45" y="40" textAnchor="middle" fontWeight="bold" fontSize="12" fill="#334155">鹽田</text>
+    </svg>
+    <box flex={1} gap={1}>
+      <title size="lg">丙｜開發時期</title>
+      **竹滬鹽田、魚塭、漁港**
+      <text size="sm">出現規則分布的鹽田及港口等人為設施。</text>
+    </box>
+  </row>
+  <row>
+    <box width="105px" align="center">
+      <icon name="arrow-down" color="secondary" size="xl"/>
+    </box>
+    <caption>停止曬鹽、低窪處積水</caption>
+  </row>
+  <row align="center">
+    <svg viewBox="0 0 105 94" width="105px">
+      <rect x="2" y="2" width="101" height="90" rx="5" fill="#dcfce7" stroke="#64748b"/>
+      <path d="M13 13 Q42 5 62 21 Q77 43 59 60 Q30 68 14 49Z" fill="#7dd3fc" stroke="#0284c7"/>
+      {#each [[15,21],[27,48],[63,22],[44,65],[17,77]] as p}
+        <path d={`M${p[0]} ${p[1]+8} v-12 m0 8 l-5 -6 m5 6 l5 -6`} stroke="#15803d" strokeWidth="2" fill="none"/>
+      {/each}
+      <path d="M29 29 Q34 22 39 29 Q44 22 49 29 M38 41 Q43 34 48 41 Q53 34 58 41" stroke="#334155" strokeWidth="1.8" fill="none"/>
+      <path d="M75 92 V60 H102" stroke="#0284c7" strokeWidth="13" fill="none"/>
+    </svg>
+    <box flex={1} gap={1}>
+      <title size="lg" color="success">甲｜現代</title>
+      **茄萣濕地、鳥類棲息地**
+      <text size="sm">原有鹽田轉變為具有生態保育價值的濕地。</text>
+    </box>
+  </row>
+  <divider/>
+  <title textAlign="center" size="xl" color="success">乙 → 丙 → 甲</title>
+  <caption textAlign="center">潟湖 → 鹽田 → 濕地（概念示意，非原題地圖重繪）</caption>
+</card>
+
+高雄市政府的地方歷史資料也證實，茄萣地區經歷了內海、魚塭與鹽田，最後成為野鳥棲息濕地的土地利用變遷。<Cite refs={["turn604219search4","turn604219search0","turn604219search1"]}/>
+
+### 四、四選一選項辨析
+
+| 選項 | 排列順序 | 判斷 |
+|---|---|---|
+| A | 甲→乙→丙 | 將現代濕地放在最早期 |
+| B | 乙→甲→丙 | 鹽田與現代濕地順序顛倒 |
+| C | 乙→丙→甲 | <text color="success">正確</text> |
+| D | 丙→乙→甲 | 鹽田與早期潟湖順序顛倒 |
+
+### 五、B 與 C 的決勝差異
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box align="center" gap={1}>
+      <text color="danger" weight="medium">誤選 B</text>
+      潟湖（乙）
+      <icon name="arrow-down" color="secondary"/>
+      濕地（甲）
+      <icon name="arrow-down" color="secondary"/>
+      鹽田（丙）
+      <text color="danger" size="sm">✕ 開發與保育順序顛倒</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box align="center" gap={1}>
+      <text color="success" weight="medium">正解 C</text>
+      潟湖（乙）
+      <icon name="arrow-down" color="secondary"/>
+      鹽田（丙）
+      <icon name="arrow-down" color="secondary"/>
+      濕地（甲）
+      <text color="success" size="sm">✓ 符合當地發展歷史</text>
+    </box>
+  </grid-item>
+</grid>
+
+孩子選 B，代表排列中最早期的乙圖位置正確，但甲、丙的先後順序錯置。可能沒有注意到**現在的茄萣濕地，前身就是竹滬鹽田**。
+
+因為沒有完整作答過程，尚不能確認實際錯因。
+
+### 六、5 秒解題入口
+
+遇到歷史地圖排序題，優先觀察：
+
+1. 早期自然地景。
+2. 人為開發設施。
+3. 後期土地利用轉型。
+
+本題只要抓住「竹滬鹽田」與「茄萣濕地」兩個地名，就能分出丙、甲的先後順序。
+
+**一眼記住：先有潟湖，後有鹽田，廢曬後形成今日濕地。**
+
+---
+
+<caption>教材及品質稽核：唯讀教材庫未搜尋到茄萣濕地的對應課文，已改用高雄市政府、國家公園署及公視資料交叉查證。原題閱讀文章上半部未拍攝完整，但三張地圖與歷史資料均支持答案 C。本題圖號應為圖（十三），前述圖（十二）為誤植。納入 PM-01 批次追蹤：土地利用變遷與歷史地圖排序，掌握程度待驗證。</caption>
+
+--- assistant ---
+### 三、原圖判讀與精準圖解
+
+<card gap={2}>
+  <row align="center">
+    <svg viewBox="0 0 105 94" width="105px">
+      <rect x="2" y="2" width="101" height="90" rx="5" fill="#86efac" fillOpacity="0.2" stroke="#64748b"/>
+      <path d="M24 7 Q65 1 68 27 Q95 39 76 61 Q64 86 29 76 Q5 58 23 38 Q10 24 24 7Z" fill="#7dd3fc" stroke="#0284c7"/>
+      <path d="M79 6 H97 V27 H79Z M81 69 H98 V85 H81Z" fill="#84cc16" fillOpacity="0.4" stroke="#65a30d"/>
+      <text x="48" y="49" textAnchor="middle" fontSize="13" fill="#075985">潟湖</text>
+    </svg>
+    <box flex={1} gap={1}>
+      <title size="lg">乙｜最早期</title>
+      **潟湖、稻田**
+      <text size="sm">保留大片水域，尚未出現竹滬鹽田及興達漁港。</text>
+    </box>
+  </row>
+  <row>
+    <box width="105px" align="center">
+      <icon name="arrow-down" color="secondary" size="xl"/>
+    </box>
+    <caption>人為開發、興建鹽田</caption>
+  </row>
+  <row align="center">
+    <svg viewBox="0 0 105 94" width="105px">
+      <rect x="2" y="2" width="101" height="90" rx="5" fill="#fef3c7" stroke="#64748b"/>
+      {#each [0,1,2,3] as i}
+        {#each [0,1,2] as j}
+          <rect x={9+i*19} y={9+j*20} width="16" height="17" fill="#cbd5e1" stroke="#64748b" strokeWidth="0.8"/>
+        {/each}
+      {/each}
+      <path d="M53 92 V74 H96 V48 H84 V67 H38 V92" fill="#7dd3fc" stroke="#0284c7"/>
+      <text x="45" y="40" textAnchor="middle" fontWeight="bold" fontSize="12" fill="#334155">鹽田</text>
+    </svg>
+    <box flex={1} gap={1}>
+      <title size="lg">丙｜開發時期</title>
+      **竹滬鹽田、魚塭、漁港**
+      <text size="sm">出現規則分布的鹽田及港口等人為設施。</text>
+    </box>
+  </row>
+  <row>
+    <box width="105px" align="center">
+      <icon name="arrow-down" color="secondary" size="xl"/>
+    </box>
+    <caption>停止曬鹽、低窪處積水</caption>
+  </row>
+  <row align="center">
+    <svg viewBox="0 0 105 94" width="105px">
+      <rect x="2" y="2" width="101" height="90" rx="5" fill="#dcfce7" stroke="#64748b"/>
+      <path d="M13 13 Q42 5 62 21 Q77 43 59 60 Q30 68 14 49Z" fill="#7dd3fc" stroke="#0284c7"/>
+      {#each [[15,21],[27,48],[63,22],[44,65],[17,77]] as p}
+        <path d={`M${p[0]} ${p[1]+8} v-12 m0 8 l-5 -6 m5 6 l5 -6`} stroke="#15803d" strokeWidth="2" fill="none"/>
+      {/each}
+      <path d="M29 29 Q34 22 39 29 Q44 22 49 29 M38 41 Q43 34 48 41 Q53 34 58 41" stroke="#334155" strokeWidth="1.8" fill="none"/>
+      <path d="M75 92 V60 H102" stroke="#0284c7" strokeWidth="13" fill="none"/>
+    </svg>
+    <box flex={1} gap={1}>
+      <title size="lg" color="success">甲｜現代</title>
+      **茄萣濕地、鳥類棲息地**
+      <text size="sm">原有鹽田轉變為具有生態保育價值的濕地。</text>
+    </box>
+  </row>
+  <divider/>
+  <title textAlign="center" size="xl" color="success">乙 → 丙 → 甲</title>
+  <caption textAlign="center">潟湖 → 鹽田 → 濕地（概念示意，非原題地圖重繪）</caption>
+</card>
+
+高雄市政府的地方歷史資料也證實，茄萣地區經歷了內海、魚塭與鹽田，最後成為野鳥棲息濕地的土地利用變遷。<Cite refs={["turn604219search4","turn604219search0","turn604219search1"]}/>
+
+### 四、四選一選項辨析
+
+| 選項 | 排列順序 | 判斷 |
+|---|---|---|
+| A | 甲→乙→丙 | 將現代濕地放在最早期 |
+| B | 乙→甲→丙 | 鹽田與現代濕地順序顛倒 |
+| C | 乙→丙→甲 | <text color="success">正確</text> |
+| D | 丙→乙→甲 | 鹽田與早期潟湖順序顛倒 |
+
+### 五、B 與 C 的決勝差異
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box align="center" gap={1}>
+      <text color="danger" weight="medium">誤選 B</text>
+      潟湖（乙）
+      <icon name="arrow-down" color="secondary"/>
+      濕地（甲）
+      <icon name="arrow-down" color="secondary"/>
+      鹽田（丙）
+      <text color="danger" size="sm">✕ 開發與保育順序顛倒</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box align="center" gap={1}>
+      <text color="success" weight="medium">正解 C</text>
+      潟湖（乙）
+      <icon name="arrow-down" color="secondary"/>
+      鹽田（丙）
+      <icon name="arrow-down" color="secondary"/>
+      濕地（甲）
+      <text color="success" size="sm">✓ 符合當地發展歷史</text>
+    </box>
+  </grid-item>
+</grid>
+
+孩子選 B，代表排列中最早期的乙圖位置正確，但甲、丙的先後順序錯置。可能沒有注意到**現在的茄萣濕地，前身就是竹滬鹽田**。
+
+因為沒有完整作答過程，尚不能確認實際錯因。
+
+### 六、5 秒解題入口
+
+遇到歷史地圖排序題，優先觀察：
+
+1. 早期自然地景。
+2. 人為開發設施。
+3. 後期土地利用轉型。
+
+本題只要抓住「竹滬鹽田」與「茄萣濕地」兩個地名，就能分出丙、甲的先後順序。
+
+**一眼記住：先有潟湖，後有鹽田，廢曬後形成今日濕地。**
+
+---
+
+<caption>教材及品質稽核：唯讀教材庫未搜尋到茄萣濕地的對應課文，已改用高雄市政府、國家公園署及公視資料交叉查證。原題閱讀文章上半部未拍攝完整，但三張地圖與歷史資料均支持答案 C。本題圖號應為圖（十三），前述圖（十二）為誤植。納入 PM-01 批次追蹤：土地利用變遷與歷史地圖排序，掌握程度待驗證。</caption>
+
+--- user ---
+1@錯題C → B
+
+--- assistant ---
+## 第1題｜數學：分數運算與數線判讀
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="xl" color="danger">C．0.5 與 0</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="xl" color="success">B．0 與 −0.5</title>
+  </box>
+</row>
+
+### 一、原題
+
+算式
+
+\[
+1-\frac12-\frac13-\frac14-\frac15
+\]
+
+的值會落在下列哪兩數之間？
+
+(A) −0.5，−1  
+(B) 0，−0.5  
+(C) 0.5，0  
+(D) 1，0.5
+
+### 二、核心觀念
+
+- 分母不同的分數加減，必須先通分。
+- 減去正數，數值會逐漸變小。
+- 題目只問數值範圍，可以利用估算快速解題，不一定要完整通分。
+
+### 三、方法一：精確計算
+
+2、3、4、5 的最小公倍數為60。
+
+\[
+\begin{aligned}
+&1-\frac12-\frac13-\frac14-\frac15\\
+&=\frac{60-30-20-15-12}{60}\\
+&=\frac{-17}{60}\\
+&\approx-0.2833
+\end{aligned}
+\]
+
+因此：
+
+\[
+-0.5<-\frac{17}{60}<0
+\]
+
+答案為 **(B)**。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第1題｜數學：分數運算與數線判讀
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="xl" color="danger">C．0.5 與 0</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="xl" color="success">B．0 與 −0.5</title>
+  </box>
+</row>
+
+### 一、原題
+
+算式
+
+\[
+1-\frac12-\frac13-\frac14-\frac15
+\]
+
+的值會落在下列哪兩數之間？
+
+(A) −0.5，−1  
+(B) 0，−0.5  
+(C) 0.5，0  
+(D) 1，0.5
+
+### 二、核心觀念
+
+- 分母不同的分數加減，必須先通分。
+- 減去正數，數值會逐漸變小。
+- 題目只問數值範圍，可以利用估算快速解題，不一定要完整通分。
+
+### 三、方法一：精確計算
+
+2、3、4、5 的最小公倍數為60。
+
+\[
+\begin{aligned}
+&1-\frac12-\frac13-\frac14-\frac15\\
+&=\frac{60-30-20-15-12}{60}\\
+&=\frac{-17}{60}\\
+&\approx-0.2833
+\end{aligned}
+\]
+
+因此：
+
+\[
+-0.5<-\frac{17}{60}<0
+\]
+
+答案為 **(B)**。
+
+### 四、精準圖解：數線上的移動
+
+<card gap={2}>
+  <svg viewBox="0 0 340 242" width="100%">
+    <rect x="20" y="181" width="75" height="23" fill="#94a3b8" fillOpacity="0.13"/>
+    <rect x="95" y="181" width="75" height="23" fill="#22c55e" fillOpacity="0.22"/>
+    <rect x="170" y="181" width="75" height="23" fill="#ef4444" fillOpacity="0.12"/>
+    <rect x="245" y="181" width="75" height="23" fill="#94a3b8" fillOpacity="0.13"/>
+    <path d="M15 181 H328 L321 177 M328 181 L321 185" stroke="currentColor" strokeWidth="1.5" fill="none"/>
+    {#each [-1,-0.5,0,0.5,1] as n}
+      <path d={`M${170+n*150} 176 v10`} stroke="currentColor" strokeWidth="1.5"/>
+      <text x={170+n*150} y="220" fill="currentColor" textAnchor="middle" fontSize="13">{n}</text>
+    {/each}
+    {#each [{a:320,b:245,y:30,t:"−1/2"},{a:245,b:195,y:67,t:"−1/3"},{a:195,b:157.5,y:104,t:"−1/4"},{a:157.5,b:127.5,y:141,t:"−1/5"}] as s}
+      <path d={`M${s.a} ${s.y} H${s.b} l7 -5 M${s.b} ${s.y} l7 5`} fill="none" stroke="#2563eb" strokeWidth="2"/>
+      <text x={(s.a+s.b)/2} y={s.y-9} fontSize="12" textAnchor="middle" fill="#2563eb">{s.t}</text>
+      <path d={`M${s.b} ${s.y} V${s.y+37}`} stroke="#94a3b8" strokeDasharray="3 3"/>
+    {/each}
+    <path d="M127.5 141 V181" stroke="#16a34a" strokeWidth="2" strokeDasharray="4 3"/>
+    <circle cx="127.5" cy="181" r="5" fill="#16a34a"/>
+    <text x="124" y="166" fontSize="13" fill="#16a34a" textAnchor="end" fontWeight="bold">−17/60</text>
+    {#each ["A","B","C","D"] as s,i}
+      <text x={57.5+i*75} y="197" textAnchor="middle" fontSize="13" fontWeight="bold" fill={i===1?"#16a34a":i===2?"#dc2626":"currentColor"}>{s}</text>
+    {/each}
+  </svg>
+  <caption>從 1 出發，每減去一個正分數，就向左移動一次，最後落在 B 區間。</caption>
+</card>
+
+### 五、方法二：會考快速估算法
+
+這種題目其實不必全部通分。
+
+先將容易計算的三項放在一起：
+
+\[
+1-\frac12-\frac14=\frac14=0.25
+\]
+
+原式就變成：
+
+\[
+0.25-\frac13-0.2
+\]
+
+\[
+=0.05-\frac13
+\]
+
+因為 \(\frac13\approx0.333\)，所以答案約為 −0.28。
+
+立即選 **B**。
+
+### 六、四選一選項辨析
+
+| 選項 | 數值範圍 | 判斷 |
+|---|---|---|
+| A | −1～−0.5 | 太小 |
+| B | −0.5～0 | <text color="success">正確</text> |
+| C | 0～0.5 | 正負號錯誤 |
+| D | 0.5～1 | 太大 |
+
+### 七、C 與 B 的決勝差異
+
+本題甚至只要先確認答案是正數還是負數，就能排除 C。
+
+\[
+\frac12+\frac13+\frac14
+=\frac{13}{12}>1
+\]
+
+光是前三個分數的總和就已經超過1，更何況還要再減去 \(\frac15\)。
+
+**所以答案必定是負數！**
+
+孩子可能在估算時忽略分數總和已經超過1，或發生正負號運算錯誤。原卷沒有本題的計算紀錄，無法確認實際錯因。
+
+### 八、5 秒解題入口
+
+**先判斷正負，再判斷範圍。**
+
+不必每次都從頭通分，遇到數值區間的選擇題，可以先用簡單的分數或小數估算，最後再確認答案。
+
+**短訂正：**原式＝−17/60 ≈ −0.283，介於 −0.5 與 0 之間，選 B。
+
+---
+
+<caption>教材查證：已取得《113國中數學1上課本》2-3〈分數的四則運算〉第132頁（PDF第5頁）原頁文字層，確認異分母分數加減規則，尚未核對原頁版面。精確計算與估算結果一致。PM-01 追蹤觀念：分數加減、正負號判斷及數值估算；掌握程度待後續驗證。</caption>
+
+--- assistant ---
+### 四、精準圖解：數線上的移動
+
+<card gap={2}>
+  <svg viewBox="0 0 340 242" width="100%">
+    <rect x="20" y="181" width="75" height="23" fill="#94a3b8" fillOpacity="0.13"/>
+    <rect x="95" y="181" width="75" height="23" fill="#22c55e" fillOpacity="0.22"/>
+    <rect x="170" y="181" width="75" height="23" fill="#ef4444" fillOpacity="0.12"/>
+    <rect x="245" y="181" width="75" height="23" fill="#94a3b8" fillOpacity="0.13"/>
+    <path d="M15 181 H328 L321 177 M328 181 L321 185" stroke="currentColor" strokeWidth="1.5" fill="none"/>
+    {#each [-1,-0.5,0,0.5,1] as n}
+      <path d={`M${170+n*150} 176 v10`} stroke="currentColor" strokeWidth="1.5"/>
+      <text x={170+n*150} y="220" fill="currentColor" textAnchor="middle" fontSize="13">{n}</text>
+    {/each}
+    {#each [{a:320,b:245,y:30,t:"−1/2"},{a:245,b:195,y:67,t:"−1/3"},{a:195,b:157.5,y:104,t:"−1/4"},{a:157.5,b:127.5,y:141,t:"−1/5"}] as s}
+      <path d={`M${s.a} ${s.y} H${s.b} l7 -5 M${s.b} ${s.y} l7 5`} fill="none" stroke="#2563eb" strokeWidth="2"/>
+      <text x={(s.a+s.b)/2} y={s.y-9} fontSize="12" textAnchor="middle" fill="#2563eb">{s.t}</text>
+      <path d={`M${s.b} ${s.y} V${s.y+37}`} stroke="#94a3b8" strokeDasharray="3 3"/>
+    {/each}
+    <path d="M127.5 141 V181" stroke="#16a34a" strokeWidth="2" strokeDasharray="4 3"/>
+    <circle cx="127.5" cy="181" r="5" fill="#16a34a"/>
+    <text x="124" y="166" fontSize="13" fill="#16a34a" textAnchor="end" fontWeight="bold">−17/60</text>
+    {#each ["A","B","C","D"] as s,i}
+      <text x={57.5+i*75} y="197" textAnchor="middle" fontSize="13" fontWeight="bold" fill={i===1?"#16a34a":i===2?"#dc2626":"currentColor"}>{s}</text>
+    {/each}
+  </svg>
+  <caption>從 1 出發，每減去一個正分數，就向左移動一次，最後落在 B 區間。</caption>
+</card>
+
+### 五、方法二：會考快速估算法
+
+這種題目其實不必全部通分。
+
+先將容易計算的三項放在一起：
+
+\[
+1-\frac12-\frac14=\frac14=0.25
+\]
+
+原式就變成：
+
+\[
+0.25-\frac13-0.2
+\]
+
+\[
+=0.05-\frac13
+\]
+
+因為 \(\frac13\approx0.333\)，所以答案約為 −0.28。
+
+立即選 **B**。
+
+### 六、四選一選項辨析
+
+| 選項 | 數值範圍 | 判斷 |
+|---|---|---|
+| A | −1～−0.5 | 太小 |
+| B | −0.5～0 | <text color="success">正確</text> |
+| C | 0～0.5 | 正負號錯誤 |
+| D | 0.5～1 | 太大 |
+
+### 七、C 與 B 的決勝差異
+
+本題甚至只要先確認答案是正數還是負數，就能排除 C。
+
+\[
+\frac12+\frac13+\frac14
+=\frac{13}{12}>1
+\]
+
+光是前三個分數的總和就已經超過1，更何況還要再減去 \(\frac15\)。
+
+**所以答案必定是負數！**
+
+孩子可能在估算時忽略分數總和已經超過1，或發生正負號運算錯誤。原卷沒有本題的計算紀錄，無法確認實際錯因。
+
+### 八、5 秒解題入口
+
+**先判斷正負，再判斷範圍。**
+
+不必每次都從頭通分，遇到數值區間的選擇題，可以先用簡單的分數或小數估算，最後再確認答案。
+
+**短訂正：**原式＝−17/60 ≈ −0.283，介於 −0.5 與 0 之間，選 B。
+
+---
+
+<caption>教材查證：已取得《113國中數學1上課本》2-3〈分數的四則運算〉第132頁（PDF第5頁）原頁文字層，確認異分母分數加減規則，尚未核對原頁版面。精確計算與估算結果一致。PM-01 追蹤觀念：分數加減、正負號判斷及數值估算；掌握程度待後續驗證。</caption>
+
+--- user ---
+7@錯題B → A
+
+--- assistant ---
+## 第7題｜數學：根式的四則運算
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title color="danger" size="xl">B</title>
+    <math value="4\\sqrt2+3"/>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title color="success" size="xl">A</title>
+    <math value="4\\sqrt2+2"/>
+  </box>
+</row>
+
+### 一、原題
+
+算式
+
+\[
+\sqrt{32}+\sqrt{16}-\sqrt8\div\sqrt4\times\sqrt2
+\]
+
+之值為何？
+
+(A) \(4\sqrt2+2\)
+
+(B) \(4\sqrt2+3\)
+
+(C) \(\sqrt{20}\)
+
+(D) \(\sqrt{47}\)
+
+### 二、核心觀念
+
+- 根式先化為最簡根式。
+- 先乘除，後加減。
+- **乘法與除法的優先順序相同，連續乘除必須由左往右計算。**
+
+### 三、逐步解題
+
+**步驟①：化簡根式**
+
+\[
+\sqrt{32}=4\sqrt2
+\]
+
+\[
+\sqrt{16}=4,\quad\sqrt8=2\sqrt2,\quad\sqrt4=2
+\]
+
+原式變成：
+
+\[
+4\sqrt2+4-2\sqrt2\div2\times\sqrt2
+\]
+
+孩子在原卷上寫出的這一步是正確的。
+
+**步驟②：由左往右計算乘除**
+
+\[
+\begin{aligned}
+2\sqrt2\div2\times\sqrt2
+&=\sqrt2\times\sqrt2\\
+&=2
+\end{aligned}
+\]
+
+**步驟③：最後計算加減**
+
+\[
+4\sqrt2+4-2
+=\boxed{4\sqrt2+2}
+\]
+
+所以答案為 **(A)**。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第7題｜數學：根式的四則運算
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title color="danger" size="xl">B</title>
+    <math value="4\\sqrt2+3"/>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title color="success" size="xl">A</title>
+    <math value="4\\sqrt2+2"/>
+  </box>
+</row>
+
+### 一、原題
+
+算式
+
+\[
+\sqrt{32}+\sqrt{16}-\sqrt8\div\sqrt4\times\sqrt2
+\]
+
+之值為何？
+
+(A) \(4\sqrt2+2\)
+
+(B) \(4\sqrt2+3\)
+
+(C) \(\sqrt{20}\)
+
+(D) \(\sqrt{47}\)
+
+### 二、核心觀念
+
+- 根式先化為最簡根式。
+- 先乘除，後加減。
+- **乘法與除法的優先順序相同，連續乘除必須由左往右計算。**
+
+### 三、逐步解題
+
+**步驟①：化簡根式**
+
+\[
+\sqrt{32}=4\sqrt2
+\]
+
+\[
+\sqrt{16}=4,\quad\sqrt8=2\sqrt2,\quad\sqrt4=2
+\]
+
+原式變成：
+
+\[
+4\sqrt2+4-2\sqrt2\div2\times\sqrt2
+\]
+
+孩子在原卷上寫出的這一步是正確的。
+
+**步驟②：由左往右計算乘除**
+
+\[
+\begin{aligned}
+2\sqrt2\div2\times\sqrt2
+&=\sqrt2\times\sqrt2\\
+&=2
+\end{aligned}
+\]
+
+**步驟③：最後計算加減**
+
+\[
+4\sqrt2+4-2
+=\boxed{4\sqrt2+2}
+\]
+
+所以答案為 **(A)**。
+
+### 四、精準圖解：正確與錯誤的運算順序
+
+<card gap={3}>
+  <text color="success" weight="medium">✓ 正確：乘除由左往右</text>
+  <svg viewBox="0 0 320 125" width="100%">
+    <rect x="36" y="8" width="137" height="34" rx="6" fill="#22c55e" fillOpacity="0.13" stroke="#16a34a"/>
+    <g fontSize="23" fill="currentColor" textAnchor="middle">
+      <text x="104" y="32">2√2 ÷ 2</text>
+      <text x="216" y="32">× √2</text>
+    </g>
+    <path d="M104 47 V63 l-5 -6 m5 6 l5 -6" fill="none" stroke="#16a34a" strokeWidth="2"/>
+    <text x="104" y="83" fill="#16a34a" fontSize="22" textAnchor="middle">√2</text>
+    <text x="216" y="83" fill="currentColor" fontSize="22" textAnchor="middle">× √2</text>
+    <path d="M104 90 V96 H216 V90 M160 96 V104" stroke="#16a34a" strokeWidth="1.5" fill="none"/>
+    <text x="160" y="121" fontSize="22" fontWeight="bold" fill="#16a34a" textAnchor="middle">2</text>
+  </svg>
+  <math value="4\\sqrt2+4-2=4\\sqrt2+2" block={true}/>
+  <divider/>
+  <text color="danger" weight="medium">✕ 錯誤：先算右邊的乘法</text>
+  <svg viewBox="0 0 320 125" width="100%">
+    <rect x="146" y="8" width="141" height="34" rx="6" fill="#ef4444" fillOpacity="0.1" stroke="#dc2626"/>
+    <g fontSize="23" fill="currentColor" textAnchor="middle">
+      <text x="95" y="32">2√2 ÷</text>
+      <text x="216" y="32">2 × √2</text>
+    </g>
+    <path d="M216 47 V63 l-5 -6 m5 6 l5 -6" fill="none" stroke="#dc2626" strokeWidth="2"/>
+    <text x="95" y="83" fill="currentColor" fontSize="22" textAnchor="middle">2√2 ÷</text>
+    <text x="216" y="83" fill="#dc2626" fontSize="22" textAnchor="middle">2√2</text>
+    <path d="M104 90 V96 H216 V90 M160 96 V104" stroke="#dc2626" strokeWidth="1.5" fill="none"/>
+    <text x="160" y="121" fontSize="22" fontWeight="bold" fill="#dc2626" textAnchor="middle">1</text>
+  </svg>
+  <math value="4\\sqrt2+4-1=4\\sqrt2+3" block={true}/>
+  <caption>錯誤示範恰好得到孩子原選的 B。</caption>
+</card>
+
+### 五、四選一選項辨析
+
+| 選項 | 判斷 |
+|---|---|
+| A．\(4\sqrt2+2\) | <text color="success">正確，乘除由左往右</text> |
+| B．\(4\sqrt2+3\) | 可能先乘後除，導致運算錯誤 |
+| C．\(\sqrt{20}\) | 不符合原式計算結果 |
+| D．\(\sqrt{47}\) | 不符合原式計算結果 |
+
+### 六、孩子的錯因診斷
+
+這題的錯因相當值得注意。根據原卷手寫算式，可以確認孩子已經正確完成根式化簡。
+
+| 學習觀念 | 本題作答證據 |
+|---|---|
+| 根式化簡 | <text color="success">本次正確</text> |
+| 平方根基本概念 | <text color="success">本次化簡正確</text> |
+| 連續乘除運算順序 | <text color="danger">疑似不穩定</text> |
+
+若孩子誤以為乘法一定要比除法先算，就會剛好得到 B。因此，這是目前最有可能的錯因，但缺少後續算式，仍不能完全確認。
+
+**這題應優先補強四則運算順序，而不是重新複習整章根式。**
+
+### 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <title textAlign="center" size="lg">四則運算優先順序</title>
+  <box background="surface" radius="md" padding={2} align="center">① 括號內先算</box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface" radius="md" padding={2} align="center">② 次方、開方</box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box border={{size:1,color:"#16a34a"}} radius="md" padding={2} align="center">
+    <text color="success" weight="medium">③ 乘除同級，由左往右</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface" radius="md" padding={2} align="center">④ 加減同級，由左往右</box>
+</box>
+
+**一眼記住：先乘除後加減，不是先乘法後除法！**
+
+**短訂正：**
+
+\[
+2\sqrt2\div2\times\sqrt2
+=\sqrt2\times\sqrt2=2
+\]
+
+---
+
+<caption>教材查證：已取得《114國中數學2上課本》2-2〈根式的運算〉第77頁（PDF第3頁）原頁文字層，確認根式乘法性質；尚未取得連續乘除運算順序的直接教材證據。答案已獨立驗算。PM-01 追蹤重點：四則運算優先順序，學生掌握程度待後續驗證。</caption>
+
+--- assistant ---
+### 四、精準圖解：正確與錯誤的運算順序
+
+<card gap={3}>
+  <text color="success" weight="medium">✓ 正確：乘除由左往右</text>
+  <svg viewBox="0 0 320 125" width="100%">
+    <rect x="36" y="8" width="137" height="34" rx="6" fill="#22c55e" fillOpacity="0.13" stroke="#16a34a"/>
+    <g fontSize="23" fill="currentColor" textAnchor="middle">
+      <text x="104" y="32">2√2 ÷ 2</text>
+      <text x="216" y="32">× √2</text>
+    </g>
+    <path d="M104 47 V63 l-5 -6 m5 6 l5 -6" fill="none" stroke="#16a34a" strokeWidth="2"/>
+    <text x="104" y="83" fill="#16a34a" fontSize="22" textAnchor="middle">√2</text>
+    <text x="216" y="83" fill="currentColor" fontSize="22" textAnchor="middle">× √2</text>
+    <path d="M104 90 V96 H216 V90 M160 96 V104" stroke="#16a34a" strokeWidth="1.5" fill="none"/>
+    <text x="160" y="121" fontSize="22" fontWeight="bold" fill="#16a34a" textAnchor="middle">2</text>
+  </svg>
+  <math value="4\\sqrt2+4-2=4\\sqrt2+2" block={true}/>
+  <divider/>
+  <text color="danger" weight="medium">✕ 錯誤：先算右邊的乘法</text>
+  <svg viewBox="0 0 320 125" width="100%">
+    <rect x="146" y="8" width="141" height="34" rx="6" fill="#ef4444" fillOpacity="0.1" stroke="#dc2626"/>
+    <g fontSize="23" fill="currentColor" textAnchor="middle">
+      <text x="95" y="32">2√2 ÷</text>
+      <text x="216" y="32">2 × √2</text>
+    </g>
+    <path d="M216 47 V63 l-5 -6 m5 6 l5 -6" fill="none" stroke="#dc2626" strokeWidth="2"/>
+    <text x="95" y="83" fill="currentColor" fontSize="22" textAnchor="middle">2√2 ÷</text>
+    <text x="216" y="83" fill="#dc2626" fontSize="22" textAnchor="middle">2√2</text>
+    <path d="M104 90 V96 H216 V90 M160 96 V104" stroke="#dc2626" strokeWidth="1.5" fill="none"/>
+    <text x="160" y="121" fontSize="22" fontWeight="bold" fill="#dc2626" textAnchor="middle">1</text>
+  </svg>
+  <math value="4\\sqrt2+4-1=4\\sqrt2+3" block={true}/>
+  <caption>錯誤示範恰好得到孩子原選的 B。</caption>
+</card>
+
+### 五、四選一選項辨析
+
+| 選項 | 判斷 |
+|---|---|
+| A．\(4\sqrt2+2\) | <text color="success">正確，乘除由左往右</text> |
+| B．\(4\sqrt2+3\) | 可能先乘後除，導致運算錯誤 |
+| C．\(\sqrt{20}\) | 不符合原式計算結果 |
+| D．\(\sqrt{47}\) | 不符合原式計算結果 |
+
+### 六、孩子的錯因診斷
+
+這題的錯因相當值得注意。根據原卷手寫算式，可以確認孩子已經正確完成根式化簡。
+
+| 學習觀念 | 本題作答證據 |
+|---|---|
+| 根式化簡 | <text color="success">本次正確</text> |
+| 平方根基本概念 | <text color="success">本次化簡正確</text> |
+| 連續乘除運算順序 | <text color="danger">疑似不穩定</text> |
+
+若孩子誤以為乘法一定要比除法先算，就會剛好得到 B。因此，這是目前最有可能的錯因，但缺少後續算式，仍不能完全確認。
+
+**這題應優先補強四則運算順序，而不是重新複習整章根式。**
+
+### 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <title textAlign="center" size="lg">四則運算優先順序</title>
+  <box background="surface" radius="md" padding={2} align="center">① 括號內先算</box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface" radius="md" padding={2} align="center">② 次方、開方</box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box border={{size:1,color:"#16a34a"}} radius="md" padding={2} align="center">
+    <text color="success" weight="medium">③ 乘除同級，由左往右</text>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box background="surface" radius="md" padding={2} align="center">④ 加減同級，由左往右</box>
+</box>
+
+**一眼記住：先乘除後加減，不是先乘法後除法！**
+
+**短訂正：**
+
+\[
+2\sqrt2\div2\times\sqrt2
+=\sqrt2\times\sqrt2=2
+\]
+
+---
+
+<caption>教材查證：已取得《114國中數學2上課本》2-2〈根式的運算〉第77頁（PDF第3頁）原頁文字層，確認根式乘法性質；尚未取得連續乘除運算順序的直接教材證據。答案已獨立驗算。PM-01 追蹤重點：四則運算優先順序，學生掌握程度待後續驗證。</caption>
+
+--- user ---
+13@錯題C → D
+
+--- assistant ---
+## 第13題｜數學：指數律、因數與質數
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="xl" color="danger">C．b 是 5 的倍數</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="xl" color="success">D．b 是質數</title>
+  </box>
+</row>
+
+### 一、原題
+
+已知
+
+\[
+a=5^5+5^6+5^7
+\]
+
+若將 a 寫成 \(a=5^5\times b\)，則下列關於 a、b 的敘述何者正確？
+
+(A) a 是偶數  
+(B) a 是 3 的倍數  
+(C) b 是 5 的倍數  
+(D) b 是質數
+
+### 二、核心觀念
+
+- 利用指數律提出公因數，不必計算龐大的次方數值。
+- 提出公因數後，必須保留每一項剩下的因數。
+- 質數只有兩個正因數：1 和它本身。
+
+### 三、逐步解題
+
+**步驟①：提出共同因數 \(5^5\)**
+
+\[
+\begin{aligned}
+a&=5^5+5^6+5^7\\
+&=5^5(1+5+5^2)\\
+&=5^5(1+5+25)\\
+&=5^5\times31
+\end{aligned}
+\]
+
+**步驟②：比較題目給定的形式**
+
+\[
+a=5^5\times b
+\]
+
+因此：
+
+\[
+\boxed{b=31}
+\]
+
+**步驟③：判斷31是否為質數**
+
+31 不能被 2、3、5 整除，而 \(\sqrt{31}<6\)，因此不必再檢查更大的質因數。
+
+31 只有 1 和 31 兩個正因數，所以是質數。
+
+答案為 **(D)**。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第13題｜數學：指數律、因數與質數
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title size="xl" color="danger">C．b 是 5 的倍數</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title size="xl" color="success">D．b 是質數</title>
+  </box>
+</row>
+
+### 一、原題
+
+已知
+
+\[
+a=5^5+5^6+5^7
+\]
+
+若將 a 寫成 \(a=5^5\times b\)，則下列關於 a、b 的敘述何者正確？
+
+(A) a 是偶數  
+(B) a 是 3 的倍數  
+(C) b 是 5 的倍數  
+(D) b 是質數
+
+### 二、核心觀念
+
+- 利用指數律提出公因數，不必計算龐大的次方數值。
+- 提出公因數後，必須保留每一項剩下的因數。
+- 質數只有兩個正因數：1 和它本身。
+
+### 三、逐步解題
+
+**步驟①：提出共同因數 \(5^5\)**
+
+\[
+\begin{aligned}
+a&=5^5+5^6+5^7\\
+&=5^5(1+5+5^2)\\
+&=5^5(1+5+25)\\
+&=5^5\times31
+\end{aligned}
+\]
+
+**步驟②：比較題目給定的形式**
+
+\[
+a=5^5\times b
+\]
+
+因此：
+
+\[
+\boxed{b=31}
+\]
+
+**步驟③：判斷31是否為質數**
+
+31 不能被 2、3、5 整除，而 \(\sqrt{31}<6\)，因此不必再檢查更大的質因數。
+
+31 只有 1 和 31 兩個正因數，所以是質數。
+
+答案為 **(D)**。
+
+### 四、精準圖解：提出公因數後，剩下什麼？
+
+<card gap={3}>
+  <svg viewBox="0 0 320 220" width="100%">
+    {#each [0,1,2] as i}
+      <rect x="9" y={12+i*42} width="58" height="32" rx="5" fill="#3b82f6" fillOpacity="0.13" stroke="#2563eb"/>
+      <text x="38" y={34+i*42} textAnchor="middle" fontSize="19" fontWeight="bold" fill="#2563eb">{["5⁵","5⁶","5⁷"][i]}</text>
+      <text x="83" y={34+i*42} textAnchor="middle" fill="currentColor" fontSize="17">＝</text>
+      <rect x="100" y={12+i*42} width="95" height="32" rx="5" fill="#3b82f6" fillOpacity="0.13" stroke="#2563eb"/>
+      <text x="147" y={34+i*42} textAnchor="middle" fontSize="19" fontWeight="bold" fill="#2563eb">5⁵</text>
+      <text x="210" y={34+i*42} textAnchor="middle" fontSize="18" fill="currentColor">×</text>
+      <rect x="228" y={12+i*42} width="81" height="32" rx="5" fill="#f59e0b" fillOpacity="0.15" stroke="#d97706"/>
+      <text x="268" y={34+i*42} textAnchor="middle" fontSize="19" fontWeight="bold" fill="#d97706">{["1","5","25"][i]}</text>
+    {/each}
+    <path d="M147 134 V147 H160 M268 134 V147 H160 V158" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+    <path d="M154 152 L160 159 L166 152" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+    <rect x="34" y="168" width="252" height="42" rx="7" fill="#22c55e" fillOpacity="0.1" stroke="#16a34a"/>
+    <text x="160" y="195" textAnchor="middle" fontSize="21" fontWeight="bold" fill="#16a34a">5⁵ × (1＋5＋25)</text>
+  </svg>
+  <row justify="center" wrap="wrap">
+    <text color="#2563eb" size="sm">■ 提出的公因數</text>
+    <text color="#d97706" size="sm">■ 剩下的因數</text>
+  </row>
+  <divider/>
+  <box align="center" gap={1}>
+    <caption>剩下的因數相加</caption>
+    <title size="2xl" color="success">b＝31</title>
+    <text color="success">31 是質數</text>
+  </box>
+</card>
+
+### 五、四選一選項辨析
+
+| 選項 | 判斷依據 | 結果 |
+|---|---|---|
+| A．a 是偶數 | 奇數 × 奇數＝奇數 | ❌ |
+| B．a 是3的倍數 | 5、31 均無質因數3 | ❌ |
+| C．b 是5的倍數 | 31 的個位數不是0或5 | ❌ |
+| D．b 是質數 | 31 只有1和31兩個正因數 | <text color="success">正確</text> |
+
+### 六、C 與 D 的決勝差異
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box gap={1}>
+      <text color="danger" weight="medium">誤選 C 的可能陷阱</text>
+      <math value="5+25=30" block={true}/>
+      <title color="danger" size="lg">30 是5的倍數</title>
+      忘記第一項提出公因數後還剩下1。
+    </box>
+  </grid-item>
+  <grid-item>
+    <box gap={1}>
+      <text color="success" weight="medium">正解 D</text>
+      <math value="1+5+25=31" block={true}/>
+      <title color="success" size="lg">31 是質數</title>
+      每一項剩下的因數都必須保留。
+    </box>
+  </grid-item>
+</grid>
+
+孩子可能忘記了：
+
+\[
+5^5\div5^5=1
+\]
+
+也可能混淆 a 和 b 的倍數性質。由於原卷沒有本題的計算過程，目前只能列為可能錯因。
+
+### 七、5 秒解題入口
+
+看到同底數、不同指數相加，優先提出**最低次方的公因數**。
+
+\[
+5^5+5^6+5^7
+=5^5(1+5+25)
+\]
+
+**一眼記住：提出公因數，剩下的是1，不是0。**
+
+---
+
+<caption>教材查證：已取得《113國中數學1上課本》2-1〈因數與倍數〉第97頁（PDF第14頁）原頁文字層，確認質數與合數的定義；尚未核對教材版面及指數律對應頁面。答案經獨立計算確認。PM-01 追蹤觀念：提出公因數、指數律及質數判別，掌握程度待後續驗證。</caption>
+
+--- assistant ---
+### 四、精準圖解：提出公因數後，剩下什麼？
+
+<card gap={3}>
+  <svg viewBox="0 0 320 220" width="100%">
+    {#each [0,1,2] as i}
+      <rect x="9" y={12+i*42} width="58" height="32" rx="5" fill="#3b82f6" fillOpacity="0.13" stroke="#2563eb"/>
+      <text x="38" y={34+i*42} textAnchor="middle" fontSize="19" fontWeight="bold" fill="#2563eb">{["5⁵","5⁶","5⁷"][i]}</text>
+      <text x="83" y={34+i*42} textAnchor="middle" fill="currentColor" fontSize="17">＝</text>
+      <rect x="100" y={12+i*42} width="95" height="32" rx="5" fill="#3b82f6" fillOpacity="0.13" stroke="#2563eb"/>
+      <text x="147" y={34+i*42} textAnchor="middle" fontSize="19" fontWeight="bold" fill="#2563eb">5⁵</text>
+      <text x="210" y={34+i*42} textAnchor="middle" fontSize="18" fill="currentColor">×</text>
+      <rect x="228" y={12+i*42} width="81" height="32" rx="5" fill="#f59e0b" fillOpacity="0.15" stroke="#d97706"/>
+      <text x="268" y={34+i*42} textAnchor="middle" fontSize="19" fontWeight="bold" fill="#d97706">{["1","5","25"][i]}</text>
+    {/each}
+    <path d="M147 134 V147 H160 M268 134 V147 H160 V158" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+    <path d="M154 152 L160 159 L166 152" fill="none" stroke="currentColor" strokeWidth="1.5"/>
+    <rect x="34" y="168" width="252" height="42" rx="7" fill="#22c55e" fillOpacity="0.1" stroke="#16a34a"/>
+    <text x="160" y="195" textAnchor="middle" fontSize="21" fontWeight="bold" fill="#16a34a">5⁵ × (1＋5＋25)</text>
+  </svg>
+  <row justify="center" wrap="wrap">
+    <text color="#2563eb" size="sm">■ 提出的公因數</text>
+    <text color="#d97706" size="sm">■ 剩下的因數</text>
+  </row>
+  <divider/>
+  <box align="center" gap={1}>
+    <caption>剩下的因數相加</caption>
+    <title size="2xl" color="success">b＝31</title>
+    <text color="success">31 是質數</text>
+  </box>
+</card>
+
+### 五、四選一選項辨析
+
+| 選項 | 判斷依據 | 結果 |
+|---|---|---|
+| A．a 是偶數 | 奇數 × 奇數＝奇數 | ❌ |
+| B．a 是3的倍數 | 5、31 均無質因數3 | ❌ |
+| C．b 是5的倍數 | 31 的個位數不是0或5 | ❌ |
+| D．b 是質數 | 31 只有1和31兩個正因數 | <text color="success">正確</text> |
+
+### 六、C 與 D 的決勝差異
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box gap={1}>
+      <text color="danger" weight="medium">誤選 C 的可能陷阱</text>
+      <math value="5+25=30" block={true}/>
+      <title color="danger" size="lg">30 是5的倍數</title>
+      忘記第一項提出公因數後還剩下1。
+    </box>
+  </grid-item>
+  <grid-item>
+    <box gap={1}>
+      <text color="success" weight="medium">正解 D</text>
+      <math value="1+5+25=31" block={true}/>
+      <title color="success" size="lg">31 是質數</title>
+      每一項剩下的因數都必須保留。
+    </box>
+  </grid-item>
+</grid>
+
+孩子可能忘記了：
+
+\[
+5^5\div5^5=1
+\]
+
+也可能混淆 a 和 b 的倍數性質。由於原卷沒有本題的計算過程，目前只能列為可能錯因。
+
+### 七、5 秒解題入口
+
+看到同底數、不同指數相加，優先提出**最低次方的公因數**。
+
+\[
+5^5+5^6+5^7
+=5^5(1+5+25)
+\]
+
+**一眼記住：提出公因數，剩下的是1，不是0。**
+
+---
+
+<caption>教材查證：已取得《113國中數學1上課本》2-1〈因數與倍數〉第97頁（PDF第14頁）原頁文字層，確認質數與合數的定義；尚未核對教材版面及指數律對應頁面。答案經獨立計算確認。PM-01 追蹤觀念：提出公因數、指數律及質數判別，掌握程度待後續驗證。</caption>
+
+--- user ---
+17@錯題A → C
+
+--- assistant ---
+## 第17題｜數學：等差數列與等比數列
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title color="danger" size="xl">A．兩人皆正確</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title color="success" size="xl">C．前者正確，後者錯誤</title>
+  </box>
+</row>
+
+### 一、原題
+
+已知：
+
+- 數列一：\(a+1、b+2、c+3\) 是一個等差數列。
+- 數列二：\(x、2y、3z\) 是一個等比數列。
+
+兩人觀察上面兩個數列後，提出的說法如下：
+
+前者：數列一中的 \(a、b、c\) 必定是一個等差數列。
+
+阿洋：數列二中的 \(x、y、z\) 必定是一個等比數列。
+
+關於兩人的說法，下列判斷何者正確？
+
+(A) 兩人皆正確  
+(B) 兩人皆錯誤  
+(C) 前者正確，阿洋錯誤  
+(D) 前者錯誤，阿洋正確
+
+### 二、核心觀念
+
+| 比較 | 等差數列 | 等比數列 |
+|---|---|---|
+| 判斷方式 | 相鄰兩項相減 | 相鄰兩項相除 |
+| 固定數值 | 公差 | 公比 |
+| 三項判斷公式 | \(a+c=2b\) | \(xz=y^2\)（各項非零時） |
+
+本題最重要的是「**必定**」二字。
+
+要證明必定正確，必須用一般公式推導；要證明錯誤，只需要找到一個反例。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第17題｜數學：等差數列與等比數列
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title color="danger" size="xl">A．兩人皆正確</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title color="success" size="xl">C．前者正確，後者錯誤</title>
+  </box>
+</row>
+
+### 一、原題
+
+已知：
+
+- 數列一：\(a+1、b+2、c+3\) 是一個等差數列。
+- 數列二：\(x、2y、3z\) 是一個等比數列。
+
+兩人觀察上面兩個數列後，提出的說法如下：
+
+前者：數列一中的 \(a、b、c\) 必定是一個等差數列。
+
+阿洋：數列二中的 \(x、y、z\) 必定是一個等比數列。
+
+關於兩人的說法，下列判斷何者正確？
+
+(A) 兩人皆正確  
+(B) 兩人皆錯誤  
+(C) 前者正確，阿洋錯誤  
+(D) 前者錯誤，阿洋正確
+
+### 二、核心觀念
+
+| 比較 | 等差數列 | 等比數列 |
+|---|---|---|
+| 判斷方式 | 相鄰兩項相減 | 相鄰兩項相除 |
+| 固定數值 | 公差 | 公比 |
+| 三項判斷公式 | \(a+c=2b\) | \(xz=y^2\)（各項非零時） |
+
+本題最重要的是「**必定**」二字。
+
+要證明必定正確，必須用一般公式推導；要證明錯誤，只需要找到一個反例。
+
+### 三、數列一：證明一定是等差數列
+
+已知 \(a+1、b+2、c+3\) 為等差數列，所以相鄰兩項的差相等。
+
+\[
+(b+2)-(a+1)=(c+3)-(b+2)
+\]
+
+去括號、整理：
+
+\[
+b-a+1=c-b+1
+\]
+
+兩邊同時減去1：
+
+\[
+\boxed{b-a=c-b}
+\]
+
+因此 \(a、b、c\) 必定是等差數列。
+
+<text color="success" weight="medium">✓ 第一個人的說法正確。</text>
+
+### 四、數列二：利用反例證明錯誤
+
+假設題目中的等比數列為：
+
+\[
+x=3,\quad 2y=6,\quad 3z=12
+\]
+
+因為：
+
+\[
+6\div3=12\div6=2
+\]
+
+所以 \(3、6、12\) 確實是等比數列。
+
+但是還原 \(x、y、z\)：
+
+\[
+x=3,\quad y=3,\quad z=4
+\]
+
+檢查相鄰兩項的比值：
+
+\[
+\frac33=1,\qquad\frac43\ne1
+\]
+
+所以 \(3、3、4\) 不是等比數列。
+
+<text color="danger" weight="medium">✕ 阿洋的說法錯誤。</text>
+
+### 五、精準圖解：等差與等比的差異
+
+<card gap={3}>
+  <text color="success" weight="medium">數列一｜等差關係仍然成立</text>
+  <svg viewBox="0 0 320 182" width="100%">
+    {#each [0,1,2] as i}
+      <rect x={18+i*110} y="25" width="64" height="38" rx="6" fill="#3b82f6" fillOpacity="0.12" stroke="#2563eb"/>
+      <text x={50+i*110} y="49" fontSize="15" fill="currentColor" textAnchor="middle">{["a＋1","b＋2","c＋3"][i]}</text>
+      <path d={`M${50+i*110} 68 v45 l-5 -6 m5 6 l5 -6`} fill="none" stroke="#64748b" strokeWidth="1.6"/>
+      <text x={67+i*110} y="94" fill="#64748b" fontSize="13">{["−1","−2","−3"][i]}</text>
+      <rect x={18+i*110} y="119" width="64" height="38" rx="6" fill="#22c55e" fillOpacity="0.13" stroke="#16a34a"/>
+      <text x={50+i*110} y="144" fontSize="19" textAnchor="middle" fill="#16a34a" fontWeight="bold">{["a","b","c"][i]}</text>
+    {/each}
+    {#each [82,192] as x}
+      <path d={`M${x+4} 44 h35 l-6 -5 m6 5 l-6 5`} stroke="#2563eb" fill="none" strokeWidth="1.5"/>
+      <text x={x+21} y="19" textAnchor="middle" fontSize="13" fill="#2563eb">＋d</text>
+      <path d={`M${x+4} 138 h35 l-6 -5 m6 5 l-6 5`} stroke="#16a34a" fill="none" strokeWidth="1.5"/>
+      <text x={x+21} y="175" textAnchor="middle" fontSize="13" fill="#16a34a">＋(d−1)</text>
+    {/each}
+  </svg>
+  <caption>原公差為 d，還原後的公差均為 d−1，因此仍為等差數列。</caption>
+  <divider/>
+  <text color="danger" weight="medium">數列二｜等比關係遭到破壞</text>
+  <svg viewBox="0 0 320 190" width="100%">
+    {#each [0,1,2] as i}
+      <rect x={18+i*110} y="25" width="64" height="38" rx="6" fill="#3b82f6" fillOpacity="0.12" stroke="#2563eb"/>
+      <text x={50+i*110} y="49" fontSize="20" fill="currentColor" textAnchor="middle">{[3,6,12][i]}</text>
+      <path d={`M${50+i*110} 68 v45 l-5 -6 m5 6 l5 -6`} fill="none" stroke="#64748b" strokeWidth="1.6"/>
+      <text x={67+i*110} y="94" fill="#64748b" fontSize="13">{["÷1","÷2","÷3"][i]}</text>
+      <rect x={18+i*110} y="119" width="64" height="38" rx="6" fill="#ef4444" fillOpacity="0.09" stroke="#dc2626"/>
+      <text x={50+i*110} y="144" fontSize="20" textAnchor="middle" fill="#dc2626" fontWeight="bold">{[3,3,4][i]}</text>
+    {/each}
+    {#each [82,192] as x,i}
+      <path d={`M${x+4} 44 h35 l-6 -5 m6 5 l-6 5`} stroke="#2563eb" fill="none" strokeWidth="1.5"/>
+      <text x={x+21} y="19" textAnchor="middle" fontSize="14" fill="#2563eb">×2</text>
+      <path d={`M${x+4} 138 h35 l-6 -5 m6 5 l-6 5`} stroke="#dc2626" fill="none" strokeWidth="1.5"/>
+      <text x={x+21} y="177" textAnchor="middle" fontSize="14" fill="#dc2626">{["×1","×4/3"][i]}</text>
+    {/each}
+  </svg>
+  <caption>還原後的兩個比值不同，因此不能保證仍為等比數列。</caption>
+</card>
+
+### 六、四選一選項辨析
+
+| 選項 | 數列一 | 數列二 | 判斷 |
+|---|---|---|---|
+| A | 正確 | 正確 | ❌ |
+| B | 錯誤 | 錯誤 | ❌ |
+| C | 正確 | 錯誤 | <text color="success">✓ 正解</text> |
+| D | 錯誤 | 正確 | ❌ |
+
+### 七、孩子的錯因診斷
+
+原卷上，孩子在數列一上方寫了 5、10、15，在數列二上方寫了 2、4、6，且有刪除 B、D 選項的痕跡。
+
+這表示孩子曾嘗試使用數字代入法，但值得注意的是：
+
+- 5、10、15 符合等差數列。
+- 2、4、6 並不符合等比數列，因為 \(4÷2=2\)，但 \(6÷4=1.5\)。
+
+如果孩子是將這些數字直接代入題目給定的數列，就代表第二組例子沒有符合題目的前提。不過，手寫紀錄不足以確認數字的實際代入方式。
+
+**優先補強方向：代入數字之前，先檢查是否符合題目給定的條件。**
+
+### 八、A 與 C 的決勝差異
+
+兩個選項都認為第一個人的說法正確，因此只需要針對第二個數列找反例，就能決定答案。
+
+只要找到一組：
+
+\[
+3、6、12\quad\text{（等比）}
+\]
+
+還原成：
+
+\[
+3、3、4\quad\text{（非等比）}
+\]
+
+就可以立即排除 A，選擇 C。
+
+### 九、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <row>
+    <icon name="check-circle" color="success" size="xl"/>
+    <box flex={1} gap={1}>
+      **等差看相減**
+      後項－前項＝公差
+    </box>
+  </row>
+  <divider/>
+  <row>
+    <icon name="check-circle" color="success" size="xl"/>
+    <box flex={1} gap={1}>
+      **等比看相除**
+      後項÷前項＝公比
+    </box>
+  </row>
+  <divider/>
+  <row>
+    <icon name="lightbulb" color="warning" size="xl"/>
+    <box flex={1} gap={1}>
+      **看到「必定」，優先找反例**
+      一個反例即可推翻必定成立的說法。
+    </box>
+  </row>
+</box>
+
+**短訂正：等差看差、等比看比；代入數字必須先符合題目條件。**
+
+---
+
+<caption>教材查證：已取得《114國中數學2下課本》1-3〈等比數列〉第36頁（PDF第2頁）原頁文字層，確認公比的定義；等差部分採獨立代數證明。尚未核對教材版面。原題第一位人物姓名字形辨識不確定，因此以「前者」代稱，不影響解題。PM-01 追蹤重點：等差與等比的判別、反例驗證及代入條件檢查。</caption>
+
+--- assistant ---
+### 三、數列一：證明一定是等差數列
+
+已知 \(a+1、b+2、c+3\) 為等差數列，所以相鄰兩項的差相等。
+
+\[
+(b+2)-(a+1)=(c+3)-(b+2)
+\]
+
+去括號、整理：
+
+\[
+b-a+1=c-b+1
+\]
+
+兩邊同時減去1：
+
+\[
+\boxed{b-a=c-b}
+\]
+
+因此 \(a、b、c\) 必定是等差數列。
+
+<text color="success" weight="medium">✓ 第一個人的說法正確。</text>
+
+### 四、數列二：利用反例證明錯誤
+
+假設題目中的等比數列為：
+
+\[
+x=3,\quad 2y=6,\quad 3z=12
+\]
+
+因為：
+
+\[
+6\div3=12\div6=2
+\]
+
+所以 \(3、6、12\) 確實是等比數列。
+
+但是還原 \(x、y、z\)：
+
+\[
+x=3,\quad y=3,\quad z=4
+\]
+
+檢查相鄰兩項的比值：
+
+\[
+\frac33=1,\qquad\frac43\ne1
+\]
+
+所以 \(3、3、4\) 不是等比數列。
+
+<text color="danger" weight="medium">✕ 阿洋的說法錯誤。</text>
+
+### 五、精準圖解：等差與等比的差異
+
+<card gap={3}>
+  <text color="success" weight="medium">數列一｜等差關係仍然成立</text>
+  <svg viewBox="0 0 320 182" width="100%">
+    {#each [0,1,2] as i}
+      <rect x={18+i*110} y="25" width="64" height="38" rx="6" fill="#3b82f6" fillOpacity="0.12" stroke="#2563eb"/>
+      <text x={50+i*110} y="49" fontSize="15" fill="currentColor" textAnchor="middle">{["a＋1","b＋2","c＋3"][i]}</text>
+      <path d={`M${50+i*110} 68 v45 l-5 -6 m5 6 l5 -6`} fill="none" stroke="#64748b" strokeWidth="1.6"/>
+      <text x={67+i*110} y="94" fill="#64748b" fontSize="13">{["−1","−2","−3"][i]}</text>
+      <rect x={18+i*110} y="119" width="64" height="38" rx="6" fill="#22c55e" fillOpacity="0.13" stroke="#16a34a"/>
+      <text x={50+i*110} y="144" fontSize="19" textAnchor="middle" fill="#16a34a" fontWeight="bold">{["a","b","c"][i]}</text>
+    {/each}
+    {#each [82,192] as x}
+      <path d={`M${x+4} 44 h35 l-6 -5 m6 5 l-6 5`} stroke="#2563eb" fill="none" strokeWidth="1.5"/>
+      <text x={x+21} y="19" textAnchor="middle" fontSize="13" fill="#2563eb">＋d</text>
+      <path d={`M${x+4} 138 h35 l-6 -5 m6 5 l-6 5`} stroke="#16a34a" fill="none" strokeWidth="1.5"/>
+      <text x={x+21} y="175" textAnchor="middle" fontSize="13" fill="#16a34a">＋(d−1)</text>
+    {/each}
+  </svg>
+  <caption>原公差為 d，還原後的公差均為 d−1，因此仍為等差數列。</caption>
+  <divider/>
+  <text color="danger" weight="medium">數列二｜等比關係遭到破壞</text>
+  <svg viewBox="0 0 320 190" width="100%">
+    {#each [0,1,2] as i}
+      <rect x={18+i*110} y="25" width="64" height="38" rx="6" fill="#3b82f6" fillOpacity="0.12" stroke="#2563eb"/>
+      <text x={50+i*110} y="49" fontSize="20" fill="currentColor" textAnchor="middle">{[3,6,12][i]}</text>
+      <path d={`M${50+i*110} 68 v45 l-5 -6 m5 6 l5 -6`} fill="none" stroke="#64748b" strokeWidth="1.6"/>
+      <text x={67+i*110} y="94" fill="#64748b" fontSize="13">{["÷1","÷2","÷3"][i]}</text>
+      <rect x={18+i*110} y="119" width="64" height="38" rx="6" fill="#ef4444" fillOpacity="0.09" stroke="#dc2626"/>
+      <text x={50+i*110} y="144" fontSize="20" textAnchor="middle" fill="#dc2626" fontWeight="bold">{[3,3,4][i]}</text>
+    {/each}
+    {#each [82,192] as x,i}
+      <path d={`M${x+4} 44 h35 l-6 -5 m6 5 l-6 5`} stroke="#2563eb" fill="none" strokeWidth="1.5"/>
+      <text x={x+21} y="19" textAnchor="middle" fontSize="14" fill="#2563eb">×2</text>
+      <path d={`M${x+4} 138 h35 l-6 -5 m6 5 l-6 5`} stroke="#dc2626" fill="none" strokeWidth="1.5"/>
+      <text x={x+21} y="177" textAnchor="middle" fontSize="14" fill="#dc2626">{["×1","×4/3"][i]}</text>
+    {/each}
+  </svg>
+  <caption>還原後的兩個比值不同，因此不能保證仍為等比數列。</caption>
+</card>
+
+### 六、四選一選項辨析
+
+| 選項 | 數列一 | 數列二 | 判斷 |
+|---|---|---|---|
+| A | 正確 | 正確 | ❌ |
+| B | 錯誤 | 錯誤 | ❌ |
+| C | 正確 | 錯誤 | <text color="success">✓ 正解</text> |
+| D | 錯誤 | 正確 | ❌ |
+
+### 七、孩子的錯因診斷
+
+原卷上，孩子在數列一上方寫了 5、10、15，在數列二上方寫了 2、4、6，且有刪除 B、D 選項的痕跡。
+
+這表示孩子曾嘗試使用數字代入法，但值得注意的是：
+
+- 5、10、15 符合等差數列。
+- 2、4、6 並不符合等比數列，因為 \(4÷2=2\)，但 \(6÷4=1.5\)。
+
+如果孩子是將這些數字直接代入題目給定的數列，就代表第二組例子沒有符合題目的前提。不過，手寫紀錄不足以確認數字的實際代入方式。
+
+**優先補強方向：代入數字之前，先檢查是否符合題目給定的條件。**
+
+### 八、A 與 C 的決勝差異
+
+兩個選項都認為第一個人的說法正確，因此只需要針對第二個數列找反例，就能決定答案。
+
+只要找到一組：
+
+\[
+3、6、12\quad\text{（等比）}
+\]
+
+還原成：
+
+\[
+3、3、4\quad\text{（非等比）}
+\]
+
+就可以立即排除 A，選擇 C。
+
+### 九、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <row>
+    <icon name="check-circle" color="success" size="xl"/>
+    <box flex={1} gap={1}>
+      **等差看相減**
+      後項－前項＝公差
+    </box>
+  </row>
+  <divider/>
+  <row>
+    <icon name="check-circle" color="success" size="xl"/>
+    <box flex={1} gap={1}>
+      **等比看相除**
+      後項÷前項＝公比
+    </box>
+  </row>
+  <divider/>
+  <row>
+    <icon name="lightbulb" color="warning" size="xl"/>
+    <box flex={1} gap={1}>
+      **看到「必定」，優先找反例**
+      一個反例即可推翻必定成立的說法。
+    </box>
+  </row>
+</box>
+
+**短訂正：等差看差、等比看比；代入數字必須先符合題目條件。**
+
+---
+
+<caption>教材查證：已取得《114國中數學2下課本》1-3〈等比數列〉第36頁（PDF第2頁）原頁文字層，確認公比的定義；等差部分採獨立代數證明。尚未核對教材版面。原題第一位人物姓名字形辨識不確定，因此以「前者」代稱，不影響解題。PM-01 追蹤重點：等差與等比的判別、反例驗證及代入條件檢查。</caption>
+
+--- user ---
+20@錯題D → A
+
+--- assistant ---
+## 第20題｜數學：三角形全等、中垂線與正三角形
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title color="danger" size="2xl">D</title>
+    <text size="sm">不全等、不是正三角形</text>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title color="success" size="2xl">A</title>
+    <text size="sm">全等、是正三角形</text>
+  </box>
+</row>
+
+### 一、原題
+
+如圖（六），在等腰三角形 ABC 中，\(\overline{BA}=\overline{BC}\)，∠A＝75°。若 ∠ABC 的角平分線與 \(\overline{BC}\) 的中垂線相交於 P 點，則下列敘述何者正確？
+
+| 選項 | △PBA 與 △PBC | △PAC |
+|---|---|---|
+| A | 全等 | 是正三角形 |
+| B | 全等 | 不是正三角形 |
+| C | 不全等 | 是正三角形 |
+| D | 不全等 | 不是正三角形 |
+
+### 二、核心觀念
+
+本題必須把三個幾何觀念串聯起來：
+
+- **角平分線＋共同邊＋等腰三角形的兩腰** → SAS 全等。
+- **中垂線上的點** → 到線段兩端點的距離相等。
+- **等腰三角形中有一個60°的內角** → 正三角形。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第20題｜數學：三角形全等、中垂線與正三角形
+
+<row align="center">
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>原選答案</caption>
+    <title color="danger" size="2xl">D</title>
+    <text size="sm">不全等、不是正三角形</text>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface" radius="md" padding={3} flex={1}>
+    <caption>正確答案</caption>
+    <title color="success" size="2xl">A</title>
+    <text size="sm">全等、是正三角形</text>
+  </box>
+</row>
+
+### 一、原題
+
+如圖（六），在等腰三角形 ABC 中，\(\overline{BA}=\overline{BC}\)，∠A＝75°。若 ∠ABC 的角平分線與 \(\overline{BC}\) 的中垂線相交於 P 點，則下列敘述何者正確？
+
+| 選項 | △PBA 與 △PBC | △PAC |
+|---|---|---|
+| A | 全等 | 是正三角形 |
+| B | 全等 | 不是正三角形 |
+| C | 不全等 | 是正三角形 |
+| D | 不全等 | 不是正三角形 |
+
+### 二、核心觀念
+
+本題必須把三個幾何觀念串聯起來：
+
+- **角平分線＋共同邊＋等腰三角形的兩腰** → SAS 全等。
+- **中垂線上的點** → 到線段兩端點的距離相等。
+- **等腰三角形中有一個60°的內角** → 正三角形。
+
+### 三、精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 320 238" width="100%">
+    <path d="M25 180 L232.846 60 L265 180 Z" fill="#3b82f6" fillOpacity="0.06" stroke="currentColor" strokeWidth="1.8"/>
+    <path d="M145 147.846 L232.846 60 L265 180 Z" fill="#22c55e" fillOpacity="0.16" stroke="#16a34a" strokeWidth="2.5"/>
+    <path d="M25 180 L145 147.846" stroke="#2563eb" strokeWidth="2.3"/>
+    <path d="M145 93 V197" stroke="#d97706" strokeWidth="1.7" strokeDasharray="5 3"/>
+    <path d="M145 169 H156 V180" fill="none" stroke="#d97706" strokeWidth="1.6"/>
+    <path d="M81 175 V185 M201 175 V185" stroke="#d97706" strokeWidth="1.8"/>
+    <path d="M124.923 113.07 L132.923 126.93 M121 173 V187" stroke="#2563eb" strokeWidth="2"/>
+    <path d="M184.42 99.42 L193.42 108.42 M203.7 168.75 L207.06 156.2 M242.64 121.68 L255.2 118.32" stroke="#16a34a" strokeWidth="2.3"/>
+    <path d="M59 180 A34 34 0 0 0 57.84 171.2 A34 34 0 0 0 54.44 163" stroke="#2563eb" strokeWidth="1.6" fill="none"/>
+    <path d="M232 180 A33 33 0 0 1 233.12 171.46" stroke="#2563eb" strokeWidth="1.6" fill="none"/>
+    <path d="M240.85 173.53 A25 25 0 0 1 258.53 155.85" stroke="#16a34a" strokeWidth="2" fill="none"/>
+    {#each [[25,180],[232.846,60],[265,180],[145,147.846],[145,180]] as p}
+      <circle cx={p[0]} cy={p[1]} r="3" fill="currentColor"/>
+    {/each}
+    <g fontSize="15" fontWeight="bold" fill="currentColor">
+      <text x="236" y="49">A</text>
+      <text x="12" y="194">B</text>
+      <text x="273" y="188">C</text>
+      <text x="132" y="139">P</text>
+      <text x="145" y="212" textAnchor="middle">M</text>
+    </g>
+    <g fontSize="12" fontWeight="bold">
+      <text x="83" y="159" fill="#2563eb">15°</text>
+      <text x="65" y="175" fill="#2563eb">15°</text>
+      <text x="211" y="175" fill="#2563eb">15°</text>
+      <text x="231" y="145" fill="#16a34a" fontSize="15">60°</text>
+      <text x="232" y="98" fill="#16a34a">60°</text>
+      <text x="167" y="143" fill="#16a34a">60°</text>
+      <text x="139" y="85" textAnchor="end" fill="#d97706">BC 的中垂線</text>
+    </g>
+    <text x="160" y="232" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#16a34a">綠色區域 △PAC 為正三角形</text>
+  </svg>
+  <row justify="center" wrap="wrap">
+    <text color="#2563eb" size="sm">━ 角平分線、等腰條件</text>
+    <text color="#d97706" size="sm">┄ 中垂線</text>
+    <text color="#16a34a" size="sm">━ 正三角形</text>
+  </row>
+  <caption>依原題條件重建，M 為 BC 的中點。</caption>
+</card>
+
+### 四、逐步證明
+
+**步驟①：求出 B 點的角度**
+
+因為 BA＝BC，所以兩底角相等。
+
+\[
+\angle A=\angle C=75°
+\]
+
+\[
+\angle ABC=180°-75°-75°=30°
+\]
+
+BP 為角平分線，因此：
+
+\[
+\angle ABP=\angle PBC=15°
+\]
+
+**步驟②：利用 SAS 證明兩三角形全等**
+
+比較 △PBA 與 △PBC：
+
+| 全等條件 | 理由 |
+|---|---|
+| BA＝BC | 題目已知 |
+| ∠PBA＝∠PBC | 角平分線 |
+| BP＝BP | 共同邊 |
+
+所以：
+
+\[
+\boxed{\triangle PBA\cong\triangle PBC}
+\]
+
+由全等三角形的對應邊相等，可知：
+
+\[
+PA=PC
+\]
+
+此時已經可以排除 C、D。
+
+**步驟③：利用中垂線性質**
+
+P 在 BC 的中垂線上，因此：
+
+\[
+PB=PC
+\]
+
+△PBC 為等腰三角形，所以：
+
+\[
+\angle BCP=\angle PBC=15°
+\]
+
+**步驟④：證明 △PAC 為正三角形**
+
+\[
+\begin{aligned}
+\angle PCA&=\angle BCA-\angle BCP\\
+&=75°-15°\\
+&=60°
+\end{aligned}
+\]
+
+又因為前面已證明 PA＝PC，因此 △PAC 是具有60°內角的等腰三角形。
+
+\[
+\angle PAC=\angle PCA=60°
+\]
+
+\[
+\angle APC=180°-60°-60°=60°
+\]
+
+三個角都是60°，所以：
+
+\[
+\boxed{\triangle PAC\text{ 為正三角形}}
+\]
+
+答案為 **(A)**。
+
+### 五、四選一選項辨析
+
+| 選項 | 全等判斷 | 正三角形判斷 | 結果 |
+|---|---|---|---|
+| A | 正確 | 正確 | <text color="success">✓ 正解</text> |
+| B | 正確 | 錯誤 | ✕ |
+| C | 錯誤 | 正確 | ✕ |
+| D | 錯誤 | 錯誤 | ✕ |
+
+### 六、D 與 A 的決勝差異
+
+<card gap={2}>
+  <box align="center" border radius="md" padding={2}>
+    <caption>第一關：角平分線＋共同邊＋兩腰等長</caption>
+    **SAS 全等**
+    <math value="PA=PC"/>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box align="center" border radius="md" padding={2}>
+    <caption>第二關：中垂線性質</caption>
+    <math value="PB=PC"/>
+    <math value="\\angle BCP=15°"/>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box align="center" border radius="md" padding={2}>
+    <caption>第三關：等腰三角形＋60°</caption>
+    <math value="75°-15°=60°"/>
+    <title color="success" size="lg">正三角形 → 選 A</title>
+  </box>
+</card>
+
+### 七、孩子的錯因診斷
+
+從原卷手寫紀錄可看出，孩子已經標示75°及15°，也有畫出角平分線及中垂線。
+
+| 觀念 | 本次作答證據 |
+|---|---|
+| 等腰三角形底角相等 | <text color="success">已有正確標示</text> |
+| 角平分線 | <text color="success">已有15°標示</text> |
+| SAS 全等判別 | <text color="warning">疑似不穩定</text> |
+| 中垂線的等距性質 | <text color="warning">待確認</text> |
+| 正三角形判別 | <text color="warning">待確認</text> |
+
+孩子可能知道個別的幾何性質，卻未能將這些性質串聯成完整的推理。由於沒有完整證明過程，尚不能確定真正卡在哪一步。
+
+**建議優先補強「已知條件 → 幾何定理 → 新的推論」的連結能力，而不是重背所有公式。**
+
+### 八、5 秒解題入口
+
+看到角平分線分出的兩個三角形，立即檢查有沒有共同邊，以及能不能使用 SAS 全等。
+
+<box border radius="lg" padding={3} gap={2}>
+  **三個重要幾何口訣**
+  <divider/>
+  <row>
+    <icon name="triangle" color="#2563eb" size="xl"/>
+    <box flex={1}>
+      **SAS：邊、夾角、邊**
+      判斷三角形全等。
+    </box>
+  </row>
+  <divider/>
+  <row>
+    <icon name="ruler" color="#d97706" size="xl"/>
+    <box flex={1}>
+      **中垂線：兩端等距**
+      中垂線上的點到線段兩端等距。
+    </box>
+  </row>
+  <divider/>
+  <row>
+    <icon name="triangle" color="#16a34a" size="xl"/>
+    <box flex={1}>
+      **等腰＋60°＝正三角形**
+      不必另外證明三條邊都相等。
+    </box>
+  </row>
+</box>
+
+**短訂正：**利用 SAS 證明全等，再利用中垂線求得15°，最後證明等腰三角形中有60°，故為正三角形。
+
+---
+
+<caption>教材查證：已取得《115國中數學3上課本》書末［5］幾何性質總表 PDF 第1頁原頁文字層，確認 SAS 全等、中垂線等距性質及等腰三角形性質，尚未核對教材版面。答案經獨立幾何推導確認。PM-01 追蹤重點：三角形全等判別與多重幾何條件的推理整合，掌握程度待後續驗證。</caption>
+
+--- assistant ---
+### 三、精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 320 238" width="100%">
+    <path d="M25 180 L232.846 60 L265 180 Z" fill="#3b82f6" fillOpacity="0.06" stroke="currentColor" strokeWidth="1.8"/>
+    <path d="M145 147.846 L232.846 60 L265 180 Z" fill="#22c55e" fillOpacity="0.16" stroke="#16a34a" strokeWidth="2.5"/>
+    <path d="M25 180 L145 147.846" stroke="#2563eb" strokeWidth="2.3"/>
+    <path d="M145 93 V197" stroke="#d97706" strokeWidth="1.7" strokeDasharray="5 3"/>
+    <path d="M145 169 H156 V180" fill="none" stroke="#d97706" strokeWidth="1.6"/>
+    <path d="M81 175 V185 M201 175 V185" stroke="#d97706" strokeWidth="1.8"/>
+    <path d="M124.923 113.07 L132.923 126.93 M121 173 V187" stroke="#2563eb" strokeWidth="2"/>
+    <path d="M184.42 99.42 L193.42 108.42 M203.7 168.75 L207.06 156.2 M242.64 121.68 L255.2 118.32" stroke="#16a34a" strokeWidth="2.3"/>
+    <path d="M59 180 A34 34 0 0 0 57.84 171.2 A34 34 0 0 0 54.44 163" stroke="#2563eb" strokeWidth="1.6" fill="none"/>
+    <path d="M232 180 A33 33 0 0 1 233.12 171.46" stroke="#2563eb" strokeWidth="1.6" fill="none"/>
+    <path d="M240.85 173.53 A25 25 0 0 1 258.53 155.85" stroke="#16a34a" strokeWidth="2" fill="none"/>
+    {#each [[25,180],[232.846,60],[265,180],[145,147.846],[145,180]] as p}
+      <circle cx={p[0]} cy={p[1]} r="3" fill="currentColor"/>
+    {/each}
+    <g fontSize="15" fontWeight="bold" fill="currentColor">
+      <text x="236" y="49">A</text>
+      <text x="12" y="194">B</text>
+      <text x="273" y="188">C</text>
+      <text x="132" y="139">P</text>
+      <text x="145" y="212" textAnchor="middle">M</text>
+    </g>
+    <g fontSize="12" fontWeight="bold">
+      <text x="83" y="159" fill="#2563eb">15°</text>
+      <text x="65" y="175" fill="#2563eb">15°</text>
+      <text x="211" y="175" fill="#2563eb">15°</text>
+      <text x="231" y="145" fill="#16a34a" fontSize="15">60°</text>
+      <text x="232" y="98" fill="#16a34a">60°</text>
+      <text x="167" y="143" fill="#16a34a">60°</text>
+      <text x="139" y="85" textAnchor="end" fill="#d97706">BC 的中垂線</text>
+    </g>
+    <text x="160" y="232" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#16a34a">綠色區域 △PAC 為正三角形</text>
+  </svg>
+  <row justify="center" wrap="wrap">
+    <text color="#2563eb" size="sm">━ 角平分線、等腰條件</text>
+    <text color="#d97706" size="sm">┄ 中垂線</text>
+    <text color="#16a34a" size="sm">━ 正三角形</text>
+  </row>
+  <caption>依原題條件重建，M 為 BC 的中點。</caption>
+</card>
+
+### 四、逐步證明
+
+**步驟①：求出 B 點的角度**
+
+因為 BA＝BC，所以兩底角相等。
+
+\[
+\angle A=\angle C=75°
+\]
+
+\[
+\angle ABC=180°-75°-75°=30°
+\]
+
+BP 為角平分線，因此：
+
+\[
+\angle ABP=\angle PBC=15°
+\]
+
+**步驟②：利用 SAS 證明兩三角形全等**
+
+比較 △PBA 與 △PBC：
+
+| 全等條件 | 理由 |
+|---|---|
+| BA＝BC | 題目已知 |
+| ∠PBA＝∠PBC | 角平分線 |
+| BP＝BP | 共同邊 |
+
+所以：
+
+\[
+\boxed{\triangle PBA\cong\triangle PBC}
+\]
+
+由全等三角形的對應邊相等，可知：
+
+\[
+PA=PC
+\]
+
+此時已經可以排除 C、D。
+
+**步驟③：利用中垂線性質**
+
+P 在 BC 的中垂線上，因此：
+
+\[
+PB=PC
+\]
+
+△PBC 為等腰三角形，所以：
+
+\[
+\angle BCP=\angle PBC=15°
+\]
+
+**步驟④：證明 △PAC 為正三角形**
+
+\[
+\begin{aligned}
+\angle PCA&=\angle BCA-\angle BCP\\
+&=75°-15°\\
+&=60°
+\end{aligned}
+\]
+
+又因為前面已證明 PA＝PC，因此 △PAC 是具有60°內角的等腰三角形。
+
+\[
+\angle PAC=\angle PCA=60°
+\]
+
+\[
+\angle APC=180°-60°-60°=60°
+\]
+
+三個角都是60°，所以：
+
+\[
+\boxed{\triangle PAC\text{ 為正三角形}}
+\]
+
+答案為 **(A)**。
+
+### 五、四選一選項辨析
+
+| 選項 | 全等判斷 | 正三角形判斷 | 結果 |
+|---|---|---|---|
+| A | 正確 | 正確 | <text color="success">✓ 正解</text> |
+| B | 正確 | 錯誤 | ✕ |
+| C | 錯誤 | 正確 | ✕ |
+| D | 錯誤 | 錯誤 | ✕ |
+
+### 六、D 與 A 的決勝差異
+
+<card gap={2}>
+  <box align="center" border radius="md" padding={2}>
+    <caption>第一關：角平分線＋共同邊＋兩腰等長</caption>
+    **SAS 全等**
+    <math value="PA=PC"/>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box align="center" border radius="md" padding={2}>
+    <caption>第二關：中垂線性質</caption>
+    <math value="PB=PC"/>
+    <math value="\\angle BCP=15°"/>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box align="center" border radius="md" padding={2}>
+    <caption>第三關：等腰三角形＋60°</caption>
+    <math value="75°-15°=60°"/>
+    <title color="success" size="lg">正三角形 → 選 A</title>
+  </box>
+</card>
+
+### 七、孩子的錯因診斷
+
+從原卷手寫紀錄可看出，孩子已經標示75°及15°，也有畫出角平分線及中垂線。
+
+| 觀念 | 本次作答證據 |
+|---|---|
+| 等腰三角形底角相等 | <text color="success">已有正確標示</text> |
+| 角平分線 | <text color="success">已有15°標示</text> |
+| SAS 全等判別 | <text color="warning">疑似不穩定</text> |
+| 中垂線的等距性質 | <text color="warning">待確認</text> |
+| 正三角形判別 | <text color="warning">待確認</text> |
+
+孩子可能知道個別的幾何性質，卻未能將這些性質串聯成完整的推理。由於沒有完整證明過程，尚不能確定真正卡在哪一步。
+
+**建議優先補強「已知條件 → 幾何定理 → 新的推論」的連結能力，而不是重背所有公式。**
+
+### 八、5 秒解題入口
+
+看到角平分線分出的兩個三角形，立即檢查有沒有共同邊，以及能不能使用 SAS 全等。
+
+<box border radius="lg" padding={3} gap={2}>
+  **三個重要幾何口訣**
+  <divider/>
+  <row>
+    <icon name="triangle" color="#2563eb" size="xl"/>
+    <box flex={1}>
+      **SAS：邊、夾角、邊**
+      判斷三角形全等。
+    </box>
+  </row>
+  <divider/>
+  <row>
+    <icon name="ruler" color="#d97706" size="xl"/>
+    <box flex={1}>
+      **中垂線：兩端等距**
+      中垂線上的點到線段兩端等距。
+    </box>
+  </row>
+  <divider/>
+  <row>
+    <icon name="triangle" color="#16a34a" size="xl"/>
+    <box flex={1}>
+      **等腰＋60°＝正三角形**
+      不必另外證明三條邊都相等。
+    </box>
+  </row>
+</box>
+
+**短訂正：**利用 SAS 證明全等，再利用中垂線求得15°，最後證明等腰三角形中有60°，故為正三角形。
+
+---
+
+<caption>教材查證：已取得《115國中數學3上課本》書末［5］幾何性質總表 PDF 第1頁原頁文字層，確認 SAS 全等、中垂線等距性質及等腰三角形性質，尚未核對教材版面。答案經獨立幾何推導確認。PM-01 追蹤重點：三角形全等判別與多重幾何條件的推理整合，掌握程度待後續驗證。</caption>
+
+--- user ---
+23@錯題D
+
+--- assistant ---
+## 第23題｜數學：多邊形面積與圖形分割
+
+<box gap={1}>
+  <caption>正確答案</caption>
+  <title size="2xl" color="success">D．(√2＋1)：1</title>
+  <caption>本題僅提供 D，依紅筆標記及獨立解題確認為正解；原選答案未確認。</caption>
+</box>
+
+### 一、原題
+
+圖（八）是大仁公園鋪設的一部分地磚，它是由甲、乙、丙三種不同的多邊形緊密且不重疊所拼成，其中甲是邊長為1的正八邊形，共有1個；乙是邊長為1的六邊形，且有2個內角為直角，共有2個；丙是邊長為1的正方形，共有1個。根據上述圖形，判斷下列面積比的關係，何者正確？
+
+(A) 甲的面積：丙的面積＝5：1
+
+(B) 甲的面積：丙的面積＝\((3\sqrt2+1):1\)
+
+(C) 乙的面積：丙的面積＝2：1
+
+(D) 乙的面積：丙的面積＝\((\sqrt2+1):1\)
+
+### 二、核心觀念
+
+- 不規則多邊形可以分割成容易計算的三角形與長方形。
+- 兩股均為1的等腰直角三角形，斜邊為 \(\sqrt2\)。
+- 丙的面積為 \(1\times1=1\)，所以只要求出甲、乙的面積，就能直接判斷面積比。
+
+
+
+--- assistant ---
+The output of this plugin was redacted.
+
+--- assistant ---
+## 第23題｜數學：多邊形面積與圖形分割
+
+<box gap={1}>
+  <caption>正確答案</caption>
+  <title size="2xl" color="success">D．(√2＋1)：1</title>
+  <caption>本題僅提供 D，依紅筆標記及獨立解題確認為正解；原選答案未確認。</caption>
+</box>
+
+### 一、原題
+
+圖（八）是大仁公園鋪設的一部分地磚，它是由甲、乙、丙三種不同的多邊形緊密且不重疊所拼成，其中甲是邊長為1的正八邊形，共有1個；乙是邊長為1的六邊形，且有2個內角為直角，共有2個；丙是邊長為1的正方形，共有1個。根據上述圖形，判斷下列面積比的關係，何者正確？
+
+(A) 甲的面積：丙的面積＝5：1
+
+(B) 甲的面積：丙的面積＝\((3\sqrt2+1):1\)
+
+(C) 乙的面積：丙的面積＝2：1
+
+(D) 乙的面積：丙的面積＝\((\sqrt2+1):1\)
+
+### 二、核心觀念
+
+- 不規則多邊形可以分割成容易計算的三角形與長方形。
+- 兩股均為1的等腰直角三角形，斜邊為 \(\sqrt2\)。
+- 丙的面積為 \(1\times1=1\)，所以只要求出甲、乙的面積，就能直接判斷面積比。
+
+### 三、精準圖解：將乙分成三個小圖形
+
+原題左側六邊形內已經畫了兩條輔助線，這個分割方向正確。
+
+<card gap={2}>
+  <svg viewBox="0 0 320 210" width="100%">
+    <path d="M105 35 L175 35 L175 105 Z" fill="#fbbf24" fillOpacity="0.35" stroke="#d97706" strokeWidth="1.8"/>
+    <path d="M105 35 L175 105 L125.5 154.5 L55.5 84.5 Z" fill="#60a5fa" fillOpacity="0.26" stroke="#2563eb" strokeWidth="1.8"/>
+    <path d="M55.5 84.5 L125.5 154.5 L55.5 154.5 Z" fill="#fbbf24" fillOpacity="0.35" stroke="#d97706" strokeWidth="1.8"/>
+    <path d="M175 35 H245 V105 H175 Z" fill="#22c55e" fillOpacity="0.13" stroke="#16a34a" strokeWidth="1.8"/>
+    <path d="M175 105 H245 L294.5 154.5 V190 M125.5 154.5 V190" fill="none" stroke="#94a3b8" strokeWidth="1.8" strokeDasharray="4 3"/>
+    <path d="M164 35 V46 H175 M55.5 143.5 H66.5 V154.5" stroke="currentColor" strokeWidth="1.4" fill="none"/>
+    <path d="M97.22 42.78 L105 50.56 L112.78 42.78" stroke="#2563eb" strokeWidth="1.5" fill="none"/>
+    <g fill="currentColor" fontSize="14" textAnchor="middle">
+      <text x="140" y="24">1</text>
+      <text x="184" y="76">1</text>
+      <text x="44" y="124">1</text>
+      <text x="90" y="170">1</text>
+      <text x="75" y="51">1</text>
+      <text x="210" y="24">1</text>
+      <text x="210" y="68" fontWeight="bold">丙</text>
+      <text x="210" y="86" fontSize="12">面積＝1</text>
+      <text x="210" y="157" fill="#64748b">甲（局部）</text>
+    </g>
+    <text x="151" y="58" fill="#b45309" fontWeight="bold" fontSize="17">½</text>
+    <text x="74" y="140" fill="#b45309" fontWeight="bold" fontSize="17">½</text>
+    <text x="111" y="100" textAnchor="middle" fill="#2563eb" fontSize="19" fontWeight="bold">√2</text>
+    <text x="111" y="116" textAnchor="middle" fill="#2563eb" fontSize="11">長方形面積</text>
+    <text x="140" y="78" transform="rotate(45 140 78)" fontSize="14" fill="#2563eb" textAnchor="middle">√2</text>
+    <text x="160" y="203" textAnchor="middle" fill="currentColor" fontSize="13">乙＝兩個直角三角形＋一個長方形</text>
+  </svg>
+  <grid columns={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 80 65" width="75px">
+          <path d="M12 7 H68 V63 Z" fill="#fbbf24" fillOpacity="0.3" stroke="#d97706" strokeWidth="2"/>
+        </svg>
+        <caption>三角形</caption>
+        <title color="#d97706" size="xl">1/2</title>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 100 65" width="90px">
+          <rect x="7" y="7" width="79.2" height="56" fill="#60a5fa" fillOpacity="0.25" stroke="#2563eb" strokeWidth="2"/>
+        </svg>
+        <caption>長方形</caption>
+        <title color="#2563eb" size="xl">√2</title>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 80 65" width="75px">
+          <path d="M12 7 V63 H68 Z" fill="#fbbf24" fillOpacity="0.3" stroke="#d97706" strokeWidth="2"/>
+        </svg>
+        <caption>三角形</caption>
+        <title color="#d97706" size="xl">1/2</title>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <math value="\\frac12+\\sqrt2+\\frac12=\\boxed{1+\\sqrt2}" block={true}/>
+</card>
+
+### 四、逐步解題
+
+**步驟①：求兩個等腰直角三角形的面積**
+
+每個三角形的兩股都是1，所以面積為：
+
+\[
+\frac12\times1\times1=\frac12
+\]
+
+兩個三角形的面積合計：
+
+\[
+\frac12+\frac12=1
+\]
+
+**步驟②：求中間長方形的面積**
+
+利用畢氏定理求輔助線長度：
+
+\[
+\sqrt{1^2+1^2}=\sqrt2
+\]
+
+兩條輔助線等長且平行，又因正八邊形的外角為45°，可判斷中間四邊形具有直角，因此是長方形。
+
+長為 \(\sqrt2\)，寬為1。
+
+\[
+面積=\sqrt2\times1=\sqrt2
+\]
+
+**步驟③：求乙與丙的面積比**
+
+\[
+乙=1+\sqrt2
+\]
+
+\[
+丙=1\times1=1
+\]
+
+因此：
+
+\[
+\boxed{乙：丙=(\sqrt2+1)：1}
+\]
+
+答案為 **(D)**。
+
+### 五、補充：甲的正八邊形面積
+
+將正八邊形外圍補成一個大正方形，再扣掉四個等腰直角三角形。
+
+<card gap={2}>
+  <svg viewBox="0 0 320 205" width="100%">
+    <rect x="73" y="15" width="174" height="174" fill="#fbbf24" fillOpacity="0.24" stroke="#d97706" strokeDasharray="4 3"/>
+    <path d="M123.96 15 H196.04 L247 65.96 V138.04 L196.04 189 H123.96 L73 138.04 V65.96 Z" fill="#60a5fa" fillOpacity="0.25" stroke="#2563eb" strokeWidth="2"/>
+    <g fontSize="13" fill="#b45309" textAnchor="middle">
+      <text x="90" y="34">①</text>
+      <text x="230" y="34">②</text>
+      <text x="90" y="180">③</text>
+      <text x="230" y="180">④</text>
+    </g>
+    <text x="160" y="7" textAnchor="middle" fontSize="12" fill="currentColor">1</text>
+    <text x="160" y="99" textAnchor="middle" fontSize="18" fill="#2563eb" fontWeight="bold">甲</text>
+    <text x="160" y="120" textAnchor="middle" fontSize="14" fill="#2563eb">正八邊形</text>
+    <path d="M260 15 H270 V189 H260" stroke="currentColor" fill="none"/>
+    <text x="282" y="102" transform="rotate(90 282 102)" textAnchor="middle" fontSize="14" fill="currentColor">1＋√2</text>
+  </svg>
+  <caption>藍色為甲，黃色四個角是需要扣除的三角形。</caption>
+</card>
+
+每個角落三角形的股長為 \(\frac{\sqrt2}{2}\)，面積為 \(\frac14\)。
+
+\[
+\begin{aligned}
+甲&=(1+\sqrt2)^2-4\times\frac14\\
+&=3+2\sqrt2-1\\
+&=\boxed{2+2\sqrt2}
+\end{aligned}
+\]
+
+### 六、四選一選項辨析
+
+| 選項 | 正確面積比 | 判斷 |
+|---|---|---|
+| A | 甲：丙＝\((2+2\sqrt2):1\) | ❌ |
+| B | 甲：丙＝\((2+2\sqrt2):1\) | ❌ |
+| C | 乙：丙＝\((1+\sqrt2):1\) | ❌ |
+| D | 乙：丙＝\((1+\sqrt2):1\) | <text color="success">✓ 正確</text> |
+
+### 七、三種圖形面積總整理
+
+<card gap={3}>
+  {#each [{name:"甲｜正八邊形",v:2+2*Math.SQRT2,t:"2＋2√2",c:"#2563eb"},{name:"乙｜六邊形",v:1+Math.SQRT2,t:"1＋√2",c:"#d97706"},{name:"丙｜正方形",v:1,t:"1",c:"#16a34a"}] as item}
+    <box gap={1}>
+      <row>
+        **{item.name}**
+        <spacer/>
+        <text weight="medium">{item.t}</text>
+      </row>
+      <box height={22} radius="sm" background="surface" clip={true}>
+        <box height={22} width={`${item.v/5*100}%`} background={item.c} radius="sm"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <math value="甲：乙：丙=(2+2\\sqrt2):(1+\\sqrt2):1" block={true}/>
+  <caption>甲的面積恰好是乙的兩倍。</caption>
+</card>
+
+### 八、孩子的錯因診斷
+
+原卷已有兩條輔助線，且分割方式正確，但沒有後續面積計算紀錄。
+
+因此，目前應優先追蹤：
+
+- 能否利用畢氏定理求出輔助線長度。
+- 能否判斷分割後的中間圖形為長方形。
+- 能否將各部分面積正確相加。
+
+原選答案未確認，不推測實際錯因。
+
+### 九、5 秒解題入口
+
+**不規則圖形 → 切割成規則圖形 → 畢氏定理求邊長 → 面積相加。**
+
+本題不需要背誦六邊形或正八邊形的面積公式。
+
+**短訂正：**
+
+\[
+乙=\frac12+\sqrt2+\frac12=1+\sqrt2
+\]
+
+所以選 D。
+
+---
+
+<caption>教材查證：已取得《115國中數學3上課本》書末［5］幾何性質總表 PDF 第1頁文字層，確認畢氏定理與特殊直角三角形邊長比，尚未核對教材版面。答案經獨立推導確認；PM-01 追蹤重點為輔助線、圖形分割與面積計算，原選答案及學習成效待確認。</caption>
+
+--- assistant ---
+### 三、精準圖解：將乙分成三個小圖形
+
+原題左側六邊形內已經畫了兩條輔助線，這個分割方向正確。
+
+<card gap={2}>
+  <svg viewBox="0 0 320 210" width="100%">
+    <path d="M105 35 L175 35 L175 105 Z" fill="#fbbf24" fillOpacity="0.35" stroke="#d97706" strokeWidth="1.8"/>
+    <path d="M105 35 L175 105 L125.5 154.5 L55.5 84.5 Z" fill="#60a5fa" fillOpacity="0.26" stroke="#2563eb" strokeWidth="1.8"/>
+    <path d="M55.5 84.5 L125.5 154.5 L55.5 154.5 Z" fill="#fbbf24" fillOpacity="0.35" stroke="#d97706" strokeWidth="1.8"/>
+    <path d="M175 35 H245 V105 H175 Z" fill="#22c55e" fillOpacity="0.13" stroke="#16a34a" strokeWidth="1.8"/>
+    <path d="M175 105 H245 L294.5 154.5 V190 M125.5 154.5 V190" fill="none" stroke="#94a3b8" strokeWidth="1.8" strokeDasharray="4 3"/>
+    <path d="M164 35 V46 H175 M55.5 143.5 H66.5 V154.5" stroke="currentColor" strokeWidth="1.4" fill="none"/>
+    <path d="M97.22 42.78 L105 50.56 L112.78 42.78" stroke="#2563eb" strokeWidth="1.5" fill="none"/>
+    <g fill="currentColor" fontSize="14" textAnchor="middle">
+      <text x="140" y="24">1</text>
+      <text x="184" y="76">1</text>
+      <text x="44" y="124">1</text>
+      <text x="90" y="170">1</text>
+      <text x="75" y="51">1</text>
+      <text x="210" y="24">1</text>
+      <text x="210" y="68" fontWeight="bold">丙</text>
+      <text x="210" y="86" fontSize="12">面積＝1</text>
+      <text x="210" y="157" fill="#64748b">甲（局部）</text>
+    </g>
+    <text x="151" y="58" fill="#b45309" fontWeight="bold" fontSize="17">½</text>
+    <text x="74" y="140" fill="#b45309" fontWeight="bold" fontSize="17">½</text>
+    <text x="111" y="100" textAnchor="middle" fill="#2563eb" fontSize="19" fontWeight="bold">√2</text>
+    <text x="111" y="116" textAnchor="middle" fill="#2563eb" fontSize="11">長方形面積</text>
+    <text x="140" y="78" transform="rotate(45 140 78)" fontSize="14" fill="#2563eb" textAnchor="middle">√2</text>
+    <text x="160" y="203" textAnchor="middle" fill="currentColor" fontSize="13">乙＝兩個直角三角形＋一個長方形</text>
+  </svg>
+  <grid columns={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 80 65" width="75px">
+          <path d="M12 7 H68 V63 Z" fill="#fbbf24" fillOpacity="0.3" stroke="#d97706" strokeWidth="2"/>
+        </svg>
+        <caption>三角形</caption>
+        <title color="#d97706" size="xl">1/2</title>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 100 65" width="90px">
+          <rect x="7" y="7" width="79.2" height="56" fill="#60a5fa" fillOpacity="0.25" stroke="#2563eb" strokeWidth="2"/>
+        </svg>
+        <caption>長方形</caption>
+        <title color="#2563eb" size="xl">√2</title>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 80 65" width="75px">
+          <path d="M12 7 V63 H68 Z" fill="#fbbf24" fillOpacity="0.3" stroke="#d97706" strokeWidth="2"/>
+        </svg>
+        <caption>三角形</caption>
+        <title color="#d97706" size="xl">1/2</title>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <math value="\\frac12+\\sqrt2+\\frac12=\\boxed{1+\\sqrt2}" block={true}/>
+</card>
+
+### 四、逐步解題
+
+**步驟①：求兩個等腰直角三角形的面積**
+
+每個三角形的兩股都是1，所以面積為：
+
+\[
+\frac12\times1\times1=\frac12
+\]
+
+兩個三角形的面積合計：
+
+\[
+\frac12+\frac12=1
+\]
+
+**步驟②：求中間長方形的面積**
+
+利用畢氏定理求輔助線長度：
+
+\[
+\sqrt{1^2+1^2}=\sqrt2
+\]
+
+兩條輔助線等長且平行，又因正八邊形的外角為45°，可判斷中間四邊形具有直角，因此是長方形。
+
+長為 \(\sqrt2\)，寬為1。
+
+\[
+面積=\sqrt2\times1=\sqrt2
+\]
+
+**步驟③：求乙與丙的面積比**
+
+\[
+乙=1+\sqrt2
+\]
+
+\[
+丙=1\times1=1
+\]
+
+因此：
+
+\[
+\boxed{乙：丙=(\sqrt2+1)：1}
+\]
+
+答案為 **(D)**。
+
+### 五、補充：甲的正八邊形面積
+
+將正八邊形外圍補成一個大正方形，再扣掉四個等腰直角三角形。
+
+<card gap={2}>
+  <svg viewBox="0 0 320 205" width="100%">
+    <rect x="73" y="15" width="174" height="174" fill="#fbbf24" fillOpacity="0.24" stroke="#d97706" strokeDasharray="4 3"/>
+    <path d="M123.96 15 H196.04 L247 65.96 V138.04 L196.04 189 H123.96 L73 138.04 V65.96 Z" fill="#60a5fa" fillOpacity="0.25" stroke="#2563eb" strokeWidth="2"/>
+    <g fontSize="13" fill="#b45309" textAnchor="middle">
+      <text x="90" y="34">①</text>
+      <text x="230" y="34">②</text>
+      <text x="90" y="180">③</text>
+      <text x="230" y="180">④</text>
+    </g>
+    <text x="160" y="7" textAnchor="middle" fontSize="12" fill="currentColor">1</text>
+    <text x="160" y="99" textAnchor="middle" fontSize="18" fill="#2563eb" fontWeight="bold">甲</text>
+    <text x="160" y="120" textAnchor="middle" fontSize="14" fill="#2563eb">正八邊形</text>
+    <path d="M260 15 H270 V189 H260" stroke="currentColor" fill="none"/>
+    <text x="282" y="102" transform="rotate(90 282 102)" textAnchor="middle" fontSize="14" fill="currentColor">1＋√2</text>
+  </svg>
+  <caption>藍色為甲，黃色四個角是需要扣除的三角形。</caption>
+</card>
+
+每個角落三角形的股長為 \(\frac{\sqrt2}{2}\)，面積為 \(\frac14\)。
+
+\[
+\begin{aligned}
+甲&=(1+\sqrt2)^2-4\times\frac14\\
+&=3+2\sqrt2-1\\
+&=\boxed{2+2\sqrt2}
+\end{aligned}
+\]
+
+### 六、四選一選項辨析
+
+| 選項 | 正確面積比 | 判斷 |
+|---|---|---|
+| A | 甲：丙＝\((2+2\sqrt2):1\) | ❌ |
+| B | 甲：丙＝\((2+2\sqrt2):1\) | ❌ |
+| C | 乙：丙＝\((1+\sqrt2):1\) | ❌ |
+| D | 乙：丙＝\((1+\sqrt2):1\) | <text color="success">✓ 正確</text> |
+
+### 七、三種圖形面積總整理
+
+<card gap={3}>
+  {#each [{name:"甲｜正八邊形",v:2+2*Math.SQRT2,t:"2＋2√2",c:"#2563eb"},{name:"乙｜六邊形",v:1+Math.SQRT2,t:"1＋√2",c:"#d97706"},{name:"丙｜正方形",v:1,t:"1",c:"#16a34a"}] as item}
+    <box gap={1}>
+      <row>
+        **{item.name}**
+        <spacer/>
+        <text weight="medium">{item.t}</text>
+      </row>
+      <box height={22} radius="sm" background="surface" clip={true}>
+        <box height={22} width={`${item.v/5*100}%`} background={item.c} radius="sm"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <math value="甲：乙：丙=(2+2\\sqrt2):(1+\\sqrt2):1" block={true}/>
+  <caption>甲的面積恰好是乙的兩倍。</caption>
+</card>
+
+### 八、孩子的錯因診斷
+
+原卷已有兩條輔助線，且分割方式正確，但沒有後續面積計算紀錄。
+
+因此，目前應優先追蹤：
+
+- 能否利用畢氏定理求出輔助線長度。
+- 能否判斷分割後的中間圖形為長方形。
+- 能否將各部分面積正確相加。
+
+原選答案未確認，不推測實際錯因。
+
+### 九、5 秒解題入口
+
+**不規則圖形 → 切割成規則圖形 → 畢氏定理求邊長 → 面積相加。**
+
+本題不需要背誦六邊形或正八邊形的面積公式。
+
+**短訂正：**
+
+\[
+乙=\frac12+\sqrt2+\frac12=1+\sqrt2
+\]
+
+所以選 D。
+
+---
+
+<caption>教材查證：已取得《115國中數學3上課本》書末［5］幾何性質總表 PDF 第1頁文字層，確認畢氏定理與特殊直角三角形邊長比，尚未核對教材版面。答案經獨立推導確認；PM-01 追蹤重點為輔助線、圖形分割與面積計算，原選答案及學習成效待確認。</caption>
+
+--- user ---
+本批錯題上傳完成
+
+--- assistant ---
+# AI 教育工作團隊｜PM-01 批次成果摘要
+
+<caption>2026/12/09｜中央規格 PM-00 V1.0｜@錯題 融合模式 v2.1｜PM-01 V1.0</caption>
+
+<badge color="success">本批錯題訂正完成</badge>
+
+## 一、本批任務執行成果
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <card gap={1}>
+      <caption>接收題數</caption>
+      <title size="3xl" tabularNums={true}>16 題</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>完成解析</caption>
+      <title size="3xl" color="success" tabularNums={true}>16 題</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>首次誤選紀錄完整</caption>
+      <title size="3xl">15 題</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>新增額外練習題</caption>
+      <title size="3xl">0 題</title>
+    </card>
+  </grid-item>
+</grid>
+
+<card gap={2}>
+  **各科錯題分布**
+  {#each [{n:"數學",v:10,c:"#2563eb"},{n:"地理",v:3,c:"#16a34a"},{n:"歷史",v:2,c:"#d97706"},{n:"公民",v:1,c:"#9333ea"}] as s}
+    <row align="center">
+      <box width="40px">{s.n}</box>
+      <box flex={1}>
+        <box height={23} radius="sm" background="surface">
+          <box height={23} radius="sm" width={`${s.v/10*100}%`} background={s.c}/>
+        </box>
+      </box>
+      <text weight="medium" tabularNums={true}>{s.v} 題</text>
+    </row>
+  {/each}
+  <caption>以上為本批上傳錯題分布，不代表各科實際錯誤率。</caption>
+</card>
+
+## 二、完整錯題清冊
+
+| 科目／題號 | 原選→正解 | 追蹤觀念 |
+|---|---|---|
+| 數學 5 | D→C | 距離與坐標轉換 |
+| 數學 10 | B→C | 摺疊、內錯角、平角 |
+| 數學 12 | A→D | 菱形判別 |
+| 數學 13 | B→A | 重疊面積與周長 |
+| 地理 3 | C→D | 南亞氣候與農業 |
+| 歷史 9 | D→C | 新文化運動 |
+| 地理 20 | C→B | 各國出口商品 |
+| 歷史 35 | B→D | 明代朝貢體制 |
+| 公民 40 | A→D | 地方政府行政層級 |
+| 地理 45 | B→C | 土地利用變遷 |
+| 數學 1 | C→B | 分數運算與正負號 |
+| 數學 7 | B→A | 連續乘除運算順序 |
+| 數學 13 | C→D | 指數律與公因數 |
+| 數學 17 | A→C | 等差、等比與反例 |
+| 數學 20 | D→A | 全等、中垂線 |
+| 數學 23 | 未知→D | 圖形分割與面積 |
+
+<caption>兩份數學試卷分別為735卷及112902-M，兩道第13題屬不同試卷，並非重複計入。第23題未提供首次誤選答案。</caption>
+
+## 三、學習分析師｜本批弱點診斷
+
+本批數學作答紀錄透露出一個值得重視的現象：**孩子在部分題目中已經具備基本觀念，甚至能完成正確的前半段計算，但未能順利推導到最後答案。**
+
+<card gap={3}>
+  <row align="start">
+    <badge color="danger">優先追蹤</badge>
+    <box flex={1} gap={1}>
+      **多步驟推理與最後答案確認**
+
+      <caption>數學第5、10、13、20、23題</caption>
+      部分題目已找到正確的距離、角度或輔助線，但後續仍出現錯誤或未留下完整解題紀錄。
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <badge color="warning">需補強</badge>
+    <box flex={1} gap={1}>
+      **基本運算規則的穩定性**
+
+      <caption>數學第1、7、13題（112902-M）</caption>
+      涉及正負號、乘除順序及提出公因數，不一定是高難度數學觀念，而是基本規則的應用。
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <badge color="warning">需補強</badge>
+    <box flex={1} gap={1}>
+      **代入與反例的有效性**
+
+      <caption>數學第17題</caption>
+      代入數字後，必須先確認符合題目前提，才能用來支持或推翻結論。
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <badge>持續追蹤</badge>
+    <box flex={1} gap={1}>
+      **社會科相似選項的精確辨析**
+
+      <caption>地理3、20、45；歷史9、35；公民40</caption>
+      加強國家與產業、歷史年代、地方行政層級及地圖關鍵證據的連結。
+    </box>
+  </row>
+</card>
+
+## 四、最值得注意的四題
+
+| 題目 | 已觀察到的作答證據 | 待補強能力 |
+|---|---|---|
+| 數學5 | 已標示垂直距離12 | 距離轉換成坐標 |
+| 數學7 | 根式化簡正確 | 乘除由左往右 |
+| 數學17 | 有數字代入紀錄 | 檢查代入前提 |
+| 數學20 | 已標示75°、15° | 串聯幾何定理 |
+
+這四題提供了較有價值的學習診斷證據。相較於只看到誤選答案，我們更能定位孩子可能在哪個解題階段出現問題。
+
+## 五、品質稽核員｜本批品質驗收
+
+| 稽核項目 | 結果 |
+|---|---|
+| 指定題目解析 | 16/16 完成 |
+| 答案與提供的正解比對 | 16/16 一致，含命題預期答案 |
+| 教材證據查詢 | 16/16 已執行 |
+| 精準圖解與視覺化 | 已提供，尚未完成全批獨立複核 |
+| 學生錯因診斷 | 區分作答證據與可能錯因 |
+| 額外作業控制 | 符合規格 |
+| 學習精熟驗證 | 尚未執行 |
+
+**本批有四題需要特別保留品質註記：**
+
+| 題目 | 待核事項 |
+|---|---|
+| 數學13（735卷） | 命題預期答案為A，但紙片尺寸與完整菱形重疊條件存在幾何矛盾。 |
+| 地理20 | 原題將鐵礦列入貿易禁令，先前解析已提出疑義，外部史料仍需複核。 |
+| 歷史35 | 唐代亦有冊封及朝貢，依教材脈絡選明代最適當，但題目存在辨識歧義。 |
+| 地理45 | 原題閱讀文章上半部缺失，依地圖及已提供答案判讀。 |
+
+本批已取得多項教材原頁文字層證據，但尚未完成全部原頁版面及外部史料的獨立複核。因此，**文字解析已完成16題，正式品質驗收仍未結案**，不虛報品質分數。
+
+## 六、教育專案主管｜下一階段優先策略
+
+**先提高最後一步的得分率。**
+
+<card gap={2}>
+  <box border radius="md" padding={2} align="center">
+    理解題意、找出已知條件
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box border radius="md" padding={2} align="center">
+    選擇正確公式或定理
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box border radius="md" padding={2} align="center">
+    完成計算與推理
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box border={{size:1,color:"#d97706"}} radius="md" padding={3} align="center">
+    <text color="#d97706" weight="medium">本階段優先強化</text>
+    **確認計算結果是否真正回答題目**
+    <caption>坐標、正負號、單位、範圍、幾何條件</caption>
+  </box>
+  <box align="center"><icon name="arrow-down" color="secondary"/></box>
+  <box border radius="md" padding={2} align="center">
+    <text color="success" weight="medium">正確選出答案</text>
+  </box>
+</card>
+
+建議維持現有學校作業與錯題訂正流程，只在完成數學題目後，增加一次簡短的答案自我檢核，不另外增加題目或作業量。
+
+## 七、116會考北一女目標管理
+
+| 管理項目 | 目前狀態 |
+|---|---|
+| AI 教育工作團隊 | V1.0 |
+| 教育專案主管 | V1.1 |
+| @錯題 | 融合模式 v2.1 |
+| @適性家教 | V1.3 |
+| PM-01 批次成果管理 | 本批摘要完成 |
+| 學習成效驗證 | 待後續獨立作答 |
+| 技能版本升級 | 不升級 |
+| 家長額外登記負擔 | 不增加 |
+| 實際訂正耗時 | 無資料，不推估 |
+| 下次既有週報 | 2026/12/13（日）19:00 |
+
+本批紀錄已整理於本專案對話，未另行寫入外部資料庫。
+
+**教育專案主管結論：**現階段值得優先投入的不是增加孩子的練習量，而是讓她把已經知道的觀念、已經會做的計算，確實轉換成會考分數。這是本批錯題呈現出的重要改善機會；至於訂正是否真正有效，仍須由後續學校獨立作答的結果驗證。
+
+---
+
+If you want, I can:
+
+- 繼續解析題目錯誤原因
+- 提供相關歷史背景補充
+- 展開本題教學建議

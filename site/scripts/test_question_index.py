@@ -67,6 +67,25 @@ class QuestionIndexTest(unittest.TestCase):
                         'https://example.com/share/third/']:
                 self.assertEqual({r['id'] for r in index.search(db,url)}, {'q-001','q-002'})
 
+    def test_share_precheck_skips_only_settled_exact_links_and_saved_aliases(self):
+        closed = 'https://chatgpt.com/share/AbC'
+        alias = 'https://share.gemini.google/KnownAlias'
+        self.write('docs/imports/more-gpt-progress.json', {'sources': [dict(
+            order=10, url=closed, aliases=[alias], state='duplicate')]})
+        self.write('monitor/active-source-plan.json', {'path': 'docs/imports/current.json'})
+        active = 'https://chatgpt.com/share/assigned'
+        self.write('docs/imports/current.json', {'sources': [dict(
+            batch='gpt', suggestedOrder=11, url=active)]})
+        urls = [closed+'/', alias+'?utm_source=test#top', closed.lower(), closed+'-extra',
+                closed.replace('https:', r'https\:')+'?ogimg=plain',
+                'https://example.com/share/second', active+'?ogimg=plain']
+        checked = index.check_shares(self.root, urls)
+        self.assertEqual([row['action'] for row in checked],
+                         ['skip', 'skip', 'new', 'new', 'skip', 'resume', 'resume'])
+        self.assertEqual(checked[1]['matches'][0]['url'], closed)
+        self.assertEqual(checked[-1]['matches'][0]['state'], 'assigned')
+        self.assertFalse(self.db_path.exists())
+
     def test_published_and_pending_drafts_are_distinct_and_no_source_data_changes(self):
         data_path = self.root/'site/dist/data.json'
         before = data_path.read_bytes()

@@ -12,8 +12,66 @@ import sqlite3
 import tempfile
 import unicodedata
 
+from pending_sources import TERMINAL
+
 ROOT = Path(__file__).resolve().parents[2]
 VERSION = 2
+SOURCE_PROGRESS = (
+    ('todo', 'todo-progress.json', 'src-'),
+    ('gpt', 'more-gpt-progress.json', 'src-more-'),
+    ('gemini', 'more-gemini-progress.json', 'src-gemini-more-'),
+)
+
+
+def share_lookup_url(url):
+    value = url.strip()
+    if value.startswith(r'https\://'):
+        value = 'https://' + value.removeprefix(r'https\://')
+    match = re.fullmatch(
+        r'(https://(?:chatgpt\.com|share\.gemini\.google|gemini\.google\.com))'
+        r'(/[^?#]*)(?:[?#].*)?', value, re.IGNORECASE,
+    )
+    if match:
+        origin, path = match.groups()
+        return origin.lower() + path.rstrip('/')
+    return value.rstrip('/')
+
+
+def check_shares(root, urls):
+    """Check the local intake records before opening any share or building an index."""
+    results = [{'url': url, 'action': 'new', 'matches': []} for url in urls]
+    by_url = {}
+    for result in results:
+        by_url.setdefault(share_lookup_url(result['url']), []).append(result)
+
+    for batch, filename, _ in SOURCE_PROGRESS:
+        path = root/'docs/imports'/filename
+        if not path.is_file():
+            continue
+        for source in json.loads(path.read_text())['sources']:
+            state = source['state']
+            settled = state in TERMINAL or source.get('sourceCurationComplete') is True
+            match = {'batch': batch, 'order': source['order'], 'url': source['url'],
+                     'state': state, 'record': str(path.relative_to(root))}
+            links = {share_lookup_url(url) for url in (source['url'], *source.get('aliases', []))}
+            for url in links:
+                for result in by_url.get(url, []):
+                    result['matches'].append(match)
+                    if settled or result['action'] == 'new':
+                        result['action'] = 'skip' if settled else 'resume'
+
+    selector = root/'monitor/active-source-plan.json'
+    if any(r['action'] == 'new' for r in results) and selector.is_file():
+        path = root/json.loads(selector.read_text())['path']
+        for source in json.loads(path.read_text())['sources']:
+            for result in by_url.get(share_lookup_url(source['url']), []):
+                if result['action'] == 'new':
+                    result['action'] = 'resume'
+                    result['matches'].append({
+                        'batch': source.get('batch', 'gemini'), 'order': source['suggestedOrder'],
+                        'url': source['url'], 'state': 'assigned', 'record': str(path.relative_to(root)),
+                    })
+    return results
 
 
 def normalized(text):
@@ -111,9 +169,7 @@ def populate(db, files):
     comics = {e['id']: e['state'] for e in files.get('docs/comics/progress.json', {}).get('entries', [])}
     source_map = {s['id']: dict(s) for s in data.get('sources', [])}
     progress_links = []
-    for batch, path, prefix in [('todo', 'todo-progress.json', 'src-'),
-                                ('gpt', 'more-gpt-progress.json', 'src-more-'),
-                                ('gemini', 'more-gemini-progress.json', 'src-gemini-more-')]:
+    for batch, path, prefix in SOURCE_PROGRESS:
         for s in files.get('docs/imports/'+path, {}).get('sources', []):
             sid = s.get('id') or prefix + (str(s['order']) if batch == 'todo' else f'{s["order"]:03d}')
             source_map.setdefault(sid, {})
@@ -397,7 +453,12 @@ def main():
     q = sub.add_parser('show'); q.add_argument('id')
     q = sub.add_parser('candidates'); q.add_argument('file', type=Path)
     q = sub.add_parser('source'); q.add_argument('query'); q.add_argument('--limit', type=int, default=20)
+    q = sub.add_parser('check-share', help='Check exact share URLs in the local intake records')
+    q.add_argument('urls', nargs='+')
     args = parser.parse_args()
+    if args.command == 'check-share':
+        print(json.dumps(check_shares(args.root, args.urls), ensure_ascii=False, indent=2))
+        return
     path = args.db or args.root/'.cache/question-index.sqlite3'
     needs_build = not path.exists() or args.command == 'build'
     if not needs_build:

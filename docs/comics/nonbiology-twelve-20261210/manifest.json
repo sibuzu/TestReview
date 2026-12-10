@@ -1,7 +1,7 @@
 {
   "kind": "nonbiology",
   "limit": 12,
-  "state": "active",
+  "state": "complete",
   "questionIds": [
     "q-950",
     "q-951",
@@ -34,10 +34,18 @@
     "q-950",
     "q-951",
     "q-1067",
-    "q-952"
+    "q-952",
+    "q-973",
+    "q-953",
+    "q-974",
+    "q-959",
+    "q-925",
+    "q-960",
+    "q-912",
+    "q-921"
   ],
-  "completedImages": 16,
-  "remaining": 8,
+  "completedImages": 48,
+  "remaining": 0,
   "integrationEvents": [
     {
       "id": "q-950",
@@ -58,6 +66,46 @@
       "id": "q-952",
       "integrationEventId": "integration-job-8fd4e4ea61b74d4e9e7883c2860fca1d",
       "integratedAt": "2026-12-10T08:46:14.184488+00:00"
+    },
+    {
+      "id": "q-973",
+      "integrationEventId": "integration-job-14a77a6be35f48fa81554fd517285bb2",
+      "integratedAt": "2026-12-10T08:52:35.693683+00:00"
+    },
+    {
+      "id": "q-953",
+      "integrationEventId": "integration-job-92b4c26b344e400eb9e4b68adb1662c6",
+      "integratedAt": "2026-12-10T08:52:35.783971+00:00"
+    },
+    {
+      "id": "q-974",
+      "integrationEventId": "integration-job-28ff3f62cbd04858a09d2db2c0ded915",
+      "integratedAt": "2026-12-10T08:52:35.872085+00:00"
+    },
+    {
+      "id": "q-959",
+      "integrationEventId": "integration-job-f16f28b3dfb147c693e51c07b262209d",
+      "integratedAt": "2026-12-10T08:52:35.962174+00:00"
+    },
+    {
+      "id": "q-925",
+      "integrationEventId": "integration-job-2274ddf6816c46e6bcd498c1367b2d3d",
+      "integratedAt": "2026-12-10T08:52:36.052843+00:00"
+    },
+    {
+      "id": "q-960",
+      "integrationEventId": "integration-job-977edad4a6df4ae782bee3ebda5821fb",
+      "integratedAt": "2026-12-10T08:52:36.143670+00:00"
+    },
+    {
+      "id": "q-912",
+      "integrationEventId": "integration-job-f9b693b068c8467b88d9d82b60be5193",
+      "integratedAt": "2026-12-10T08:52:36.235634+00:00"
+    },
+    {
+      "id": "q-921",
+      "integrationEventId": "integration-job-6692e8825a3d4cc4ada66855d2920162",
+      "integratedAt": "2026-12-10T08:52:36.325856+00:00"
     }
   ],
   "startedAt": "2026-12-10T08:34:00.192227+00:00",
@@ -82,10 +130,25 @@
   "previousLimitedBatch": "docs/comics/nonbiology-ten-20261210/manifest.json",
   "instruction": "繼續非生物圖解重製，只處理監看頁的待重製清單 作12題",
   "sourceSelection": "僅選監看頁待重製原問；沿用各科完成數平方除總題數、科內日期由新到舊。",
-  "updatedAt": "2026-12-10T08:46:13.856039+00:00",
-  "remainingMonitorOriginalQuestions": 8,
-  "stopGateClosed": false,
+  "updatedAt": "2026-12-10T08:52:35.634577+00:00",
+  "remainingMonitorOriginalQuestions": 0,
+  "stopGateClosed": true,
   "validationReports": [
-    "docs/comics/nonbiology-twelve-20261210/first-four-validation.json"
-  ]
+    "docs/comics/nonbiology-twelve-20261210/first-four-validation.json",
+    "docs/comics/nonbiology-twelve-20261210/formal-validation.json"
+  ],
+  "publication": {
+    "batchNumber": 57,
+    "count": 20,
+    "questionIdsFromThisRemake": [
+      "q-950",
+      "q-951",
+      "q-1067",
+      "q-952"
+    ],
+    "commit": "b1978e2fb89c8760898b3fb67c27c7563efb4f2a",
+    "ledgerCommit": "89c8f4010053d5ec7be7482bc27d06b2dd45004d",
+    "remoteVerified": true
+  },
+  "closedAt": "2026-12-10T08:52:35.634577+00:00"
 }

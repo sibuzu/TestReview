@@ -93,103 +93,43 @@
   "questionFigures": [],
   "explanationFigures": [],
   "teachingComic": {
-    "title": "比較兩組差在哪裡，再填閱讀空格",
-    "art": "assets/comics/q-974-art-9af7be16ba.svg",
+    "title": "英文第22題｜家庭研究的閱讀填空",
+    "art": "assets/comics/q-974-art-5b12c36b56.svg",
     "panels": [
       {
-        "heading": "① 兩組都未婚，只差有無孩子",
-        "text": "本文先說未婚、有孩子的伴侶，81%受訪者認為是家庭；接著拿沒有孩子的情況比較，比例降到40%。改變的條件是孩子。",
-        "alt": "直接中文標示兩組皆未婚，有孩子81%、沒有孩子40%，百分比意義為受訪者認為是家庭的比例。",
-        "diagram": {
-          "kind": "paths",
-          "title": "受訪者認為是家庭的比例",
-          "items": [
-            {
-              "label": "未婚、有孩子：81%",
-              "tone": "green"
-            },
-            {
-              "label": "未婚、沒有孩子：40%",
-              "tone": "gold"
-            }
-          ],
-          "target": "共同：未婚；差別：有無孩子",
-          "arrow": "保留未婚條件，辨認兩句差別"
-        }
+        "heading": "把文章中的兩組人放在一起",
+        "text": "文中比較未婚的伴侶有孩子和沒有孩子的兩種情況，兩句都在問受訪者是否認定是家庭。",
+        "alt": "左右都是伴侶，左邊另有孩子，右邊仍只有兩位成人。",
+        "image": "assets/comics/q-974-art-5b12c36b56.svg"
       },
       {
-        "heading": "② one回指a child，證據對上C",
-        "text": "don't have one中的one代替前面的a child。兩句討論是否有孩子，所以第22格選having a child，不能只憑相愛等印象選A。",
-        "alt": "精確英文one指a child、兩句有無孩子對比及第22格C逐步明標。",
-        "diagram": {
-          "kind": "flow",
-          "title": "由代名詞回到對比條件",
-          "items": [
-            {
-              "label": "don't have one",
-              "tone": "blue",
-              "detail": "one＝a child：沒有孩子。"
-            },
-            {
-              "label": "有孩子／沒有孩子",
-              "tone": "gold",
-              "detail": "正是81%與40%比較的條件。"
-            },
-            {
-              "label": "第22格：having a child",
-              "tone": "green",
-              "detail": "有孩子；對應C。"
-            }
-          ],
-          "arrow": "回指前文，再依證據填空"
-        }
+        "heading": "在相同尺度比較比例",
+        "text": "有孩子時，81% 的受訪者認為是家庭。沒有孩子時，比例降至 40%。兩個比例差 41 個百分點。",
+        "alt": "同一個零到百分之百的尺度上，有孩子的長條到81%，無孩子的長條到40%。",
+        "image": "assets/comics/q-974-panel-2-art-6f6d66ae54.svg"
       },
       {
-        "heading": "③ 差距用百分點，結論限本文",
-        "text": "81%減40%，差距是41個百分點。這是該研究受訪者如何認定家庭的資料，不能變成所有家庭都必須有孩子的規定。",
-        "alt": "中文明示41個百分點而非41%，並將解讀限制於本文研究受訪者看法。",
-        "diagram": {
-          "kind": "flow",
-          "title": "數據與解讀範圍",
-          "items": [
-            {
-              "label": "81%－40%＝41個百分點",
-              "tone": "gold",
-              "detail": "兩個比例之差，明寫百分點。"
-            },
-            {
-              "label": "本題：依該研究的對比選C",
-              "tone": "green",
-              "detail": "不是替所有家庭定義必要條件。"
-            }
-          ],
-          "arrow": "區分比例差距與普遍結論"
-        }
+        "heading": "找出 one 指誰",
+        "text": "don't have one 的 one 承接前句的 a child。兩句在比較的就是有沒有孩子。",
+        "alt": "孩子圖示與 a child 及 one 兩個英文字詞各用箭頭相連。",
+        "image": "assets/comics/q-974-panel-3-art-949a2b5f94.svg"
       }
     ],
     "fourth": {
-      "answer": "答案 C：having a child",
+      "answer": "(C) having a child",
       "points": [
-        "兩組都未婚，婚姻不是這兩句改變的條件。",
-        "one＝a child；81%與40%對比有沒有孩子。",
-        "相差41個百分點；不推成所有家庭都必須有孩子。"
-      ]
+        "選 C。這是在概括受訪者的判斷，文章比較伴侶有沒有孩子時的兩組比例。"
+      ],
+      "image": "assets/comics/q-974-panel-4-art-72af6d3eac.svg",
+      "alt": "有孩子及無孩子的兩組伴侶並排，下方以 having a child 標出文中比較的條件。"
     },
     "protectedWords": [
       "having a child",
-      "loving each other",
-      "being married",
-      "living together",
-      "don't have one",
+      "don't",
       "a child",
-      "one",
-      "81%",
-      "40%",
-      "41個百分點",
       "百分點",
-      "受訪者",
-      "有無孩子",
-      "未婚伴侶"
+      "81%",
+      "40%"
     ]
   }
 }

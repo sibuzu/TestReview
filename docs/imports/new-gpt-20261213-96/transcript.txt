@@ -1,0 +1,2734 @@
+[user]
+1@錯題A → C
+[原卷附件 1]
+
+[assistant]
+# 第 1 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">A 東方</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C 南方</title>
+  </box>
+</row>
+
+考查觀念：經緯度判讀、極區投影地圖、地球上的相對方位。
+
+## 一、完整原題
+
+英國設立的羅瑟拉研究站位於圖（一）★處，該研究站在2025年1月開出工作職缺包括水電工、醫護、廚師及農業工作人員等。若僅考慮英國倫敦到該研究站最短的距離，飛機前往該地時，大致是朝著哪一個方向飛行？
+
+- (A) 東方
+- (B) 西方
+- (C) 南方
+- (D) 北方
+
+圖中研究站座標：西經 68.13°、南緯 67.56°。
+
+答案來源：依家長提供的訂正答案 C，並進行地理觀念核對。
+
+
+
+[assistant]
+# 第 1 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">A 東方</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C 南方</title>
+  </box>
+</row>
+
+考查觀念：經緯度判讀、極區投影地圖、地球上的相對方位。
+
+## 一、完整原題
+
+英國設立的羅瑟拉研究站位於圖（一）★處，該研究站在2025年1月開出工作職缺包括水電工、醫護、廚師及農業工作人員等。若僅考慮英國倫敦到該研究站最短的距離，飛機前往該地時，大致是朝著哪一個方向飛行？
+
+- (A) 東方
+- (B) 西方
+- (C) 南方
+- (D) 北方
+
+圖中研究站座標：西經 68.13°、南緯 67.56°。
+
+答案來源：依家長提供的訂正答案 C，並進行地理觀念核對。
+
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 340" width="100%">
+    <rect x="17" y="28" width="306" height="273" rx="10" fill="#eaf5fc"/>
+    <rect x="18" y="166" width="304" height="134" fill="#e6eff8"/>
+    {#each [65,115,165,215,265] as y}
+      <path d={`M30 ${y} H310`} stroke="#97b1c4" strokeDasharray="4 4" strokeWidth="0.8"/>
+    {/each}
+    {#each [55,105,155,205,255,305] as x}
+      <path d={`M${x} 40 V294`} stroke="#97b1c4" strokeDasharray="4 4" strokeWidth="0.8"/>
+    {/each}
+    <path d="M30 165 H310" stroke="#64748b" strokeWidth="1.5"/>
+    <path d="M205 40 V294" stroke="#64748b" strokeWidth="1.5"/>
+    <text x="28" y="57" fontSize="11" fill="#536d80">北半球</text>
+    <text x="28" y="288" fontSize="11" fill="#536d80">南半球</text>
+    <text x="310" y="159" textAnchor="end" fontSize="11" fill="#536d80">赤道 0°</text>
+    <text x="211" y="288" fontSize="10" fill="#536d80">本初經線</text>
+    <circle cx="205" cy="75" r="6" fill="#2563eb" stroke="white" strokeWidth="2"/>
+    <text x="218" y="67" fontWeight="bold" fontSize="14" fill="#174ca4">英國倫敦</text>
+    <text x="218" y="83" fontSize="11" fill="#174ca4">約北緯51.5°</text>
+    <circle cx="100" cy="278" r="6" fill="#16803c" stroke="white" strokeWidth="2"/>
+    <path d="M201 83 L106 268" stroke="#15803d" strokeWidth="3.5" strokeLinecap="round"/>
+    <path d="M104 272 L104 256 L117 263 Z" fill="#15803d"/>
+    <rect x="39" y="226" width="115" height="39" rx="5" fill="white" stroke="#86ba96"/>
+    <text x="96" y="241" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#166534">羅瑟拉研究站</text>
+    <text x="96" y="256" textAnchor="middle" fontSize="11" fill="#166534">南緯67.56°</text>
+    <rect x="168" y="189" width="140" height="42" rx="7" fill="#ffffff" stroke="#15803d"/>
+    <text x="238" y="206" textAnchor="middle" fontSize="12" fill="#166534">主要朝南方移動</text>
+    <text x="238" y="221" textAnchor="middle" fontSize="11" fill="#166534">同時略偏西方</text>
+    <path d="M49 104 V67 M43 76 L49 65 L55 76 M31 86 H67" fill="none" stroke="#334155" strokeWidth="1.5"/>
+    <text x="49" y="61" fontSize="10" textAnchor="middle" fill="#334155">北</text>
+    <text x="49" y="116" fontSize="10" textAnchor="middle" fill="#334155">南</text>
+    <text x="22" y="90" fontSize="10" textAnchor="middle" fill="#334155">西</text>
+    <text x="76" y="90" fontSize="10" textAnchor="middle" fill="#334155">東</text>
+    <text x="170" y="324" textAnchor="middle" fontSize="11" fill="currentColor">相對方位示意圖，非實際最短航線</text>
+  </svg>
+  <divider/>
+  <svg viewBox="0 0 320 220" width="100%">
+    <circle cx="160" cy="104" r="81" fill="#eaf4fc" stroke="#789ab5"/>
+    {#each [27,54] as r}
+      <circle cx="160" cy="104" r={r} fill="none" stroke="#91a9bd" strokeDasharray="3 3"/>
+    {/each}
+    {#each [0,45,90,135,180,225,270,315] as angle}
+      <line x1="160" y1="104" x2={160+81*Math.cos(angle*Math.PI/180)} y2={104+81*Math.sin(angle*Math.PI/180)} stroke="#9bb0c0" strokeWidth="0.8"/>
+    {/each}
+    <circle cx="160" cy="104" r="4" fill="#1e40af"/>
+    <text x="160" y="96" textAnchor="middle" fontSize="12" fill="#1e40af" fontWeight="bold">南極點</text>
+    <path d="M160 30 V80" stroke="#15803d" strokeWidth="3"/>
+    <path d="M154 73 L160 85 L166 73 Z" fill="#15803d"/>
+    <path d="M82 104 H136" stroke="#15803d" strokeWidth="3"/>
+    <path d="M129 98 L141 104 L129 110 Z" fill="#15803d"/>
+    <path d="M237 104 H184" stroke="#15803d" strokeWidth="3"/>
+    <path d="M191 98 L179 104 L191 110 Z" fill="#15803d"/>
+    <path d="M160 178 V128" stroke="#15803d" strokeWidth="3"/>
+    <path d="M154 135 L160 123 L166 135 Z" fill="#15803d"/>
+    <text x="175" y="59" fontSize="12" fill="#166534">南</text>
+    <text x="108" y="94" fontSize="12" fill="#166534">南</text>
+    <text x="211" y="94" fontSize="12" fill="#166534">南</text>
+    <text x="175" y="159" fontSize="12" fill="#166534">南</text>
+    <text x="160" y="207" textAnchor="middle" fontSize="13" fill="currentColor" fontWeight="bold">南極投影圖：朝中心移動就是朝南</text>
+  </svg>
+  <caption>上圖：經緯度相對位置。下圖：南極投影的方位判讀原理。</caption>
+</card>
+
+本題必須掌握三個觀念：
+
+1. 倫敦位於北半球，約北緯51.5°；研究站位於南半球，南緯67.56°。
+2. 南極投影地圖不能直接套用「上北下南、左西右東」。
+3. 地球為球體，最短航線須考慮球面距離。本題以球面航線計算，初始方向約為南偏西27°，因此四個選項中以南方最適合。
+
+## 三、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A 東方 | <text color="danger">錯誤</text> | 不能將極區地圖的右側直接視為東方。 |
+| B 西方 | <text color="danger">錯誤</text> | 雖然研究站位於倫敦西側，但主要飛行方向為南方。 |
+| C 南方 | <text color="success">正確</text> | 從北半球飛往南極洲，最短航線的初始方向以南方為主。 |
+| D 北方 | <text color="danger">錯誤</text> | 與本題最短航線的主要方向相反。 |
+
+## 四、誤選 A 與正解 C｜二選一決勝
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="danger" weight="medium">A 東方</text>
+      <svg viewBox="0 0 130 75" width="100%">
+        <circle cx="65" cy="35" r="29" fill="none" stroke="#94a3b8"/>
+        <path d="M35 35 H95 M65 6 V64" stroke="#94a3b8" strokeDasharray="3 3"/>
+        <path d="M65 35 H109" stroke="#dc2626" strokeWidth="3"/>
+        <path d="M101 29 L112 35 L101 41 Z" fill="#dc2626"/>
+        <path d="M103 8 L119 24 M119 8 L103 24" stroke="#dc2626" strokeWidth="3"/>
+      </svg>
+      可能誤將圖面右方當成地理上的東方。
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="success" weight="medium">C 南方</text>
+      <svg viewBox="0 0 130 75" width="100%">
+        <circle cx="65" cy="35" r="29" fill="none" stroke="#94a3b8"/>
+        <circle cx="65" cy="35" r="4" fill="#15803d"/>
+        <path d="M95 15 L73 30 M35 55 L57 40" stroke="#15803d" strokeWidth="3"/>
+        <path d="M80 20 L69 33 L84 30 Z M46 40 L61 37 L53 49 Z" fill="#15803d"/>
+        <path d="M103 17 L109 23 L122 9" fill="none" stroke="#15803d" strokeWidth="3"/>
+      </svg>
+      依經緯度與南極點的位置判斷真正方位。
+    </box>
+  </grid-item>
+</grid>
+
+**決勝關鍵：圖面方向不等於地理方向。**
+
+## 五、5 秒解題入口
+
+看到極區地圖時：
+
+**先找極點 → 再看經緯度 → 判斷主要移動方向。**
+
+記憶口訣：南極圖向心為南，北極圖向心為北。
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 知識分類 | 經緯度與地圖判讀 |
+| 可能錯因 | 將一般地圖方位套用於極區投影地圖 |
+| 待確認觀念 | 是否理解極區地圖的方向判讀 |
+| 改善重點 | 建立以極點及經緯度判斷方位的習慣 |
+
+目前只有原選答案，尚不能確定孩子實際的思考過程。
+
+## 七、原題短訂正
+
+**倫敦位於北半球，羅瑟拉研究站位於南極洲，最短航線主要朝南偏西方向飛行，因此選 C。極區地圖不可直接套用上北下南、左西右東。**
+
+教材查核：本次教材庫未取得對應頁碼；研究站座標已與英國南極調查局資料核對，方向亦經球面方位計算驗證。<Cite refs={["turn601681search8","turn601681search14"]}/>
+
+<MemoryCite />
+
+[assistant]
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 340" width="100%">
+    <rect x="17" y="28" width="306" height="273" rx="10" fill="#eaf5fc"/>
+    <rect x="18" y="166" width="304" height="134" fill="#e6eff8"/>
+    {#each [65,115,165,215,265] as y}
+      <path d={`M30 ${y} H310`} stroke="#97b1c4" strokeDasharray="4 4" strokeWidth="0.8"/>
+    {/each}
+    {#each [55,105,155,205,255,305] as x}
+      <path d={`M${x} 40 V294`} stroke="#97b1c4" strokeDasharray="4 4" strokeWidth="0.8"/>
+    {/each}
+    <path d="M30 165 H310" stroke="#64748b" strokeWidth="1.5"/>
+    <path d="M205 40 V294" stroke="#64748b" strokeWidth="1.5"/>
+    <text x="28" y="57" fontSize="11" fill="#536d80">北半球</text>
+    <text x="28" y="288" fontSize="11" fill="#536d80">南半球</text>
+    <text x="310" y="159" textAnchor="end" fontSize="11" fill="#536d80">赤道 0°</text>
+    <text x="211" y="288" fontSize="10" fill="#536d80">本初經線</text>
+    <circle cx="205" cy="75" r="6" fill="#2563eb" stroke="white" strokeWidth="2"/>
+    <text x="218" y="67" fontWeight="bold" fontSize="14" fill="#174ca4">英國倫敦</text>
+    <text x="218" y="83" fontSize="11" fill="#174ca4">約北緯51.5°</text>
+    <circle cx="100" cy="278" r="6" fill="#16803c" stroke="white" strokeWidth="2"/>
+    <path d="M201 83 L106 268" stroke="#15803d" strokeWidth="3.5" strokeLinecap="round"/>
+    <path d="M104 272 L104 256 L117 263 Z" fill="#15803d"/>
+    <rect x="39" y="226" width="115" height="39" rx="5" fill="white" stroke="#86ba96"/>
+    <text x="96" y="241" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#166534">羅瑟拉研究站</text>
+    <text x="96" y="256" textAnchor="middle" fontSize="11" fill="#166534">南緯67.56°</text>
+    <rect x="168" y="189" width="140" height="42" rx="7" fill="#ffffff" stroke="#15803d"/>
+    <text x="238" y="206" textAnchor="middle" fontSize="12" fill="#166534">主要朝南方移動</text>
+    <text x="238" y="221" textAnchor="middle" fontSize="11" fill="#166534">同時略偏西方</text>
+    <path d="M49 104 V67 M43 76 L49 65 L55 76 M31 86 H67" fill="none" stroke="#334155" strokeWidth="1.5"/>
+    <text x="49" y="61" fontSize="10" textAnchor="middle" fill="#334155">北</text>
+    <text x="49" y="116" fontSize="10" textAnchor="middle" fill="#334155">南</text>
+    <text x="22" y="90" fontSize="10" textAnchor="middle" fill="#334155">西</text>
+    <text x="76" y="90" fontSize="10" textAnchor="middle" fill="#334155">東</text>
+    <text x="170" y="324" textAnchor="middle" fontSize="11" fill="currentColor">相對方位示意圖，非實際最短航線</text>
+  </svg>
+  <divider/>
+  <svg viewBox="0 0 320 220" width="100%">
+    <circle cx="160" cy="104" r="81" fill="#eaf4fc" stroke="#789ab5"/>
+    {#each [27,54] as r}
+      <circle cx="160" cy="104" r={r} fill="none" stroke="#91a9bd" strokeDasharray="3 3"/>
+    {/each}
+    {#each [0,45,90,135,180,225,270,315] as angle}
+      <line x1="160" y1="104" x2={160+81*Math.cos(angle*Math.PI/180)} y2={104+81*Math.sin(angle*Math.PI/180)} stroke="#9bb0c0" strokeWidth="0.8"/>
+    {/each}
+    <circle cx="160" cy="104" r="4" fill="#1e40af"/>
+    <text x="160" y="96" textAnchor="middle" fontSize="12" fill="#1e40af" fontWeight="bold">南極點</text>
+    <path d="M160 30 V80" stroke="#15803d" strokeWidth="3"/>
+    <path d="M154 73 L160 85 L166 73 Z" fill="#15803d"/>
+    <path d="M82 104 H136" stroke="#15803d" strokeWidth="3"/>
+    <path d="M129 98 L141 104 L129 110 Z" fill="#15803d"/>
+    <path d="M237 104 H184" stroke="#15803d" strokeWidth="3"/>
+    <path d="M191 98 L179 104 L191 110 Z" fill="#15803d"/>
+    <path d="M160 178 V128" stroke="#15803d" strokeWidth="3"/>
+    <path d="M154 135 L160 123 L166 135 Z" fill="#15803d"/>
+    <text x="175" y="59" fontSize="12" fill="#166534">南</text>
+    <text x="108" y="94" fontSize="12" fill="#166534">南</text>
+    <text x="211" y="94" fontSize="12" fill="#166534">南</text>
+    <text x="175" y="159" fontSize="12" fill="#166534">南</text>
+    <text x="160" y="207" textAnchor="middle" fontSize="13" fill="currentColor" fontWeight="bold">南極投影圖：朝中心移動就是朝南</text>
+  </svg>
+  <caption>上圖：經緯度相對位置。下圖：南極投影的方位判讀原理。</caption>
+</card>
+
+本題必須掌握三個觀念：
+
+1. 倫敦位於北半球，約北緯51.5°；研究站位於南半球，南緯67.56°。
+2. 南極投影地圖不能直接套用「上北下南、左西右東」。
+3. 地球為球體，最短航線須考慮球面距離。本題以球面航線計算，初始方向約為南偏西27°，因此四個選項中以南方最適合。
+
+## 三、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A 東方 | <text color="danger">錯誤</text> | 不能將極區地圖的右側直接視為東方。 |
+| B 西方 | <text color="danger">錯誤</text> | 雖然研究站位於倫敦西側，但主要飛行方向為南方。 |
+| C 南方 | <text color="success">正確</text> | 從北半球飛往南極洲，最短航線的初始方向以南方為主。 |
+| D 北方 | <text color="danger">錯誤</text> | 與本題最短航線的主要方向相反。 |
+
+## 四、誤選 A 與正解 C｜二選一決勝
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="danger" weight="medium">A 東方</text>
+      <svg viewBox="0 0 130 75" width="100%">
+        <circle cx="65" cy="35" r="29" fill="none" stroke="#94a3b8"/>
+        <path d="M35 35 H95 M65 6 V64" stroke="#94a3b8" strokeDasharray="3 3"/>
+        <path d="M65 35 H109" stroke="#dc2626" strokeWidth="3"/>
+        <path d="M101 29 L112 35 L101 41 Z" fill="#dc2626"/>
+        <path d="M103 8 L119 24 M119 8 L103 24" stroke="#dc2626" strokeWidth="3"/>
+      </svg>
+      可能誤將圖面右方當成地理上的東方。
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="success" weight="medium">C 南方</text>
+      <svg viewBox="0 0 130 75" width="100%">
+        <circle cx="65" cy="35" r="29" fill="none" stroke="#94a3b8"/>
+        <circle cx="65" cy="35" r="4" fill="#15803d"/>
+        <path d="M95 15 L73 30 M35 55 L57 40" stroke="#15803d" strokeWidth="3"/>
+        <path d="M80 20 L69 33 L84 30 Z M46 40 L61 37 L53 49 Z" fill="#15803d"/>
+        <path d="M103 17 L109 23 L122 9" fill="none" stroke="#15803d" strokeWidth="3"/>
+      </svg>
+      依經緯度與南極點的位置判斷真正方位。
+    </box>
+  </grid-item>
+</grid>
+
+**決勝關鍵：圖面方向不等於地理方向。**
+
+## 五、5 秒解題入口
+
+看到極區地圖時：
+
+**先找極點 → 再看經緯度 → 判斷主要移動方向。**
+
+記憶口訣：南極圖向心為南，北極圖向心為北。
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 知識分類 | 經緯度與地圖判讀 |
+| 可能錯因 | 將一般地圖方位套用於極區投影地圖 |
+| 待確認觀念 | 是否理解極區地圖的方向判讀 |
+| 改善重點 | 建立以極點及經緯度判斷方位的習慣 |
+
+目前只有原選答案，尚不能確定孩子實際的思考過程。
+
+## 七、原題短訂正
+
+**倫敦位於北半球，羅瑟拉研究站位於南極洲，最短航線主要朝南偏西方向飛行，因此選 C。極區地圖不可直接套用上北下南、左西右東。**
+
+教材查核：本次教材庫未取得對應頁碼；研究站座標已與英國南極調查局資料核對，方向亦經球面方位計算驗證。<Cite refs={["turn601681search8","turn601681search14"]}/>
+
+<MemoryCite />
+
+[user]
+4@錯題D → B
+
+[assistant]
+# 第 4 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">D 西南方</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B 東南方</title>
+  </box>
+</row>
+
+考查觀念：東亞季風、日本氣候、風向與下風處的判讀。
+
+## 一、完整原題
+
+圖（四）為日本氣象協會針對2025年杉樹開始釋放花粉的時間預測圖。有關單位表示這些細小的花粉會隨風飄散數十公里，請民眾要做好自身防護，並且盡量不要在花粉來源區的下風處停留過久。依據圖文內容判斷，若選在此時前往日本，最應避免長時間停留在花粉來源區的哪一方向？
+
+- (A) 東北方
+- (B) 東南方
+- (C) 西北方
+- (D) 西南方
+
+題目附註：下風處指風吹來方向的下方或對面，如風從右邊吹向左邊，則左邊即為下風處。
+
+答案來源：家長提供的訂正答案 B。
+
+
+
+[assistant]
+# 第 4 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">D 西南方</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B 東南方</title>
+  </box>
+</row>
+
+考查觀念：東亞季風、日本氣候、風向與下風處的判讀。
+
+## 一、完整原題
+
+圖（四）為日本氣象協會針對2025年杉樹開始釋放花粉的時間預測圖。有關單位表示這些細小的花粉會隨風飄散數十公里，請民眾要做好自身防護，並且盡量不要在花粉來源區的下風處停留過久。依據圖文內容判斷，若選在此時前往日本，最應避免長時間停留在花粉來源區的哪一方向？
+
+- (A) 東北方
+- (B) 東南方
+- (C) 西北方
+- (D) 西南方
+
+題目附註：下風處指風吹來方向的下方或對面，如風從右邊吹向左邊，則左邊即為下風處。
+
+答案來源：家長提供的訂正答案 B。
+
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 345" width="100%">
+    <rect x="4" y="4" width="332" height="337" rx="12" fill="#edf6fc"/>
+    <text x="170" y="25" textAnchor="middle" fontSize="16" fontWeight="bold" fill="#193c58">日本冬季季風與花粉飄散</text>
+    <path d="M5 39 L133 39 L147 62 L121 93 L136 113 L102 139 L79 158 L49 167 L5 184 Z" fill="#d8dfbd" stroke="#98a783"/>
+    <text x="64" y="62" fontSize="13" fill="#495a35" textAnchor="middle">亞洲大陸</text>
+    <path d="M122 91 L133 104 L140 122 L128 142 L119 132 L122 118 L114 104 Z" fill="#cdd9ad" stroke="#8c9e72"/>
+    <path d="M243 49 L259 59 L270 77 L250 88 L237 77 L222 79 L230 65 Z" fill="#b7d6a4" stroke="#78996a"/>
+    <path d="M242 90 L254 99 L248 121 L236 146 L213 164 L191 173 L174 188 L155 185 L160 171 L183 161 L200 147 L218 124 L229 105 Z" fill="#b7d6a4" stroke="#78996a"/>
+    <path d="M175 191 L199 181 L202 190 L180 199 L165 196 Z" fill="#b7d6a4" stroke="#78996a"/>
+    <path d="M151 186 L162 198 L150 212 L139 226 L129 216 L135 203 L132 193 Z" fill="#b7d6a4" stroke="#78996a"/>
+    <text x="276" y="113" fontSize="13" fontWeight="bold" fill="#436c35">日本</text>
+    <text x="168" y="87" fontSize="11" fill="#7594ae">日本海</text>
+    <text x="261" y="216" fontSize="12" fill="#7594ae">太平洋</text>
+    {#each [[69,82,161,158],[117,64,209,140],[170,43,230,93]] as a}
+      <line x1={a[0]} y1={a[1]} x2={a[2]} y2={a[3]} stroke="#2563eb" strokeWidth="3.5" strokeLinecap="round"/>
+      <path d={`M${a[2]-14} ${a[3]-3} L${a[2]} ${a[3]} L${a[2]-5} ${a[3]-14}`} fill="none" stroke="#2563eb" strokeWidth="3" strokeLinejoin="round"/>
+    {/each}
+    <rect x="12" y="116" width="90" height="40" rx="6" fill="#dbeafe" stroke="#93b8ed"/>
+    <text x="57" y="132" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#1d4ed8">西北季風</text>
+    <text x="57" y="147" textAnchor="middle" fontSize="10" fill="#1d4ed8">從西北方吹來</text>
+    {#each [[194,157],[209,146],[220,137]] as p}
+      <rect x={p[0]-2} y={p[1]} width="4" height="10" fill="#8b6244"/>
+      <path d={`M${p[0]} ${p[1]-15} L${p[0]-8} ${p[1]+3} H${p[0]+8} Z`} fill="#297745"/>
+    {/each}
+    <text x="170" y="139" fontSize="11" fontWeight="bold" fill="#166534" textAnchor="middle">花粉來源區</text>
+    <path d="M220 154 Q254 175 287 208" stroke="#d97706" strokeWidth="4" strokeDasharray="6 4" fill="none"/>
+    <path d="M272 204 L291 212 L285 193 Z" fill="#d97706"/>
+    {#each [[226,159],[239,165],[248,180],[260,174],[272,191],[279,180],[287,195],[249,192]] as p}
+      <circle cx={p[0]} cy={p[1]} r="3.5" fill="#eab308" stroke="#b77908" strokeWidth="0.6"/>
+    {/each}
+    <rect x="194" y="234" width="133" height="49" rx="7" fill="#fff1cc" stroke="#d97706"/>
+    <text x="260" y="253" textAnchor="middle" fontSize="15" fontWeight="bold" fill="#9a5707">B 東南方</text>
+    <text x="260" y="271" textAnchor="middle" fontSize="12" fill="#9a5707">下風處：花粉飄往此處</text>
+    <path d="M48 230 V288 M19 259 H77" stroke="#526579" strokeWidth="1.5"/>
+    <path d="M43 238 L48 228 L53 238" fill="#526579"/>
+    <g fontSize="11" fill="#334155" textAnchor="middle">
+      <text x="48" y="222">北</text><text x="48" y="303">南</text><text x="11" y="263">西</text><text x="85" y="263">東</text>
+    </g>
+    <rect x="14" y="311" width="312" height="24" rx="5" fill="#dceafa"/>
+    <text x="170" y="328" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#1e40af">西北方（上風處）→ 東南方（下風處）</text>
+  </svg>
+  <caption>季風與花粉移動方向示意，非實際花粉分布預測圖。</caption>
+</card>
+
+解題必須連結三個觀念：
+
+- **時間判讀：**原圖主要為2月上旬至3月上旬，以冬末、初春為主，本題應以冬季季風判斷。
+- **季風判讀：**日本冬季主要受到西北季風影響。
+- **下風處判讀：**風向是以風「從哪裡吹來」命名，而不是吹往哪裡。西北風吹向東南方，因此花粉飄往東南方。
+
+## 三、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A 東北方 | <text color="danger">錯誤</text> | 西南風吹來時的下風處。 |
+| B 東南方 | <text color="success">正確</text> | 西北季風吹往的方向。 |
+| C 西北方 | <text color="danger">錯誤</text> | 屬於西北季風的上風處。 |
+| D 西南方 | <text color="danger">錯誤</text> | 東北風吹來時的下風處。 |
+
+## 四、誤選 D 與正解 B｜二選一決勝
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={1}>
+      <text color="danger" weight="medium">D 東北風吹向西南</text>
+      <svg viewBox="0 0 150 145" width="100%">
+        <circle cx="75" cy="72" r="43" fill="none" stroke="#94a3b8"/>
+        <path d="M75 27 V117 M30 72 H120" stroke="#94a3b8" strokeDasharray="3 3"/>
+        <g fontSize="12" textAnchor="middle" fill="currentColor">
+          <text x="75" y="20">北</text><text x="75" y="134">南</text><text x="18" y="76">西</text><text x="132" y="76">東</text>
+          <text x="24" y="25">西北</text><text x="126" y="25">東北</text><text x="24" y="125" fill="#dc2626">西南</text><text x="126" y="125">東南</text>
+        </g>
+        <path d="M110 37 L40 107" stroke="#dc2626" strokeWidth="5" strokeLinecap="round"/>
+        <path d="M42 91 L38 109 L56 105 Z" fill="#dc2626"/>
+        <circle cx="75" cy="72" r="5" fill="#eab308"/>
+      </svg>
+      <caption>容易將臺灣冬季的東北季風觀念套用到日本。</caption>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <text color="success" weight="medium">B 西北風吹向東南</text>
+      <svg viewBox="0 0 150 145" width="100%">
+        <circle cx="75" cy="72" r="43" fill="none" stroke="#94a3b8"/>
+        <path d="M75 27 V117 M30 72 H120" stroke="#94a3b8" strokeDasharray="3 3"/>
+        <g fontSize="12" textAnchor="middle" fill="currentColor">
+          <text x="75" y="20">北</text><text x="75" y="134">南</text><text x="18" y="76">西</text><text x="132" y="76">東</text>
+          <text x="24" y="25">西北</text><text x="126" y="25">東北</text><text x="24" y="125">西南</text><text x="126" y="125" fill="#15803d">東南</text>
+        </g>
+        <path d="M40 37 L110 107" stroke="#15803d" strokeWidth="5" strokeLinecap="round"/>
+        <path d="M94 105 L112 109 L108 91 Z" fill="#15803d"/>
+        <circle cx="75" cy="72" r="5" fill="#eab308"/>
+      </svg>
+      <caption>日本冬季主要吹西北季風，花粉向東南方飄散。</caption>
+    </card>
+  </grid-item>
+</grid>
+
+**決勝關鍵：臺灣與日本的冬季盛行風向不同。**
+
+| 地區 | 冬季季風 | 下風方向 |
+|---|---|---|
+| 臺灣 | 東北季風 ↙ | 西南方 |
+| 日本 | 西北季風 ↘ | 東南方 |
+
+## 五、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={1} align="center">
+  **日本＋2月**
+  <icon name="arrow-down" color="secondary"/>
+  **冬季西北季風**
+  <icon name="arrow-down" color="secondary"/>
+  **西北 ↘ 東南**
+  <icon name="arrow-down" color="secondary"/>
+  <title color="success" size="xl">選 B 東南方</title>
+</box>
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 知識分類 | 東北亞自然環境 |
+| 可能錯因① | 將臺灣的冬季季風套用到日本 |
+| 可能錯因② | 將杉樹花粉季直接認定為春季，忽略圖中的月份 |
+| 可能錯因③ | 風向與下風處的方向轉換錯誤 |
+| 優先補強 | 不同地區的季風方向比較 |
+
+孩子選擇 D，值得優先檢查是否混淆臺灣與日本的冬季季風，但目前沒有作答過程，不能直接認定是哪一種錯因。
+
+## 七、原題短訂正
+
+**日本冬季盛行西北季風，風從西北方吹向東南方，因此花粉來源區的東南方為下風處，選 B。**
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材證據已取得**
+</row>
+
+- 教材：114國中地理八上課本
+- 第5課：東北亞的自然環境
+- 課本第57頁（PDF第10頁）
+- 對應觀念：日本冬季西北季風對氣候的影響。
+
+已核對教材 PDF 文字層，尚未核對原頁版面。
+
+<MemoryCite />
+
+[assistant]
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 345" width="100%">
+    <rect x="4" y="4" width="332" height="337" rx="12" fill="#edf6fc"/>
+    <text x="170" y="25" textAnchor="middle" fontSize="16" fontWeight="bold" fill="#193c58">日本冬季季風與花粉飄散</text>
+    <path d="M5 39 L133 39 L147 62 L121 93 L136 113 L102 139 L79 158 L49 167 L5 184 Z" fill="#d8dfbd" stroke="#98a783"/>
+    <text x="64" y="62" fontSize="13" fill="#495a35" textAnchor="middle">亞洲大陸</text>
+    <path d="M122 91 L133 104 L140 122 L128 142 L119 132 L122 118 L114 104 Z" fill="#cdd9ad" stroke="#8c9e72"/>
+    <path d="M243 49 L259 59 L270 77 L250 88 L237 77 L222 79 L230 65 Z" fill="#b7d6a4" stroke="#78996a"/>
+    <path d="M242 90 L254 99 L248 121 L236 146 L213 164 L191 173 L174 188 L155 185 L160 171 L183 161 L200 147 L218 124 L229 105 Z" fill="#b7d6a4" stroke="#78996a"/>
+    <path d="M175 191 L199 181 L202 190 L180 199 L165 196 Z" fill="#b7d6a4" stroke="#78996a"/>
+    <path d="M151 186 L162 198 L150 212 L139 226 L129 216 L135 203 L132 193 Z" fill="#b7d6a4" stroke="#78996a"/>
+    <text x="276" y="113" fontSize="13" fontWeight="bold" fill="#436c35">日本</text>
+    <text x="168" y="87" fontSize="11" fill="#7594ae">日本海</text>
+    <text x="261" y="216" fontSize="12" fill="#7594ae">太平洋</text>
+    {#each [[69,82,161,158],[117,64,209,140],[170,43,230,93]] as a}
+      <line x1={a[0]} y1={a[1]} x2={a[2]} y2={a[3]} stroke="#2563eb" strokeWidth="3.5" strokeLinecap="round"/>
+      <path d={`M${a[2]-14} ${a[3]-3} L${a[2]} ${a[3]} L${a[2]-5} ${a[3]-14}`} fill="none" stroke="#2563eb" strokeWidth="3" strokeLinejoin="round"/>
+    {/each}
+    <rect x="12" y="116" width="90" height="40" rx="6" fill="#dbeafe" stroke="#93b8ed"/>
+    <text x="57" y="132" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#1d4ed8">西北季風</text>
+    <text x="57" y="147" textAnchor="middle" fontSize="10" fill="#1d4ed8">從西北方吹來</text>
+    {#each [[194,157],[209,146],[220,137]] as p}
+      <rect x={p[0]-2} y={p[1]} width="4" height="10" fill="#8b6244"/>
+      <path d={`M${p[0]} ${p[1]-15} L${p[0]-8} ${p[1]+3} H${p[0]+8} Z`} fill="#297745"/>
+    {/each}
+    <text x="170" y="139" fontSize="11" fontWeight="bold" fill="#166534" textAnchor="middle">花粉來源區</text>
+    <path d="M220 154 Q254 175 287 208" stroke="#d97706" strokeWidth="4" strokeDasharray="6 4" fill="none"/>
+    <path d="M272 204 L291 212 L285 193 Z" fill="#d97706"/>
+    {#each [[226,159],[239,165],[248,180],[260,174],[272,191],[279,180],[287,195],[249,192]] as p}
+      <circle cx={p[0]} cy={p[1]} r="3.5" fill="#eab308" stroke="#b77908" strokeWidth="0.6"/>
+    {/each}
+    <rect x="194" y="234" width="133" height="49" rx="7" fill="#fff1cc" stroke="#d97706"/>
+    <text x="260" y="253" textAnchor="middle" fontSize="15" fontWeight="bold" fill="#9a5707">B 東南方</text>
+    <text x="260" y="271" textAnchor="middle" fontSize="12" fill="#9a5707">下風處：花粉飄往此處</text>
+    <path d="M48 230 V288 M19 259 H77" stroke="#526579" strokeWidth="1.5"/>
+    <path d="M43 238 L48 228 L53 238" fill="#526579"/>
+    <g fontSize="11" fill="#334155" textAnchor="middle">
+      <text x="48" y="222">北</text><text x="48" y="303">南</text><text x="11" y="263">西</text><text x="85" y="263">東</text>
+    </g>
+    <rect x="14" y="311" width="312" height="24" rx="5" fill="#dceafa"/>
+    <text x="170" y="328" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#1e40af">西北方（上風處）→ 東南方（下風處）</text>
+  </svg>
+  <caption>季風與花粉移動方向示意，非實際花粉分布預測圖。</caption>
+</card>
+
+解題必須連結三個觀念：
+
+- **時間判讀：**原圖主要為2月上旬至3月上旬，以冬末、初春為主，本題應以冬季季風判斷。
+- **季風判讀：**日本冬季主要受到西北季風影響。
+- **下風處判讀：**風向是以風「從哪裡吹來」命名，而不是吹往哪裡。西北風吹向東南方，因此花粉飄往東南方。
+
+## 三、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A 東北方 | <text color="danger">錯誤</text> | 西南風吹來時的下風處。 |
+| B 東南方 | <text color="success">正確</text> | 西北季風吹往的方向。 |
+| C 西北方 | <text color="danger">錯誤</text> | 屬於西北季風的上風處。 |
+| D 西南方 | <text color="danger">錯誤</text> | 東北風吹來時的下風處。 |
+
+## 四、誤選 D 與正解 B｜二選一決勝
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={1}>
+      <text color="danger" weight="medium">D 東北風吹向西南</text>
+      <svg viewBox="0 0 150 145" width="100%">
+        <circle cx="75" cy="72" r="43" fill="none" stroke="#94a3b8"/>
+        <path d="M75 27 V117 M30 72 H120" stroke="#94a3b8" strokeDasharray="3 3"/>
+        <g fontSize="12" textAnchor="middle" fill="currentColor">
+          <text x="75" y="20">北</text><text x="75" y="134">南</text><text x="18" y="76">西</text><text x="132" y="76">東</text>
+          <text x="24" y="25">西北</text><text x="126" y="25">東北</text><text x="24" y="125" fill="#dc2626">西南</text><text x="126" y="125">東南</text>
+        </g>
+        <path d="M110 37 L40 107" stroke="#dc2626" strokeWidth="5" strokeLinecap="round"/>
+        <path d="M42 91 L38 109 L56 105 Z" fill="#dc2626"/>
+        <circle cx="75" cy="72" r="5" fill="#eab308"/>
+      </svg>
+      <caption>容易將臺灣冬季的東北季風觀念套用到日本。</caption>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <text color="success" weight="medium">B 西北風吹向東南</text>
+      <svg viewBox="0 0 150 145" width="100%">
+        <circle cx="75" cy="72" r="43" fill="none" stroke="#94a3b8"/>
+        <path d="M75 27 V117 M30 72 H120" stroke="#94a3b8" strokeDasharray="3 3"/>
+        <g fontSize="12" textAnchor="middle" fill="currentColor">
+          <text x="75" y="20">北</text><text x="75" y="134">南</text><text x="18" y="76">西</text><text x="132" y="76">東</text>
+          <text x="24" y="25">西北</text><text x="126" y="25">東北</text><text x="24" y="125">西南</text><text x="126" y="125" fill="#15803d">東南</text>
+        </g>
+        <path d="M40 37 L110 107" stroke="#15803d" strokeWidth="5" strokeLinecap="round"/>
+        <path d="M94 105 L112 109 L108 91 Z" fill="#15803d"/>
+        <circle cx="75" cy="72" r="5" fill="#eab308"/>
+      </svg>
+      <caption>日本冬季主要吹西北季風，花粉向東南方飄散。</caption>
+    </card>
+  </grid-item>
+</grid>
+
+**決勝關鍵：臺灣與日本的冬季盛行風向不同。**
+
+| 地區 | 冬季季風 | 下風方向 |
+|---|---|---|
+| 臺灣 | 東北季風 ↙ | 西南方 |
+| 日本 | 西北季風 ↘ | 東南方 |
+
+## 五、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={1} align="center">
+  **日本＋2月**
+  <icon name="arrow-down" color="secondary"/>
+  **冬季西北季風**
+  <icon name="arrow-down" color="secondary"/>
+  **西北 ↘ 東南**
+  <icon name="arrow-down" color="secondary"/>
+  <title color="success" size="xl">選 B 東南方</title>
+</box>
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 知識分類 | 東北亞自然環境 |
+| 可能錯因① | 將臺灣的冬季季風套用到日本 |
+| 可能錯因② | 將杉樹花粉季直接認定為春季，忽略圖中的月份 |
+| 可能錯因③ | 風向與下風處的方向轉換錯誤 |
+| 優先補強 | 不同地區的季風方向比較 |
+
+孩子選擇 D，值得優先檢查是否混淆臺灣與日本的冬季季風，但目前沒有作答過程，不能直接認定是哪一種錯因。
+
+## 七、原題短訂正
+
+**日本冬季盛行西北季風，風從西北方吹向東南方，因此花粉來源區的東南方為下風處，選 B。**
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材證據已取得**
+</row>
+
+- 教材：114國中地理八上課本
+- 第5課：東北亞的自然環境
+- 課本第57頁（PDF第10頁）
+- 對應觀念：日本冬季西北季風對氣候的影響。
+
+已核對教材 PDF 文字層，尚未核對原頁版面。
+
+<MemoryCite />
+
+[user]
+11@錯題D → B
+[原卷附件 2]
+
+[assistant]
+# 第 11 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="xl" color="danger">D 提供生活扶助</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="xl" color="success">B 協助家庭功能</title>
+  </box>
+</row>
+
+考查觀念：家庭功能、社會福利、社會救助的區別。
+
+## 一、完整原題
+
+小賢在網路上查詢到我國某地方政府實施的一項措施，如圖（八）。根據圖中內容判斷，該措施最可能是為了達成下列何項目的？
+
+<box border radius="lg" padding={3} gap={2}>
+  <title textAlign="center" size="lg">生育津貼</title>
+  1. 父母之一方設籍並連續居住本縣滿十個月以上，且新生兒在本縣辦妥出生登記。
+  2. 補助金額：
+  <grid columns={3} gap={1}>
+    {#each [["首胎","1萬元"],["第二胎","1萬5千元"],["第三胎","2萬元"]] as item}
+      <grid-item>
+        <box background="surface-secondary" radius="md" padding={2} align="center" gap={1}>
+          <icon name="baby" size="2xl" color="secondary"/>
+          <caption>{item[0]}</caption>
+          **{item[1]}**
+        </box>
+      </grid-item>
+    {/each}
+  </grid>
+  <caption>依原題圖（八）文字重建</caption>
+</box>
+
+- (A) 消除性別歧視並維護人性尊嚴
+- (B) 透過社會福利來協助家庭功能
+- (C) 修正相關法律以保障勞工權益
+- (D) 提供生活扶助使維持基本生存
+
+答案來源：家長提供的訂正答案 B。
+
+
+
+[assistant]
+# 第 11 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="xl" color="danger">D 提供生活扶助</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="xl" color="success">B 協助家庭功能</title>
+  </box>
+</row>
+
+考查觀念：家庭功能、社會福利、社會救助的區別。
+
+## 一、完整原題
+
+小賢在網路上查詢到我國某地方政府實施的一項措施，如圖（八）。根據圖中內容判斷，該措施最可能是為了達成下列何項目的？
+
+<box border radius="lg" padding={3} gap={2}>
+  <title textAlign="center" size="lg">生育津貼</title>
+  1. 父母之一方設籍並連續居住本縣滿十個月以上，且新生兒在本縣辦妥出生登記。
+  2. 補助金額：
+  <grid columns={3} gap={1}>
+    {#each [["首胎","1萬元"],["第二胎","1萬5千元"],["第三胎","2萬元"]] as item}
+      <grid-item>
+        <box background="surface-secondary" radius="md" padding={2} align="center" gap={1}>
+          <icon name="baby" size="2xl" color="secondary"/>
+          <caption>{item[0]}</caption>
+          **{item[1]}**
+        </box>
+      </grid-item>
+    {/each}
+  </grid>
+  <caption>依原題圖（八）文字重建</caption>
+</box>
+
+- (A) 消除性別歧視並維護人性尊嚴
+- (B) 透過社會福利來協助家庭功能
+- (C) 修正相關法律以保障勞工權益
+- (D) 提供生活扶助使維持基本生存
+
+答案來源：家長提供的訂正答案 B。
+
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 325" width="100%">
+    <rect x="4" y="4" width="332" height="317" rx="12" fill="#f1f6fc"/>
+    <text x="170" y="26" fontSize="16" fontWeight="bold" fill="#243e59" textAnchor="middle">政府如何協助家庭功能？</text>
+    <path d="M131 65 L170 43 L209 65 Z" fill="#647c9c"/>
+    <rect x="135" y="66" width="70" height="38" fill="#d3e1f0" stroke="#647c9c"/>
+    {#each [143,159,175,191] as x}
+      <rect x={x} y="70" width="6" height="28" rx="1" fill="#647c9c"/>
+    {/each}
+    <rect x="128" y="102" width="84" height="5" fill="#647c9c"/>
+    <text x="170" y="122" fontSize="12" fontWeight="bold" textAnchor="middle" fill="#334155">地方政府</text>
+    <path d="M170 129 V154" stroke="#23834e" strokeWidth="3"/>
+    <path d="M163 148 L170 158 L177 148 Z" fill="#23834e"/>
+    <rect x="109" y="160" width="122" height="31" rx="6" fill="#dcfce7" stroke="#63a477"/>
+    <text x="170" y="180" fontSize="15" fontWeight="bold" fill="#166534" textAnchor="middle">發放生育津貼</text>
+    <path d="M170 192 V209 M81 209 H259 M81 209 V220 M259 209 V220" stroke="#47845d" strokeWidth="2" fill="none"/>
+    <rect x="13" y="221" width="146" height="70" rx="8" fill="#fff7e5" stroke="#d6b173"/>
+    <rect x="181" y="221" width="146" height="70" rx="8" fill="#e4f4e5" stroke="#7baa85"/>
+    <g transform="translate(57 230)">
+      <rect x="0" y="3" width="25" height="22" rx="4" fill="#d4a55c"/>
+      <rect x="7" y="0" width="11" height="6" rx="2" fill="#ac7e3c"/>
+      <rect x="3" y="9" width="19" height="10" rx="2" fill="#f9e8bf"/>
+      <circle cx="36" cy="17" r="10" fill="#f3ca65" stroke="#bd902a"/>
+      <text x="36" y="21" fontSize="12" textAnchor="middle" fill="#906412">$</text>
+    </g>
+    <g transform="translate(213 227)">
+      <circle cx="16" cy="10" r="8" fill="#e8b78c"/>
+      <path d="M5 35 V29 Q16 12 27 29 V35 Z" fill="#77a9d6"/>
+      <circle cx="48" cy="10" r="8" fill="#e8b78c"/>
+      <path d="M37 35 V29 Q48 12 59 29 V35 Z" fill="#d793a2"/>
+      <circle cx="32" cy="25" r="7" fill="#f1c4a0"/>
+      <rect x="25" y="31" width="14" height="10" rx="6" fill="#e6bc56"/>
+    </g>
+    <text x="86" y="270" fontSize="13" fontWeight="bold" textAnchor="middle" fill="#8b601b">減輕生育經濟負擔</text>
+    <text x="254" y="280" fontSize="13" fontWeight="bold" textAnchor="middle" fill="#166534">支持家庭生育功能</text>
+    <text x="170" y="310" fontSize="14" fontWeight="bold" textAnchor="middle" fill="#166534">答案 B：透過社會福利協助家庭功能</text>
+  </svg>
+</card>
+
+本題有三個重要觀念：
+
+- **家庭功能：**包括生育、經濟、教育、保護與照顧等功能。
+- **社會福利：**政府提供資源或服務，協助民眾及家庭滿足生活需求。
+- **社會救助：**主要協助經濟弱勢或遭遇急難的民眾維持基本生活。
+
+題目中的生育津貼，申請條件是設籍、居住及新生兒出生登記，並未要求家庭必須貧困，因此主要目的不是維持基本生存，而是減輕生育負擔、協助家庭功能。
+
+## 三、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A 消除性別歧視 | <text color="danger">錯誤</text> | 題目沒有涉及性別不平等問題。 |
+| B 協助家庭功能 | <text color="success">正確</text> | 生育津貼可以減輕家庭生育的經濟負擔。 |
+| C 保障勞工權益 | <text color="danger">錯誤</text> | 題目未涉及勞動條件或勞工權利。 |
+| D 維持基本生存 | <text color="danger">錯誤</text> | 這是社會救助的主要目的，並非本題津貼的主要目的。 |
+
+## 四、誤選 D 與正解 B｜二選一決勝
+
+這題的陷阱是：**兩個選項都可能涉及政府發錢，但發錢的目的不同。**
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={2}>
+      <text color="danger" weight="medium">D 社會救助</text>
+      <AsyncImage query="flat educational illustration household financial hardship empty wallet basic food groceries illustration" aspectRatio="16:9" fit="contain"/>
+      **維持基本生存**
+
+      <text size="sm">對象：經濟弱勢或遭遇急難者。</text>
+      <text size="sm">例如：低收入戶生活扶助、急難救助。</text>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={2}>
+      <text color="success" weight="medium">B 協助家庭功能</text>
+      <AsyncImage query="flat educational illustration happy parents newborn baby family childcare pastel cartoon" aspectRatio="16:9" fit="contain"/>
+      **減輕家庭負擔**
+
+      <text size="sm">對象：符合相關福利資格的家庭。</text>
+      <text size="sm">例如：生育津貼、育兒津貼、公共托育。</text>
+    </card>
+  </grid-item>
+</grid>
+
+| 決勝線索 | B | D |
+|---|---|---|
+| 生育新生兒 | 符合 | 非主要條件 |
+| 家庭經濟困難 | 不一定 | 主要考量 |
+| 政策目的 | 支持家庭功能 | 維持基本生存 |
+
+**不要只看政府做了什麼，要看政府為什麼這樣做。**
+
+## 五、5 秒解題入口
+
+<box border radius="lg" padding={3} align="center" gap={1}>
+  **政府發放補助**
+  <icon name="arrow-down" color="secondary"/>
+  <text weight="medium">觀察補助條件與目的</text>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface" radius="md" padding={2} align="center">
+        生育、育兒
+        <icon name="arrow-down" color="secondary"/>
+        <text color="success" weight="medium">協助家庭功能</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface" radius="md" padding={2} align="center">
+        貧困、急難
+        <icon name="arrow-down" color="secondary"/>
+        <text weight="medium">維持基本生存</text>
+      </box>
+    </grid-item>
+  </grid>
+  <title size="xl" color="success">本題選 B</title>
+</box>
+
+## 六、錯因診斷
+
+從原題上的作答痕跡，可以看到孩子似乎已排除 A、C，最後在 B、D 之間選錯。
+
+| 檢核項目 | 評估 |
+|---|---|
+| 排除干擾選項 | 初步具備能力 |
+| 最後二選一 | 政策目的辨識不夠精準 |
+| 可能不穩定觀念 | 社會福利與社會救助的關係及差異 |
+| 優先改善方向 | 從補助對象、申請條件判斷政策目的 |
+
+這題很適合列入「最後二選一決勝」追蹤紀錄。孩子可能不是完全不知道社會福利，而是不夠清楚不同福利措施的目的。實際錯因仍須由孩子的作答說明確認。
+
+## 七、原題短訂正
+
+**生育津貼是為了減輕家庭生育的經濟負擔，協助家庭功能的發揮，而非專門救助無法維持基本生活的人，因此選 B。**
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材證據已取得**
+</row>
+
+<box border radius="lg" padding={3} gap={1}>
+  **七上公民｜第4課 平權家庭**
+
+  課本第193頁（PDF第10頁）
+
+  4-3 政府如何協助落實家庭平權？
+
+  教材明確將下列措施列入「政府制定法律與提供資源，協助家庭功能發揮」：
+
+  - 制定公共托育政策
+  - 發放生育給付
+  - 育嬰留職停薪津貼
+  - 育兒津貼
+
+  <caption>已核對 PDF 原頁文字層，尚未核對原頁版面。教材觀念支持答案 B。</caption>
+</box>
+
+<MemoryCite />
+
+[assistant]
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 325" width="100%">
+    <rect x="4" y="4" width="332" height="317" rx="12" fill="#f1f6fc"/>
+    <text x="170" y="26" fontSize="16" fontWeight="bold" fill="#243e59" textAnchor="middle">政府如何協助家庭功能？</text>
+    <path d="M131 65 L170 43 L209 65 Z" fill="#647c9c"/>
+    <rect x="135" y="66" width="70" height="38" fill="#d3e1f0" stroke="#647c9c"/>
+    {#each [143,159,175,191] as x}
+      <rect x={x} y="70" width="6" height="28" rx="1" fill="#647c9c"/>
+    {/each}
+    <rect x="128" y="102" width="84" height="5" fill="#647c9c"/>
+    <text x="170" y="122" fontSize="12" fontWeight="bold" textAnchor="middle" fill="#334155">地方政府</text>
+    <path d="M170 129 V154" stroke="#23834e" strokeWidth="3"/>
+    <path d="M163 148 L170 158 L177 148 Z" fill="#23834e"/>
+    <rect x="109" y="160" width="122" height="31" rx="6" fill="#dcfce7" stroke="#63a477"/>
+    <text x="170" y="180" fontSize="15" fontWeight="bold" fill="#166534" textAnchor="middle">發放生育津貼</text>
+    <path d="M170 192 V209 M81 209 H259 M81 209 V220 M259 209 V220" stroke="#47845d" strokeWidth="2" fill="none"/>
+    <rect x="13" y="221" width="146" height="70" rx="8" fill="#fff7e5" stroke="#d6b173"/>
+    <rect x="181" y="221" width="146" height="70" rx="8" fill="#e4f4e5" stroke="#7baa85"/>
+    <g transform="translate(57 230)">
+      <rect x="0" y="3" width="25" height="22" rx="4" fill="#d4a55c"/>
+      <rect x="7" y="0" width="11" height="6" rx="2" fill="#ac7e3c"/>
+      <rect x="3" y="9" width="19" height="10" rx="2" fill="#f9e8bf"/>
+      <circle cx="36" cy="17" r="10" fill="#f3ca65" stroke="#bd902a"/>
+      <text x="36" y="21" fontSize="12" textAnchor="middle" fill="#906412">$</text>
+    </g>
+    <g transform="translate(213 227)">
+      <circle cx="16" cy="10" r="8" fill="#e8b78c"/>
+      <path d="M5 35 V29 Q16 12 27 29 V35 Z" fill="#77a9d6"/>
+      <circle cx="48" cy="10" r="8" fill="#e8b78c"/>
+      <path d="M37 35 V29 Q48 12 59 29 V35 Z" fill="#d793a2"/>
+      <circle cx="32" cy="25" r="7" fill="#f1c4a0"/>
+      <rect x="25" y="31" width="14" height="10" rx="6" fill="#e6bc56"/>
+    </g>
+    <text x="86" y="270" fontSize="13" fontWeight="bold" textAnchor="middle" fill="#8b601b">減輕生育經濟負擔</text>
+    <text x="254" y="280" fontSize="13" fontWeight="bold" textAnchor="middle" fill="#166534">支持家庭生育功能</text>
+    <text x="170" y="310" fontSize="14" fontWeight="bold" textAnchor="middle" fill="#166534">答案 B：透過社會福利協助家庭功能</text>
+  </svg>
+</card>
+
+本題有三個重要觀念：
+
+- **家庭功能：**包括生育、經濟、教育、保護與照顧等功能。
+- **社會福利：**政府提供資源或服務，協助民眾及家庭滿足生活需求。
+- **社會救助：**主要協助經濟弱勢或遭遇急難的民眾維持基本生活。
+
+題目中的生育津貼，申請條件是設籍、居住及新生兒出生登記，並未要求家庭必須貧困，因此主要目的不是維持基本生存，而是減輕生育負擔、協助家庭功能。
+
+## 三、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A 消除性別歧視 | <text color="danger">錯誤</text> | 題目沒有涉及性別不平等問題。 |
+| B 協助家庭功能 | <text color="success">正確</text> | 生育津貼可以減輕家庭生育的經濟負擔。 |
+| C 保障勞工權益 | <text color="danger">錯誤</text> | 題目未涉及勞動條件或勞工權利。 |
+| D 維持基本生存 | <text color="danger">錯誤</text> | 這是社會救助的主要目的，並非本題津貼的主要目的。 |
+
+## 四、誤選 D 與正解 B｜二選一決勝
+
+這題的陷阱是：**兩個選項都可能涉及政府發錢，但發錢的目的不同。**
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={2}>
+      <text color="danger" weight="medium">D 社會救助</text>
+      <AsyncImage query="flat educational illustration household financial hardship empty wallet basic food groceries illustration" aspectRatio="16:9" fit="contain"/>
+      **維持基本生存**
+
+      <text size="sm">對象：經濟弱勢或遭遇急難者。</text>
+      <text size="sm">例如：低收入戶生活扶助、急難救助。</text>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={2}>
+      <text color="success" weight="medium">B 協助家庭功能</text>
+      <AsyncImage query="flat educational illustration happy parents newborn baby family childcare pastel cartoon" aspectRatio="16:9" fit="contain"/>
+      **減輕家庭負擔**
+
+      <text size="sm">對象：符合相關福利資格的家庭。</text>
+      <text size="sm">例如：生育津貼、育兒津貼、公共托育。</text>
+    </card>
+  </grid-item>
+</grid>
+
+| 決勝線索 | B | D |
+|---|---|---|
+| 生育新生兒 | 符合 | 非主要條件 |
+| 家庭經濟困難 | 不一定 | 主要考量 |
+| 政策目的 | 支持家庭功能 | 維持基本生存 |
+
+**不要只看政府做了什麼，要看政府為什麼這樣做。**
+
+## 五、5 秒解題入口
+
+<box border radius="lg" padding={3} align="center" gap={1}>
+  **政府發放補助**
+  <icon name="arrow-down" color="secondary"/>
+  <text weight="medium">觀察補助條件與目的</text>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface" radius="md" padding={2} align="center">
+        生育、育兒
+        <icon name="arrow-down" color="secondary"/>
+        <text color="success" weight="medium">協助家庭功能</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface" radius="md" padding={2} align="center">
+        貧困、急難
+        <icon name="arrow-down" color="secondary"/>
+        <text weight="medium">維持基本生存</text>
+      </box>
+    </grid-item>
+  </grid>
+  <title size="xl" color="success">本題選 B</title>
+</box>
+
+## 六、錯因診斷
+
+從原題上的作答痕跡，可以看到孩子似乎已排除 A、C，最後在 B、D 之間選錯。
+
+| 檢核項目 | 評估 |
+|---|---|
+| 排除干擾選項 | 初步具備能力 |
+| 最後二選一 | 政策目的辨識不夠精準 |
+| 可能不穩定觀念 | 社會福利與社會救助的關係及差異 |
+| 優先改善方向 | 從補助對象、申請條件判斷政策目的 |
+
+這題很適合列入「最後二選一決勝」追蹤紀錄。孩子可能不是完全不知道社會福利，而是不夠清楚不同福利措施的目的。實際錯因仍須由孩子的作答說明確認。
+
+## 七、原題短訂正
+
+**生育津貼是為了減輕家庭生育的經濟負擔，協助家庭功能的發揮，而非專門救助無法維持基本生活的人，因此選 B。**
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材證據已取得**
+</row>
+
+<box border radius="lg" padding={3} gap={1}>
+  **七上公民｜第4課 平權家庭**
+
+  課本第193頁（PDF第10頁）
+
+  4-3 政府如何協助落實家庭平權？
+
+  教材明確將下列措施列入「政府制定法律與提供資源，協助家庭功能發揮」：
+
+  - 制定公共托育政策
+  - 發放生育給付
+  - 育嬰留職停薪津貼
+  - 育兒津貼
+
+  <caption>已核對 PDF 原頁文字層，尚未核對原頁版面。教材觀念支持答案 B。</caption>
+</box>
+
+<MemoryCite />
+
+[user]
+22@錯題D → B
+[原卷附件 3]
+
+[assistant]
+# 第 22 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="lg" color="danger">D 美麗島事件</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="lg" color="success">B 二二八事件</title>
+  </box>
+</row>
+
+考查觀念：戰後臺灣政治發展、二二八事件、美麗島事件與歷史史料判讀。
+
+## 一、完整原題
+
+以下是臺灣歷史上，某群人士曾向政府提出改革要求的部分摘要，根據內容判斷，這群人士最可能為下列何者？
+
+<box border radius="md" padding={3} gap={1}>
+  1. 禁止帶有政治性之逮捕拘禁。
+  2. 應保障人民言論、出版及集會結社等自由。
+  3. 縣、市長於本年六月以前實施民選，縣市參議會同時改選。
+  4. **撤銷專賣局**，生活必需品實施配給制度。
+  5. **臺灣省行政長官公署應改為省政府制度。**
+</box>
+
+- (A) 臺灣議會設置請願運動的成員
+- (B) 二二八事件後的臺灣地方士紳
+- (C) 發起野百合學運的青年學生們
+- (D) 被捲入美麗島事件的黨外人士
+
+答案來源：家長提供的訂正答案 B。
+
+本題最重要的解題線索不是「言論自由」，而是第4、5項的**專賣局與行政長官公署**。
+
+
+
+[assistant]
+# 第 22 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="lg" color="danger">D 美麗島事件</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="lg" color="success">B 二二八事件</title>
+  </box>
+</row>
+
+考查觀念：戰後臺灣政治發展、二二八事件、美麗島事件與歷史史料判讀。
+
+## 一、完整原題
+
+以下是臺灣歷史上，某群人士曾向政府提出改革要求的部分摘要，根據內容判斷，這群人士最可能為下列何者？
+
+<box border radius="md" padding={3} gap={1}>
+  1. 禁止帶有政治性之逮捕拘禁。
+  2. 應保障人民言論、出版及集會結社等自由。
+  3. 縣、市長於本年六月以前實施民選，縣市參議會同時改選。
+  4. **撤銷專賣局**，生活必需品實施配給制度。
+  5. **臺灣省行政長官公署應改為省政府制度。**
+</box>
+
+- (A) 臺灣議會設置請願運動的成員
+- (B) 二二八事件後的臺灣地方士紳
+- (C) 發起野百合學運的青年學生們
+- (D) 被捲入美麗島事件的黨外人士
+
+答案來源：家長提供的訂正答案 B。
+
+本題最重要的解題線索不是「言論自由」，而是第4、5項的**專賣局與行政長官公署**。
+
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 325" width="100%">
+    <rect x="4" y="4" width="332" height="317" rx="12" fill="#f6f3eb"/>
+    <text x="170" y="27" fontSize="16" fontWeight="bold" textAnchor="middle" fill="#514331">1947年二二八事件的背景</text>
+    <rect x="13" y="44" width="149" height="90" rx="8" fill="#fffdf7" stroke="#baa88a"/>
+    <path d="M47 79 L87 55 L127 79 Z" fill="#91816a"/>
+    <rect x="51" y="80" width="72" height="25" fill="#d4c5ab"/>
+    {#each [58,77,96,115] as x}
+      <rect x={x} y="80" width="5" height="25" fill="#91816a"/>
+    {/each}
+    <text x="87" y="120" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#514331">行政長官公署</text>
+    <rect x="178" y="44" width="149" height="90" rx="8" fill="#fffdf7" stroke="#baa88a"/>
+    <rect x="220" y="58" width="64" height="40" fill="#d9be91" stroke="#987c52"/>
+    <rect x="216" y="55" width="72" height="8" fill="#987c52"/>
+    <rect x="226" y="72" width="22" height="17" fill="#f9edcf"/>
+    <rect x="256" y="71" width="20" height="27" fill="#987c52"/>
+    <text x="252" y="120" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#514331">專賣局</text>
+    <path d="M87 135 V148 H252 V135 M170 148 V165" stroke="#8c7352" strokeWidth="2" fill="none"/>
+    <path d="M164 159 L170 169 L176 159 Z" fill="#8c7352"/>
+    <rect x="45" y="170" width="250" height="44" rx="7" fill="#fce4dc" stroke="#c7907c"/>
+    <text x="170" y="188" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#9d4030">政治不滿、經濟困難</text>
+    <text x="170" y="204" textAnchor="middle" fontSize="12" fill="#9d4030">查緝私菸事件引發全臺衝突</text>
+    <path d="M170 215 V233" stroke="#8c7352" strokeWidth="2"/>
+    <path d="M164 228 L170 238 L176 228 Z" fill="#8c7352"/>
+    <rect x="23" y="240" width="294" height="67" rx="8" fill="#e4f2df" stroke="#83ab7a"/>
+    <text x="170" y="258" textAnchor="middle" fontSize="14" fontWeight="bold" fill="#25633e">地方士紳提出改革要求</text>
+    <text x="170" y="278" textAnchor="middle" fontSize="12" fill="#25633e">撤銷專賣局</text>
+    <text x="170" y="295" textAnchor="middle" fontSize="12" fill="#25633e">行政長官公署改為省政府</text>
+  </svg>
+  <caption>依題目及教材重建的歷史因果關係圖。</caption>
+</card>
+
+1945年日本戰敗後，國民政府設立臺灣省行政長官公署，由陳儀負責治理臺灣。當時政治、經濟及文化差異等問題引發民眾不滿。
+
+1947年二二八事件發生後，各地士紳要求政府改革。事件後，中央政府將陳儀解職，並成立臺灣省政府取代行政長官公署。
+
+因此，題目第5項是可以直接鎖定年代的決定性證據。
+
+## 三、四選項逐一辨析
+
+| 選項 | 年代 | 判斷與原因 |
+|---|---|---|
+| A 臺灣議會設置請願運動 | 1921～1934年 | <text color="danger">錯誤</text>。日治時期，要求設置臺灣議會。 |
+| B 二二八事件後的地方士紳 | 1947年 | <text color="success">正確</text>。要求改革行政長官公署及專賣制度。 |
+| C 野百合學運 | 1990年 | <text color="danger">錯誤</text>。主要要求國會改革及推動民主化。 |
+| D 美麗島事件的黨外人士 | 1979年 | <text color="danger">錯誤</text>。主要訴求民主、人權與政治改革，當時已無行政長官公署。 |
+
+## 四、誤選 D 與正解 B｜二選一決勝
+
+<card gap={3}>
+  <svg viewBox="0 0 340 225" width="100%">
+    <rect x="5" y="5" width="160" height="215" rx="10" fill="#eaf5e9" stroke="#90ba8b"/>
+    <rect x="175" y="5" width="160" height="215" rx="10" fill="#fcf0ed" stroke="#d6a49a"/>
+    <g textAnchor="middle">
+      <text x="85" y="28" fontSize="15" fontWeight="bold" fill="#166534">B 二二八事件</text>
+      <text x="255" y="28" fontSize="15" fontWeight="bold" fill="#a33e30">D 美麗島事件</text>
+      <text x="85" y="56" fontSize="23" fontWeight="bold" fill="#166534">1947</text>
+      <text x="255" y="56" fontSize="23" fontWeight="bold" fill="#a33e30">1979</text>
+      <text x="85" y="81" fontSize="12" fill="#365c3a">戰後接收初期</text>
+      <text x="255" y="81" fontSize="12" fill="#864d44">戒嚴時期</text>
+    </g>
+    <rect x="18" y="96" width="134" height="28" rx="4" fill="#fff"/>
+    <rect x="188" y="96" width="134" height="28" rx="4" fill="#fff"/>
+    <g fontSize="12" textAnchor="middle" fontWeight="bold">
+      <text x="85" y="114" fill="#166534">地方士紳</text>
+      <text x="255" y="114" fill="#a33e30">黨外人士</text>
+    </g>
+    <g fontSize="12" textAnchor="middle">
+      <text x="85" y="143" fill="#166534">改革行政長官公署</text>
+      <text x="85" y="161" fill="#166534">撤銷專賣局</text>
+      <text x="255" y="143" fill="#864d44">爭取民主與人權</text>
+      <text x="255" y="161" fill="#864d44">推動政治改革</text>
+    </g>
+    <rect x="18" y="177" width="134" height="30" rx="5" fill="#cce9cc"/>
+    <rect x="188" y="177" width="134" height="30" rx="5" fill="#f4dcd6"/>
+    <text x="85" y="196" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#166534">符合題目所有線索</text>
+    <text x="255" y="196" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#a33e30">行政長官公署已撤廢</text>
+  </svg>
+</card>
+
+為什麼 D 容易誤選？因為兩個事件都涉及政治改革、人民權利與自由。
+
+| 題目線索 | B 二二八 | D 美麗島 |
+|---|---|---|
+| 保障言論自由 | 符合 | 符合 |
+| 爭取政治改革 | 符合 | 符合 |
+| 撤銷專賣局 | 符合當時改革要求 | 非主要訴求 |
+| 改革行政長官公署 | **符合** | **不符合年代** |
+
+**決勝關鍵：共同訴求不能用來決定答案，具有年代專屬性的制度名稱才可以。**
+
+## 五、5 秒解題入口
+
+<card gap={2}>
+  <svg viewBox="0 0 340 145" width="100%">
+    <text x="170" y="17" textAnchor="middle" fontSize="14" fontWeight="bold" fill="currentColor">臺灣政治發展時間軸</text>
+    <line x1="40" y1="75" x2="301" y2="75" stroke="#94a3b8" strokeWidth="3"/>
+    {#each [{x:40,y:"1921",a:"議會設置",b:"請願運動"},{x:132,y:"1947",a:"二二八",b:"事件"},{x:224,y:"1979",a:"美麗島",b:"事件"},{x:302,y:"1990",a:"野百合",b:"學運"}] as p}
+      <circle cx={p.x} cy="75" r={p.x===132?8:5} fill={p.x===132?"#16a34a":"#94a3b8"}/>
+      <text x={p.x} y="61" textAnchor="middle" fontSize="13" fontWeight="bold" fill={p.x===132?"#16a34a":"currentColor"}>{p.y}</text>
+      <text x={p.x} y="97" textAnchor="middle" fontSize="11" fill="currentColor">{p.a}</text>
+      <text x={p.x} y="111" textAnchor="middle" fontSize="11" fill="currentColor">{p.b}</text>
+    {/each}
+    <rect x="70" y="121" width="124" height="21" rx="5" fill="#dcfce7"/>
+    <text x="132" y="136" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#166534">行政長官公署</text>
+  </svg>
+</card>
+
+記憶口訣：
+
+**議會請願在日治，二二八在戰後，美麗島在戒嚴，野百合求國會改革。**
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 知識分類 | 戰後臺灣政治變遷 |
+| 可能不穩定觀念 | 各政治事件的年代與背景 |
+| 可能錯因 | 過度重視言論自由等共同線索 |
+| 解題能力缺口 | 未能辨識具有年代專屬性的關鍵詞 |
+| 優先補強 | 歷史事件與當時政治制度的連結 |
+
+原題上 B 選項有劃除痕跡，值得注意孩子為什麼排除了正確答案，但尚無法確認其實際思考過程。
+
+## 七、原題短訂正
+
+**行政長官公署是戰後接收初期的行政機關，二二八事件後由臺灣省政府取代，因此提出這些改革要求的是二二八事件後的臺灣地方士紳，選 B。**
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材證據已取得**
+</row>
+
+<box border radius="lg" padding={3} gap={1}>
+  **七下歷史｜第4課 戰後臺灣的政治變遷**
+
+  課本第117頁（PDF第4頁）
+
+  教材明確記載：
+
+  「衝突發生後，各地士紳要求政府進行改革。」
+
+  「二二八事件後，中央政府將陳儀解職，成立臺灣省政府取代行政長官公署。」
+
+  <caption>已核對 PDF 原頁文字層，尚未核對原頁版面。教材證據直接支持答案 B。</caption>
+</box>
+
+<MemoryCite />
+
+[assistant]
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 325" width="100%">
+    <rect x="4" y="4" width="332" height="317" rx="12" fill="#f6f3eb"/>
+    <text x="170" y="27" fontSize="16" fontWeight="bold" textAnchor="middle" fill="#514331">1947年二二八事件的背景</text>
+    <rect x="13" y="44" width="149" height="90" rx="8" fill="#fffdf7" stroke="#baa88a"/>
+    <path d="M47 79 L87 55 L127 79 Z" fill="#91816a"/>
+    <rect x="51" y="80" width="72" height="25" fill="#d4c5ab"/>
+    {#each [58,77,96,115] as x}
+      <rect x={x} y="80" width="5" height="25" fill="#91816a"/>
+    {/each}
+    <text x="87" y="120" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#514331">行政長官公署</text>
+    <rect x="178" y="44" width="149" height="90" rx="8" fill="#fffdf7" stroke="#baa88a"/>
+    <rect x="220" y="58" width="64" height="40" fill="#d9be91" stroke="#987c52"/>
+    <rect x="216" y="55" width="72" height="8" fill="#987c52"/>
+    <rect x="226" y="72" width="22" height="17" fill="#f9edcf"/>
+    <rect x="256" y="71" width="20" height="27" fill="#987c52"/>
+    <text x="252" y="120" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#514331">專賣局</text>
+    <path d="M87 135 V148 H252 V135 M170 148 V165" stroke="#8c7352" strokeWidth="2" fill="none"/>
+    <path d="M164 159 L170 169 L176 159 Z" fill="#8c7352"/>
+    <rect x="45" y="170" width="250" height="44" rx="7" fill="#fce4dc" stroke="#c7907c"/>
+    <text x="170" y="188" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#9d4030">政治不滿、經濟困難</text>
+    <text x="170" y="204" textAnchor="middle" fontSize="12" fill="#9d4030">查緝私菸事件引發全臺衝突</text>
+    <path d="M170 215 V233" stroke="#8c7352" strokeWidth="2"/>
+    <path d="M164 228 L170 238 L176 228 Z" fill="#8c7352"/>
+    <rect x="23" y="240" width="294" height="67" rx="8" fill="#e4f2df" stroke="#83ab7a"/>
+    <text x="170" y="258" textAnchor="middle" fontSize="14" fontWeight="bold" fill="#25633e">地方士紳提出改革要求</text>
+    <text x="170" y="278" textAnchor="middle" fontSize="12" fill="#25633e">撤銷專賣局</text>
+    <text x="170" y="295" textAnchor="middle" fontSize="12" fill="#25633e">行政長官公署改為省政府</text>
+  </svg>
+  <caption>依題目及教材重建的歷史因果關係圖。</caption>
+</card>
+
+1945年日本戰敗後，國民政府設立臺灣省行政長官公署，由陳儀負責治理臺灣。當時政治、經濟及文化差異等問題引發民眾不滿。
+
+1947年二二八事件發生後，各地士紳要求政府改革。事件後，中央政府將陳儀解職，並成立臺灣省政府取代行政長官公署。
+
+因此，題目第5項是可以直接鎖定年代的決定性證據。
+
+## 三、四選項逐一辨析
+
+| 選項 | 年代 | 判斷與原因 |
+|---|---|---|
+| A 臺灣議會設置請願運動 | 1921～1934年 | <text color="danger">錯誤</text>。日治時期，要求設置臺灣議會。 |
+| B 二二八事件後的地方士紳 | 1947年 | <text color="success">正確</text>。要求改革行政長官公署及專賣制度。 |
+| C 野百合學運 | 1990年 | <text color="danger">錯誤</text>。主要要求國會改革及推動民主化。 |
+| D 美麗島事件的黨外人士 | 1979年 | <text color="danger">錯誤</text>。主要訴求民主、人權與政治改革，當時已無行政長官公署。 |
+
+## 四、誤選 D 與正解 B｜二選一決勝
+
+<card gap={3}>
+  <svg viewBox="0 0 340 225" width="100%">
+    <rect x="5" y="5" width="160" height="215" rx="10" fill="#eaf5e9" stroke="#90ba8b"/>
+    <rect x="175" y="5" width="160" height="215" rx="10" fill="#fcf0ed" stroke="#d6a49a"/>
+    <g textAnchor="middle">
+      <text x="85" y="28" fontSize="15" fontWeight="bold" fill="#166534">B 二二八事件</text>
+      <text x="255" y="28" fontSize="15" fontWeight="bold" fill="#a33e30">D 美麗島事件</text>
+      <text x="85" y="56" fontSize="23" fontWeight="bold" fill="#166534">1947</text>
+      <text x="255" y="56" fontSize="23" fontWeight="bold" fill="#a33e30">1979</text>
+      <text x="85" y="81" fontSize="12" fill="#365c3a">戰後接收初期</text>
+      <text x="255" y="81" fontSize="12" fill="#864d44">戒嚴時期</text>
+    </g>
+    <rect x="18" y="96" width="134" height="28" rx="4" fill="#fff"/>
+    <rect x="188" y="96" width="134" height="28" rx="4" fill="#fff"/>
+    <g fontSize="12" textAnchor="middle" fontWeight="bold">
+      <text x="85" y="114" fill="#166534">地方士紳</text>
+      <text x="255" y="114" fill="#a33e30">黨外人士</text>
+    </g>
+    <g fontSize="12" textAnchor="middle">
+      <text x="85" y="143" fill="#166534">改革行政長官公署</text>
+      <text x="85" y="161" fill="#166534">撤銷專賣局</text>
+      <text x="255" y="143" fill="#864d44">爭取民主與人權</text>
+      <text x="255" y="161" fill="#864d44">推動政治改革</text>
+    </g>
+    <rect x="18" y="177" width="134" height="30" rx="5" fill="#cce9cc"/>
+    <rect x="188" y="177" width="134" height="30" rx="5" fill="#f4dcd6"/>
+    <text x="85" y="196" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#166534">符合題目所有線索</text>
+    <text x="255" y="196" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#a33e30">行政長官公署已撤廢</text>
+  </svg>
+</card>
+
+為什麼 D 容易誤選？因為兩個事件都涉及政治改革、人民權利與自由。
+
+| 題目線索 | B 二二八 | D 美麗島 |
+|---|---|---|
+| 保障言論自由 | 符合 | 符合 |
+| 爭取政治改革 | 符合 | 符合 |
+| 撤銷專賣局 | 符合當時改革要求 | 非主要訴求 |
+| 改革行政長官公署 | **符合** | **不符合年代** |
+
+**決勝關鍵：共同訴求不能用來決定答案，具有年代專屬性的制度名稱才可以。**
+
+## 五、5 秒解題入口
+
+<card gap={2}>
+  <svg viewBox="0 0 340 145" width="100%">
+    <text x="170" y="17" textAnchor="middle" fontSize="14" fontWeight="bold" fill="currentColor">臺灣政治發展時間軸</text>
+    <line x1="40" y1="75" x2="301" y2="75" stroke="#94a3b8" strokeWidth="3"/>
+    {#each [{x:40,y:"1921",a:"議會設置",b:"請願運動"},{x:132,y:"1947",a:"二二八",b:"事件"},{x:224,y:"1979",a:"美麗島",b:"事件"},{x:302,y:"1990",a:"野百合",b:"學運"}] as p}
+      <circle cx={p.x} cy="75" r={p.x===132?8:5} fill={p.x===132?"#16a34a":"#94a3b8"}/>
+      <text x={p.x} y="61" textAnchor="middle" fontSize="13" fontWeight="bold" fill={p.x===132?"#16a34a":"currentColor"}>{p.y}</text>
+      <text x={p.x} y="97" textAnchor="middle" fontSize="11" fill="currentColor">{p.a}</text>
+      <text x={p.x} y="111" textAnchor="middle" fontSize="11" fill="currentColor">{p.b}</text>
+    {/each}
+    <rect x="70" y="121" width="124" height="21" rx="5" fill="#dcfce7"/>
+    <text x="132" y="136" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#166534">行政長官公署</text>
+  </svg>
+</card>
+
+記憶口訣：
+
+**議會請願在日治，二二八在戰後，美麗島在戒嚴，野百合求國會改革。**
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 知識分類 | 戰後臺灣政治變遷 |
+| 可能不穩定觀念 | 各政治事件的年代與背景 |
+| 可能錯因 | 過度重視言論自由等共同線索 |
+| 解題能力缺口 | 未能辨識具有年代專屬性的關鍵詞 |
+| 優先補強 | 歷史事件與當時政治制度的連結 |
+
+原題上 B 選項有劃除痕跡，值得注意孩子為什麼排除了正確答案，但尚無法確認其實際思考過程。
+
+## 七、原題短訂正
+
+**行政長官公署是戰後接收初期的行政機關，二二八事件後由臺灣省政府取代，因此提出這些改革要求的是二二八事件後的臺灣地方士紳，選 B。**
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材證據已取得**
+</row>
+
+<box border radius="lg" padding={3} gap={1}>
+  **七下歷史｜第4課 戰後臺灣的政治變遷**
+
+  課本第117頁（PDF第4頁）
+
+  教材明確記載：
+
+  「衝突發生後，各地士紳要求政府進行改革。」
+
+  「二二八事件後，中央政府將陳儀解職，成立臺灣省政府取代行政長官公署。」
+
+  <caption>已核對 PDF 原頁文字層，尚未核對原頁版面。教材證據直接支持答案 B。</caption>
+</box>
+
+<MemoryCite />
+
+[user]
+34@錯題B → D
+[原卷附件 4]
+
+[assistant]
+# 第 34 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="lg" color="danger">B 蒙古、新疆納入版圖</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="lg" color="success">D 中國國力強盛，被視為東亞盟主</title>
+  </box>
+</row>
+
+考查觀念：唐代的國際文化交流、清代的疆域發展、歷史時代判讀。
+
+## 一、完整原題
+
+以下兩則資料是有關中國某時期服飾流行情況，根據文中內容判斷，關於該時期的敘述，下列何者正確？
+
+<box border radius="md" padding={3} gap={2}>
+  **資料一：**首都長安城內胡服盛行，常見胡人穿著漢服、漢人穿著胡服，服裝已無法作為辨別民族的方式。
+
+  **資料二：**此時期的女性穿著大致可分為襦裙服、胡服、女著男裝三種。襦裙服雖為漢人傳統的服飾類型，但在此時代也受到胡風影響，出現束腰、窄袖等設計。
+</box>
+
+- (A) 政府實施的海禁政策逐漸趨緩
+- (B) 蒙古、新疆已相繼被納入版圖
+- (C) 女真族入主中國，改變漢人文化
+- (D) 中國國力強盛，被視為東亞盟主
+
+答案來源：家長提供的訂正答案 D。
+
+**本題的決定性線索：首都長安＋胡服盛行＋胡漢文化交流＝唐代。**
+
+
+
+[assistant]
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 285" width="100%">
+    <rect x="3" y="3" width="334" height="279" rx="12" fill="#faf2df"/>
+    <text x="170" y="26" textAnchor="middle" fontSize="17" fontWeight="bold" fill="#754625">唐代長安：國際文化交流中心</text>
+    <rect x="93" y="85" width="154" height="71" fill="#dcbd87" stroke="#a67c48"/>
+    <path d="M70 84 L170 44 L270 84 L240 90 H100 Z" fill="#a24d37"/>
+    <path d="M108 54 L170 34 L232 54 L216 60 H124 Z" fill="#a24d37"/>
+    {#each [105,145,190,230] as x}
+      <rect x={x} y="90" width="6" height="65" fill="#9d6242"/>
+    {/each}
+    <path d="M151 156 V124 A19 19 0 0 1 189 124 V156" fill="#78543b"/>
+    <g transform="translate(36 101)">
+      <circle cx="24" cy="14" r="12" fill="#e0ad81"/>
+      <path d="M12 10 Q24 -14 36 10 Z" fill="#6e5947"/>
+      <path d="M12 28 L36 28 L45 65 L3 65 Z" fill="#658c9f"/>
+      <path d="M12 30 L34 45 L36 30 M8 49 H40" fill="none" stroke="#e9c89a" strokeWidth="3"/>
+      <path d="M15 65 V82 M32 65 V82" stroke="#63564c" strokeWidth="9"/>
+      <text x="24" y="100" textAnchor="middle" fontSize="12" fill="#52402d">胡服</text>
+    </g>
+    <g transform="translate(257 101)">
+      <circle cx="24" cy="14" r="12" fill="#ebbd9b"/>
+      <path d="M11 13 Q9 -3 24 0 Q39 -3 37 13 L28 6 L14 12 Z" fill="#433b33"/>
+      <circle cx="24" cy="-1" r="7" fill="#433b33"/>
+      <path d="M13 28 L35 28 L50 80 H-2 Z" fill="#d48673"/>
+      <path d="M13 28 L34 43 L35 28" fill="none" stroke="#f9e5bc" strokeWidth="3"/>
+      <path d="M11 45 H37" stroke="#a94c44" strokeWidth="5"/>
+      <text x="24" y="100" textAnchor="middle" fontSize="12" fill="#52402d">漢服</text>
+    </g>
+    <path d="M91 174 H249 M99 168 L89 174 L99 180 M241 168 L251 174 L241 180" stroke="#a77943" strokeWidth="2.5" fill="none"/>
+    <text x="170" y="191" fontSize="13" fontWeight="bold" textAnchor="middle" fill="#80552c">胡漢文化相互交流</text>
+    <rect x="15" y="215" width="145" height="32" rx="6" fill="#f3dfb4" stroke="#bd9c62"/>
+    <rect x="180" y="215" width="145" height="32" rx="6" fill="#f3dfb4" stroke="#bd9c62"/>
+    <text x="87" y="235" fontSize="12" textAnchor="middle" fill="#754625">絲路貿易、外國商人</text>
+    <text x="252" y="235" fontSize="12" textAnchor="middle" fill="#754625">日本遣唐使、文化傳播</text>
+    <text x="170" y="269" fontSize="15" fontWeight="bold" textAnchor="middle" fill="#287044">D 國力強盛，東亞文化中心</text>
+  </svg>
+  <caption>唐代文化交流概念示意圖，人物服飾及建築並非考古復原。</caption>
+</card>
+
+唐代（618～907年）的三個重要特色：
+
+- **國力強盛：**在盛唐時期，對東亞各國具有強大的影響力。
+- **國際交流：**長安匯集西域商人、外國使節與留學生。
+- **文化融合：**漢人與其他民族在服飾、飲食、音樂、舞蹈及宗教方面相互影響。
+
+日本派遣遣唐使學習唐朝制度與文化，也是唐代具有國際影響力的重要例證。
+
+
+
+[assistant]
+# 第 34 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="lg" color="danger">B 蒙古、新疆納入版圖</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="lg" color="success">D 中國國力強盛，被視為東亞盟主</title>
+  </box>
+</row>
+
+考查觀念：唐代的國際文化交流、清代的疆域發展、歷史時代判讀。
+
+## 一、完整原題
+
+以下兩則資料是有關中國某時期服飾流行情況，根據文中內容判斷，關於該時期的敘述，下列何者正確？
+
+<box border radius="md" padding={3} gap={2}>
+  **資料一：**首都長安城內胡服盛行，常見胡人穿著漢服、漢人穿著胡服，服裝已無法作為辨別民族的方式。
+
+  **資料二：**此時期的女性穿著大致可分為襦裙服、胡服、女著男裝三種。襦裙服雖為漢人傳統的服飾類型，但在此時代也受到胡風影響，出現束腰、窄袖等設計。
+</box>
+
+- (A) 政府實施的海禁政策逐漸趨緩
+- (B) 蒙古、新疆已相繼被納入版圖
+- (C) 女真族入主中國，改變漢人文化
+- (D) 中國國力強盛，被視為東亞盟主
+
+答案來源：家長提供的訂正答案 D。
+
+**本題的決定性線索：首都長安＋胡服盛行＋胡漢文化交流＝唐代。**
+
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 285" width="100%">
+    <rect x="3" y="3" width="334" height="279" rx="12" fill="#faf2df"/>
+    <text x="170" y="26" textAnchor="middle" fontSize="17" fontWeight="bold" fill="#754625">唐代長安：國際文化交流中心</text>
+    <rect x="93" y="85" width="154" height="71" fill="#dcbd87" stroke="#a67c48"/>
+    <path d="M70 84 L170 44 L270 84 L240 90 H100 Z" fill="#a24d37"/>
+    <path d="M108 54 L170 34 L232 54 L216 60 H124 Z" fill="#a24d37"/>
+    {#each [105,145,190,230] as x}
+      <rect x={x} y="90" width="6" height="65" fill="#9d6242"/>
+    {/each}
+    <path d="M151 156 V124 A19 19 0 0 1 189 124 V156" fill="#78543b"/>
+    <g transform="translate(36 101)">
+      <circle cx="24" cy="14" r="12" fill="#e0ad81"/>
+      <path d="M12 10 Q24 -14 36 10 Z" fill="#6e5947"/>
+      <path d="M12 28 L36 28 L45 65 L3 65 Z" fill="#658c9f"/>
+      <path d="M12 30 L34 45 L36 30 M8 49 H40" fill="none" stroke="#e9c89a" strokeWidth="3"/>
+      <path d="M15 65 V82 M32 65 V82" stroke="#63564c" strokeWidth="9"/>
+      <text x="24" y="100" textAnchor="middle" fontSize="12" fill="#52402d">胡服</text>
+    </g>
+    <g transform="translate(257 101)">
+      <circle cx="24" cy="14" r="12" fill="#ebbd9b"/>
+      <path d="M11 13 Q9 -3 24 0 Q39 -3 37 13 L28 6 L14 12 Z" fill="#433b33"/>
+      <circle cx="24" cy="-1" r="7" fill="#433b33"/>
+      <path d="M13 28 L35 28 L50 80 H-2 Z" fill="#d48673"/>
+      <path d="M13 28 L34 43 L35 28" fill="none" stroke="#f9e5bc" strokeWidth="3"/>
+      <path d="M11 45 H37" stroke="#a94c44" strokeWidth="5"/>
+      <text x="24" y="100" textAnchor="middle" fontSize="12" fill="#52402d">漢服</text>
+    </g>
+    <path d="M91 174 H249 M99 168 L89 174 L99 180 M241 168 L251 174 L241 180" stroke="#a77943" strokeWidth="2.5" fill="none"/>
+    <text x="170" y="191" fontSize="13" fontWeight="bold" textAnchor="middle" fill="#80552c">胡漢文化相互交流</text>
+    <rect x="15" y="215" width="145" height="32" rx="6" fill="#f3dfb4" stroke="#bd9c62"/>
+    <rect x="180" y="215" width="145" height="32" rx="6" fill="#f3dfb4" stroke="#bd9c62"/>
+    <text x="87" y="235" fontSize="12" textAnchor="middle" fill="#754625">絲路貿易、外國商人</text>
+    <text x="252" y="235" fontSize="12" textAnchor="middle" fill="#754625">日本遣唐使、文化傳播</text>
+    <text x="170" y="269" fontSize="15" fontWeight="bold" textAnchor="middle" fill="#287044">D 國力強盛，東亞文化中心</text>
+  </svg>
+  <caption>唐代文化交流概念示意圖，人物服飾及建築並非考古復原。</caption>
+</card>
+
+唐代（618～907年）的三個重要特色：
+
+- **國力強盛：**在盛唐時期，對東亞各國具有強大的影響力。
+- **國際交流：**長安匯集西域商人、外國使節與留學生。
+- **文化融合：**漢人與其他民族在服飾、飲食、音樂、舞蹈及宗教方面相互影響。
+
+日本派遣遣唐使學習唐朝制度與文化，也是唐代具有國際影響力的重要例證。
+
+## 三、四選項逐一辨析
+
+| 選項 | 對應時期 | 判斷與原因 |
+|---|---|---|
+| A 海禁政策逐漸趨緩 | 明代中後期 | <text color="danger">錯誤</text>。明穆宗時期放寬海禁，開放部分海外貿易。 |
+| B 蒙古、新疆納入版圖 | 清代 | <text color="danger">錯誤</text>。清代逐步控制蒙古地區，乾隆時期平定新疆。 |
+| C 女真族入主中國 | 清代 | <text color="danger">錯誤</text>。女真族後來改稱滿洲，建立清朝，推行薙髮等政策。 |
+| D 國力強盛，東亞盟主 | 唐代 | <text color="success">正確</text>。唐代國力強盛，日本、新羅等地深受中國文化影響。 |
+
+## 四、誤選 B 與正解 D｜二選一決勝
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={1}>
+      <text color="success" weight="medium">D 唐代</text>
+      <AsyncImage query="Tang dynasty three color glazed pottery foreign central asian merchant camel sancai museum artifact" aspectRatio="4:3" fit="contain"/>
+      **多元文化交流**
+
+      <text size="sm">首都：長安</text>
+      <text size="sm">特色：胡漢文化融合、絲路貿易、遣唐使。</text>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <text color="danger" weight="medium">B 清代</text>
+      <AsyncImage query="Qing dynasty Qianlong emperor imperial court portrait museum" aspectRatio="4:3" fit="contain"/>
+      **多民族帝國的建立**
+
+      <text size="sm">首都：北京（入關後）</text>
+      <text size="sm">特色：滿洲入關、蒙古及新疆的統治、疆域擴張。</text>
+    </card>
+  </grid-item>
+</grid>
+
+| 決勝線索 | 唐代 D | 清代 B |
+|---|---|---|
+| 首都長安 | 符合 | 不符合 |
+| 胡服盛行 | 典型特色 | 非典型特色 |
+| 胡漢文化交流 | 符合 | 非本題所指 |
+| 蒙古、新疆納入版圖 | 非本題所指的歷史發展 | 典型特色 |
+
+唐代也曾經營西域，所以不能只看到少數民族或西域文化，就判斷為清代。
+
+**決勝關鍵：文化交流不等於疆域擴張。**
+
+## 五、5 秒解題入口
+
+<card gap={2}>
+  <svg viewBox="0 0 340 158" width="100%">
+    <text x="170" y="18" textAnchor="middle" fontSize="15" fontWeight="bold" fill="currentColor">中國朝代與關鍵特色</text>
+    <line x1="43" y1="76" x2="297" y2="76" stroke="#94a3b8" strokeWidth="2"/>
+    {#each [{x:43,a:"唐",b:"文化交流",c:"618"},{x:107,a:"宋",b:"海上貿易",c:"960"},{x:170,a:"元",b:"蒙古建國",c:"1271"},{x:233,a:"明",b:"海禁政策",c:"1368"},{x:297,a:"清",b:"疆域擴張",c:"1636"}] as p}
+      <circle cx={p.x} cy="76" r={p.a==="唐"?8:5} fill={p.a==="唐"?"#15803d":"#94a3b8"}/>
+      <text x={p.x} y="45" textAnchor="middle" fontSize="19" fontWeight="bold" fill={p.a==="唐"?"#15803d":"currentColor"}>{p.a}</text>
+      <text x={p.x} y="64" textAnchor="middle" fontSize="11" fill="currentColor">{p.c}</text>
+      <text x={p.x} y="101" textAnchor="middle" fontSize="11" fill="currentColor">{p.b}</text>
+    {/each}
+    <rect x="8" y="113" width="70" height="34" rx="5" fill="#dcfce7"/>
+    <text x="43" y="127" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#166534">長安、胡服</text>
+    <text x="43" y="140" textAnchor="middle" fontSize="11" fill="#166534">選 D</text>
+    <rect x="256" y="113" width="80" height="34" rx="5" fill="#fee2e2"/>
+    <text x="296" y="127" textAnchor="middle" fontSize="11" fill="#991b1b">蒙古、新疆</text>
+    <text x="296" y="140" textAnchor="middle" fontSize="11" fill="#991b1b">誤選 B</text>
+  </svg>
+  <caption>各朝代代表性考點，年份為建國年份。</caption>
+</card>
+
+**長安＋胡服＋遣唐使 → 唐代 → 選 D。**
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 知識分類 | 中國歷史、民族與文化 |
+| 可能不穩定觀念 | 唐代與清代的民族政策及特色 |
+| 可能錯因 | 混淆民族文化融合與疆域擴張 |
+| 解題能力缺口 | 未利用首都名稱鎖定朝代 |
+| 優先補強 | 朝代、首都、代表性事件的連結 |
+
+目前僅有原選答案，實際錯因仍待確認。
+
+### 與第22題的共同問題
+
+這兩題值得合併追蹤：
+
+| 題號 | 決定性線索 | 應鎖定時代 |
+|---|---|---|
+| 第22題 | 行政長官公署 | 1947年二二八事件 |
+| 第34題 | 長安、胡服 | 唐代 |
+
+兩題都可能存在相同的解題弱點：**沒有優先利用具有時代辨識力的關鍵詞，而受到其他相關歷史觀念干擾。**
+
+## 七、原題短訂正
+
+**唐代以長安為首都，國力強盛，胡漢文化交流頻繁，並對日本、新羅等東亞地區產生深遠影響，因此選 D。蒙古、新疆相繼納入版圖則為清代的歷史特色。**
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材證據已取得**
+</row>
+
+<box border radius="lg" padding={3} gap={2}>
+  **八上歷史｜第2課 商周至隋唐的民族與文化**
+
+  課本第87頁（PDF第4頁）
+  
+  中國文化的外傳：隋唐盛世時期，日本、朝鮮等地廣受中國文化影響，逐漸形成東亞文化圈。
+
+  <divider/>
+
+  課本第89頁（PDF第6頁）
+  
+  國際城市長安城：唐代長安具有濃厚的國際色彩，融合不同民族的生活習慣、宗教、音樂及舞蹈。
+
+  <caption>已核對兩頁 PDF 原頁文字層，尚未核對原頁版面。教材內容支持答案 D。</caption>
+</box>
+
+<MemoryCite />
+
+[assistant]
+## 三、四選項逐一辨析
+
+| 選項 | 對應時期 | 判斷與原因 |
+|---|---|---|
+| A 海禁政策逐漸趨緩 | 明代中後期 | <text color="danger">錯誤</text>。明穆宗時期放寬海禁，開放部分海外貿易。 |
+| B 蒙古、新疆納入版圖 | 清代 | <text color="danger">錯誤</text>。清代逐步控制蒙古地區，乾隆時期平定新疆。 |
+| C 女真族入主中國 | 清代 | <text color="danger">錯誤</text>。女真族後來改稱滿洲，建立清朝，推行薙髮等政策。 |
+| D 國力強盛，東亞盟主 | 唐代 | <text color="success">正確</text>。唐代國力強盛，日本、新羅等地深受中國文化影響。 |
+
+## 四、誤選 B 與正解 D｜二選一決勝
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={1}>
+      <text color="success" weight="medium">D 唐代</text>
+      <AsyncImage query="Tang dynasty three color glazed pottery foreign central asian merchant camel sancai museum artifact" aspectRatio="4:3" fit="contain"/>
+      **多元文化交流**
+
+      <text size="sm">首都：長安</text>
+      <text size="sm">特色：胡漢文化融合、絲路貿易、遣唐使。</text>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <text color="danger" weight="medium">B 清代</text>
+      <AsyncImage query="Qing dynasty Qianlong emperor imperial court portrait museum" aspectRatio="4:3" fit="contain"/>
+      **多民族帝國的建立**
+
+      <text size="sm">首都：北京（入關後）</text>
+      <text size="sm">特色：滿洲入關、蒙古及新疆的統治、疆域擴張。</text>
+    </card>
+  </grid-item>
+</grid>
+
+| 決勝線索 | 唐代 D | 清代 B |
+|---|---|---|
+| 首都長安 | 符合 | 不符合 |
+| 胡服盛行 | 典型特色 | 非典型特色 |
+| 胡漢文化交流 | 符合 | 非本題所指 |
+| 蒙古、新疆納入版圖 | 非本題所指的歷史發展 | 典型特色 |
+
+唐代也曾經營西域，所以不能只看到少數民族或西域文化，就判斷為清代。
+
+**決勝關鍵：文化交流不等於疆域擴張。**
+
+## 五、5 秒解題入口
+
+<card gap={2}>
+  <svg viewBox="0 0 340 158" width="100%">
+    <text x="170" y="18" textAnchor="middle" fontSize="15" fontWeight="bold" fill="currentColor">中國朝代與關鍵特色</text>
+    <line x1="43" y1="76" x2="297" y2="76" stroke="#94a3b8" strokeWidth="2"/>
+    {#each [{x:43,a:"唐",b:"文化交流",c:"618"},{x:107,a:"宋",b:"海上貿易",c:"960"},{x:170,a:"元",b:"蒙古建國",c:"1271"},{x:233,a:"明",b:"海禁政策",c:"1368"},{x:297,a:"清",b:"疆域擴張",c:"1636"}] as p}
+      <circle cx={p.x} cy="76" r={p.a==="唐"?8:5} fill={p.a==="唐"?"#15803d":"#94a3b8"}/>
+      <text x={p.x} y="45" textAnchor="middle" fontSize="19" fontWeight="bold" fill={p.a==="唐"?"#15803d":"currentColor"}>{p.a}</text>
+      <text x={p.x} y="64" textAnchor="middle" fontSize="11" fill="currentColor">{p.c}</text>
+      <text x={p.x} y="101" textAnchor="middle" fontSize="11" fill="currentColor">{p.b}</text>
+    {/each}
+    <rect x="8" y="113" width="70" height="34" rx="5" fill="#dcfce7"/>
+    <text x="43" y="127" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#166534">長安、胡服</text>
+    <text x="43" y="140" textAnchor="middle" fontSize="11" fill="#166534">選 D</text>
+    <rect x="256" y="113" width="80" height="34" rx="5" fill="#fee2e2"/>
+    <text x="296" y="127" textAnchor="middle" fontSize="11" fill="#991b1b">蒙古、新疆</text>
+    <text x="296" y="140" textAnchor="middle" fontSize="11" fill="#991b1b">誤選 B</text>
+  </svg>
+  <caption>各朝代代表性考點，年份為建國年份。</caption>
+</card>
+
+**長安＋胡服＋遣唐使 → 唐代 → 選 D。**
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 知識分類 | 中國歷史、民族與文化 |
+| 可能不穩定觀念 | 唐代與清代的民族政策及特色 |
+| 可能錯因 | 混淆民族文化融合與疆域擴張 |
+| 解題能力缺口 | 未利用首都名稱鎖定朝代 |
+| 優先補強 | 朝代、首都、代表性事件的連結 |
+
+目前僅有原選答案，實際錯因仍待確認。
+
+### 與第22題的共同問題
+
+這兩題值得合併追蹤：
+
+| 題號 | 決定性線索 | 應鎖定時代 |
+|---|---|---|
+| 第22題 | 行政長官公署 | 1947年二二八事件 |
+| 第34題 | 長安、胡服 | 唐代 |
+
+兩題都可能存在相同的解題弱點：**沒有優先利用具有時代辨識力的關鍵詞，而受到其他相關歷史觀念干擾。**
+
+## 七、原題短訂正
+
+**唐代以長安為首都，國力強盛，胡漢文化交流頻繁，並對日本、新羅等東亞地區產生深遠影響，因此選 D。蒙古、新疆相繼納入版圖則為清代的歷史特色。**
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材證據已取得**
+</row>
+
+<box border radius="lg" padding={3} gap={2}>
+  **八上歷史｜第2課 商周至隋唐的民族與文化**
+
+  課本第87頁（PDF第4頁）
+  
+  中國文化的外傳：隋唐盛世時期，日本、朝鮮等地廣受中國文化影響，逐漸形成東亞文化圈。
+
+  <divider/>
+
+  課本第89頁（PDF第6頁）
+  
+  國際城市長安城：唐代長安具有濃厚的國際色彩，融合不同民族的生活習慣、宗教、音樂及舞蹈。
+
+  <caption>已核對兩頁 PDF 原頁文字層，尚未核對原頁版面。教材內容支持答案 D。</caption>
+</box>
+
+<MemoryCite />
+
+[user]
+41@錯題A → C
+[原卷附件 5]
+
+[assistant]
+# 第 41 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="lg" color="danger">A 小民當選鄉長</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="lg" color="success">C 小漢參選東港鎮民代表</title>
+  </box>
+</row>
+
+考查觀念：地方自治層級、公職人員參選年齡、地方行政首長任期。
+
+## 一、完整原題
+
+圖（十三）為一群同學聚餐針對明年將舉行地方公職人員選舉的部分對話。根據我國現行法律規定判斷，下列關於圖中四人公職生涯的全部經歷，何者最有可能發生？
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={1}>
+      <row align="center">
+        <icon name="user-round" size="xl" color="secondary"/>
+        **小民**
+      </row>
+      想當初我**23歲**第一次參選，就當選地方公職人員，能為民服務我覺得很開心。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <row align="center">
+        <icon name="user-round" size="xl" color="secondary"/>
+        **阿威**
+      </row>
+      我擔任過**直轄市行政首長**後，依法無法再連任，下次我想要參選中央公職人員。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <row align="center">
+        <icon name="user-round" size="xl" color="secondary"/>
+        **小漢**
+      </row>
+      在擔任兩屆**屏東市市長**後，這次我決定遷移戶籍，並角逐同一地方層級的民意代表。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <row align="center">
+        <icon name="user-round" size="xl" color="secondary"/>
+        **阿祐**
+      </row>
+      現在市長不好當，而且受到連選連任一次的限制，我決定改參選**直轄市山地原住民區的區長**。
+    </card>
+  </grid-item>
+</grid>
+<caption>依原題人物對話重建，保留各人物的關鍵條件。</caption>
+
+- (A) 小民第一次當選的公職應為鄉長
+- (B) 阿威可能曾經擔任過嘉義市市長
+- (C) 小漢這次可能將參選東港鎮鎮民代表
+- (D) 阿祐決定明年改參選的選區是基隆市
+
+答案來源：家長提供的訂正答案 C。
+
+
+
+[assistant]
+# 第 41 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="lg" color="danger">A 小民當選鄉長</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="lg" color="success">C 小漢參選東港鎮民代表</title>
+  </box>
+</row>
+
+考查觀念：地方自治層級、公職人員參選年齡、地方行政首長任期。
+
+## 一、完整原題
+
+圖（十三）為一群同學聚餐針對明年將舉行地方公職人員選舉的部分對話。根據我國現行法律規定判斷，下列關於圖中四人公職生涯的全部經歷，何者最有可能發生？
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={1}>
+      <row align="center">
+        <icon name="user-round" size="xl" color="secondary"/>
+        **小民**
+      </row>
+      想當初我**23歲**第一次參選，就當選地方公職人員，能為民服務我覺得很開心。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <row align="center">
+        <icon name="user-round" size="xl" color="secondary"/>
+        **阿威**
+      </row>
+      我擔任過**直轄市行政首長**後，依法無法再連任，下次我想要參選中央公職人員。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <row align="center">
+        <icon name="user-round" size="xl" color="secondary"/>
+        **小漢**
+      </row>
+      在擔任兩屆**屏東市市長**後，這次我決定遷移戶籍，並角逐同一地方層級的民意代表。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <row align="center">
+        <icon name="user-round" size="xl" color="secondary"/>
+        **阿祐**
+      </row>
+      現在市長不好當，而且受到連選連任一次的限制，我決定改參選**直轄市山地原住民區的區長**。
+    </card>
+  </grid-item>
+</grid>
+<caption>依原題人物對話重建，保留各人物的關鍵條件。</caption>
+
+- (A) 小民第一次當選的公職應為鄉長
+- (B) 阿威可能曾經擔任過嘉義市市長
+- (C) 小漢這次可能將參選東港鎮鎮民代表
+- (D) 阿祐決定明年改參選的選區是基隆市
+
+答案來源：家長提供的訂正答案 C。
+
+## 二、核心觀念與精準圖解
+
+### 觀念①：「市」不一定是同一個地方自治層級
+
+<card gap={2}>
+  <svg viewBox="0 0 350 330" width="100%">
+    <rect x="3" y="3" width="344" height="324" rx="10" fill="#f1f5fa"/>
+    <rect x="115" y="13" width="120" height="32" rx="6" fill="#425b78"/>
+    <text x="175" y="34" textAnchor="middle" fontSize="14" fontWeight="bold" fill="white">中央政府</text>
+    <path d="M175 45 V59 M60 59 H290 M60 59 V72 M175 59 V72 M290 59 V72" stroke="#8195ac" strokeWidth="2" fill="none"/>
+    {#each [{x:10,a:"直轄市",b:"例如新北市"},{x:125,a:"縣",b:"例如屏東縣"},{x:240,a:"市",b:"嘉義市、基隆市"}] as p}
+      <rect x={p.x} y="72" width="100" height="58" rx="6" fill="#dbeafe" stroke="#7b9bc1"/>
+      <text x={p.x+50} y="92" textAnchor="middle" fontSize="14" fontWeight="bold" fill="#23466d">{p.a}</text>
+      <text x={p.x+50} y="115" textAnchor="middle" fontSize="11" fill="#23466d">{p.b}</text>
+    {/each}
+    <text x="175" y="146" textAnchor="middle" fontSize="12" fill="#475569">以上屬同一自治層級</text>
+    <path d="M60 130 V163 M175 130 V163 M175 163 H285 M285 163 V181 M175 163 V181 M60 163 V181" fill="none" stroke="#8195ac" strokeWidth="2"/>
+    <rect x="10" y="181" width="100" height="65" rx="6" fill="#e3e8f0" stroke="#94a3b8"/>
+    <text x="60" y="198" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#334155">直轄市山地</text>
+    <text x="60" y="212" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#334155">原住民區</text>
+    <text x="60" y="233" textAnchor="middle" fontSize="11" fill="#475569">如烏來區</text>
+    <rect x="125" y="181" width="100" height="65" rx="6" fill="#d9f3df" stroke="#45936a" strokeWidth="2"/>
+    <rect x="240" y="181" width="100" height="65" rx="6" fill="#d9f3df" stroke="#45936a" strokeWidth="2"/>
+    <text x="175" y="200" textAnchor="middle" fontSize="12" fill="#166534">縣轄市</text>
+    <text x="175" y="224" textAnchor="middle" fontSize="17" fontWeight="bold" fill="#166534">屏東市</text>
+    <text x="290" y="200" textAnchor="middle" fontSize="12" fill="#166534">鎮</text>
+    <text x="290" y="224" textAnchor="middle" fontSize="17" fontWeight="bold" fill="#166534">東港鎮</text>
+    <path d="M175 247 V261 H290 V247" stroke="#15803d" strokeWidth="2.5" fill="none"/>
+    <text x="232" y="278" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#166534">同一地方自治層級</text>
+    <rect x="91" y="288" width="249" height="30" rx="5" fill="#c7e9cf"/>
+    <text x="215" y="308" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#166534">屏東市長 → 東港鎮民代表</text>
+  </svg>
+  <caption>本題相關地方自治層級示意圖，省略其他行政區及村里。</caption>
+</card>
+
+屏東市是屏東縣管轄的「縣轄市」，東港鎮也是屏東縣管轄的地方自治團體，兩者屬於相同的地方自治層級。<Cite refs={["turn204332search3","turn488365search8"]}/>
+
+### 觀念②：不同公職的最低參選年齡
+
+<card gap={3}>
+  {#each [{age:23,label:"議員、民意代表、村里長等",color:"#6489b8"},{age:26,label:"鄉長、鎮長、縣轄市長、山地原住民區長",color:"#d97706"},{age:30,label:"直轄市長、縣（市）長",color:"#64748b"}] as item}
+    <box gap={1}>
+      <row align="center">
+        <title size="xl" color={item.age===26?"warning":"default"}>{item.age}歲</title>
+        <text size="sm">{item.label}</text>
+      </row>
+      <box height={10} radius="full" background="surface-tertiary">
+        <box height={10} width={`${item.age/30*100}%`} background={item.color} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <text color="danger" weight="medium">小民23歲，可以參選部分地方公職，但還不能參選鄉長。</text>
+  <caption>依《公職人員選舉罷免法》第24條。</caption>
+</card>
+
+參選年齡必須依照不同公職判斷，並不是所有地方公職人員年滿23歲即可參選。<Cite refs={["turn204332search0","turn204332search2"]}/>
+
+## 三、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A 小民當選鄉長 | <text color="danger">錯誤</text> | 鄉長須年滿26歲，小民當時只有23歲。 |
+| B 阿威擔任嘉義市長 | <text color="danger">錯誤</text> | 嘉義市不是直轄市，嘉義市長不是直轄市行政首長。 |
+| C 小漢參選東港鎮民代表 | <text color="success">正確</text> | 屏東市與東港鎮屬相同自治層級，符合其他參選資格即可參選。 |
+| D 阿祐前往基隆市參選 | <text color="danger">錯誤</text> | 基隆市不是直轄市，因此沒有直轄市山地原住民區。 |
+
+## 四、誤選 A 與正解 C｜二選一決勝
+
+從題目上的劃除痕跡來看，孩子似乎已經排除 B、D，最後在 A、C 之間選錯。
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={2}>
+      <text color="danger" weight="medium">A 年齡不符合</text>
+      <svg viewBox="0 0 145 115" width="100%">
+        <circle cx="72" cy="48" r="40" fill="#fce4e4" stroke="#dc7777"/>
+        <text x="72" y="43" textAnchor="middle" fontSize="24" fontWeight="bold" fill="#b91c1c">23歲</text>
+        <text x="72" y="63" textAnchor="middle" fontSize="13" fill="#b91c1c">未滿26歲</text>
+        <path d="M114 10 L132 28 M132 10 L114 28" stroke="#dc2626" strokeWidth="4"/>
+        <text x="72" y="109" textAnchor="middle" fontSize="12" fill="currentColor">不能參選鄉長</text>
+      </svg>
+      23歲是一般公職最低參選年齡，但鄉長另有年齡限制。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={2}>
+      <text color="success" weight="medium">C 自治層級符合</text>
+      <svg viewBox="0 0 145 115" width="100%">
+        <rect x="24" y="3" width="97" height="29" rx="5" fill="#dbeafe"/>
+        <text x="72" y="22" textAnchor="middle" fontSize="13" fill="#23466d">屏東縣</text>
+        <path d="M72 32 V43 M37 43 H108 M37 43 V55 M108 43 V55" fill="none" stroke="#15803d" strokeWidth="2"/>
+        <rect x="3" y="55" width="68" height="29" rx="5" fill="#dcfce7" stroke="#7bad85"/>
+        <rect x="74" y="55" width="68" height="29" rx="5" fill="#dcfce7" stroke="#7bad85"/>
+        <text x="37" y="74" textAnchor="middle" fontSize="12" fill="#166534">屏東市</text>
+        <text x="108" y="74" textAnchor="middle" fontSize="12" fill="#166534">東港鎮</text>
+        <text x="72" y="108" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#15803d">同一層級</text>
+      </svg>
+      市長連任限制，不代表不能再參選其他民意代表職位。
+    </card>
+  </grid-item>
+</grid>
+
+**決勝關鍵：年滿23歲不代表所有公職都能參選；職務任期限制也不代表不能轉任其他公職。**
+
+## 五、5 秒解題入口
+
+看到公職人員選舉題，立即檢查三個條件：
+
+| 檢查順序 | 判斷重點 |
+|---|---|
+| ① 年齡 | 23、26、30歲 |
+| ② 層級 | 直轄市、縣市、鄉鎮縣轄市 |
+| ③ 任期 | 行政首長連選得連任一次，不等於不能參選其他職位 |
+
+記憶口訣：
+
+**一般公職二十三，鄉鎮市長二十六，直轄縣市長三十。**
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 排除干擾選項 | 初步具備能力 |
+| 優先檢查觀念 | 公職人員參選年齡的例外規定 |
+| 次要檢查觀念 | 縣轄市與鎮的自治層級 |
+| 錯題類型 | 法律規定、行政層級辨析 |
+| 優先改善方向 | 加強條件與例外規定的辨識 |
+
+結合先前地方自治相關的錯題紀錄，建議將「市的三種層級」及「公職人員參選年齡」列為優先追蹤觀念。但目前仍不能確定孩子是忘記年齡限制，還是沒有理解 C 的自治層級關係。
+
+## 七、原題短訂正
+
+**鄉長須年滿26歲才能參選，因此 A 錯誤。屏東市為縣轄市，與東港鎮屬於相同地方自治層級，因此選 C。**
+
+---
+
+## 八、教材與法規查核
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材及官方法規雙重核對**
+</row>
+
+| 來源 | 對應觀念 |
+|---|---|
+| 八上公民第5課：我國的地方政府，第183頁（PDF第8頁） | 地方自治團體及行政、立法機關 |
+| <Link url="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010">公職人員選舉罷免法第24條</Link> | 23、26、30歲參選年齡 |
+| <Link url="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003">地方制度法</Link> | 地方自治團體與行政層級 |
+
+已核對教材 PDF 文字層及官方法規，教材原頁版面尚未核對。查核結果支持答案 C。
+
+<MemoryCite />
+
+[assistant]
+## 二、核心觀念與精準圖解
+
+### 觀念①：「市」不一定是同一個地方自治層級
+
+<card gap={2}>
+  <svg viewBox="0 0 350 330" width="100%">
+    <rect x="3" y="3" width="344" height="324" rx="10" fill="#f1f5fa"/>
+    <rect x="115" y="13" width="120" height="32" rx="6" fill="#425b78"/>
+    <text x="175" y="34" textAnchor="middle" fontSize="14" fontWeight="bold" fill="white">中央政府</text>
+    <path d="M175 45 V59 M60 59 H290 M60 59 V72 M175 59 V72 M290 59 V72" stroke="#8195ac" strokeWidth="2" fill="none"/>
+    {#each [{x:10,a:"直轄市",b:"例如新北市"},{x:125,a:"縣",b:"例如屏東縣"},{x:240,a:"市",b:"嘉義市、基隆市"}] as p}
+      <rect x={p.x} y="72" width="100" height="58" rx="6" fill="#dbeafe" stroke="#7b9bc1"/>
+      <text x={p.x+50} y="92" textAnchor="middle" fontSize="14" fontWeight="bold" fill="#23466d">{p.a}</text>
+      <text x={p.x+50} y="115" textAnchor="middle" fontSize="11" fill="#23466d">{p.b}</text>
+    {/each}
+    <text x="175" y="146" textAnchor="middle" fontSize="12" fill="#475569">以上屬同一自治層級</text>
+    <path d="M60 130 V163 M175 130 V163 M175 163 H285 M285 163 V181 M175 163 V181 M60 163 V181" fill="none" stroke="#8195ac" strokeWidth="2"/>
+    <rect x="10" y="181" width="100" height="65" rx="6" fill="#e3e8f0" stroke="#94a3b8"/>
+    <text x="60" y="198" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#334155">直轄市山地</text>
+    <text x="60" y="212" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#334155">原住民區</text>
+    <text x="60" y="233" textAnchor="middle" fontSize="11" fill="#475569">如烏來區</text>
+    <rect x="125" y="181" width="100" height="65" rx="6" fill="#d9f3df" stroke="#45936a" strokeWidth="2"/>
+    <rect x="240" y="181" width="100" height="65" rx="6" fill="#d9f3df" stroke="#45936a" strokeWidth="2"/>
+    <text x="175" y="200" textAnchor="middle" fontSize="12" fill="#166534">縣轄市</text>
+    <text x="175" y="224" textAnchor="middle" fontSize="17" fontWeight="bold" fill="#166534">屏東市</text>
+    <text x="290" y="200" textAnchor="middle" fontSize="12" fill="#166534">鎮</text>
+    <text x="290" y="224" textAnchor="middle" fontSize="17" fontWeight="bold" fill="#166534">東港鎮</text>
+    <path d="M175 247 V261 H290 V247" stroke="#15803d" strokeWidth="2.5" fill="none"/>
+    <text x="232" y="278" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#166534">同一地方自治層級</text>
+    <rect x="91" y="288" width="249" height="30" rx="5" fill="#c7e9cf"/>
+    <text x="215" y="308" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#166534">屏東市長 → 東港鎮民代表</text>
+  </svg>
+  <caption>本題相關地方自治層級示意圖，省略其他行政區及村里。</caption>
+</card>
+
+屏東市是屏東縣管轄的「縣轄市」，東港鎮也是屏東縣管轄的地方自治團體，兩者屬於相同的地方自治層級。<Cite refs={["turn204332search3","turn488365search8"]}/>
+
+### 觀念②：不同公職的最低參選年齡
+
+<card gap={3}>
+  {#each [{age:23,label:"議員、民意代表、村里長等",color:"#6489b8"},{age:26,label:"鄉長、鎮長、縣轄市長、山地原住民區長",color:"#d97706"},{age:30,label:"直轄市長、縣（市）長",color:"#64748b"}] as item}
+    <box gap={1}>
+      <row align="center">
+        <title size="xl" color={item.age===26?"warning":"default"}>{item.age}歲</title>
+        <text size="sm">{item.label}</text>
+      </row>
+      <box height={10} radius="full" background="surface-tertiary">
+        <box height={10} width={`${item.age/30*100}%`} background={item.color} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <text color="danger" weight="medium">小民23歲，可以參選部分地方公職，但還不能參選鄉長。</text>
+  <caption>依《公職人員選舉罷免法》第24條。</caption>
+</card>
+
+參選年齡必須依照不同公職判斷，並不是所有地方公職人員年滿23歲即可參選。<Cite refs={["turn204332search0","turn204332search2"]}/>
+
+## 三、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A 小民當選鄉長 | <text color="danger">錯誤</text> | 鄉長須年滿26歲，小民當時只有23歲。 |
+| B 阿威擔任嘉義市長 | <text color="danger">錯誤</text> | 嘉義市不是直轄市，嘉義市長不是直轄市行政首長。 |
+| C 小漢參選東港鎮民代表 | <text color="success">正確</text> | 屏東市與東港鎮屬相同自治層級，符合其他參選資格即可參選。 |
+| D 阿祐前往基隆市參選 | <text color="danger">錯誤</text> | 基隆市不是直轄市，因此沒有直轄市山地原住民區。 |
+
+## 四、誤選 A 與正解 C｜二選一決勝
+
+從題目上的劃除痕跡來看，孩子似乎已經排除 B、D，最後在 A、C 之間選錯。
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={2}>
+      <text color="danger" weight="medium">A 年齡不符合</text>
+      <svg viewBox="0 0 145 115" width="100%">
+        <circle cx="72" cy="48" r="40" fill="#fce4e4" stroke="#dc7777"/>
+        <text x="72" y="43" textAnchor="middle" fontSize="24" fontWeight="bold" fill="#b91c1c">23歲</text>
+        <text x="72" y="63" textAnchor="middle" fontSize="13" fill="#b91c1c">未滿26歲</text>
+        <path d="M114 10 L132 28 M132 10 L114 28" stroke="#dc2626" strokeWidth="4"/>
+        <text x="72" y="109" textAnchor="middle" fontSize="12" fill="currentColor">不能參選鄉長</text>
+      </svg>
+      23歲是一般公職最低參選年齡，但鄉長另有年齡限制。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={2}>
+      <text color="success" weight="medium">C 自治層級符合</text>
+      <svg viewBox="0 0 145 115" width="100%">
+        <rect x="24" y="3" width="97" height="29" rx="5" fill="#dbeafe"/>
+        <text x="72" y="22" textAnchor="middle" fontSize="13" fill="#23466d">屏東縣</text>
+        <path d="M72 32 V43 M37 43 H108 M37 43 V55 M108 43 V55" fill="none" stroke="#15803d" strokeWidth="2"/>
+        <rect x="3" y="55" width="68" height="29" rx="5" fill="#dcfce7" stroke="#7bad85"/>
+        <rect x="74" y="55" width="68" height="29" rx="5" fill="#dcfce7" stroke="#7bad85"/>
+        <text x="37" y="74" textAnchor="middle" fontSize="12" fill="#166534">屏東市</text>
+        <text x="108" y="74" textAnchor="middle" fontSize="12" fill="#166534">東港鎮</text>
+        <text x="72" y="108" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#15803d">同一層級</text>
+      </svg>
+      市長連任限制，不代表不能再參選其他民意代表職位。
+    </card>
+  </grid-item>
+</grid>
+
+**決勝關鍵：年滿23歲不代表所有公職都能參選；職務任期限制也不代表不能轉任其他公職。**
+
+## 五、5 秒解題入口
+
+看到公職人員選舉題，立即檢查三個條件：
+
+| 檢查順序 | 判斷重點 |
+|---|---|
+| ① 年齡 | 23、26、30歲 |
+| ② 層級 | 直轄市、縣市、鄉鎮縣轄市 |
+| ③ 任期 | 行政首長連選得連任一次，不等於不能參選其他職位 |
+
+記憶口訣：
+
+**一般公職二十三，鄉鎮市長二十六，直轄縣市長三十。**
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 排除干擾選項 | 初步具備能力 |
+| 優先檢查觀念 | 公職人員參選年齡的例外規定 |
+| 次要檢查觀念 | 縣轄市與鎮的自治層級 |
+| 錯題類型 | 法律規定、行政層級辨析 |
+| 優先改善方向 | 加強條件與例外規定的辨識 |
+
+結合先前地方自治相關的錯題紀錄，建議將「市的三種層級」及「公職人員參選年齡」列為優先追蹤觀念。但目前仍不能確定孩子是忘記年齡限制，還是沒有理解 C 的自治層級關係。
+
+## 七、原題短訂正
+
+**鄉長須年滿26歲才能參選，因此 A 錯誤。屏東市為縣轄市，與東港鎮屬於相同地方自治層級，因此選 C。**
+
+---
+
+## 八、教材與法規查核
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材及官方法規雙重核對**
+</row>
+
+| 來源 | 對應觀念 |
+|---|---|
+| 八上公民第5課：我國的地方政府，第183頁（PDF第8頁） | 地方自治團體及行政、立法機關 |
+| <Link url="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020010">公職人員選舉罷免法第24條</Link> | 23、26、30歲參選年齡 |
+| <Link url="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0040003">地方制度法</Link> | 地方自治團體與行政層級 |
+
+已核對教材 PDF 文字層及官方法規，教材原頁版面尚未核對。查核結果支持答案 C。
+
+<MemoryCite />
+
+[user]
+47@ B → D
+[原卷附件 6]
+
+[assistant]
+# 第 47 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="lg" color="danger">B 牡丹社事件</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="lg" color="success">D 清法戰爭</title>
+  </box>
+</row>
+
+考查觀念：清領後期的臺灣、外國勢力入侵、戰爭起因與發生地點。
+
+## 一、原題與文章線索
+
+第47題：上文中政府延請黃南球北上督軍的該場戰爭，其爆發原因最可能為下列何者？
+
+- (A) 清廷查禁鴉片使外國商人利益受損
+- (B) 琉球人民漂流至臺灣遭原住民殺害
+- (C) 清帝國與鄰國因朝鮮問題產生糾紛
+- (D) 清帝國與列強因越南問題發生衝突
+
+文章關鍵句：
+
+「在外國軍隊進攻北臺灣的一場戰爭中，政府甚至曾延請黃南球北上督軍。」
+
+答案來源：家長提供的訂正答案 D。
+
+**本題最重要的線索是「外國軍隊進攻北臺灣」，而不是文章中提到的原住民。**
+
+
+
+[assistant]
+# 第 47 題｜@錯題 融合模式 v2.1
+
+<row align="center">
+  <box flex={1} gap={1}>
+    <caption>原選答案</caption>
+    <title size="lg" color="danger">B 牡丹社事件</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box flex={1} gap={1}>
+    <caption>正確答案</caption>
+    <title size="lg" color="success">D 清法戰爭</title>
+  </box>
+</row>
+
+考查觀念：清領後期的臺灣、外國勢力入侵、戰爭起因與發生地點。
+
+## 一、原題與文章線索
+
+第47題：上文中政府延請黃南球北上督軍的該場戰爭，其爆發原因最可能為下列何者？
+
+- (A) 清廷查禁鴉片使外國商人利益受損
+- (B) 琉球人民漂流至臺灣遭原住民殺害
+- (C) 清帝國與鄰國因朝鮮問題產生糾紛
+- (D) 清帝國與列強因越南問題發生衝突
+
+文章關鍵句：
+
+「在外國軍隊進攻北臺灣的一場戰爭中，政府甚至曾延請黃南球北上督軍。」
+
+答案來源：家長提供的訂正答案 D。
+
+**本題最重要的線索是「外國軍隊進攻北臺灣」，而不是文章中提到的原住民。**
+
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 345" width="100%">
+    <rect x="3" y="3" width="334" height="339" rx="12" fill="#eef5fa"/>
+    <text x="170" y="25" fontSize="16" fontWeight="bold" textAnchor="middle" fill="#28445d">清領後期兩大對外事件</text>
+    <path d="M160 47 Q178 39 195 51 L201 62 L185 88 Q183 119 170 148 Q156 177 143 199 L140 224 L130 215 L124 192 Q101 174 112 147 Q114 123 130 96 L149 67 Z" fill="#d5e5bf" stroke="#819d6b" strokeWidth="1.8"/>
+    <path d="M162 83 Q154 112 141 143 Q131 164 135 188" fill="none" stroke="#a4bb8c" strokeWidth="6" strokeLinecap="round"/>
+    <circle cx="187" cy="57" r="5" fill="#2563eb"/>
+    <circle cx="160" cy="61" r="5" fill="#2563eb"/>
+    <path d="M190 57 H218 M159 61 L126 50" stroke="#2563eb" strokeWidth="1.5"/>
+    <text x="222" y="61" fontSize="12" fill="#1d4ed8" fontWeight="bold">基隆</text>
+    <text x="95" y="53" fontSize="12" fill="#1d4ed8" fontWeight="bold">淡水</text>
+    <rect x="211" y="78" width="120" height="77" rx="7" fill="#dbeafe" stroke="#7b9ed3"/>
+    <text x="271" y="97" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#1e40af">1884 清法戰爭</text>
+    <text x="271" y="116" textAnchor="middle" fontSize="12" fill="#1e40af">越南問題</text>
+    <text x="271" y="135" textAnchor="middle" fontSize="12" fill="#1e40af">戰火波及北臺灣</text>
+    <path d="M211 92 L186 65" stroke="#2563eb" strokeDasharray="4 3" fill="none"/>
+    <circle cx="66" cy="150" r="4" fill="#2563eb"/>
+    <circle cx="73" cy="158" r="3" fill="#2563eb"/>
+    <text x="38" y="173" fontSize="12" fill="#1d4ed8">澎湖</text>
+    <circle cx="140" cy="208" r="5" fill="#d97706"/>
+    <path d="M140 208 L190 208" stroke="#d97706" strokeWidth="1.5"/>
+    <text x="195" y="211" fontSize="12" fontWeight="bold" fill="#9a5707">恆春半島</text>
+    <rect x="10" y="235" width="153" height="72" rx="7" fill="#fff0d5" stroke="#d6ad6f"/>
+    <text x="86" y="253" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#9a5707">1874 牡丹社事件</text>
+    <text x="86" y="272" textAnchor="middle" fontSize="12" fill="#9a5707">琉球船民遇害</text>
+    <text x="86" y="291" textAnchor="middle" fontSize="12" fill="#9a5707">日本出兵南臺灣</text>
+    <path d="M140 214 L110 235" stroke="#d97706" strokeDasharray="4 3"/>
+    <rect x="177" y="235" width="153" height="72" rx="7" fill="#dcfce7" stroke="#8eb89b"/>
+    <text x="253" y="253" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#166534">本題關鍵：北臺灣</text>
+    <text x="253" y="272" textAnchor="middle" fontSize="12" fill="#166534">清法戰爭</text>
+    <text x="253" y="291" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#166534">答案 D 越南問題</text>
+    <text x="170" y="329" textAnchor="middle" fontSize="11" fill="#526579">地理位置概念示意圖，非精確比例地圖</text>
+  </svg>
+</card>
+
+清帝國時期，有兩個容易混淆的對外事件：
+
+1874年，因琉球船民在恆春半島遇害，日本出兵臺灣，發生牡丹社事件。清廷派沈葆楨來臺加強防務。
+
+1884年，清帝國與法國因越南問題爆發戰爭，戰火波及基隆、淡水及澎湖。戰後清廷更加重視臺灣的經營，於1885年宣布臺灣建省，劉銘傳成為首任巡撫。
+
+## 三、四選項逐一辨析
+
+| 選項 | 對應歷史事件 | 判斷 |
+|---|---|---|
+| A 查禁鴉片 | 1840年鴉片戰爭 | <text color="danger">錯誤</text> |
+| B 琉球人民遇害 | 1874年牡丹社事件 | <text color="danger">錯誤</text> |
+| C 朝鮮問題 | 1894年甲午戰爭 | <text color="danger">錯誤</text> |
+| D 越南問題 | 1884年清法戰爭 | <text color="success">正確</text> |
+
+甲午戰爭雖然也與臺灣歷史密切相關，但其重要結果是清廷簽訂馬關條約，將臺灣、澎湖割讓給日本，並非本文所指的戰爭。
+
+## 四、誤選 B 與正解 D｜二選一決勝
+
+| 比較項目 | B 牡丹社事件 | D 清法戰爭 |
+|---|---|---|
+| 年代 | 1874年 | 1884年 |
+| 對抗國家 | 日本 | 法國 |
+| 起因 | 琉球問題 | 越南問題 |
+| 臺灣主要相關地區 | 南部恆春半島 | 北部基隆、淡水及澎湖 |
+| 重要人物 | 沈葆楨 | 劉銘傳 |
+| 後續施政 | 開山撫番、加強防務 | 臺灣建省 |
+| 符合本文 | 否 | 是 |
+
+**決勝關鍵：北臺灣與南臺灣的地理位置不同，不能只因文章提到原住民，就選擇牡丹社事件。**
+
+## 五、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2} align="center">
+  **外國軍隊進攻北臺灣**
+  <icon name="arrow-down" color="secondary"/>
+  基隆、淡水
+  <icon name="arrow-down" color="secondary"/>
+  1884年清法戰爭
+  <icon name="arrow-down" color="secondary"/>
+  越南問題
+  <title size="xl" color="success">選 D</title>
+</box>
+
+記憶口訣：**琉球牡丹社、越南清法戰、朝鮮甲午戰。**
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 知識分類 | 清領後期臺灣歷史 |
+| 可能不穩定觀念 | 牡丹社事件與清法戰爭的區別 |
+| 可能錯因 | 受到文章中的原住民關鍵詞干擾 |
+| 解題能力缺口 | 未優先辨識戰爭發生地點 |
+| 優先補強 | 戰爭起因、地點、人物及結果的連結 |
+
+### 本批歷史錯題的共同弱點
+
+| 題號 | 決定性線索 | 正確連結 |
+|---|---|---|
+| 22 | 行政長官公署 | 二二八事件 |
+| 34 | 長安、胡服 | 唐代 |
+| 47 | 外國軍隊進攻北臺灣 | 清法戰爭 |
+
+這三題呈現相似的誤選現象：**可能認得部分歷史觀念，卻未能從長篇題幹中找出最具辨識力的證據。**
+
+建議優先列入歷史科的錯因追蹤，但目前尚無孩子的作答說明，不能確定三題皆源於同一錯因。
+
+## 七、原題短訂正
+
+**1884年清帝國與法國因越南問題爆發清法戰爭，戰火波及北臺灣的基隆、淡水及澎湖，因此選 D。牡丹社事件則與琉球船民在南臺灣遇害有關。**
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材證據已取得**
+</row>
+
+<box border radius="lg" padding={3} gap={2}>
+  **七上歷史｜第4課 清帝國時期的行政治理**
+
+  課本第120頁（PDF第7頁）
+
+  4-3 對外事件與施政改革
+
+  教材明確記載：「西元1884年（光緒10年），清帝國與法國因越南問題爆發清法戰爭，戰火波及基隆、淡水、澎湖。」
+
+  <caption>已核對教材 PDF 原頁文字層，尚未核對原頁版面。教材證據直接支持答案 D。</caption>
+</box>
+
+<MemoryCite />
+
+[assistant]
+## 二、核心觀念與精準圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 340 345" width="100%">
+    <rect x="3" y="3" width="334" height="339" rx="12" fill="#eef5fa"/>
+    <text x="170" y="25" fontSize="16" fontWeight="bold" textAnchor="middle" fill="#28445d">清領後期兩大對外事件</text>
+    <path d="M160 47 Q178 39 195 51 L201 62 L185 88 Q183 119 170 148 Q156 177 143 199 L140 224 L130 215 L124 192 Q101 174 112 147 Q114 123 130 96 L149 67 Z" fill="#d5e5bf" stroke="#819d6b" strokeWidth="1.8"/>
+    <path d="M162 83 Q154 112 141 143 Q131 164 135 188" fill="none" stroke="#a4bb8c" strokeWidth="6" strokeLinecap="round"/>
+    <circle cx="187" cy="57" r="5" fill="#2563eb"/>
+    <circle cx="160" cy="61" r="5" fill="#2563eb"/>
+    <path d="M190 57 H218 M159 61 L126 50" stroke="#2563eb" strokeWidth="1.5"/>
+    <text x="222" y="61" fontSize="12" fill="#1d4ed8" fontWeight="bold">基隆</text>
+    <text x="95" y="53" fontSize="12" fill="#1d4ed8" fontWeight="bold">淡水</text>
+    <rect x="211" y="78" width="120" height="77" rx="7" fill="#dbeafe" stroke="#7b9ed3"/>
+    <text x="271" y="97" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#1e40af">1884 清法戰爭</text>
+    <text x="271" y="116" textAnchor="middle" fontSize="12" fill="#1e40af">越南問題</text>
+    <text x="271" y="135" textAnchor="middle" fontSize="12" fill="#1e40af">戰火波及北臺灣</text>
+    <path d="M211 92 L186 65" stroke="#2563eb" strokeDasharray="4 3" fill="none"/>
+    <circle cx="66" cy="150" r="4" fill="#2563eb"/>
+    <circle cx="73" cy="158" r="3" fill="#2563eb"/>
+    <text x="38" y="173" fontSize="12" fill="#1d4ed8">澎湖</text>
+    <circle cx="140" cy="208" r="5" fill="#d97706"/>
+    <path d="M140 208 L190 208" stroke="#d97706" strokeWidth="1.5"/>
+    <text x="195" y="211" fontSize="12" fontWeight="bold" fill="#9a5707">恆春半島</text>
+    <rect x="10" y="235" width="153" height="72" rx="7" fill="#fff0d5" stroke="#d6ad6f"/>
+    <text x="86" y="253" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#9a5707">1874 牡丹社事件</text>
+    <text x="86" y="272" textAnchor="middle" fontSize="12" fill="#9a5707">琉球船民遇害</text>
+    <text x="86" y="291" textAnchor="middle" fontSize="12" fill="#9a5707">日本出兵南臺灣</text>
+    <path d="M140 214 L110 235" stroke="#d97706" strokeDasharray="4 3"/>
+    <rect x="177" y="235" width="153" height="72" rx="7" fill="#dcfce7" stroke="#8eb89b"/>
+    <text x="253" y="253" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#166534">本題關鍵：北臺灣</text>
+    <text x="253" y="272" textAnchor="middle" fontSize="12" fill="#166534">清法戰爭</text>
+    <text x="253" y="291" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#166534">答案 D 越南問題</text>
+    <text x="170" y="329" textAnchor="middle" fontSize="11" fill="#526579">地理位置概念示意圖，非精確比例地圖</text>
+  </svg>
+</card>
+
+清帝國時期，有兩個容易混淆的對外事件：
+
+1874年，因琉球船民在恆春半島遇害，日本出兵臺灣，發生牡丹社事件。清廷派沈葆楨來臺加強防務。
+
+1884年，清帝國與法國因越南問題爆發戰爭，戰火波及基隆、淡水及澎湖。戰後清廷更加重視臺灣的經營，於1885年宣布臺灣建省，劉銘傳成為首任巡撫。
+
+## 三、四選項逐一辨析
+
+| 選項 | 對應歷史事件 | 判斷 |
+|---|---|---|
+| A 查禁鴉片 | 1840年鴉片戰爭 | <text color="danger">錯誤</text> |
+| B 琉球人民遇害 | 1874年牡丹社事件 | <text color="danger">錯誤</text> |
+| C 朝鮮問題 | 1894年甲午戰爭 | <text color="danger">錯誤</text> |
+| D 越南問題 | 1884年清法戰爭 | <text color="success">正確</text> |
+
+甲午戰爭雖然也與臺灣歷史密切相關，但其重要結果是清廷簽訂馬關條約，將臺灣、澎湖割讓給日本，並非本文所指的戰爭。
+
+## 四、誤選 B 與正解 D｜二選一決勝
+
+| 比較項目 | B 牡丹社事件 | D 清法戰爭 |
+|---|---|---|
+| 年代 | 1874年 | 1884年 |
+| 對抗國家 | 日本 | 法國 |
+| 起因 | 琉球問題 | 越南問題 |
+| 臺灣主要相關地區 | 南部恆春半島 | 北部基隆、淡水及澎湖 |
+| 重要人物 | 沈葆楨 | 劉銘傳 |
+| 後續施政 | 開山撫番、加強防務 | 臺灣建省 |
+| 符合本文 | 否 | 是 |
+
+**決勝關鍵：北臺灣與南臺灣的地理位置不同，不能只因文章提到原住民，就選擇牡丹社事件。**
+
+## 五、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2} align="center">
+  **外國軍隊進攻北臺灣**
+  <icon name="arrow-down" color="secondary"/>
+  基隆、淡水
+  <icon name="arrow-down" color="secondary"/>
+  1884年清法戰爭
+  <icon name="arrow-down" color="secondary"/>
+  越南問題
+  <title size="xl" color="success">選 D</title>
+</box>
+
+記憶口訣：**琉球牡丹社、越南清法戰、朝鮮甲午戰。**
+
+## 六、錯因診斷
+
+| 檢核項目 | 評估 |
+|---|---|
+| 知識分類 | 清領後期臺灣歷史 |
+| 可能不穩定觀念 | 牡丹社事件與清法戰爭的區別 |
+| 可能錯因 | 受到文章中的原住民關鍵詞干擾 |
+| 解題能力缺口 | 未優先辨識戰爭發生地點 |
+| 優先補強 | 戰爭起因、地點、人物及結果的連結 |
+
+### 本批歷史錯題的共同弱點
+
+| 題號 | 決定性線索 | 正確連結 |
+|---|---|---|
+| 22 | 行政長官公署 | 二二八事件 |
+| 34 | 長安、胡服 | 唐代 |
+| 47 | 外國軍隊進攻北臺灣 | 清法戰爭 |
+
+這三題呈現相似的誤選現象：**可能認得部分歷史觀念，卻未能從長篇題幹中找出最具辨識力的證據。**
+
+建議優先列入歷史科的錯因追蹤，但目前尚無孩子的作答說明，不能確定三題皆源於同一錯因。
+
+## 七、原題短訂正
+
+**1884年清帝國與法國因越南問題爆發清法戰爭，戰火波及北臺灣的基隆、淡水及澎湖，因此選 D。牡丹社事件則與琉球船民在南臺灣遇害有關。**
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材證據已取得**
+</row>
+
+<box border radius="lg" padding={3} gap={2}>
+  **七上歷史｜第4課 清帝國時期的行政治理**
+
+  課本第120頁（PDF第7頁）
+
+  4-3 對外事件與施政改革
+
+  教材明確記載：「西元1884年（光緒10年），清帝國與法國因越南問題爆發清法戰爭，戰火波及基隆、淡水、澎湖。」
+
+  <caption>已核對教材 PDF 原頁文字層，尚未核對原頁版面。教材證據直接支持答案 D。</caption>
+</box>
+
+<MemoryCite />

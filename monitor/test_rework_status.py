@@ -48,6 +48,16 @@ class ReworkStatusTest(unittest.TestCase):
         self.assertEqual((status['completed'], status['pending']), (0, 2))
         self.assertEqual(status['biologyResumeCommand'], '將生物的舊解說圖改為精美解說圖')
 
+    def test_excluded_original_does_not_return_to_pending_rework(self):
+        self.plan([dict(id='q-951', state='complete', subject='Chinese'),
+                   dict(id='q-952', state='paused', subject='Chinese')])
+        exclusions = self.root / 'docs/excluded-questions.json'
+        exclusions.write_text(json.dumps({'q-951': {'reason': '使用者指定移出題庫'}}))
+        data = {'questions': [dict(id='q-952', subject='Chinese')]}
+        status = build_rework_status(self.root, data, {})
+        self.assertEqual((status['completed'], status['otherPending'], status['total']), (0, 1, 1))
+        self.assertEqual([q['id'] for q in status['items']], ['q-952'])
+
     def test_completed_originals_count_when_other_group_members_are_paused(self):
         self.plan([dict(id='q-001', state='paused', originalQuestionIds=['q-001', 'q-002'],
                         completedOriginalIds=['q-001'])])

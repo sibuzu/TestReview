@@ -20,6 +20,10 @@ def build_rework_status(root, data, progress):
     if not path.is_file():
         return None
     plan = json.loads(path.read_text(encoding='utf-8'))
+    exclusion_path = root / 'docs/excluded-questions.json'
+    excluded = set()
+    if exclusion_path.is_file():
+        excluded = set(json.loads(exclusion_path.read_text(encoding='utf-8')))
     control = plan.get('executionControl', {})
     batch_path = root / control.get('limitedBatch', 'missing-batch.json')
     batch = json.loads(batch_path.read_text()) if batch_path.is_file() else {}
@@ -43,7 +47,7 @@ def build_rework_status(root, data, progress):
         original_ids = entry.get('originalQuestionIds', [entry['id']])
         completed_ids = entry.get('completedOriginalIds', original_ids if entry['state'] == 'complete' else [])
         for qid in original_ids:
-            if qid in seen:
+            if qid in seen or qid in excluded:
                 continue
             seen.add(qid)
             question = questions.get(qid, {})
@@ -58,7 +62,8 @@ def build_rework_status(root, data, progress):
     reassess = []
     for entry in progress.get('entries', []):
         qid = entry['id']
-        if entry.get('state') != 'not_suitable' or qid in seen or qid not in questions or four_images(questions[qid]):
+        if (entry.get('state') != 'not_suitable' or qid in seen or qid in excluded or
+                qid not in questions or four_images(questions[qid])):
             continue
         seen.add(qid)
         subject = questions[qid].get('subject', entry.get('subject', ''))

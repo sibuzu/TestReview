@@ -1,0 +1,6647 @@
+[user]
+3@錯題D→ B
+[原卷附件 1]
+
+[assistant]
+<caption>中央規格 PM-00 V1.0 已讀取｜@錯題 融合模式 v2.1｜PM-01 V1.0 成果管理規則已載入。</caption>
+
+# 第3題｜歷史：中共經濟政策
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">D</title>
+    能源危機
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+    大躍進運動
+  </box>
+</row>
+
+## 一、原題重現
+
+中華人民共和國建立之後，致力於恢復生產，穩定物價。附圖是中共「人均產量」的統計圖，造成圖中1962年的變動，其背景因素為何？
+
+- (A) 提出抗美援朝，派志願軍參戰
+- (B) 推動大躍進運動導致產量大減
+- (C) 推動文化大革命所帶來的破壞
+- (D) 能源危機導致全球性經濟蕭條
+
+## 二、原題圖表判讀
+
+<card gap={2}>
+  <title size="md">人均產量變化</title>
+  <caption>依原題數據重建｜單位：千克</caption>
+  <svg viewBox="0 0 340 227" width="100%">
+    {#each [0,100,200,300,400] as v}
+      <line x1="34" y1={187-v*.36} x2="329" y2={187-v*.36} stroke="#888888" strokeOpacity=".2" strokeDasharray="3 3"/>
+      <text x="28" y={191-v*.36} textAnchor="end" fontSize="10" fill="currentColor">{v}</text>
+    {/each}
+    {#each [209,263,238,289,329,400] as v,i}
+      <rect x={43+i*48} y={187-v*.36} width="28" height={v*.36} rx="2" fill={i===2?"#dc6260":"#609bb9"}/>
+      <text x={57+i*48} y={178-v*.36} textAnchor="middle" fontSize="12" fontWeight="bold" fill={i===2?"#dc6260":"currentColor"}>{v}</text>
+      <text x={57+i*48} y="202" textAnchor="middle" fontSize="11" fill="currentColor">{[1949,1957,1962,1970,1980,1997][i]}</text>
+    {/each}
+    <path d="M105 57 Q135 43 151 77" stroke="#dc6260" strokeWidth="2" fill="none"/>
+    <path d="M143 72 L151 77 L153 67" stroke="#dc6260" strokeWidth="2" fill="none"/>
+    <text x="128" y="39" fill="#dc6260" textAnchor="middle" fontSize="12" fontWeight="bold">產量下降</text>
+    <line x1="34" y1="187" x2="329" y2="187" stroke="currentColor" strokeOpacity=".6"/>
+    <text x="327" y="221" textAnchor="end" fontSize="10" fill="currentColor">年分</text>
+  </svg>
+  <grid columns={2}>
+    <grid-item>
+      <caption>1957年 → 1962年</caption>
+      <title size="lg" color="danger">263 → 238</title>
+    </grid-item>
+    <grid-item>
+      <caption>人均產量降幅</caption>
+      <title size="lg" color="danger">約 9.5%</title>
+    </grid-item>
+  </grid>
+</card>
+
+這題的關鍵不是只有「經濟衰退」，而是要找出**1962年以前，中國發生了什麼事件，導致生產量下降。**
+
+
+
+[assistant]
+<caption>中央規格 PM-00 V1.0 已讀取｜@錯題 融合模式 v2.1｜PM-01 V1.0 成果管理規則已載入。</caption>
+
+# 第3題｜歷史：中共經濟政策
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">D</title>
+    能源危機
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+    大躍進運動
+  </box>
+</row>
+
+## 一、原題重現
+
+中華人民共和國建立之後，致力於恢復生產，穩定物價。附圖是中共「人均產量」的統計圖，造成圖中1962年的變動，其背景因素為何？
+
+- (A) 提出抗美援朝，派志願軍參戰
+- (B) 推動大躍進運動導致產量大減
+- (C) 推動文化大革命所帶來的破壞
+- (D) 能源危機導致全球性經濟蕭條
+
+## 二、原題圖表判讀
+
+<card gap={2}>
+  <title size="md">人均產量變化</title>
+  <caption>依原題數據重建｜單位：千克</caption>
+  <svg viewBox="0 0 340 227" width="100%">
+    {#each [0,100,200,300,400] as v}
+      <line x1="34" y1={187-v*.36} x2="329" y2={187-v*.36} stroke="#888888" strokeOpacity=".2" strokeDasharray="3 3"/>
+      <text x="28" y={191-v*.36} textAnchor="end" fontSize="10" fill="currentColor">{v}</text>
+    {/each}
+    {#each [209,263,238,289,329,400] as v,i}
+      <rect x={43+i*48} y={187-v*.36} width="28" height={v*.36} rx="2" fill={i===2?"#dc6260":"#609bb9"}/>
+      <text x={57+i*48} y={178-v*.36} textAnchor="middle" fontSize="12" fontWeight="bold" fill={i===2?"#dc6260":"currentColor"}>{v}</text>
+      <text x={57+i*48} y="202" textAnchor="middle" fontSize="11" fill="currentColor">{[1949,1957,1962,1970,1980,1997][i]}</text>
+    {/each}
+    <path d="M105 57 Q135 43 151 77" stroke="#dc6260" strokeWidth="2" fill="none"/>
+    <path d="M143 72 L151 77 L153 67" stroke="#dc6260" strokeWidth="2" fill="none"/>
+    <text x="128" y="39" fill="#dc6260" textAnchor="middle" fontSize="12" fontWeight="bold">產量下降</text>
+    <line x1="34" y1="187" x2="329" y2="187" stroke="currentColor" strokeOpacity=".6"/>
+    <text x="327" y="221" textAnchor="end" fontSize="10" fill="currentColor">年分</text>
+  </svg>
+  <grid columns={2}>
+    <grid-item>
+      <caption>1957年 → 1962年</caption>
+      <title size="lg" color="danger">263 → 238</title>
+    </grid-item>
+    <grid-item>
+      <caption>人均產量降幅</caption>
+      <title size="lg" color="danger">約 9.5%</title>
+    </grid-item>
+  </grid>
+</card>
+
+這題的關鍵不是只有「經濟衰退」，而是要找出**1962年以前，中國發生了什麼事件，導致生產量下降。**
+
+## 三、核心觀念：大躍進為什麼失敗？
+
+<card gap={2}>
+  <box background="surface" radius="md" padding={3} align="center">
+    **1958年：毛澤東推動大躍進**
+    <caption>希望快速發展農業與工業，達到超英趕美的目標</caption>
+  </box>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={3} align="center">
+        <icon name="wheat" size="3xl" color="#B28B39"/>
+        **人民公社**
+        <text size="sm">集體生產</text>
+        <text size="sm">農民生產意願降低</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={3} align="center">
+        <icon name="flame" size="3xl" color="#D97736"/>
+        **土法煉鋼**
+        <text size="sm">大量人力投入煉鋼</text>
+        <text size="sm">農田缺乏人力耕作</text>
+      </box>
+    </grid-item>
+  </grid>
+  <row justify="center">
+    <icon name="arrow-down" size="lg" color="secondary"/>
+  </row>
+  <box border={{size:1,color:"#D97736"}} radius="md" padding={3} align="center">
+    糧食減產＋浮報產量
+    <icon name="arrow-down" color="secondary"/>
+    <text color="danger" weight="medium">經濟惡化、嚴重饑荒</text>
+  </box>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 歷史事件 | 判斷 |
+|---|---|---|
+| A | 1950～1953年韓戰 | <text color="danger">錯誤</text>，並非此次減產的主要背景。 |
+| B | 1958年大躍進 | <text color="success">正確</text>，政策失敗導致農業減產。 |
+| C | 1966～1976年文化大革命 | <text color="danger">錯誤</text>，尚未發生。 |
+| D | 1973年第一次石油危機 | <text color="danger">錯誤</text>，時間晚於1962年。 |
+
+## 五、歷史年代定位圖
+
+<card gap={2}>
+  <svg viewBox="0 0 330 317" width="100%">
+    <line x1="77" x2="77" y1="24" y2="291" stroke="#9CA3AF" strokeWidth="2"/>
+    {#each [{y:25,year:"1949",t:"中華人民共和國成立"},{y:65,year:"1950",t:"韓戰爆發"},{y:105,year:"1958",t:"大躍進運動"},{y:150,year:"1962",t:"本題：人均產量下降"},{y:195,year:"1966",t:"文化大革命開始"},{y:240,year:"1973",t:"第一次石油危機"},{y:285,year:"1978",t:"改革開放"}] as d,i}
+      {#if i===2||i===3}
+        <rect x="4" y={d.y-17} width="322" height="34" rx="6" fill="#27966c" fillOpacity=".12"/>
+      {/if}
+      <circle cx="77" cy={d.y} r={i===2||i===3?6:4} fill={i===2||i===3?"#27966c":"#9CA3AF"}/>
+      <text x="60" y={d.y+5} textAnchor="end" fontSize="14" fontWeight="bold" fill="currentColor">{d.year}</text>
+      <text x="94" y={d.y+5} fontSize="14" fontWeight={i===2||i===3?"bold":"normal"} fill={i===2||i===3?"#27966c":"currentColor"}>{d.t}</text>
+    {/each}
+    <path d="M289 105 L307 105 L307 150 L289 150" fill="none" stroke="#27966c" strokeWidth="2"/>
+    <text x="299" y="132" textAnchor="end" fontSize="11" fill="#27966c">因果</text>
+  </svg>
+  <caption>事件依時間排序，間距不代表實際相隔年數。</caption>
+</card>
+
+## 六、二選一決勝：D vs B
+
+| 比較 | 誤選 D | 正解 B |
+|---|---|---|
+| 時間 | 1973年 | 1958年 |
+| 影響範圍 | 全球經濟 | 中國國內 |
+| 主要原因 | 石油價格上漲 | 農業及工業政策失敗 |
+| 符合1962年？ | ❌ | ✅ |
+
+**可能的誤選陷阱：**看到產量下降，就聯想到能源危機造成經濟衰退，卻沒有先核對事件發生的年代。目前沒有孩子的作答過程，因此尚不能確認實際錯因。
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg" color="success">歷史統計圖，先看年代，再找原因。</title>
+  1962年產量下降 → 回推1958年 → 大躍進失敗 → 選 B。
+</box>
+
+**年代口訣：**
+
+- 58 大躍進
+- 66 文化大革命
+- 78 改革開放
+- 89 六四天安門事件
+
+## 八、原題短訂正
+
+1958年毛澤東推動大躍進運動，實施人民公社及土法煉鋼，造成農業減產、經濟惡化，因此選 B。
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材查證與品質稽核**
+</row>
+
+| 項目 | 查核結果 |
+|---|---|
+| 教材來源 | 114國中歷史二下課本 |
+| 章節 | 第5課：中華人民共和國的建立與發展 |
+| 教材頁碼 | 第117頁（PDF第2頁） |
+| 教材證據 | <text color="success">已取得並核對原頁文字層</text> |
+| 正解來源 | 家長提供＋獨立解題＋教材佐證 |
+| 原題及數據 | 已核對 |
+| 教材原頁版面 | 尚未核對 |
+| 學生觀念掌握 | 待後續獨立作答驗證 |
+
+本題追蹤觀念：**中共重大政策的年代定位與經濟影響。**納入本對話的批次成果紀錄，不額外增加練習題。
+
+[assistant]
+## 三、核心觀念：大躍進為什麼失敗？
+
+<card gap={2}>
+  <box background="surface" radius="md" padding={3} align="center">
+    **1958年：毛澤東推動大躍進**
+    <caption>希望快速發展農業與工業，達到超英趕美的目標</caption>
+  </box>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={3} align="center">
+        <icon name="wheat" size="3xl" color="#B28B39"/>
+        **人民公社**
+        <text size="sm">集體生產</text>
+        <text size="sm">農民生產意願降低</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={3} align="center">
+        <icon name="flame" size="3xl" color="#D97736"/>
+        **土法煉鋼**
+        <text size="sm">大量人力投入煉鋼</text>
+        <text size="sm">農田缺乏人力耕作</text>
+      </box>
+    </grid-item>
+  </grid>
+  <row justify="center">
+    <icon name="arrow-down" size="lg" color="secondary"/>
+  </row>
+  <box border={{size:1,color:"#D97736"}} radius="md" padding={3} align="center">
+    糧食減產＋浮報產量
+    <icon name="arrow-down" color="secondary"/>
+    <text color="danger" weight="medium">經濟惡化、嚴重饑荒</text>
+  </box>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 歷史事件 | 判斷 |
+|---|---|---|
+| A | 1950～1953年韓戰 | <text color="danger">錯誤</text>，並非此次減產的主要背景。 |
+| B | 1958年大躍進 | <text color="success">正確</text>，政策失敗導致農業減產。 |
+| C | 1966～1976年文化大革命 | <text color="danger">錯誤</text>，尚未發生。 |
+| D | 1973年第一次石油危機 | <text color="danger">錯誤</text>，時間晚於1962年。 |
+
+## 五、歷史年代定位圖
+
+<card gap={2}>
+  <svg viewBox="0 0 330 317" width="100%">
+    <line x1="77" x2="77" y1="24" y2="291" stroke="#9CA3AF" strokeWidth="2"/>
+    {#each [{y:25,year:"1949",t:"中華人民共和國成立"},{y:65,year:"1950",t:"韓戰爆發"},{y:105,year:"1958",t:"大躍進運動"},{y:150,year:"1962",t:"本題：人均產量下降"},{y:195,year:"1966",t:"文化大革命開始"},{y:240,year:"1973",t:"第一次石油危機"},{y:285,year:"1978",t:"改革開放"}] as d,i}
+      {#if i===2||i===3}
+        <rect x="4" y={d.y-17} width="322" height="34" rx="6" fill="#27966c" fillOpacity=".12"/>
+      {/if}
+      <circle cx="77" cy={d.y} r={i===2||i===3?6:4} fill={i===2||i===3?"#27966c":"#9CA3AF"}/>
+      <text x="60" y={d.y+5} textAnchor="end" fontSize="14" fontWeight="bold" fill="currentColor">{d.year}</text>
+      <text x="94" y={d.y+5} fontSize="14" fontWeight={i===2||i===3?"bold":"normal"} fill={i===2||i===3?"#27966c":"currentColor"}>{d.t}</text>
+    {/each}
+    <path d="M289 105 L307 105 L307 150 L289 150" fill="none" stroke="#27966c" strokeWidth="2"/>
+    <text x="299" y="132" textAnchor="end" fontSize="11" fill="#27966c">因果</text>
+  </svg>
+  <caption>事件依時間排序，間距不代表實際相隔年數。</caption>
+</card>
+
+## 六、二選一決勝：D vs B
+
+| 比較 | 誤選 D | 正解 B |
+|---|---|---|
+| 時間 | 1973年 | 1958年 |
+| 影響範圍 | 全球經濟 | 中國國內 |
+| 主要原因 | 石油價格上漲 | 農業及工業政策失敗 |
+| 符合1962年？ | ❌ | ✅ |
+
+**可能的誤選陷阱：**看到產量下降，就聯想到能源危機造成經濟衰退，卻沒有先核對事件發生的年代。目前沒有孩子的作答過程，因此尚不能確認實際錯因。
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg" color="success">歷史統計圖，先看年代，再找原因。</title>
+  1962年產量下降 → 回推1958年 → 大躍進失敗 → 選 B。
+</box>
+
+**年代口訣：**
+
+- 58 大躍進
+- 66 文化大革命
+- 78 改革開放
+- 89 六四天安門事件
+
+## 八、原題短訂正
+
+1958年毛澤東推動大躍進運動，實施人民公社及土法煉鋼，造成農業減產、經濟惡化，因此選 B。
+
+---
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **教材查證與品質稽核**
+</row>
+
+| 項目 | 查核結果 |
+|---|---|
+| 教材來源 | 114國中歷史二下課本 |
+| 章節 | 第5課：中華人民共和國的建立與發展 |
+| 教材頁碼 | 第117頁（PDF第2頁） |
+| 教材證據 | <text color="success">已取得並核對原頁文字層</text> |
+| 正解來源 | 家長提供＋獨立解題＋教材佐證 |
+| 原題及數據 | 已核對 |
+| 教材原頁版面 | 尚未核對 |
+| 學生觀念掌握 | 待後續獨立作答驗證 |
+
+本題追蹤觀念：**中共重大政策的年代定位與經濟影響。**納入本對話的批次成果紀錄，不額外增加練習題。
+
+[user]
+10@錯題C → D
+[原卷附件 2]
+
+[assistant]
+# 第10題｜歷史：東南亞區域組織
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">C</title>
+    東南亞公約組織
+    <caption>SEATO</caption>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+    東南亞國家協會
+    <caption>ASEAN（東協）</caption>
+  </box>
+</row>
+
+## 一、原題重現
+
+2023年世界正處於一種新的冷戰當中，由於美國在印太地區強化與區域盟友的關係，對美國信任及對中國不安增加，若是被迫選邊站，當地區域統合組織選擇美國的比例由2022年的57%上升至61%。上述區域組織最可能為何？
+
+- (A) 聯合國
+- (B) 世界貿易組織
+- (C) 東南亞公約組織
+- (D) 東南亞國家協會
+
+**關鍵線索：2023年、印太地區、區域統合組織。**
+
+本題最大的陷阱是兩個組織的中文名稱非常相似，而且都與東南亞及冷戰背景有關，但成立目的與存在時間完全不同。
+
+
+
+[assistant]
+# 第10題｜歷史：東南亞區域組織
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">C</title>
+    東南亞公約組織
+    <caption>SEATO</caption>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+    東南亞國家協會
+    <caption>ASEAN（東協）</caption>
+  </box>
+</row>
+
+## 一、原題重現
+
+2023年世界正處於一種新的冷戰當中，由於美國在印太地區強化與區域盟友的關係，對美國信任及對中國不安增加，若是被迫選邊站，當地區域統合組織選擇美國的比例由2022年的57%上升至61%。上述區域組織最可能為何？
+
+- (A) 聯合國
+- (B) 世界貿易組織
+- (C) 東南亞公約組織
+- (D) 東南亞國家協會
+
+**關鍵線索：2023年、印太地區、區域統合組織。**
+
+本題最大的陷阱是兩個組織的中文名稱非常相似，而且都與東南亞及冷戰背景有關，但成立目的與存在時間完全不同。
+
+## 二、核心觀念：東約與東協的差異
+
+<card gap={3}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <AsyncImage query="Southeast Asia Treaty Organization SEATO official flag blue shield globe wheat" aspectRatio="4:3" fit="contain"/>
+        **東約 SEATO**
+        <caption>東南亞公約組織</caption>
+        <title size="lg">1954年成立</title>
+        <icon name="shield" size="3xl" color="#557DA7"/>
+        **軍事防禦**
+        美國主導
+        防堵共產勢力
+        <text color="danger" weight="medium">1977年解散</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <AsyncImage query="ASEAN official flag blue red circle yellow rice stalks" aspectRatio="4:3" fit="contain"/>
+        **東協 ASEAN**
+        <caption>東南亞國家協會</caption>
+        <title size="lg">1967年成立</title>
+        <icon name="handshake" size="3xl" color="#27966c"/>
+        **區域合作**
+        東南亞國家主導
+        經濟與安全合作
+        <text color="success" weight="medium">持續運作</text>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  **成立與存續時間比較**
+  <svg viewBox="0 0 340 152" width="100%">
+    {#each [1954,1967,1977,2023] as y}
+      <line x1={26+(y-1954)*4.12} y1="28" x2={26+(y-1954)*4.12} y2="127" stroke="currentColor" strokeOpacity=".18" strokeDasharray="3 3"/>
+      <text x={26+(y-1954)*4.12} y="20" fontSize="11" textAnchor="middle" fill="currentColor">{y}</text>
+    {/each}
+    <rect x="26" y="43" width="94.76" height="27" rx="4" fill="#6287AD"/>
+    <text x="73" y="61" fill="white" textAnchor="middle" fontSize="12" fontWeight="bold">東約</text>
+    <text x="128" y="60" fontSize="12" fill="#D65A58">✕ 解散</text>
+    <rect x="79.56" y="88" width="230.72" height="27" rx="4" fill="#27966c"/>
+    <path d="M309 83 L325 101.5 L309 120 Z" fill="#27966c"/>
+    <text x="190" y="106" fill="white" textAnchor="middle" fontSize="12" fontWeight="bold">東協</text>
+    <text x="309" y="143" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#27966c">本題年代</text>
+  </svg>
+  <caption>2023年時，東約早已解散46年，因此不可能選C。</caption>
+</card>
+
+## 三、四個選項逐一辨析
+
+| 選項 | 成立時間 | 主要功能 | 判斷 |
+|---|---|---|---|
+| A 聯合國 | 1945年 | 維護國際和平 | ❌ 全球性組織 |
+| B 世界貿易組織 | 1995年 | 國際貿易 | ❌ 全球性組織 |
+| C 東南亞公約組織 | 1954年 | 軍事防禦、反共 | ❌ 1977年已解散 |
+| D 東南亞國家協會 | 1967年 | 區域統合與合作 | ✅ 符合題意 |
+
+## 四、二選一決勝：C vs D
+
+| 判斷線索 | 東約 C | 東協 D |
+|---|---|---|
+| 主導者 | 美國 | 東南亞國家 |
+| 性質 | 軍事聯盟 | 區域合作組織 |
+| 主要目的 | 防堵共產勢力 | 自主發展、區域合作 |
+| 2023年仍存在 | ❌ | ✅ |
+
+**決定性差異：東約已於1977年解散。**
+
+可能的誤選陷阱：看到「冷戰」、「美國」、「盟友」就聯想到冷戰時期的反共軍事組織，忽略題目所說的是2023年的新冷戰。
+
+目前只有誤選答案，尚無作答過程，不能確定孩子的實際錯因。
+
+## 五、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">東約反共，東協合作。</title>
+  <row align="center">
+    <icon name="shield" color="#557DA7" size="2xl"/>
+    <box gap=0>
+      **約＝軍事條約**
+      <caption>東約，1954～1977年</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="handshake" color="success" size="2xl"/>
+    <box gap=0>
+      **協＝區域協力合作**
+      <caption>東協，1967年成立</caption>
+    </box>
+  </row>
+</box>
+
+## 六、原題短訂正
+
+東南亞公約組織是冷戰時期的反共軍事聯盟，已於1977年解散；東南亞國家協會則致力於區域統合與合作，因此選D。
+
+---
+
+## 七、教材查證與品質稽核
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **已取得教材原頁文字佐證**
+</row>
+
+| 教材來源 | 查證內容 |
+|---|---|
+| 114國中歷史二下第6課 | 當代東亞與東南亞的發展 |
+| P.129（PDF第4頁） | 東約成立目的、1977年解散 |
+| P.130（PDF第5頁） | 東協1967年成立、區域合作 |
+| 答案 | 家長提供、獨立解題與教材一致 |
+| 查證限制 | 尚未核對教材原頁版面及題幹民調原始來源 |
+
+## 八、學習分析師｜本批初步觀察
+
+目前兩道歷史錯題有一個共同的可能弱點：
+
+| 題號 | 誤選 → 正解 | 關鍵判斷能力 |
+|---|---|---|
+| P.171 第3題 | D → B | 1962年減產與歷史事件定位 |
+| P.172 第10題 | C → D | 2023年與組織存續時間定位 |
+
+**建議優先強化「歷史年代排除法」。**這兩題都能利用年代直接排除孩子誤選的選項，但目前樣本只有兩題，尚不足以認定孩子有系統性的年代觀念弱點。
+
+利用後續學校原有題目持續觀察即可，不增加額外作業。
+
+[assistant]
+## 二、核心觀念：東約與東協的差異
+
+<card gap={3}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <AsyncImage query="Southeast Asia Treaty Organization SEATO official flag blue shield globe wheat" aspectRatio="4:3" fit="contain"/>
+        **東約 SEATO**
+        <caption>東南亞公約組織</caption>
+        <title size="lg">1954年成立</title>
+        <icon name="shield" size="3xl" color="#557DA7"/>
+        **軍事防禦**
+        美國主導
+        防堵共產勢力
+        <text color="danger" weight="medium">1977年解散</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <AsyncImage query="ASEAN official flag blue red circle yellow rice stalks" aspectRatio="4:3" fit="contain"/>
+        **東協 ASEAN**
+        <caption>東南亞國家協會</caption>
+        <title size="lg">1967年成立</title>
+        <icon name="handshake" size="3xl" color="#27966c"/>
+        **區域合作**
+        東南亞國家主導
+        經濟與安全合作
+        <text color="success" weight="medium">持續運作</text>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  **成立與存續時間比較**
+  <svg viewBox="0 0 340 152" width="100%">
+    {#each [1954,1967,1977,2023] as y}
+      <line x1={26+(y-1954)*4.12} y1="28" x2={26+(y-1954)*4.12} y2="127" stroke="currentColor" strokeOpacity=".18" strokeDasharray="3 3"/>
+      <text x={26+(y-1954)*4.12} y="20" fontSize="11" textAnchor="middle" fill="currentColor">{y}</text>
+    {/each}
+    <rect x="26" y="43" width="94.76" height="27" rx="4" fill="#6287AD"/>
+    <text x="73" y="61" fill="white" textAnchor="middle" fontSize="12" fontWeight="bold">東約</text>
+    <text x="128" y="60" fontSize="12" fill="#D65A58">✕ 解散</text>
+    <rect x="79.56" y="88" width="230.72" height="27" rx="4" fill="#27966c"/>
+    <path d="M309 83 L325 101.5 L309 120 Z" fill="#27966c"/>
+    <text x="190" y="106" fill="white" textAnchor="middle" fontSize="12" fontWeight="bold">東協</text>
+    <text x="309" y="143" textAnchor="middle" fontSize="11" fontWeight="bold" fill="#27966c">本題年代</text>
+  </svg>
+  <caption>2023年時，東約早已解散46年，因此不可能選C。</caption>
+</card>
+
+## 三、四個選項逐一辨析
+
+| 選項 | 成立時間 | 主要功能 | 判斷 |
+|---|---|---|---|
+| A 聯合國 | 1945年 | 維護國際和平 | ❌ 全球性組織 |
+| B 世界貿易組織 | 1995年 | 國際貿易 | ❌ 全球性組織 |
+| C 東南亞公約組織 | 1954年 | 軍事防禦、反共 | ❌ 1977年已解散 |
+| D 東南亞國家協會 | 1967年 | 區域統合與合作 | ✅ 符合題意 |
+
+## 四、二選一決勝：C vs D
+
+| 判斷線索 | 東約 C | 東協 D |
+|---|---|---|
+| 主導者 | 美國 | 東南亞國家 |
+| 性質 | 軍事聯盟 | 區域合作組織 |
+| 主要目的 | 防堵共產勢力 | 自主發展、區域合作 |
+| 2023年仍存在 | ❌ | ✅ |
+
+**決定性差異：東約已於1977年解散。**
+
+可能的誤選陷阱：看到「冷戰」、「美國」、「盟友」就聯想到冷戰時期的反共軍事組織，忽略題目所說的是2023年的新冷戰。
+
+目前只有誤選答案，尚無作答過程，不能確定孩子的實際錯因。
+
+## 五、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">東約反共，東協合作。</title>
+  <row align="center">
+    <icon name="shield" color="#557DA7" size="2xl"/>
+    <box gap=0>
+      **約＝軍事條約**
+      <caption>東約，1954～1977年</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="handshake" color="success" size="2xl"/>
+    <box gap=0>
+      **協＝區域協力合作**
+      <caption>東協，1967年成立</caption>
+    </box>
+  </row>
+</box>
+
+## 六、原題短訂正
+
+東南亞公約組織是冷戰時期的反共軍事聯盟，已於1977年解散；東南亞國家協會則致力於區域統合與合作，因此選D。
+
+---
+
+## 七、教材查證與品質稽核
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **已取得教材原頁文字佐證**
+</row>
+
+| 教材來源 | 查證內容 |
+|---|---|
+| 114國中歷史二下第6課 | 當代東亞與東南亞的發展 |
+| P.129（PDF第4頁） | 東約成立目的、1977年解散 |
+| P.130（PDF第5頁） | 東協1967年成立、區域合作 |
+| 答案 | 家長提供、獨立解題與教材一致 |
+| 查證限制 | 尚未核對教材原頁版面及題幹民調原始來源 |
+
+## 八、學習分析師｜本批初步觀察
+
+目前兩道歷史錯題有一個共同的可能弱點：
+
+| 題號 | 誤選 → 正解 | 關鍵判斷能力 |
+|---|---|---|
+| P.171 第3題 | D → B | 1962年減產與歷史事件定位 |
+| P.172 第10題 | C → D | 2023年與組織存續時間定位 |
+
+**建議優先強化「歷史年代排除法」。**這兩題都能利用年代直接排除孩子誤選的選項，但目前樣本只有兩題，尚不足以認定孩子有系統性的年代觀念弱點。
+
+利用後續學校原有題目持續觀察即可，不增加額外作業。
+
+[user]
+16@錯題D → C
+[原卷附件 3]
+
+[assistant]
+# 第16題｜歷史：越戰與橙劑
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">D</title>
+    蘇聯
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C</title>
+    美國
+  </box>
+</row>
+
+## 一、原題重現
+
+橙劑是一種兼具戰術用途的落葉劑，因封裝在帶有橘色條紋的墨綠色鐵桶中而得名，接觸到的植物會在兩天內死亡。某國軍隊曾在越南使用，以去除共產勢力敵人所藏身的叢林，然而橙劑被發現含有化學污染物與致癌物質，嚴重損害當地民眾健康與生態環境，迄今該地仍在承擔著橙劑的遺害。上文提及的「某國」最可能是下列何者？
+
+- (A) 中國
+- (B) 英國
+- (C) 美國
+- (D) 蘇聯
+
+## 二、核心觀念
+
+這題考的不是橙劑的化學成分，而是**冷戰期間越戰的敵我陣營**。
+
+題幹已經給出三個重要線索：
+
+| 題幹線索 | 對應知識 |
+|---|---|
+| 越南 | 越戰 |
+| 共產勢力敵人 | 軍隊與共產勢力對抗 |
+| 橙劑 | 美國在越戰中使用的落葉劑 |
+
+美國為了防堵共產勢力在東南亞擴張，支持南越並介入越戰；蘇聯與中國則支持共產政權北越。
+
+
+
+[assistant]
+# 第16題｜歷史：越戰與橙劑
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">D</title>
+    蘇聯
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C</title>
+    美國
+  </box>
+</row>
+
+## 一、原題重現
+
+橙劑是一種兼具戰術用途的落葉劑，因封裝在帶有橘色條紋的墨綠色鐵桶中而得名，接觸到的植物會在兩天內死亡。某國軍隊曾在越南使用，以去除共產勢力敵人所藏身的叢林，然而橙劑被發現含有化學污染物與致癌物質，嚴重損害當地民眾健康與生態環境，迄今該地仍在承擔著橙劑的遺害。上文提及的「某國」最可能是下列何者？
+
+- (A) 中國
+- (B) 英國
+- (C) 美國
+- (D) 蘇聯
+
+## 二、核心觀念
+
+這題考的不是橙劑的化學成分，而是**冷戰期間越戰的敵我陣營**。
+
+題幹已經給出三個重要線索：
+
+| 題幹線索 | 對應知識 |
+|---|---|
+| 越南 | 越戰 |
+| 共產勢力敵人 | 軍隊與共產勢力對抗 |
+| 橙劑 | 美國在越戰中使用的落葉劑 |
+
+美國為了防堵共產勢力在東南亞擴張，支持南越並介入越戰；蘇聯與中國則支持共產政權北越。
+
+## 三、精準圖解：越戰的兩大陣營
+
+<card gap={2}>
+  <svg viewBox="0 0 340 285" width="100%">
+    <rect x="5" y="12" width="125" height="54" rx="8" fill="#C65D59" fillOpacity=".14" stroke="#C65D59"/>
+    <text x="67" y="34" fontSize="15" fontWeight="bold" fill="currentColor" textAnchor="middle">蘇聯、中國</text>
+    <text x="67" y="53" fontSize="12" fill="#C65D59" textAnchor="middle">共產陣營</text>
+    <rect x="210" y="12" width="125" height="54" rx="8" fill="#528CBF" fillOpacity=".14" stroke="#528CBF"/>
+    <text x="272" y="34" fontSize="15" fontWeight="bold" fill="currentColor" textAnchor="middle">美國</text>
+    <text x="272" y="53" fontSize="12" fill="#528CBF" textAnchor="middle">反共陣營</text>
+    <path d="M130 55 Q160 64 166 94" fill="none" stroke="#C65D59" strokeWidth="2.5"/>
+    <path d="M158 87 L166 97 L171 85" fill="#C65D59"/>
+    <path d="M272 66 L272 200 L209 200" fill="none" stroke="#528CBF" strokeWidth="2.5"/>
+    <path d="M216 194 L205 200 L216 206" fill="#528CBF"/>
+    <text x="115" y="82" fontSize="12" fill="#C65D59">援助</text>
+    <text x="280" y="137" fontSize="12" fill="#528CBF">援助</text>
+    <path d="M140 103 L164 94 L185 99 L200 116 L183 131 L171 136 L175 155 L160 155 L150 140 L132 123Z" fill="#C65D59" fillOpacity=".8" stroke="#A34743"/>
+    <path d="M160 155 L175 155 L184 173 L195 190 L204 211 L191 233 L165 241 L147 233 L164 218 L177 208 L169 184Z" fill="#528CBF" fillOpacity=".8" stroke="#386B98"/>
+    <text x="166" y="119" fill="white" fontWeight="bold" fontSize="14" textAnchor="middle">北越</text>
+    <text x="187" y="216" fill="white" fontWeight="bold" fontSize="14" textAnchor="middle">南越</text>
+    <line x1="105" y1="155" x2="222" y2="155" stroke="currentColor" strokeDasharray="4 3"/>
+    <text x="100" y="159" fill="currentColor" fontSize="12" textAnchor="end">北緯17度附近</text>
+    <text x="100" y="120" fill="#C65D59" fontSize="12" textAnchor="end">共產政權</text>
+    <text x="131" y="214" fill="#528CBF" fontSize="12" textAnchor="end">反共政權</text>
+    <text x="170" y="272" fontSize="13" fill="currentColor" textAnchor="middle">1975年：北越統一越南</text>
+  </svg>
+  <caption>越戰陣營與南北越位置示意圖，非精確疆界地圖。</caption>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 國家在越戰中的角色 | 判斷 |
+|---|---|---|
+| A 中國 | 支援共產政權北越 | ❌ |
+| B 英國 | 並非題述越戰中使用橙劑的主要國家 | ❌ |
+| C 美國 | 支援南越，曾在越南使用橙劑 | ✅ |
+| D 蘇聯 | 支援共產政權北越 | ❌ |
+
+## 五、二選一決勝：D vs C
+
+| 比較 | 誤選D：蘇聯 | 正解C：美國 |
+|---|---|---|
+| 冷戰陣營 | 共產 | 反共 |
+| 支援對象 | 北越 | 南越 |
+| 是否符合題幹的反共立場 | ❌ | ✅ |
+
+**決定性線索：「共產勢力敵人」。**
+
+題目中的軍隊將共產勢力視為敵人，因此應該從反共陣營尋找答案，而不是選擇蘇聯。
+
+可能的誤選陷阱：混淆美蘇兩國在越戰中的立場，或看到共產勢力就直接聯想到蘇聯。因未取得作答過程，不能判定孩子實際犯錯的原因。
+
+## 六、延伸比較：韓戰與越戰
+
+這兩場戰爭很容易一起考出來。
+
+| 比較 | 韓戰 | 越戰 |
+|---|---|---|
+| 北方 | 北韓（共產） | 北越（共產） |
+| 南方 | 南韓（反共） | 南越（反共） |
+| 分界線 | 北緯38度附近 | 北緯17度附近 |
+| 美國支持 | 南韓 | 南越 |
+| 中國、蘇聯支持 | 北韓 | 北越 |
+| 結果 | 南北仍分裂 | 1975年北越統一 |
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">美國援南，中蘇援北。</title>
+  韓戰、越戰皆可使用這個陣營記憶口訣。
+
+  **越戰＋橙劑 → 美國（C）**
+</box>
+
+## 八、原題短訂正
+
+越戰期間，美國為防堵共產勢力擴張而援助南越，並曾使用橙劑，造成長期的環境與健康傷害，因此選C。
+
+---
+
+## 教材查證與品質稽核
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **已取得直接教材證據**
+</row>
+
+| 項目 | 查核結果 |
+|---|---|
+| 教材 | 114國中歷史二下課本 |
+| 章節 | 第6課 當代東亞與東南亞的發展 |
+| 頁碼 | P.127（PDF第2頁） |
+| 直接證據 | 圖2-6-4說明越戰期間美軍使用落葉劑 |
+| 正解 | 家長答案、獨立解題、教材一致 |
+| 查證限制 | 已核對PDF文字層，尚未核對原頁圖像 |
+| 學習成果 | 尚待後續獨立作答驗證 |
+
+<caption>本批累計第3道歷史錯題｜追蹤觀念：冷戰陣營、南北越立場及美國防堵共產勢力的政策。</caption>
+
+[assistant]
+## 三、精準圖解：越戰的兩大陣營
+
+<card gap={2}>
+  <svg viewBox="0 0 340 285" width="100%">
+    <rect x="5" y="12" width="125" height="54" rx="8" fill="#C65D59" fillOpacity=".14" stroke="#C65D59"/>
+    <text x="67" y="34" fontSize="15" fontWeight="bold" fill="currentColor" textAnchor="middle">蘇聯、中國</text>
+    <text x="67" y="53" fontSize="12" fill="#C65D59" textAnchor="middle">共產陣營</text>
+    <rect x="210" y="12" width="125" height="54" rx="8" fill="#528CBF" fillOpacity=".14" stroke="#528CBF"/>
+    <text x="272" y="34" fontSize="15" fontWeight="bold" fill="currentColor" textAnchor="middle">美國</text>
+    <text x="272" y="53" fontSize="12" fill="#528CBF" textAnchor="middle">反共陣營</text>
+    <path d="M130 55 Q160 64 166 94" fill="none" stroke="#C65D59" strokeWidth="2.5"/>
+    <path d="M158 87 L166 97 L171 85" fill="#C65D59"/>
+    <path d="M272 66 L272 200 L209 200" fill="none" stroke="#528CBF" strokeWidth="2.5"/>
+    <path d="M216 194 L205 200 L216 206" fill="#528CBF"/>
+    <text x="115" y="82" fontSize="12" fill="#C65D59">援助</text>
+    <text x="280" y="137" fontSize="12" fill="#528CBF">援助</text>
+    <path d="M140 103 L164 94 L185 99 L200 116 L183 131 L171 136 L175 155 L160 155 L150 140 L132 123Z" fill="#C65D59" fillOpacity=".8" stroke="#A34743"/>
+    <path d="M160 155 L175 155 L184 173 L195 190 L204 211 L191 233 L165 241 L147 233 L164 218 L177 208 L169 184Z" fill="#528CBF" fillOpacity=".8" stroke="#386B98"/>
+    <text x="166" y="119" fill="white" fontWeight="bold" fontSize="14" textAnchor="middle">北越</text>
+    <text x="187" y="216" fill="white" fontWeight="bold" fontSize="14" textAnchor="middle">南越</text>
+    <line x1="105" y1="155" x2="222" y2="155" stroke="currentColor" strokeDasharray="4 3"/>
+    <text x="100" y="159" fill="currentColor" fontSize="12" textAnchor="end">北緯17度附近</text>
+    <text x="100" y="120" fill="#C65D59" fontSize="12" textAnchor="end">共產政權</text>
+    <text x="131" y="214" fill="#528CBF" fontSize="12" textAnchor="end">反共政權</text>
+    <text x="170" y="272" fontSize="13" fill="currentColor" textAnchor="middle">1975年：北越統一越南</text>
+  </svg>
+  <caption>越戰陣營與南北越位置示意圖，非精確疆界地圖。</caption>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 國家在越戰中的角色 | 判斷 |
+|---|---|---|
+| A 中國 | 支援共產政權北越 | ❌ |
+| B 英國 | 並非題述越戰中使用橙劑的主要國家 | ❌ |
+| C 美國 | 支援南越，曾在越南使用橙劑 | ✅ |
+| D 蘇聯 | 支援共產政權北越 | ❌ |
+
+## 五、二選一決勝：D vs C
+
+| 比較 | 誤選D：蘇聯 | 正解C：美國 |
+|---|---|---|
+| 冷戰陣營 | 共產 | 反共 |
+| 支援對象 | 北越 | 南越 |
+| 是否符合題幹的反共立場 | ❌ | ✅ |
+
+**決定性線索：「共產勢力敵人」。**
+
+題目中的軍隊將共產勢力視為敵人，因此應該從反共陣營尋找答案，而不是選擇蘇聯。
+
+可能的誤選陷阱：混淆美蘇兩國在越戰中的立場，或看到共產勢力就直接聯想到蘇聯。因未取得作答過程，不能判定孩子實際犯錯的原因。
+
+## 六、延伸比較：韓戰與越戰
+
+這兩場戰爭很容易一起考出來。
+
+| 比較 | 韓戰 | 越戰 |
+|---|---|---|
+| 北方 | 北韓（共產） | 北越（共產） |
+| 南方 | 南韓（反共） | 南越（反共） |
+| 分界線 | 北緯38度附近 | 北緯17度附近 |
+| 美國支持 | 南韓 | 南越 |
+| 中國、蘇聯支持 | 北韓 | 北越 |
+| 結果 | 南北仍分裂 | 1975年北越統一 |
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">美國援南，中蘇援北。</title>
+  韓戰、越戰皆可使用這個陣營記憶口訣。
+
+  **越戰＋橙劑 → 美國（C）**
+</box>
+
+## 八、原題短訂正
+
+越戰期間，美國為防堵共產勢力擴張而援助南越，並曾使用橙劑，造成長期的環境與健康傷害，因此選C。
+
+---
+
+## 教材查證與品質稽核
+
+<row align="center">
+  <icon name="book-open" color="success" size="lg"/>
+  **已取得直接教材證據**
+</row>
+
+| 項目 | 查核結果 |
+|---|---|
+| 教材 | 114國中歷史二下課本 |
+| 章節 | 第6課 當代東亞與東南亞的發展 |
+| 頁碼 | P.127（PDF第2頁） |
+| 直接證據 | 圖2-6-4說明越戰期間美軍使用落葉劑 |
+| 正解 | 家長答案、獨立解題、教材一致 |
+| 查證限制 | 已核對PDF文字層，尚未核對原頁圖像 |
+| 學習成果 | 尚待後續獨立作答驗證 |
+
+<caption>本批累計第3道歷史錯題｜追蹤觀念：冷戰陣營、南北越立場及美國防堵共產勢力的政策。</caption>
+
+[user]
+17@錯題B → A
+
+[assistant]
+# 第17題｜歷史：東協與東約的辨析
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">B</title>
+    東南亞公約組織
+    <caption>東約 SEATO</caption>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+    東南亞國家協會
+    <caption>東協 ASEAN</caption>
+  </box>
+</row>
+
+<badge color="warning">同觀念再次誤選</badge>
+
+這題與前面的第10題考查相同的觀念，孩子兩次都將「東協」誤選為「東約」，值得優先追蹤。
+
+## 一、原題重現
+
+這個組織成立於冷戰期間，目的是作為反對共產主義的堡壘，成員國已由最初的5個國家擴大到10個，總人口達6.62億人，是一個由美、歐以外的國家聯合建立的安全聯盟。
+
+2023年，面對目前面臨的氣候變遷和南海局勢挑戰，組織成員國在印尼展開首次聯合軍事演習，期間進行人道救援、災難援助以及聯合海上巡邏的訓練。上文中所述的組織最可能是下列何者？
+
+- (A) 東南亞國家協會
+- (B) 東南亞公約組織
+- (C) 亞太經濟合作會議
+- (D) 北大西洋公約組織
+
+## 二、題幹的四個關鍵線索
+
+| 題幹線索 | 判斷作用 |
+|---|---|
+| 冷戰期間成立、反共背景 | 東約、東協皆有相關歷史背景，不能直接決定答案 |
+| 最初5個國家 | 符合東協創始會員國數 |
+| 美、歐以外的國家 | 排除有美國及歐洲國家參與的東約 |
+| **2023年聯合軍事演習** | **直接排除1977年已解散的東約** |
+
+這題比第10題更容易誤選，因為題目刻意出現「反共」、「冷戰」、「軍事演習」等容易讓人聯想到東約的字眼。
+
+
+
+[assistant]
+# 第17題｜歷史：東協與東約的辨析
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">B</title>
+    東南亞公約組織
+    <caption>東約 SEATO</caption>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+    東南亞國家協會
+    <caption>東協 ASEAN</caption>
+  </box>
+</row>
+
+<badge color="warning">同觀念再次誤選</badge>
+
+這題與前面的第10題考查相同的觀念，孩子兩次都將「東協」誤選為「東約」，值得優先追蹤。
+
+## 一、原題重現
+
+這個組織成立於冷戰期間，目的是作為反對共產主義的堡壘，成員國已由最初的5個國家擴大到10個，總人口達6.62億人，是一個由美、歐以外的國家聯合建立的安全聯盟。
+
+2023年，面對目前面臨的氣候變遷和南海局勢挑戰，組織成員國在印尼展開首次聯合軍事演習，期間進行人道救援、災難援助以及聯合海上巡邏的訓練。上文中所述的組織最可能是下列何者？
+
+- (A) 東南亞國家協會
+- (B) 東南亞公約組織
+- (C) 亞太經濟合作會議
+- (D) 北大西洋公約組織
+
+## 二、題幹的四個關鍵線索
+
+| 題幹線索 | 判斷作用 |
+|---|---|
+| 冷戰期間成立、反共背景 | 東約、東協皆有相關歷史背景，不能直接決定答案 |
+| 最初5個國家 | 符合東協創始會員國數 |
+| 美、歐以外的國家 | 排除有美國及歐洲國家參與的東約 |
+| **2023年聯合軍事演習** | **直接排除1977年已解散的東約** |
+
+這題比第10題更容易誤選，因為題目刻意出現「反共」、「冷戰」、「軍事演習」等容易讓人聯想到東約的字眼。
+
+## 三、精準圖解：不要被「反共」兩字誤導
+
+<card gap={3}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={2} align="center">
+        <icon name="shield" size="3xl" color="#537DA7"/>
+        **東約 SEATO**
+        <caption>1954～1977年</caption>
+        美國主導
+
+        軍事防禦聯盟
+
+        創始成員8國
+
+        <divider/>
+        <icon name="circle-x" color="danger" size="2xl"/>
+        <text color="danger" weight="medium">1977年已解散</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={2} align="center">
+        <icon name="handshake" size="3xl" color="#278C68"/>
+        **東協 ASEAN**
+        <caption>1967年成立</caption>
+        東南亞國家主導
+
+        區域經濟與安全合作
+
+        創始成員5國
+
+        <divider/>
+        <icon name="circle-check" color="success" size="2xl"/>
+        <text color="success" weight="medium">2023年仍在運作</text>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <box align="center" gap={1}>
+    **2023年＋5國起家＋區域自主**
+    <icon name="arrow-down" color="secondary" size="lg"/>
+    <title color="success" size="xl">東協（A）</title>
+  </box>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 成立時間 | 主要性質 | 判斷 |
+|---|---|---|---|
+| A 東協 | 1967年 | 東南亞區域合作 | ✅ |
+| B 東約 | 1954年 | 反共軍事聯盟 | ❌ 1977年解散 |
+| C APEC | 1989年 | 亞太經濟合作 | ❌ |
+| D 北約 | 1949年 | 北大西洋集體防禦 | ❌ |
+
+### 特別注意
+
+東協雖然成立於冷戰背景下，也可以進行安全合作及聯合軍事演習，但它並不是像東約、北約一樣的集體防禦軍事聯盟。
+
+題幹將東協形容為「反對共產主義的堡壘」及「安全聯盟」，並不是最精確的組織定位，這也增加了本題的辨識難度。
+
+## 五、二選一決勝：B vs A
+
+孩子下次遇到這類題目，應該優先採用具有決定性的證據，而不是單靠關鍵字聯想。
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align="center">
+    <icon name="alert-triangle" color="warning" size="xl"/>
+    **辨識力較低的線索**
+  </row>
+  冷戰、反共、軍事演習
+
+  <caption>這些詞語不足以區分東約與東協。</caption>
+  <divider/>
+  <row align="center">
+    <icon name="check-circle" color="success" size="xl"/>
+    **辨識力較高的線索**
+  </row>
+  2023年、創始會員5國、東南亞國家自主合作
+
+  <caption>這些線索可以直接排除東約。</caption>
+</box>
+
+## 六、5秒解題技巧
+
+**先看年代，再看成員，最後看目的。**
+
+1977年以後的國際組織活動，不可能是東約。
+
+記住：東約已解散，東協仍合作。
+
+## 七、原題短訂正
+
+東協於1967年成立，最初有5個會員國，2023年仍進行區域安全合作；東約早於1977年解散，因此選A。
+
+---
+
+## 八、教材及史實查證
+
+| 來源 | 查證內容 |
+|---|---|
+| 八下歷史第6課 P.129 | 東約1954年成立、1977年解散 |
+| 八下歷史第6課 P.130 | 東協1967年成立、區域合作 |
+| 東協官方網站 | 確認1967年由5國共同創立。<Cite ref="turn168633search1"/> |
+| 美聯社2023年9月19日報導 | 確認東協在印尼舉行聯合演習，包括人道救援與災難援助。<Cite ref="turn168633news16"/> |
+
+教材沿用本批已取得的PDF原頁文字證據，尚未核對原頁版面。本題正解與教材及外部史實一致。
+
+---
+
+## 九、學習分析師｜同觀念錯題追蹤
+
+<card gap={3}>
+  <caption>本批歷史錯題分布（非試卷錯誤率）</caption>
+  <row align="center">
+    <title size="2xl" color="warning" tabularNums={true}>2 次</title>
+    東協與東約混淆
+  </row>
+  {#each [{n:"東協與東約",v:2,c:"#D97736"},{n:"中共經濟政策",v:1,c:"#719BB8"},{n:"越戰敵我陣營",v:1,c:"#719BB8"}] as d}
+    <box gap={1}>
+      <row>
+        <text size="sm">{d.n}</text>
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box background="surface-tertiary" height={10} radius="full" clip>
+        <box background={d.c} width={`${d.v/2*100}%`} height={10} radius="full"/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+| 題號 | 誤選 → 正解 | 觀察 |
+|---|---|---|
+| 第10題 | 東約 → 東協 | 忽略組織存續年代的可能性 |
+| 第17題 | 東約 → 東協 | 受到反共及軍事相關線索干擾的可能性 |
+
+目前已確認同一觀念出現兩次誤選，但尚無證據顯示是訂正通過之後再次犯錯，也未取得實際作答過程。
+
+**教育專案主管建議：**將「東約與東協」列為本批優先補救觀念，後續利用學校原有題目驗證是否改善，不必另外增加作業。
+
+<caption>本批累計已解析4道歷史錯題｜@錯題 v2.1｜觀念掌握程度待驗證。</caption>
+
+[assistant]
+## 三、精準圖解：不要被「反共」兩字誤導
+
+<card gap={3}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={2} align="center">
+        <icon name="shield" size="3xl" color="#537DA7"/>
+        **東約 SEATO**
+        <caption>1954～1977年</caption>
+        美國主導
+
+        軍事防禦聯盟
+
+        創始成員8國
+
+        <divider/>
+        <icon name="circle-x" color="danger" size="2xl"/>
+        <text color="danger" weight="medium">1977年已解散</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={2} align="center">
+        <icon name="handshake" size="3xl" color="#278C68"/>
+        **東協 ASEAN**
+        <caption>1967年成立</caption>
+        東南亞國家主導
+
+        區域經濟與安全合作
+
+        創始成員5國
+
+        <divider/>
+        <icon name="circle-check" color="success" size="2xl"/>
+        <text color="success" weight="medium">2023年仍在運作</text>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <box align="center" gap={1}>
+    **2023年＋5國起家＋區域自主**
+    <icon name="arrow-down" color="secondary" size="lg"/>
+    <title color="success" size="xl">東協（A）</title>
+  </box>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 成立時間 | 主要性質 | 判斷 |
+|---|---|---|---|
+| A 東協 | 1967年 | 東南亞區域合作 | ✅ |
+| B 東約 | 1954年 | 反共軍事聯盟 | ❌ 1977年解散 |
+| C APEC | 1989年 | 亞太經濟合作 | ❌ |
+| D 北約 | 1949年 | 北大西洋集體防禦 | ❌ |
+
+### 特別注意
+
+東協雖然成立於冷戰背景下，也可以進行安全合作及聯合軍事演習，但它並不是像東約、北約一樣的集體防禦軍事聯盟。
+
+題幹將東協形容為「反對共產主義的堡壘」及「安全聯盟」，並不是最精確的組織定位，這也增加了本題的辨識難度。
+
+## 五、二選一決勝：B vs A
+
+孩子下次遇到這類題目，應該優先採用具有決定性的證據，而不是單靠關鍵字聯想。
+
+<box border radius="lg" padding={3} gap={2}>
+  <row align="center">
+    <icon name="alert-triangle" color="warning" size="xl"/>
+    **辨識力較低的線索**
+  </row>
+  冷戰、反共、軍事演習
+
+  <caption>這些詞語不足以區分東約與東協。</caption>
+  <divider/>
+  <row align="center">
+    <icon name="check-circle" color="success" size="xl"/>
+    **辨識力較高的線索**
+  </row>
+  2023年、創始會員5國、東南亞國家自主合作
+
+  <caption>這些線索可以直接排除東約。</caption>
+</box>
+
+## 六、5秒解題技巧
+
+**先看年代，再看成員，最後看目的。**
+
+1977年以後的國際組織活動，不可能是東約。
+
+記住：東約已解散，東協仍合作。
+
+## 七、原題短訂正
+
+東協於1967年成立，最初有5個會員國，2023年仍進行區域安全合作；東約早於1977年解散，因此選A。
+
+---
+
+## 八、教材及史實查證
+
+| 來源 | 查證內容 |
+|---|---|
+| 八下歷史第6課 P.129 | 東約1954年成立、1977年解散 |
+| 八下歷史第6課 P.130 | 東協1967年成立、區域合作 |
+| 東協官方網站 | 確認1967年由5國共同創立。<Cite ref="turn168633search1"/> |
+| 美聯社2023年9月19日報導 | 確認東協在印尼舉行聯合演習，包括人道救援與災難援助。<Cite ref="turn168633news16"/> |
+
+教材沿用本批已取得的PDF原頁文字證據，尚未核對原頁版面。本題正解與教材及外部史實一致。
+
+---
+
+## 九、學習分析師｜同觀念錯題追蹤
+
+<card gap={3}>
+  <caption>本批歷史錯題分布（非試卷錯誤率）</caption>
+  <row align="center">
+    <title size="2xl" color="warning" tabularNums={true}>2 次</title>
+    東協與東約混淆
+  </row>
+  {#each [{n:"東協與東約",v:2,c:"#D97736"},{n:"中共經濟政策",v:1,c:"#719BB8"},{n:"越戰敵我陣營",v:1,c:"#719BB8"}] as d}
+    <box gap={1}>
+      <row>
+        <text size="sm">{d.n}</text>
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box background="surface-tertiary" height={10} radius="full" clip>
+        <box background={d.c} width={`${d.v/2*100}%`} height={10} radius="full"/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+| 題號 | 誤選 → 正解 | 觀察 |
+|---|---|---|
+| 第10題 | 東約 → 東協 | 忽略組織存續年代的可能性 |
+| 第17題 | 東約 → 東協 | 受到反共及軍事相關線索干擾的可能性 |
+
+目前已確認同一觀念出現兩次誤選，但尚無證據顯示是訂正通過之後再次犯錯，也未取得實際作答過程。
+
+**教育專案主管建議：**將「東約與東協」列為本批優先補救觀念，後續利用學校原有題目驗證是否改善，不必另外增加作業。
+
+<caption>本批累計已解析4道歷史錯題｜@錯題 v2.1｜觀念掌握程度待驗證。</caption>
+
+[user]
+18@錯題B → A
+[原卷附件 4]
+
+[assistant]
+# 第18題｜歷史：中共土地改革與大躍進
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">B</title>
+    大躍進時期
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+    建國初期
+  </box>
+</row>
+
+## 一、原題重現
+
+中共在某一時期的《中國土地法大綱》規定：「廢除封建剝削的土地制度，實行耕者有其田的土地制度」、「鄉村中一切地主的土地及公地，由鄉村農會接收，連同鄉村中其他一切土地，按鄉村全部人口，不分男女老幼，統一平均分配。」上述規定是在哪一時期實施？
+
+- (A) 建國初期
+- (B) 大躍進時期
+- (C) 改革開放後
+- (D) 文化大革命時期
+
+## 二、核心觀念
+
+本題最重要的是分清楚兩種不同的土地政策。
+
+| 題幹關鍵字 | 代表意義 |
+|---|---|
+| 廢除封建剝削 | 打破地主掌握土地的制度 |
+| 耕者有其田 | 讓農民取得土地 |
+| 土地平均分配 | 重新分配土地給農民 |
+
+以上都是**土地改革**的特徵，而不是大躍進時期人民公社的集體生產制度。
+
+
+
+[assistant]
+## 三、精準圖解：分土地 vs 集體生產
+
+<card gap={3}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box align="center" gap={2}>
+        <title size="md">建國初期</title>
+        <caption>1949年後・土地改革</caption>
+        <svg viewBox="0 0 160 185" width="100%">
+          <rect x="24" y="5" width="112" height="54" rx="4" fill="#C5B47D" stroke="#A19159"/>
+          {#each [19,31,43] as y}
+            <path d={`M30 ${y} H130`} stroke="#927F47" strokeWidth="1.5"/>
+          {/each}
+          <text x="80" y="36" fontSize="15" fontWeight="bold" fill="#4D422B" textAnchor="middle">地主土地</text>
+          <path d="M80 65 V95 M73 86 L80 95 L87 86" stroke="#27966c" strokeWidth="2.5" fill="none"/>
+          {#each [0,1,2] as i}
+            <rect x={5+i*51} y="106" width="47" height="40" rx="3" fill="#A8CE8C" stroke="#689B55"/>
+            <path d={`M${10+i*51} 117 h37 M${10+i*51} 128 h37 M${10+i*51} 139 h37`} stroke="#689B55"/>
+            <circle cx={28+i*51} cy="158" r="5.5" fill="#C68E60"/>
+            <path d={`M${28+i*51} 164 v10 m-7 -5 h14 m-7 5 l-5 7 m5 -7 l5 7`} stroke="#6795B0" strokeWidth="3" strokeLinecap="round"/>
+          {/each}
+        </svg>
+        <text color="success" weight="medium">土地分給農民</text>
+        耕者有其田
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={2}>
+        <title size="md">大躍進時期</title>
+        <caption>1958年起・人民公社</caption>
+        <svg viewBox="0 0 160 185" width="100%">
+          {#each [0,1,2] as i}
+            <rect x={5+i*51} y="8" width="47" height="45" rx="3" fill="#A8CE8C" stroke="#689B55"/>
+            <path d={`M${10+i*51} 20 h37 M${10+i*51} 32 h37 M${10+i*51} 44 h37`} stroke="#689B55"/>
+          {/each}
+          <path d="M80 65 V95 M73 86 L80 95 L87 86" stroke="#C47D39" strokeWidth="2.5" fill="none"/>
+          <rect x="5" y="106" width="149" height="77" rx="4" fill="#C6D5A0" stroke="#689B55"/>
+          {#each [0,1,2] as i}
+            <circle cx={28+i*51} cy="137" r="5.5" fill="#C68E60"/>
+            <path d={`M${28+i*51} 143 v14 m-8 -8 h16 m-8 8 l-6 10 m6 -10 l6 10`} stroke="#6795B0" strokeWidth="4" strokeLinecap="round"/>
+          {/each}
+          <text x="80" y="121" textAnchor="middle" fontWeight="bold" fontSize="12" fill="#3C6230">人民公社</text>
+        </svg>
+        <text color="warning" weight="medium">土地集體化</text>
+        集體生產、共同勞動
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <title size="md" textAlign="center">土地改革是「分」，人民公社是「合」。</title>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 政策特色 | 判斷 |
+|---|---|---|
+| A 建國初期 | 土地改革、耕者有其田 | ✅ |
+| B 大躍進時期 | 人民公社、土法煉鋼 | ❌ |
+| C 改革開放後 | 家庭聯產承包責任制、經濟特區 | ❌ |
+| D 文化大革命時期 | 紅衛兵、破四舊、政治批鬥 | ❌ |
+
+
+
+[assistant]
+# 第18題｜歷史：中共土地改革與大躍進
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">B</title>
+    大躍進時期
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+    建國初期
+  </box>
+</row>
+
+## 一、原題重現
+
+中共在某一時期的《中國土地法大綱》規定：「廢除封建剝削的土地制度，實行耕者有其田的土地制度」、「鄉村中一切地主的土地及公地，由鄉村農會接收，連同鄉村中其他一切土地，按鄉村全部人口，不分男女老幼，統一平均分配。」上述規定是在哪一時期實施？
+
+- (A) 建國初期
+- (B) 大躍進時期
+- (C) 改革開放後
+- (D) 文化大革命時期
+
+## 二、核心觀念
+
+本題最重要的是分清楚兩種不同的土地政策。
+
+| 題幹關鍵字 | 代表意義 |
+|---|---|
+| 廢除封建剝削 | 打破地主掌握土地的制度 |
+| 耕者有其田 | 讓農民取得土地 |
+| 土地平均分配 | 重新分配土地給農民 |
+
+以上都是**土地改革**的特徵，而不是大躍進時期人民公社的集體生產制度。
+
+## 三、精準圖解：分土地 vs 集體生產
+
+<card gap={3}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box align="center" gap={2}>
+        <title size="md">建國初期</title>
+        <caption>1949年後・土地改革</caption>
+        <svg viewBox="0 0 160 185" width="100%">
+          <rect x="24" y="5" width="112" height="54" rx="4" fill="#C5B47D" stroke="#A19159"/>
+          {#each [19,31,43] as y}
+            <path d={`M30 ${y} H130`} stroke="#927F47" strokeWidth="1.5"/>
+          {/each}
+          <text x="80" y="36" fontSize="15" fontWeight="bold" fill="#4D422B" textAnchor="middle">地主土地</text>
+          <path d="M80 65 V95 M73 86 L80 95 L87 86" stroke="#27966c" strokeWidth="2.5" fill="none"/>
+          {#each [0,1,2] as i}
+            <rect x={5+i*51} y="106" width="47" height="40" rx="3" fill="#A8CE8C" stroke="#689B55"/>
+            <path d={`M${10+i*51} 117 h37 M${10+i*51} 128 h37 M${10+i*51} 139 h37`} stroke="#689B55"/>
+            <circle cx={28+i*51} cy="158" r="5.5" fill="#C68E60"/>
+            <path d={`M${28+i*51} 164 v10 m-7 -5 h14 m-7 5 l-5 7 m5 -7 l5 7`} stroke="#6795B0" strokeWidth="3" strokeLinecap="round"/>
+          {/each}
+        </svg>
+        <text color="success" weight="medium">土地分給農民</text>
+        耕者有其田
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={2}>
+        <title size="md">大躍進時期</title>
+        <caption>1958年起・人民公社</caption>
+        <svg viewBox="0 0 160 185" width="100%">
+          {#each [0,1,2] as i}
+            <rect x={5+i*51} y="8" width="47" height="45" rx="3" fill="#A8CE8C" stroke="#689B55"/>
+            <path d={`M${10+i*51} 20 h37 M${10+i*51} 32 h37 M${10+i*51} 44 h37`} stroke="#689B55"/>
+          {/each}
+          <path d="M80 65 V95 M73 86 L80 95 L87 86" stroke="#C47D39" strokeWidth="2.5" fill="none"/>
+          <rect x="5" y="106" width="149" height="77" rx="4" fill="#C6D5A0" stroke="#689B55"/>
+          {#each [0,1,2] as i}
+            <circle cx={28+i*51} cy="137" r="5.5" fill="#C68E60"/>
+            <path d={`M${28+i*51} 143 v14 m-8 -8 h16 m-8 8 l-6 10 m6 -10 l6 10`} stroke="#6795B0" strokeWidth="4" strokeLinecap="round"/>
+          {/each}
+          <text x="80" y="121" textAnchor="middle" fontWeight="bold" fontSize="12" fill="#3C6230">人民公社</text>
+        </svg>
+        <text color="warning" weight="medium">土地集體化</text>
+        集體生產、共同勞動
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <title size="md" textAlign="center">土地改革是「分」，人民公社是「合」。</title>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 政策特色 | 判斷 |
+|---|---|---|
+| A 建國初期 | 土地改革、耕者有其田 | ✅ |
+| B 大躍進時期 | 人民公社、土法煉鋼 | ❌ |
+| C 改革開放後 | 家庭聯產承包責任制、經濟特區 | ❌ |
+| D 文化大革命時期 | 紅衛兵、破四舊、政治批鬥 | ❌ |
+
+## 五、二選一決勝：B vs A
+
+| 比較 | 正解A：建國初期 | 誤選B：大躍進 |
+|---|---|---|
+| 土地政策 | 土地改革 | 人民公社 |
+| 土地分配 | 分給個別農民 | 集體化 |
+| 生產方式 | 農民自行耕作 | 集體生產 |
+| 關鍵字 | 耕者有其田 | 土法煉鋼、公共食堂 |
+
+**可能的誤選陷阱：**題目出現「統一平均分配」，容易聯想到人民公社的平均分配制度。
+
+但必須注意分配的是什麼：
+
+- 土地改革：分配**土地**。
+- 人民公社：實行集體生產及**物資**分配。
+
+兩者不能混為一談。目前沒有孩子的作答過程，因此尚不能確認實際錯因。
+
+## 六、中共重要政策比較表
+
+<card gap={2}>
+  {#each [{y:"1949年後",t:"建國初期",icon:"wheat",c:"#27966c",d:"土地改革、耕者有其田"},{y:"1958年起",t:"大躍進",icon:"flame",c:"#D97736",d:"人民公社、土法煉鋼、饑荒"},{y:"1966～1976年",t:"文化大革命",icon:"book-open",c:"#B95C55",d:"紅衛兵、破四舊、政治批鬥"},{y:"1978年起",t:"改革開放",icon:"chart-no-axes-combined",c:"#528CBF",d:"家庭聯產承包、經濟特區"}] as d,i}
+    <row align="center" gap={3}>
+      <box size="48px" radius="lg" background="surface-secondary" align="center" justify="center">
+        <icon name={d.icon} size="2xl" color={d.c}/>
+      </box>
+      <box flex={1} gap=0>
+        <caption>{d.y}</caption>
+        **{d.t}**
+        <text size="sm">{d.d}</text>
+      </box>
+    </row>
+    {#if i!==3}
+      <divider/>
+    {/if}
+  {/each}
+</card>
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">建國分田，大躍進合田。</title>
+  耕者有其田 → 土地改革 → 建國初期 → A
+</box>
+
+## 八、原題短訂正
+
+建國初期，中共沒收地主土地並分配給農民；大躍進時期則推動人民公社及集體生產，因此選A。
+
+---
+
+## 九、教材查證與品質稽核
+
+| 教材來源 | 查證內容 |
+|---|---|
+| 八下歷史第5課 P.116 | 建國初期土地改革 |
+| 八下歷史第5課 P.117 | 大躍進、人民公社 |
+| 教材證據 | 已核對PDF原頁文字層 |
+| 原頁版面 | 尚未核對 |
+
+**品質稽核員另發現本題有史實年代不夠精確的問題。**
+
+《中國土地法大綱》實際於1947年公布，當時中華人民共和國尚未成立；1950年建國初期公布實施的則是《中華人民共和國土地改革法》。<Cite refs={["turn106445search0","turn106445search3"]}/>
+
+依國中教材的政策分類及四個選項，仍以A最符合題意，但不能將《中國土地法大綱》的公布年份誤記為1949年之後。
+
+---
+
+## 十、學習分析師｜目前歷史錯題分布
+
+<card gap={3}>
+  <caption>本批已解析5題</caption>
+  {#each [{n:"中共經濟與土地政策",v:2,c:"#D97736",q:"第3、18題"},{n:"東協與東約辨析",v:2,c:"#D97736",q:"第10、17題"},{n:"冷戰與越戰陣營",v:1,c:"#528CBF",q:"第16題"}] as d}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box height={12} background="surface-tertiary" radius="full" clip>
+        <box height={12} width={`${d.v/5*100}%`} background={d.c} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+目前值得追蹤的兩項觀念，是中共各時期政策的差異，以及東約與東協的辨析。兩者都適合透過**年代定位＋相似觀念比較**來加強四選一判斷能力。
+
+以上僅為本批錯題分布，並非試卷錯誤率；實際學習改善程度仍須由後續學校獨立作答驗證。
+
+[assistant]
+## 五、二選一決勝：B vs A
+
+| 比較 | 正解A：建國初期 | 誤選B：大躍進 |
+|---|---|---|
+| 土地政策 | 土地改革 | 人民公社 |
+| 土地分配 | 分給個別農民 | 集體化 |
+| 生產方式 | 農民自行耕作 | 集體生產 |
+| 關鍵字 | 耕者有其田 | 土法煉鋼、公共食堂 |
+
+**可能的誤選陷阱：**題目出現「統一平均分配」，容易聯想到人民公社的平均分配制度。
+
+但必須注意分配的是什麼：
+
+- 土地改革：分配**土地**。
+- 人民公社：實行集體生產及**物資**分配。
+
+兩者不能混為一談。目前沒有孩子的作答過程，因此尚不能確認實際錯因。
+
+## 六、中共重要政策比較表
+
+<card gap={2}>
+  {#each [{y:"1949年後",t:"建國初期",icon:"wheat",c:"#27966c",d:"土地改革、耕者有其田"},{y:"1958年起",t:"大躍進",icon:"flame",c:"#D97736",d:"人民公社、土法煉鋼、饑荒"},{y:"1966～1976年",t:"文化大革命",icon:"book-open",c:"#B95C55",d:"紅衛兵、破四舊、政治批鬥"},{y:"1978年起",t:"改革開放",icon:"chart-no-axes-combined",c:"#528CBF",d:"家庭聯產承包、經濟特區"}] as d,i}
+    <row align="center" gap={3}>
+      <box size="48px" radius="lg" background="surface-secondary" align="center" justify="center">
+        <icon name={d.icon} size="2xl" color={d.c}/>
+      </box>
+      <box flex={1} gap=0>
+        <caption>{d.y}</caption>
+        **{d.t}**
+        <text size="sm">{d.d}</text>
+      </box>
+    </row>
+    {#if i!==3}
+      <divider/>
+    {/if}
+  {/each}
+</card>
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">建國分田，大躍進合田。</title>
+  耕者有其田 → 土地改革 → 建國初期 → A
+</box>
+
+## 八、原題短訂正
+
+建國初期，中共沒收地主土地並分配給農民；大躍進時期則推動人民公社及集體生產，因此選A。
+
+---
+
+## 九、教材查證與品質稽核
+
+| 教材來源 | 查證內容 |
+|---|---|
+| 八下歷史第5課 P.116 | 建國初期土地改革 |
+| 八下歷史第5課 P.117 | 大躍進、人民公社 |
+| 教材證據 | 已核對PDF原頁文字層 |
+| 原頁版面 | 尚未核對 |
+
+**品質稽核員另發現本題有史實年代不夠精確的問題。**
+
+《中國土地法大綱》實際於1947年公布，當時中華人民共和國尚未成立；1950年建國初期公布實施的則是《中華人民共和國土地改革法》。<Cite refs={["turn106445search0","turn106445search3"]}/>
+
+依國中教材的政策分類及四個選項，仍以A最符合題意，但不能將《中國土地法大綱》的公布年份誤記為1949年之後。
+
+---
+
+## 十、學習分析師｜目前歷史錯題分布
+
+<card gap={3}>
+  <caption>本批已解析5題</caption>
+  {#each [{n:"中共經濟與土地政策",v:2,c:"#D97736",q:"第3、18題"},{n:"東協與東約辨析",v:2,c:"#D97736",q:"第10、17題"},{n:"冷戰與越戰陣營",v:1,c:"#528CBF",q:"第16題"}] as d}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box height={12} background="surface-tertiary" radius="full" clip>
+        <box height={12} width={`${d.v/5*100}%`} background={d.c} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+目前值得追蹤的兩項觀念，是中共各時期政策的差異，以及東約與東協的辨析。兩者都適合透過**年代定位＋相似觀念比較**來加強四選一判斷能力。
+
+以上僅為本批錯題分布，並非試卷錯誤率；實際學習改善程度仍須由後續學校獨立作答驗證。
+
+[user]
+20@錯題A → B
+[原卷附件 5]
+
+[assistant]
+# 第20題｜歷史：大躍進與人口死亡率
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">A</title>
+    抗美援朝
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+    大躍進造成饑荒
+  </box>
+</row>
+
+## 一、原題重現
+
+粗死亡率是一年總死亡人數除以年中人口數，可理解為該年人口死亡數與該年年中人口總數的比率。附圖是小安利用世界銀行數據繪製的折線圖，圖中甲處的數據與當時該國何種發展情形最相關？
+
+- (A) 派遣抗美援朝的志願軍參與戰爭，死傷慘重
+- (B) 快速增加農業產量失敗，糧食不足釀成饑荒
+- (C) 推崇毛澤東思想，紅衛兵批鬥不服從的群眾
+- (D) 政府派軍隊鎮壓爭取民主的群眾，造成傷亡
+
+## 二、原題圖表判讀
+
+<card gap={2}>
+  **中國粗死亡率（每千人）**
+  <svg viewBox="0 0 340 210" width="100%">
+    <rect x="37" y="22" width="290" height="141" rx="4" fill="#739DB5" fillOpacity=".08"/>
+    {#each [0,10,20,30] as v}
+      <line x1="37" y1={163-v*4.5} x2="327" y2={163-v*4.5} stroke="currentColor" strokeOpacity=".2"/>
+      <text x="29" y={167-v*4.5} fill="currentColor" fontSize="11" textAnchor="end">{v}</text>
+    {/each}
+    <polyline points="45,50.5 79,118 113,127 147,127 181,131.5 215,127 249,124.75 283,124.75 317,124.75" fill="none" stroke="#4388AA" strokeWidth="2.5" strokeLinejoin="round"/>
+    {#each [25,10,8,8,7,8,8.5,8.5,8.5] as v,i}
+      <circle cx={45+i*34} cy={163-v*4.5} r={i===0?5.5:3.5} fill={i===0?"#D65A58":"#4388AA"}/>
+      <text x={45+i*34} y="179" fontSize="10" textAnchor="middle" fill="currentColor">{1960+i*5}</text>
+    {/each}
+    <text x="45" y="38" fill="#D65A58" textAnchor="middle" fontSize="14" fontWeight="bold">甲</text>
+    <path d="M131 42 H65 L52 49" stroke="#D65A58" strokeWidth="1.8" fill="none"/>
+    <text x="139" y="39" fontSize="13" fontWeight="bold" fill="#D65A58">1960年死亡率偏高</text>
+    <text x="327" y="199" textAnchor="end" fill="currentColor" fontSize="11">年份</text>
+  </svg>
+  <caption>依原題折線圖近似重建，數值為目視估讀，並非世界銀行原始精確數據。</caption>
+  <grid columns={2}>
+    <grid-item>
+      <caption>1960年</caption>
+      <title size="xl" color="danger">約25‰</title>
+    </grid-item>
+    <grid-item>
+      <caption>1965年</caption>
+      <title size="xl">約10‰</title>
+    </grid-item>
+  </grid>
+</card>
+
+最重要的線索是**1960年**，而不是單純看到死亡率上升，就聯想到戰爭。
+
+1958年開始的大躍進運動造成農業生產失衡及糧食短缺，引發嚴重饑荒，正好符合圖中甲處的年代與現象。
+
+
+
+[assistant]
+# 第20題｜歷史：大躍進與人口死亡率
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">A</title>
+    抗美援朝
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+    大躍進造成饑荒
+  </box>
+</row>
+
+## 一、原題重現
+
+粗死亡率是一年總死亡人數除以年中人口數，可理解為該年人口死亡數與該年年中人口總數的比率。附圖是小安利用世界銀行數據繪製的折線圖，圖中甲處的數據與當時該國何種發展情形最相關？
+
+- (A) 派遣抗美援朝的志願軍參與戰爭，死傷慘重
+- (B) 快速增加農業產量失敗，糧食不足釀成饑荒
+- (C) 推崇毛澤東思想，紅衛兵批鬥不服從的群眾
+- (D) 政府派軍隊鎮壓爭取民主的群眾，造成傷亡
+
+## 二、原題圖表判讀
+
+<card gap={2}>
+  **中國粗死亡率（每千人）**
+  <svg viewBox="0 0 340 210" width="100%">
+    <rect x="37" y="22" width="290" height="141" rx="4" fill="#739DB5" fillOpacity=".08"/>
+    {#each [0,10,20,30] as v}
+      <line x1="37" y1={163-v*4.5} x2="327" y2={163-v*4.5} stroke="currentColor" strokeOpacity=".2"/>
+      <text x="29" y={167-v*4.5} fill="currentColor" fontSize="11" textAnchor="end">{v}</text>
+    {/each}
+    <polyline points="45,50.5 79,118 113,127 147,127 181,131.5 215,127 249,124.75 283,124.75 317,124.75" fill="none" stroke="#4388AA" strokeWidth="2.5" strokeLinejoin="round"/>
+    {#each [25,10,8,8,7,8,8.5,8.5,8.5] as v,i}
+      <circle cx={45+i*34} cy={163-v*4.5} r={i===0?5.5:3.5} fill={i===0?"#D65A58":"#4388AA"}/>
+      <text x={45+i*34} y="179" fontSize="10" textAnchor="middle" fill="currentColor">{1960+i*5}</text>
+    {/each}
+    <text x="45" y="38" fill="#D65A58" textAnchor="middle" fontSize="14" fontWeight="bold">甲</text>
+    <path d="M131 42 H65 L52 49" stroke="#D65A58" strokeWidth="1.8" fill="none"/>
+    <text x="139" y="39" fontSize="13" fontWeight="bold" fill="#D65A58">1960年死亡率偏高</text>
+    <text x="327" y="199" textAnchor="end" fill="currentColor" fontSize="11">年份</text>
+  </svg>
+  <caption>依原題折線圖近似重建，數值為目視估讀，並非世界銀行原始精確數據。</caption>
+  <grid columns={2}>
+    <grid-item>
+      <caption>1960年</caption>
+      <title size="xl" color="danger">約25‰</title>
+    </grid-item>
+    <grid-item>
+      <caption>1965年</caption>
+      <title size="xl">約10‰</title>
+    </grid-item>
+  </grid>
+</card>
+
+最重要的線索是**1960年**，而不是單純看到死亡率上升，就聯想到戰爭。
+
+1958年開始的大躍進運動造成農業生產失衡及糧食短缺，引發嚴重饑荒，正好符合圖中甲處的年代與現象。
+
+## 三、四個選項逐一辨析
+
+| 選項 | 對應歷史事件 | 年代 | 判斷 |
+|---|---|---|---|
+| A | 抗美援朝、韓戰 | 1950～1953年 | ❌ |
+| B | 大躍進、嚴重饑荒 | 1958年起 | ✅ |
+| C | 文化大革命 | 1966～1976年 | ❌ |
+| D | 六四天安門事件 | 1989年 | ❌ |
+
+## 四、二選一決勝：A vs B
+
+| 比較 | 誤選A | 正解B |
+|---|---|---|
+| 事件 | 韓戰 | 大躍進 |
+| 死亡原因 | 戰爭 | 糧食短缺、饑荒 |
+| 影響對象 | 主要為戰爭相關人員 | 廣大民眾 |
+| 符合1960年 | ❌ | ✅ |
+
+**決定性差異：韓戰在1953年已經停戰，而大躍進造成的饑荒正發生於1960年前後。**
+
+可能的誤選陷阱是將死亡率偏高直接聯想到戰爭，而未核對年代及死亡原因。實際錯因仍須由孩子的作答過程確認。
+
+## 五、與第3題建立觀念連結
+
+這兩題其實在考同一個歷史事件，只是使用不同的統計資料。
+
+<card gap={2}>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    **1958年：大躍進運動**
+    <caption>人民公社、土法煉鋼</caption>
+  </box>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <box align="center">
+    農業生產受到破壞
+  </box>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} align="center">
+        <caption>第3題</caption>
+        <icon name="trending-down" color="danger" size="3xl"/>
+        **人均產量下降**
+        <title size="xl" color="danger">263 → 238</title>
+        <caption>1957～1962年</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} align="center">
+        <caption>第20題</caption>
+        <icon name="trending-up" color="danger" size="3xl"/>
+        **人口死亡率偏高**
+        <title size="xl" color="danger">約25‰</title>
+        <caption>1960年</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <box align="center">
+    **共同背景：大躍進政策失敗與嚴重饑荒**
+  </box>
+</card>
+
+孩子需要建立的不是單一題目的答案記憶，而是看到不同的統計圖表，都能辨識出背後相同的歷史事件。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">大躍進：產量降、死亡率升。</title>
+  1960年前後＋糧食不足＋死亡率偏高 → 大躍進 → B。
+</box>
+
+## 七、原題短訂正
+
+1958年中共推動大躍進運動，造成農業生產失衡、糧食短缺及嚴重饑荒，使1960年人口死亡率偏高，因此選B。
+
+---
+
+## 八、教材查證與品質稽核
+
+| 項目 | 查核結果 |
+|---|---|
+| 教材 | 114國中歷史二下第5課 |
+| 頁碼 | P.117（PDF第2頁） |
+| 教材證據 | 大躍進造成農田荒蕪、糧食不足與嚴重饑荒 |
+| 答案 | 家長答案、獨立解題及教材一致 |
+| 查證限制 | 沿用本批已核對的PDF原頁文字層；未核對世界銀行原始數據及教材原頁版面 |
+
+## 九、學習分析師｜本批錯題追蹤
+
+<card gap={3}>
+  <caption>目前累計6道歷史錯題</caption>
+  {#each [{n:"中共經濟與土地政策",v:3,q:"第3、18、20題",c:"#D97736"},{n:"東協與東約辨析",v:2,q:"第10、17題",c:"#719BB8"},{n:"冷戰與越戰陣營",v:1,q:"第16題",c:"#719BB8"}] as d}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box background="surface-tertiary" height={12} radius="full" clip>
+        <box background={d.c} width={`${d.v/6*100}%`} height={12} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+其中第3題及第20題皆未能正確辨識大躍進造成的後果，是目前值得特別關注的同觀念誤選。
+
+**教育專案主管建議：**優先建立「年代 → 政策 → 影響」三者的連結，讓孩子能從不同題幹、統計圖及歷史資料辨識相同事件。
+
+目前僅確認同觀念多次誤選，尚無訂正後再次犯錯的證據，也不能據此判定整份試卷的錯誤率。
+
+[assistant]
+## 三、四個選項逐一辨析
+
+| 選項 | 對應歷史事件 | 年代 | 判斷 |
+|---|---|---|---|
+| A | 抗美援朝、韓戰 | 1950～1953年 | ❌ |
+| B | 大躍進、嚴重饑荒 | 1958年起 | ✅ |
+| C | 文化大革命 | 1966～1976年 | ❌ |
+| D | 六四天安門事件 | 1989年 | ❌ |
+
+## 四、二選一決勝：A vs B
+
+| 比較 | 誤選A | 正解B |
+|---|---|---|
+| 事件 | 韓戰 | 大躍進 |
+| 死亡原因 | 戰爭 | 糧食短缺、饑荒 |
+| 影響對象 | 主要為戰爭相關人員 | 廣大民眾 |
+| 符合1960年 | ❌ | ✅ |
+
+**決定性差異：韓戰在1953年已經停戰，而大躍進造成的饑荒正發生於1960年前後。**
+
+可能的誤選陷阱是將死亡率偏高直接聯想到戰爭，而未核對年代及死亡原因。實際錯因仍須由孩子的作答過程確認。
+
+## 五、與第3題建立觀念連結
+
+這兩題其實在考同一個歷史事件，只是使用不同的統計資料。
+
+<card gap={2}>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    **1958年：大躍進運動**
+    <caption>人民公社、土法煉鋼</caption>
+  </box>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <box align="center">
+    農業生產受到破壞
+  </box>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} align="center">
+        <caption>第3題</caption>
+        <icon name="trending-down" color="danger" size="3xl"/>
+        **人均產量下降**
+        <title size="xl" color="danger">263 → 238</title>
+        <caption>1957～1962年</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} align="center">
+        <caption>第20題</caption>
+        <icon name="trending-up" color="danger" size="3xl"/>
+        **人口死亡率偏高**
+        <title size="xl" color="danger">約25‰</title>
+        <caption>1960年</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <box align="center">
+    **共同背景：大躍進政策失敗與嚴重饑荒**
+  </box>
+</card>
+
+孩子需要建立的不是單一題目的答案記憶，而是看到不同的統計圖表，都能辨識出背後相同的歷史事件。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">大躍進：產量降、死亡率升。</title>
+  1960年前後＋糧食不足＋死亡率偏高 → 大躍進 → B。
+</box>
+
+## 七、原題短訂正
+
+1958年中共推動大躍進運動，造成農業生產失衡、糧食短缺及嚴重饑荒，使1960年人口死亡率偏高，因此選B。
+
+---
+
+## 八、教材查證與品質稽核
+
+| 項目 | 查核結果 |
+|---|---|
+| 教材 | 114國中歷史二下第5課 |
+| 頁碼 | P.117（PDF第2頁） |
+| 教材證據 | 大躍進造成農田荒蕪、糧食不足與嚴重饑荒 |
+| 答案 | 家長答案、獨立解題及教材一致 |
+| 查證限制 | 沿用本批已核對的PDF原頁文字層；未核對世界銀行原始數據及教材原頁版面 |
+
+## 九、學習分析師｜本批錯題追蹤
+
+<card gap={3}>
+  <caption>目前累計6道歷史錯題</caption>
+  {#each [{n:"中共經濟與土地政策",v:3,q:"第3、18、20題",c:"#D97736"},{n:"東協與東約辨析",v:2,q:"第10、17題",c:"#719BB8"},{n:"冷戰與越戰陣營",v:1,q:"第16題",c:"#719BB8"}] as d}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box background="surface-tertiary" height={12} radius="full" clip>
+        <box background={d.c} width={`${d.v/6*100}%`} height={12} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+其中第3題及第20題皆未能正確辨識大躍進造成的後果，是目前值得特別關注的同觀念誤選。
+
+**教育專案主管建議：**優先建立「年代 → 政策 → 影響」三者的連結，讓孩子能從不同題幹、統計圖及歷史資料辨識相同事件。
+
+目前僅確認同觀念多次誤選，尚無訂正後再次犯錯的證據，也不能據此判定整份試卷的錯誤率。
+
+[user]
+21@錯題D → A
+
+[assistant]
+# 第21題｜歷史：文化大革命與政治口號
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">D</title>
+    改革開放
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+    文化大革命
+  </box>
+</row>
+
+## 一、原題重現
+
+1968年5月，法國發生震撼全球的學生運動，這場運動始於學生反對資本主義、美帝國主義，數以千計的學生占領大學，之後各種團體發起罷工、遊行，他們在巴黎街頭打出馬克思、列寧、毛澤東的肖像和「為人民服務」的標語，如附圖。同一時期，中國國內盛行的標語最可能是下列何者？
+
+- (A) 革命無罪，造反有理
+- (B) 人有多大膽，地有多大產
+- (C) 一面倒向蘇聯，抗美援朝
+- (D) 不搞改革開放，只有死路一條
+
+## 二、核心觀念
+
+題目有三個重要線索：
+
+| 題幹線索 | 判斷意義 |
+|---|---|
+| 1968年5月 | 正值文化大革命期間 |
+| 毛澤東肖像 | 毛澤東思想受到推崇 |
+| 同一時期 | 尋找當時中國盛行的政治口號 |
+
+1966～1976年，中國正處於文化大革命時期，毛澤東號召群眾進行革命，紅衛兵投入政治批鬥及破四舊等活動。
+
+因此，「革命無罪，造反有理」最符合當時的政治氛圍。
+
+
+
+[assistant]
+# 第21題｜歷史：文化大革命與政治口號
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">D</title>
+    改革開放
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+    文化大革命
+  </box>
+</row>
+
+## 一、原題重現
+
+1968年5月，法國發生震撼全球的學生運動，這場運動始於學生反對資本主義、美帝國主義，數以千計的學生占領大學，之後各種團體發起罷工、遊行，他們在巴黎街頭打出馬克思、列寧、毛澤東的肖像和「為人民服務」的標語，如附圖。同一時期，中國國內盛行的標語最可能是下列何者？
+
+- (A) 革命無罪，造反有理
+- (B) 人有多大膽，地有多大產
+- (C) 一面倒向蘇聯，抗美援朝
+- (D) 不搞改革開放，只有死路一條
+
+## 二、核心觀念
+
+題目有三個重要線索：
+
+| 題幹線索 | 判斷意義 |
+|---|---|
+| 1968年5月 | 正值文化大革命期間 |
+| 毛澤東肖像 | 毛澤東思想受到推崇 |
+| 同一時期 | 尋找當時中國盛行的政治口號 |
+
+1966～1976年，中國正處於文化大革命時期，毛澤東號召群眾進行革命，紅衛兵投入政治批鬥及破四舊等活動。
+
+因此，「革命無罪，造反有理」最符合當時的政治氛圍。
+
+## 三、精準圖解：政治口號與歷史年代
+
+<card gap={2}>
+  {#each [{y:"1950～1953年",t:"抗美援朝",s:"一面倒向蘇聯，抗美援朝",a:"C",icon:"shield",c:"#7894AC"},{y:"1958年起",t:"大躍進運動",s:"人有多大膽，地有多大產",a:"B",icon:"wheat",c:"#D99A42"},{y:"1966～1976年",t:"文化大革命",s:"革命無罪，造反有理",a:"A",icon:"flag",c:"#27966c"},{y:"1978年起",t:"改革開放",s:"不搞改革開放，只有死路一條",a:"D",icon:"chart-no-axes-combined",c:"#7894AC"}] as d,i}
+    <row align="center" gap={3}>
+      <box background="surface-secondary" radius="lg" size="48px" align="center" justify="center">
+        <icon name={d.icon} size="2xl" color={d.c}/>
+      </box>
+      <box flex={1} gap={1}>
+        <caption>{d.y}</caption>
+        <text weight="medium" color={i===2?"success":"default"}>{d.t}</text>
+        <text size="sm">{d.s}</text>
+        {#if i===2}
+          <text color="success" weight="medium" size="sm">← 本題1968年位於此時期</text>
+        {/if}
+      </box>
+      {#if i===2}
+        <icon name="check-circle" color="success" size="xl"/>
+      {:else}
+        <text color="secondary">({d.a})</text>
+      {/if}
+    </row>
+    {#if i!==3}
+      <divider/>
+    {/if}
+  {/each}
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 對應事件 | 判斷 |
+|---|---|---|
+| A 革命無罪，造反有理 | 文化大革命、紅衛兵 | ✅ 符合1968年 |
+| B 人有多大膽，地有多大產 | 大躍進、浮報農業產量 | ❌ |
+| C 一面倒向蘇聯，抗美援朝 | 建國初期、韓戰 | ❌ |
+| D 不搞改革開放，只有死路一條 | 鄧小平的改革開放政策 | ❌ 1978年後 |
+
+## 五、二選一決勝：D vs A
+
+| 比較 | 誤選D | 正解A |
+|---|---|---|
+| 代表人物 | 鄧小平 | 毛澤東 |
+| 政策 | 改革開放 | 文化大革命 |
+| 重點 | 經濟發展 | 政治鬥爭 |
+| 年代 | 1978年起 | 1966～1976年 |
+| 符合1968年 | ❌ | ✅ |
+
+**決定性差異：1968年仍處於文化大革命期間，改革開放尚未開始。**
+
+可能的誤選陷阱是混淆毛澤東與鄧小平的政策，或未注意題幹年代。沒有實際作答過程，暫不判定孩子的真正錯因。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">58大躍進、66文革、78改革。</title>
+  1968年 → 文化大革命 → 革命無罪，造反有理 → A
+</box>
+
+## 七、原題短訂正
+
+1968年中國正值文化大革命時期，毛澤東思想受到推崇，盛行「革命無罪，造反有理」的口號，因此選A。
+
+---
+
+## 八、教材查證與品質稽核
+
+<row align="center">
+  <icon name="book-open" color="success" size="xl"/>
+  **本題找到直接對應的課本內容**
+</row>
+
+| 查證項目 | 結果 |
+|---|---|
+| 教材 | 114國中歷史二下第5課 |
+| 頁碼 | P.118（PDF第3頁） |
+| 課文5-2 | 文化大革命及其對世界的影響 |
+| 圖2-5-6 | 革命無罪、造反有理 |
+| 圖2-5-9 | 1968年法國學運，學生高舉毛澤東肖像 |
+| 答案核對 | 家長答案、獨立解題、教材一致 |
+
+這題不僅與教材觀念一致，連1968年法國學生運動的情境也有直接對應的課本證據。
+
+查證限制：已核對PDF原頁文字層，尚未核對原頁圖像。
+
+---
+
+## 九、學習分析師｜本批累計7題
+
+<card gap={3}>
+  {#each [{n:"中共各時期政策與影響",v:4,q:"第3、18、20、21題",c:"#D97736"},{n:"東協與東約辨析",v:2,q:"第10、17題",c:"#719BB8"},{n:"冷戰與越戰陣營",v:1,q:"第16題",c:"#719BB8"}] as d}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box background="surface-tertiary" height={12} radius="full" clip>
+        <box background={d.c} width={`${d.v/7*100}%`} height={12} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+目前最值得優先補強的是**中共歷史年代、政策、口號與影響之間的連結**，占目前上傳歷史錯題的4／7（約57.1%）。
+
+這是錯題分布，不是試卷錯誤率，也尚無法證明訂正後的學習成效。建議後續利用學校原有題目驗證，不增加額外作業。
+
+[assistant]
+## 三、精準圖解：政治口號與歷史年代
+
+<card gap={2}>
+  {#each [{y:"1950～1953年",t:"抗美援朝",s:"一面倒向蘇聯，抗美援朝",a:"C",icon:"shield",c:"#7894AC"},{y:"1958年起",t:"大躍進運動",s:"人有多大膽，地有多大產",a:"B",icon:"wheat",c:"#D99A42"},{y:"1966～1976年",t:"文化大革命",s:"革命無罪，造反有理",a:"A",icon:"flag",c:"#27966c"},{y:"1978年起",t:"改革開放",s:"不搞改革開放，只有死路一條",a:"D",icon:"chart-no-axes-combined",c:"#7894AC"}] as d,i}
+    <row align="center" gap={3}>
+      <box background="surface-secondary" radius="lg" size="48px" align="center" justify="center">
+        <icon name={d.icon} size="2xl" color={d.c}/>
+      </box>
+      <box flex={1} gap={1}>
+        <caption>{d.y}</caption>
+        <text weight="medium" color={i===2?"success":"default"}>{d.t}</text>
+        <text size="sm">{d.s}</text>
+        {#if i===2}
+          <text color="success" weight="medium" size="sm">← 本題1968年位於此時期</text>
+        {/if}
+      </box>
+      {#if i===2}
+        <icon name="check-circle" color="success" size="xl"/>
+      {:else}
+        <text color="secondary">({d.a})</text>
+      {/if}
+    </row>
+    {#if i!==3}
+      <divider/>
+    {/if}
+  {/each}
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 對應事件 | 判斷 |
+|---|---|---|
+| A 革命無罪，造反有理 | 文化大革命、紅衛兵 | ✅ 符合1968年 |
+| B 人有多大膽，地有多大產 | 大躍進、浮報農業產量 | ❌ |
+| C 一面倒向蘇聯，抗美援朝 | 建國初期、韓戰 | ❌ |
+| D 不搞改革開放，只有死路一條 | 鄧小平的改革開放政策 | ❌ 1978年後 |
+
+## 五、二選一決勝：D vs A
+
+| 比較 | 誤選D | 正解A |
+|---|---|---|
+| 代表人物 | 鄧小平 | 毛澤東 |
+| 政策 | 改革開放 | 文化大革命 |
+| 重點 | 經濟發展 | 政治鬥爭 |
+| 年代 | 1978年起 | 1966～1976年 |
+| 符合1968年 | ❌ | ✅ |
+
+**決定性差異：1968年仍處於文化大革命期間，改革開放尚未開始。**
+
+可能的誤選陷阱是混淆毛澤東與鄧小平的政策，或未注意題幹年代。沒有實際作答過程，暫不判定孩子的真正錯因。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">58大躍進、66文革、78改革。</title>
+  1968年 → 文化大革命 → 革命無罪，造反有理 → A
+</box>
+
+## 七、原題短訂正
+
+1968年中國正值文化大革命時期，毛澤東思想受到推崇，盛行「革命無罪，造反有理」的口號，因此選A。
+
+---
+
+## 八、教材查證與品質稽核
+
+<row align="center">
+  <icon name="book-open" color="success" size="xl"/>
+  **本題找到直接對應的課本內容**
+</row>
+
+| 查證項目 | 結果 |
+|---|---|
+| 教材 | 114國中歷史二下第5課 |
+| 頁碼 | P.118（PDF第3頁） |
+| 課文5-2 | 文化大革命及其對世界的影響 |
+| 圖2-5-6 | 革命無罪、造反有理 |
+| 圖2-5-9 | 1968年法國學運，學生高舉毛澤東肖像 |
+| 答案核對 | 家長答案、獨立解題、教材一致 |
+
+這題不僅與教材觀念一致，連1968年法國學生運動的情境也有直接對應的課本證據。
+
+查證限制：已核對PDF原頁文字層，尚未核對原頁圖像。
+
+---
+
+## 九、學習分析師｜本批累計7題
+
+<card gap={3}>
+  {#each [{n:"中共各時期政策與影響",v:4,q:"第3、18、20、21題",c:"#D97736"},{n:"東協與東約辨析",v:2,q:"第10、17題",c:"#719BB8"},{n:"冷戰與越戰陣營",v:1,q:"第16題",c:"#719BB8"}] as d}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box background="surface-tertiary" height={12} radius="full" clip>
+        <box background={d.c} width={`${d.v/7*100}%`} height={12} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+目前最值得優先補強的是**中共歷史年代、政策、口號與影響之間的連結**，占目前上傳歷史錯題的4／7（約57.1%）。
+
+這是錯題分布，不是試卷錯誤率，也尚無法證明訂正後的學習成效。建議後續利用學校原有題目驗證，不增加額外作業。
+
+[user]
+23@錯題B → A
+[原卷附件 6]
+
+[assistant]
+# 第23題｜歷史：飲食文化與歷史背景
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">B</title>
+    法國麵包
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>家長提供正解</caption>
+    <title size="2xl" color="success">A</title>
+    午餐肉
+  </box>
+</row>
+
+## 一、原題重現
+
+飲食是了解一地文化的重要切入點，不斷受外來移民與殖民統治帶來的新飲食方式，而有所轉變，因此透過飲食傳承的歷史也變得格外重要。附表是巧巧整理出東亞數個地區飲食文化與歷史發展的表格，其中哪一食物的說明最符合史實？
+
+| 食物（選項） | 地域 | 原題歷史記憶 |
+|---|---|---|
+| A 午餐肉 | 南韓 | 韓戰爆發後，聯合國援助南韓，美軍進駐 |
+| B 法國麵包 | 越南 | 20世紀中期法國開始殖民越南 |
+| C 葡式蛋塔 | 澳門 | 鴉片戰爭後葡萄牙人以澳門為據點 |
+| D 漢堡、可樂 | 臺灣 | 國共內戰爆發後，美軍協防臺灣時傳入 |
+
+## 二、核心觀念
+
+這題並不是問「這些食物是否受到外國文化影響」，而是問**食物、地區、歷史事件與年代是否全部正確配對**。
+
+越南的法國麵包確實受到法國殖民文化影響，但選項B把法國開始殖民越南的時間寫錯了。
+
+法國於19世紀中期開始侵略越南，並非20世紀中期。
+
+
+
+[assistant]
+# 第23題｜歷史：飲食文化與歷史背景
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">B</title>
+    法國麵包
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>家長提供正解</caption>
+    <title size="2xl" color="success">A</title>
+    午餐肉
+  </box>
+</row>
+
+## 一、原題重現
+
+飲食是了解一地文化的重要切入點，不斷受外來移民與殖民統治帶來的新飲食方式，而有所轉變，因此透過飲食傳承的歷史也變得格外重要。附表是巧巧整理出東亞數個地區飲食文化與歷史發展的表格，其中哪一食物的說明最符合史實？
+
+| 食物（選項） | 地域 | 原題歷史記憶 |
+|---|---|---|
+| A 午餐肉 | 南韓 | 韓戰爆發後，聯合國援助南韓，美軍進駐 |
+| B 法國麵包 | 越南 | 20世紀中期法國開始殖民越南 |
+| C 葡式蛋塔 | 澳門 | 鴉片戰爭後葡萄牙人以澳門為據點 |
+| D 漢堡、可樂 | 臺灣 | 國共內戰爆發後，美軍協防臺灣時傳入 |
+
+## 二、核心觀念
+
+這題並不是問「這些食物是否受到外國文化影響」，而是問**食物、地區、歷史事件與年代是否全部正確配對**。
+
+越南的法國麵包確實受到法國殖民文化影響，但選項B把法國開始殖民越南的時間寫錯了。
+
+法國於19世紀中期開始侵略越南，並非20世紀中期。
+
+## 三、精準圖解：食物背後的歷史
+
+<card gap={3}>
+  <row align="center">
+    <AsyncImage query="Korean budae jjigae army stew spam luncheon meat" aspectRatio="1:1" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      <text color="success" weight="medium">A 南韓｜午餐肉</text>
+      **1950年韓戰爆發**
+      美軍帶來午餐肉、香腸等食品，後來融入韓國飲食，形成部隊鍋等料理。
+      <text color="success" size="sm">歷史背景正確</text>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <AsyncImage query="Vietnamese traditional banh mi baguette sandwich" aspectRatio="1:1" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      <text color="danger" weight="medium">B 越南｜法國麵包</text>
+      **1858年法國開始侵略越南**
+      法國飲食文化影響越南，形成越式法國麵包。
+      <text color="danger" size="sm">原題誤將19世紀寫成20世紀</text>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <AsyncImage query="Macau Portuguese egg custard tarts pastel de nata" aspectRatio="1:1" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      <text color="danger" weight="medium">C 澳門｜葡式蛋塔</text>
+      **1557年葡萄牙人獲准居留澳門**
+      葡萄牙文化長期影響澳門。
+      <text color="danger" size="sm">並非1840年鴉片戰爭後才以澳門為據點</text>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <AsyncImage query="American classic hamburger and glass of cola" aspectRatio="1:1" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      <text color="warning" weight="medium">D 臺灣｜漢堡、可樂</text>
+      **1950年韓戰爆發後**
+      美國協防臺灣，美式飲食文化逐漸傳入。
+      <text color="warning" size="sm">原題敘述存在爭議</text>
+    </box>
+  </row>
+  <caption>食物照片為觀念輔助，非歷史原始照片。歷史背景經教材及外部資料查證。</caption>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 食物與地區 | 歷史背景判斷 |
+|---|---|---|
+| A | 午餐肉、南韓 | ✅ 韓戰與美軍進駐正確 |
+| B | 法國麵包、越南 | ❌ 殖民年代錯誤 |
+| C | 葡式蛋塔、澳門 | ❌ 葡萄牙人進駐年代錯誤 |
+| D | 漢堡、可樂、臺灣 | ⚠️ 協防的直接背景為韓戰，但原句存在解讀空間 |
+
+## 五、二選一決勝：B vs A
+
+| 比較 | 誤選B | 正解A |
+|---|---|---|
+| 食物與地區 | 正確 | 正確 |
+| 外國文化影響 | 正確 | 正確 |
+| 歷史年代 | 錯誤 | 正確 |
+| 整體判斷 | ❌ | ✅ |
+
+**可能的誤選陷阱：**知道越南曾受到法國殖民統治，也知道越南有法國麵包，卻沒有進一步檢查殖民年代。
+
+素養題常將正確的知識與錯誤的年代組合在一起，形成干擾選項。只要其中一項關鍵資訊錯誤，整個選項就不能成立。
+
+目前未取得孩子的作答過程，因此以上僅為可能陷阱。
+
+## 六、歷史年代定位
+
+<card gap={2}>
+  <svg viewBox="0 0 340 224" width="100%">
+    <line x1="68" y1="22" x2="68" y2="201" stroke="#9CA3AF" strokeWidth="2"/>
+    {#each [{y:24,t:"1557",d:"葡萄牙人居留澳門",c:"#528CBF"},{y:66,t:"1840",d:"鴉片戰爭爆發",c:"#888888"},{y:108,t:"1858",d:"法國開始侵略越南",c:"#D97736"},{y:150,t:"1950",d:"韓戰爆發、美軍援助南韓",c:"#27966c"},{y:198,t:"1954",d:"越南脫離法國殖民統治",c:"#528CBF"}] as d}
+      <circle cx="68" cy={d.y} r="5" fill={d.c}/>
+      <text x="53" y={d.y+5} textAnchor="end" fontSize="14" fontWeight="bold" fill="currentColor">{d.t}</text>
+      <text x="84" y={d.y+5} fontSize="13" fill="currentColor">{d.d}</text>
+    {/each}
+  </svg>
+  <caption>依歷史事件排序，間距不代表實際相隔年數。</caption>
+</card>
+
+記住：**20世紀中期是越南脫離法國殖民統治的時期，而不是開始被殖民的時期。**
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">食物對，不代表年代也對。</title>
+  食物 → 地區 → 歷史事件 → 年代
+
+  四項都符合，才能選擇。
+</box>
+
+## 八、原題短訂正
+
+韓戰爆發後，美軍援助南韓並帶入午餐肉等食品；法國早在19世紀便開始侵略越南，因此B錯誤，依提供答案選A。
+
+---
+
+## 九、教材研究員與品質稽核員查證
+
+| 來源 | 查證結果 |
+|---|---|
+| 八下歷史 P.126 | 韓戰及美軍駐守南韓 |
+| 八下歷史 P.127 | 1954年越南脫離法國殖民統治 |
+| 七下歷史 P.131 | 美援對臺灣飲食文化的影響 |
+| 美國陸軍歷史文章 | 午餐肉與韓國部隊鍋的歷史淵源。<Cite ref="turn559324search4"/> |
+| 越南殖民史資料 | 法國於1858年開始侵略越南。<Cite ref="turn847363search1"/> |
+| 澳門歷史資料 | 葡萄牙人於16世紀開始在澳門定居。<Cite ref="turn559324search6"/> |
+
+教材已核對原頁文字層，尚未核對原頁版面。
+
+### 本題品質警示：D選項存在爭議
+
+經查國家發展委員會檔案管理局的資料，美軍協防臺灣期間確實引進可樂及美式餐飲文化。<Cite refs={["turn559324search0","turn559324search3"]}/>
+
+出題者可能是希望學生辨識美軍協防臺灣的直接背景為1950年韓戰，而非國共內戰爆發。但原句使用的是「國共內戰爆發後」，在時間先後上並不必然錯誤。
+
+因此，**A有充分史實支持，但本題唯一正解的嚴謹性仍有疑義**，不宜為了配合答案而教導孩子錯誤的歷史知識。
+
+---
+
+## 十、學習分析師｜本批累計8題
+
+<card gap={3}>
+  {#each [{n:"中共各時期政策與影響",v:4,q:"第3、18、20、21題"},{n:"東協與東約辨析",v:2,q:"第10、17題"},{n:"冷戰與越戰陣營",v:1,q:"第16題"},{n:"飲食文化與歷史年代",v:1,q:"第23題"}] as d,i}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box height={12} background="surface-tertiary" radius="full" clip={true}>
+        <box height={12} width={`${d.v/8*100}%`} background={i===0?"#D97736":"#719BB8"} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+目前這8題逐漸顯示出一個值得追蹤的共同問題：**孩子可能知道部分歷史知識，但尚未穩定地運用年代來驗證選項。**
+
+後續優先利用學校原有題目訓練年代定位及證據排除法，不增加額外作業。實際觀念掌握程度仍待驗證。
+
+[assistant]
+## 三、精準圖解：食物背後的歷史
+
+<card gap={3}>
+  <row align="center">
+    <AsyncImage query="Korean budae jjigae army stew spam luncheon meat" aspectRatio="1:1" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      <text color="success" weight="medium">A 南韓｜午餐肉</text>
+      **1950年韓戰爆發**
+      美軍帶來午餐肉、香腸等食品，後來融入韓國飲食，形成部隊鍋等料理。
+      <text color="success" size="sm">歷史背景正確</text>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <AsyncImage query="Vietnamese traditional banh mi baguette sandwich" aspectRatio="1:1" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      <text color="danger" weight="medium">B 越南｜法國麵包</text>
+      **1858年法國開始侵略越南**
+      法國飲食文化影響越南，形成越式法國麵包。
+      <text color="danger" size="sm">原題誤將19世紀寫成20世紀</text>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <AsyncImage query="Macau Portuguese egg custard tarts pastel de nata" aspectRatio="1:1" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      <text color="danger" weight="medium">C 澳門｜葡式蛋塔</text>
+      **1557年葡萄牙人獲准居留澳門**
+      葡萄牙文化長期影響澳門。
+      <text color="danger" size="sm">並非1840年鴉片戰爭後才以澳門為據點</text>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <AsyncImage query="American classic hamburger and glass of cola" aspectRatio="1:1" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      <text color="warning" weight="medium">D 臺灣｜漢堡、可樂</text>
+      **1950年韓戰爆發後**
+      美國協防臺灣，美式飲食文化逐漸傳入。
+      <text color="warning" size="sm">原題敘述存在爭議</text>
+    </box>
+  </row>
+  <caption>食物照片為觀念輔助，非歷史原始照片。歷史背景經教材及外部資料查證。</caption>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 食物與地區 | 歷史背景判斷 |
+|---|---|---|
+| A | 午餐肉、南韓 | ✅ 韓戰與美軍進駐正確 |
+| B | 法國麵包、越南 | ❌ 殖民年代錯誤 |
+| C | 葡式蛋塔、澳門 | ❌ 葡萄牙人進駐年代錯誤 |
+| D | 漢堡、可樂、臺灣 | ⚠️ 協防的直接背景為韓戰，但原句存在解讀空間 |
+
+## 五、二選一決勝：B vs A
+
+| 比較 | 誤選B | 正解A |
+|---|---|---|
+| 食物與地區 | 正確 | 正確 |
+| 外國文化影響 | 正確 | 正確 |
+| 歷史年代 | 錯誤 | 正確 |
+| 整體判斷 | ❌ | ✅ |
+
+**可能的誤選陷阱：**知道越南曾受到法國殖民統治，也知道越南有法國麵包，卻沒有進一步檢查殖民年代。
+
+素養題常將正確的知識與錯誤的年代組合在一起，形成干擾選項。只要其中一項關鍵資訊錯誤，整個選項就不能成立。
+
+目前未取得孩子的作答過程，因此以上僅為可能陷阱。
+
+## 六、歷史年代定位
+
+<card gap={2}>
+  <svg viewBox="0 0 340 224" width="100%">
+    <line x1="68" y1="22" x2="68" y2="201" stroke="#9CA3AF" strokeWidth="2"/>
+    {#each [{y:24,t:"1557",d:"葡萄牙人居留澳門",c:"#528CBF"},{y:66,t:"1840",d:"鴉片戰爭爆發",c:"#888888"},{y:108,t:"1858",d:"法國開始侵略越南",c:"#D97736"},{y:150,t:"1950",d:"韓戰爆發、美軍援助南韓",c:"#27966c"},{y:198,t:"1954",d:"越南脫離法國殖民統治",c:"#528CBF"}] as d}
+      <circle cx="68" cy={d.y} r="5" fill={d.c}/>
+      <text x="53" y={d.y+5} textAnchor="end" fontSize="14" fontWeight="bold" fill="currentColor">{d.t}</text>
+      <text x="84" y={d.y+5} fontSize="13" fill="currentColor">{d.d}</text>
+    {/each}
+  </svg>
+  <caption>依歷史事件排序，間距不代表實際相隔年數。</caption>
+</card>
+
+記住：**20世紀中期是越南脫離法國殖民統治的時期，而不是開始被殖民的時期。**
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">食物對，不代表年代也對。</title>
+  食物 → 地區 → 歷史事件 → 年代
+
+  四項都符合，才能選擇。
+</box>
+
+## 八、原題短訂正
+
+韓戰爆發後，美軍援助南韓並帶入午餐肉等食品；法國早在19世紀便開始侵略越南，因此B錯誤，依提供答案選A。
+
+---
+
+## 九、教材研究員與品質稽核員查證
+
+| 來源 | 查證結果 |
+|---|---|
+| 八下歷史 P.126 | 韓戰及美軍駐守南韓 |
+| 八下歷史 P.127 | 1954年越南脫離法國殖民統治 |
+| 七下歷史 P.131 | 美援對臺灣飲食文化的影響 |
+| 美國陸軍歷史文章 | 午餐肉與韓國部隊鍋的歷史淵源。<Cite ref="turn559324search4"/> |
+| 越南殖民史資料 | 法國於1858年開始侵略越南。<Cite ref="turn847363search1"/> |
+| 澳門歷史資料 | 葡萄牙人於16世紀開始在澳門定居。<Cite ref="turn559324search6"/> |
+
+教材已核對原頁文字層，尚未核對原頁版面。
+
+### 本題品質警示：D選項存在爭議
+
+經查國家發展委員會檔案管理局的資料，美軍協防臺灣期間確實引進可樂及美式餐飲文化。<Cite refs={["turn559324search0","turn559324search3"]}/>
+
+出題者可能是希望學生辨識美軍協防臺灣的直接背景為1950年韓戰，而非國共內戰爆發。但原句使用的是「國共內戰爆發後」，在時間先後上並不必然錯誤。
+
+因此，**A有充分史實支持，但本題唯一正解的嚴謹性仍有疑義**，不宜為了配合答案而教導孩子錯誤的歷史知識。
+
+---
+
+## 十、學習分析師｜本批累計8題
+
+<card gap={3}>
+  {#each [{n:"中共各時期政策與影響",v:4,q:"第3、18、20、21題"},{n:"東協與東約辨析",v:2,q:"第10、17題"},{n:"冷戰與越戰陣營",v:1,q:"第16題"},{n:"飲食文化與歷史年代",v:1,q:"第23題"}] as d,i}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box height={12} background="surface-tertiary" radius="full" clip={true}>
+        <box height={12} width={`${d.v/8*100}%`} background={i===0?"#D97736":"#719BB8"} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+目前這8題逐漸顯示出一個值得追蹤的共同問題：**孩子可能知道部分歷史知識，但尚未穩定地運用年代來驗證選項。**
+
+後續優先利用學校原有題目訓練年代定位及證據排除法，不增加額外作業。實際觀念掌握程度仍待驗證。
+
+[user]
+26@錯題C → A
+[原卷附件 7]
+
+[assistant]
+# 第26題｜歷史：越戰與韓戰的地圖判讀
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">C</title>
+    丙：朝鮮半島
+    韓戰
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+    甲：越南
+    越戰
+  </box>
+</row>
+
+## 一、原題重現
+
+一個國家如何記憶過去的戰爭，是國家靈魂的起源。這場戰爭因其爆發地點而得名，而這塊土地上的人們卻有人稱之為美國戰爭，認為該戰爭是美國在擴張勢力；對於美國而言，這場戰爭是數以萬計的美國軍人所堆疊，記憶中往往遺忘了當地人，而更記得共產敵人的存在與反戰的聲浪。根據上文內容判斷，該戰爭的發生地點最可能是附圖中何處？
+
+(A) 甲　(B) 乙　(C) 丙　(D) 丁
+
+## 二、核心觀念
+
+這題同時考查歷史事件辨識與地圖定位。
+
+| 題幹線索 | 判斷方向 |
+|---|---|
+| 當地人稱為「美國戰爭」 | 越南對越戰的稱呼之一 |
+| 美國與共產勢力對抗 | 冷戰背景下的區域戰爭 |
+| 美國國內反戰聲浪 | 越戰的重要歷史特色 |
+
+韓戰和越戰都有美國介入，也都有共產與反共陣營的對抗，因此不能單靠「美國」與「共產敵人」判斷。
+
+真正具有辨識力的是**「美國戰爭」及「反戰的聲浪」**。
+
+
+
+[assistant]
+# 第26題｜歷史：越戰與韓戰的地圖判讀
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">C</title>
+    丙：朝鮮半島
+    韓戰
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+    甲：越南
+    越戰
+  </box>
+</row>
+
+## 一、原題重現
+
+一個國家如何記憶過去的戰爭，是國家靈魂的起源。這場戰爭因其爆發地點而得名，而這塊土地上的人們卻有人稱之為美國戰爭，認為該戰爭是美國在擴張勢力；對於美國而言，這場戰爭是數以萬計的美國軍人所堆疊，記憶中往往遺忘了當地人，而更記得共產敵人的存在與反戰的聲浪。根據上文內容判斷，該戰爭的發生地點最可能是附圖中何處？
+
+(A) 甲　(B) 乙　(C) 丙　(D) 丁
+
+## 二、核心觀念
+
+這題同時考查歷史事件辨識與地圖定位。
+
+| 題幹線索 | 判斷方向 |
+|---|---|
+| 當地人稱為「美國戰爭」 | 越南對越戰的稱呼之一 |
+| 美國與共產勢力對抗 | 冷戰背景下的區域戰爭 |
+| 美國國內反戰聲浪 | 越戰的重要歷史特色 |
+
+韓戰和越戰都有美國介入，也都有共產與反共陣營的對抗，因此不能單靠「美國」與「共產敵人」判斷。
+
+真正具有辨識力的是**「美國戰爭」及「反戰的聲浪」**。
+
+## 三、精準圖解：原題地圖定位
+
+<card gap={2}>
+  ![第26題原題地圖](sandbox:/mnt/data/history26_map.png)
+  <caption>直接裁切原題地圖，保留原始位置及甲乙丙丁標示。</caption>
+  <grid columns={2}>
+    <grid-item>
+      <text color="success" weight="medium">甲：越南一帶 ✓</text>
+      <caption>越戰</caption>
+    </grid-item>
+    <grid-item>
+      **乙：臺灣**
+      <caption>臺海局勢</caption>
+    </grid-item>
+    <grid-item>
+      <text color="danger" weight="medium">丙：朝鮮半島 ✗</text>
+      <caption>韓戰</caption>
+    </grid-item>
+    <grid-item>
+      **丁：日本**
+      <caption>戰後美軍駐日</caption>
+    </grid-item>
+  </grid>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 地理位置 | 判斷 |
+|---|---|---|
+| A 甲 | 越南一帶 | ✅ 符合越戰及美國反戰運動 |
+| B 乙 | 臺灣 | ❌ 不符合題述戰爭 |
+| C 丙 | 朝鮮半島 | ❌ 韓戰，非本題所指 |
+| D 丁 | 日本 | ❌ 不符合題述戰爭 |
+
+## 五、二選一決勝：韓戰 vs 越戰
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box gap={1}>
+        <text color="danger" weight="medium">C 韓戰</text>
+        <svg viewBox="0 0 150 177" width="100%">
+          <path d="M66 9 L90 17 L110 9 L127 28 L105 45 L94 67 L102 88 L58 88 L48 71 L59 49 L38 31Z" fill="#C65D59" fillOpacity=".8" stroke="#A34743"/>
+          <path d="M58 88 L102 88 L111 110 L118 128 L100 145 L83 161 L57 145 L67 132 L53 115Z" fill="#528CBF" fillOpacity=".85" stroke="#386B98"/>
+          <ellipse cx="76" cy="170" rx="12" ry="3.5" fill="#528CBF"/>
+          <line x1="19" y1="88" x2="132" y2="88" stroke="currentColor" strokeDasharray="4 3"/>
+          <text x="79" y="52" fontSize="14" fontWeight="bold" textAnchor="middle" fill="white">北韓</text>
+          <text x="85" y="126" fontSize="14" fontWeight="bold" textAnchor="middle" fill="white">南韓</text>
+          <text x="21" y="81" fontSize="10" fill="currentColor">38°N</text>
+        </svg>
+        <caption>1950～1953年</caption>
+        **聯合國軍、抗美援朝**
+        結果：南北仍分裂
+      </box>
+    </grid-item>
+    <grid-item>
+      <box gap={1}>
+        <text color="success" weight="medium">A 越戰</text>
+        <svg viewBox="0 0 150 177" width="100%">
+          <path d="M38 16 L62 7 L83 15 L100 13 L105 34 L82 47 L64 52 L71 68 L83 84 L70 88 L56 68 L47 50 L28 31Z" fill="#C65D59" fillOpacity=".8" stroke="#A34743"/>
+          <path d="M70 88 L83 84 L96 103 L110 121 L111 142 L91 157 L68 169 L55 155 L72 145 L87 133 L84 113Z" fill="#528CBF" fillOpacity=".85" stroke="#386B98"/>
+          <line x1="22" y1="88" x2="131" y2="88" stroke="currentColor" strokeDasharray="4 3"/>
+          <text x="66" y="34" fontSize="14" fontWeight="bold" textAnchor="middle" fill="white">北越</text>
+          <text x="93" y="141" fontSize="14" fontWeight="bold" textAnchor="middle" fill="white">南越</text>
+          <text x="22" y="81" fontSize="10" fill="currentColor">17°N</text>
+        </svg>
+        <caption>1973年美國撤軍</caption>
+        **橙劑、美國反戰運動**
+        結果：1975年北越統一
+      </box>
+    </grid-item>
+  </grid>
+  <caption>南北分區概念示意圖，非精確國界或停戰線地圖。紅色代表共產陣營，藍色代表反共陣營。</caption>
+</card>
+
+| 比較 | 韓戰 | 越戰 |
+|---|---|---|
+| 美國支持 | 南韓 | 南越 |
+| 中蘇支持 | 北韓 | 北越 |
+| 分界線 | 北緯38度附近 | 北緯17度附近 |
+| 特色 | 聯合國軍、抗美援朝 | 橙劑、大規模反戰運動 |
+| 戰爭結果 | 分裂 | 統一 |
+
+**可能的誤選陷阱：**兩場戰爭都是冷戰時期的區域戰爭，孩子可能混淆兩者的歷史特色或地理位置。目前尚無作答過程，不能確定是哪一項觀念出錯。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">韓戰停戰，越戰統一。</title>
+  美國戰爭＋反戰運動 → 越戰 → 找到越南 → 甲（A）。
+</box>
+
+## 七、原題短訂正
+
+越戰在越南亦被稱為「美國戰爭」，美國國內曾出現大規模反戰運動，因此戰爭地點為甲處越南，選A。
+
+---
+
+## 八、教材查證與品質稽核
+
+| 來源 | 查證內容 |
+|---|---|
+| 八下歷史 P.126 | 韓戰背景及南北韓分界 |
+| 八下歷史 P.127 | 越戰、美國反戰聲浪及撤軍 |
+| 美國國務院歷史資料 | 越戰期間的反戰運動。<Cite ref="turn612565search0"/> |
+| 歷史研究文獻 | 越南將越戰稱為美國戰爭。<Cite refs={["turn953491search1","turn953491search3"]}/> |
+
+沿用本批已核對的教材原頁文字層，並完成外部史實查證及原題地圖定位；教材原頁版面尚未核對。
+
+## 九、學習分析師｜本批累計9題
+
+<card gap={3}>
+  {#each [{n:"中共各時期政策與影響",v:4,q:"第3、18、20、21題"},{n:"東協與東約辨析",v:2,q:"第10、17題"},{n:"冷戰、韓戰與越戰",v:2,q:"第16、26題"},{n:"飲食文化與歷史年代",v:1,q:"第23題"}] as d,i}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box height={12} background="surface-tertiary" radius="full" clip={true}>
+        <box height={12} width={`${d.v/9*100}%`} background={i===0?"#D97736":"#719BB8"} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+本批另一項值得追蹤的觀念是韓戰與越戰的異同比較。第16題涉及越戰的敵我陣營，第26題涉及越戰的歷史特色與地理位置。
+
+**建議優先建立歷史事件的「年代、地點、陣營、特色、結果」五項連結**，而非只背誦單一歷史名詞。仍以學校原有題目進行後續驗證，不增加額外作業。
+
+[assistant]
+## 三、精準圖解：原題地圖定位
+
+<card gap={2}>
+  ![第26題原題地圖](sandbox:/mnt/data/history26_map.png)
+  <caption>直接裁切原題地圖，保留原始位置及甲乙丙丁標示。</caption>
+  <grid columns={2}>
+    <grid-item>
+      <text color="success" weight="medium">甲：越南一帶 ✓</text>
+      <caption>越戰</caption>
+    </grid-item>
+    <grid-item>
+      **乙：臺灣**
+      <caption>臺海局勢</caption>
+    </grid-item>
+    <grid-item>
+      <text color="danger" weight="medium">丙：朝鮮半島 ✗</text>
+      <caption>韓戰</caption>
+    </grid-item>
+    <grid-item>
+      **丁：日本**
+      <caption>戰後美軍駐日</caption>
+    </grid-item>
+  </grid>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 地理位置 | 判斷 |
+|---|---|---|
+| A 甲 | 越南一帶 | ✅ 符合越戰及美國反戰運動 |
+| B 乙 | 臺灣 | ❌ 不符合題述戰爭 |
+| C 丙 | 朝鮮半島 | ❌ 韓戰，非本題所指 |
+| D 丁 | 日本 | ❌ 不符合題述戰爭 |
+
+## 五、二選一決勝：韓戰 vs 越戰
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box gap={1}>
+        <text color="danger" weight="medium">C 韓戰</text>
+        <svg viewBox="0 0 150 177" width="100%">
+          <path d="M66 9 L90 17 L110 9 L127 28 L105 45 L94 67 L102 88 L58 88 L48 71 L59 49 L38 31Z" fill="#C65D59" fillOpacity=".8" stroke="#A34743"/>
+          <path d="M58 88 L102 88 L111 110 L118 128 L100 145 L83 161 L57 145 L67 132 L53 115Z" fill="#528CBF" fillOpacity=".85" stroke="#386B98"/>
+          <ellipse cx="76" cy="170" rx="12" ry="3.5" fill="#528CBF"/>
+          <line x1="19" y1="88" x2="132" y2="88" stroke="currentColor" strokeDasharray="4 3"/>
+          <text x="79" y="52" fontSize="14" fontWeight="bold" textAnchor="middle" fill="white">北韓</text>
+          <text x="85" y="126" fontSize="14" fontWeight="bold" textAnchor="middle" fill="white">南韓</text>
+          <text x="21" y="81" fontSize="10" fill="currentColor">38°N</text>
+        </svg>
+        <caption>1950～1953年</caption>
+        **聯合國軍、抗美援朝**
+        結果：南北仍分裂
+      </box>
+    </grid-item>
+    <grid-item>
+      <box gap={1}>
+        <text color="success" weight="medium">A 越戰</text>
+        <svg viewBox="0 0 150 177" width="100%">
+          <path d="M38 16 L62 7 L83 15 L100 13 L105 34 L82 47 L64 52 L71 68 L83 84 L70 88 L56 68 L47 50 L28 31Z" fill="#C65D59" fillOpacity=".8" stroke="#A34743"/>
+          <path d="M70 88 L83 84 L96 103 L110 121 L111 142 L91 157 L68 169 L55 155 L72 145 L87 133 L84 113Z" fill="#528CBF" fillOpacity=".85" stroke="#386B98"/>
+          <line x1="22" y1="88" x2="131" y2="88" stroke="currentColor" strokeDasharray="4 3"/>
+          <text x="66" y="34" fontSize="14" fontWeight="bold" textAnchor="middle" fill="white">北越</text>
+          <text x="93" y="141" fontSize="14" fontWeight="bold" textAnchor="middle" fill="white">南越</text>
+          <text x="22" y="81" fontSize="10" fill="currentColor">17°N</text>
+        </svg>
+        <caption>1973年美國撤軍</caption>
+        **橙劑、美國反戰運動**
+        結果：1975年北越統一
+      </box>
+    </grid-item>
+  </grid>
+  <caption>南北分區概念示意圖，非精確國界或停戰線地圖。紅色代表共產陣營，藍色代表反共陣營。</caption>
+</card>
+
+| 比較 | 韓戰 | 越戰 |
+|---|---|---|
+| 美國支持 | 南韓 | 南越 |
+| 中蘇支持 | 北韓 | 北越 |
+| 分界線 | 北緯38度附近 | 北緯17度附近 |
+| 特色 | 聯合國軍、抗美援朝 | 橙劑、大規模反戰運動 |
+| 戰爭結果 | 分裂 | 統一 |
+
+**可能的誤選陷阱：**兩場戰爭都是冷戰時期的區域戰爭，孩子可能混淆兩者的歷史特色或地理位置。目前尚無作答過程，不能確定是哪一項觀念出錯。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">韓戰停戰，越戰統一。</title>
+  美國戰爭＋反戰運動 → 越戰 → 找到越南 → 甲（A）。
+</box>
+
+## 七、原題短訂正
+
+越戰在越南亦被稱為「美國戰爭」，美國國內曾出現大規模反戰運動，因此戰爭地點為甲處越南，選A。
+
+---
+
+## 八、教材查證與品質稽核
+
+| 來源 | 查證內容 |
+|---|---|
+| 八下歷史 P.126 | 韓戰背景及南北韓分界 |
+| 八下歷史 P.127 | 越戰、美國反戰聲浪及撤軍 |
+| 美國國務院歷史資料 | 越戰期間的反戰運動。<Cite ref="turn612565search0"/> |
+| 歷史研究文獻 | 越南將越戰稱為美國戰爭。<Cite refs={["turn953491search1","turn953491search3"]}/> |
+
+沿用本批已核對的教材原頁文字層，並完成外部史實查證及原題地圖定位；教材原頁版面尚未核對。
+
+## 九、學習分析師｜本批累計9題
+
+<card gap={3}>
+  {#each [{n:"中共各時期政策與影響",v:4,q:"第3、18、20、21題"},{n:"東協與東約辨析",v:2,q:"第10、17題"},{n:"冷戰、韓戰與越戰",v:2,q:"第16、26題"},{n:"飲食文化與歷史年代",v:1,q:"第23題"}] as d,i}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box height={12} background="surface-tertiary" radius="full" clip={true}>
+        <box height={12} width={`${d.v/9*100}%`} background={i===0?"#D97736":"#719BB8"} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+本批另一項值得追蹤的觀念是韓戰與越戰的異同比較。第16題涉及越戰的敵我陣營，第26題涉及越戰的歷史特色與地理位置。
+
+**建議優先建立歷史事件的「年代、地點、陣營、特色、結果」五項連結**，而非只背誦單一歷史名詞。仍以學校原有題目進行後續驗證，不增加額外作業。
+
+[user]
+4@錯題C → D
+[原卷附件 8]
+
+[assistant]
+# 第4題｜國文：閱讀理解與主旨判斷
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">C</title>
+    大膽創新改革
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+    多元意見、公共利益
+  </box>
+</row>
+
+## 一、原題重現
+
+廣告大師李奧．貝納曾說過：「一個公司，如果員工都不敢開口說話，發出不同聲音，或大膽表達創見，這個公司大概離關門不遠了。」他同時強調：「我們製作產品銷售的廣告，但請記住，廣告負有廣泛的社會責任。」根據以上內容，下列何者最符合李奧．貝納創立廣告公司的理念？
+
+- (A) 掌握市場動態，廣告訴求打動人心
+- (B) 服務客戶至上，營造企業優質形象
+- (C) 大膽創新改革，引領經濟發展趨勢
+- (D) 尊重多元意見，重視社會公共利益
+
+## 二、精準圖解：找出兩段話的共同答案
+
+<card gap={3}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box align="center" gap={2}>
+        <svg viewBox="0 0 160 117" width="100%">
+          <rect x="6" y="4" width="68" height="40" rx="9" fill="#80B6DE" fillOpacity=".3" stroke="#6196BC"/>
+          <path d="M23 43 L26 55 L39 43" fill="#80B6DE" stroke="#6196BC"/>
+          <rect x="86" y="4" width="68" height="40" rx="9" fill="#E6BD73" fillOpacity=".3" stroke="#C49A55"/>
+          <path d="M117 43 L130 55 L134 43" fill="#E6BD73" stroke="#C49A55"/>
+          <text x="40" y="28" fontSize="12" fill="currentColor" textAnchor="middle">我的想法</text>
+          <text x="120" y="28" fontSize="12" fill="currentColor" textAnchor="middle">不同意見</text>
+          {#each [35,80,125] as x,i}
+            <circle cx={x} cy="70" r="12" fill="#E1B18B"/>
+            <path d={`M${x-18} 109 Q${x-18} 84 ${x} 84 Q${x+18} 84 ${x+18} 109Z`} fill={["#6596B9","#77A989","#D49D61"][i]}/>
+          {/each}
+        </svg>
+        **第一段話**
+        鼓勵員工發出不同聲音、大膽表達創見
+        <icon name="arrow-down" color="secondary" size="lg"/>
+        <text color="success" weight="medium">尊重多元意見</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={2}>
+        <svg viewBox="0 0 160 117" width="100%">
+          <rect x="28" y="4" width="104" height="61" rx="5" fill="#A0C9B4" fillOpacity=".35" stroke="#6CA68D"/>
+          <path d="M47 53 V18 H113 V53Z" fill="#79AA92" fillOpacity=".5"/>
+          <path d="M80 49 C53 32 65 19 80 28 C95 19 107 32 80 49" fill="#D77D72"/>
+          <path d="M80 65 V76 M60 76 H100" stroke="#80958A" strokeWidth="3"/>
+          {#each [25,62,99,136] as x,i}
+            <circle cx={x} cy="87" r="9" fill="#E1B18B"/>
+            <path d={`M${x-13} 117 Q${x-13} 98 ${x} 98 Q${x+13} 98 ${x+13} 117Z`} fill={["#6596B9","#77A989","#D49D61","#A28BB5"][i]}/>
+          {/each}
+        </svg>
+        **第二段話**
+        廣告不只銷售產品，也負有社會責任
+        <icon name="arrow-down" color="secondary" size="lg"/>
+        <text color="success" weight="medium">重視社會公共利益</text>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <box align="center" gap={1}>
+    **兩段主旨都必須符合**
+    <icon name="arrow-down" color="secondary" size="lg"/>
+    <title size="lg" color="success">D 尊重多元意見，重視社會公共利益</title>
+  </box>
+</card>
+
+
+
+[assistant]
+# 第4題｜國文：閱讀理解與主旨判斷
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">C</title>
+    大膽創新改革
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+    多元意見、公共利益
+  </box>
+</row>
+
+## 一、原題重現
+
+廣告大師李奧．貝納曾說過：「一個公司，如果員工都不敢開口說話，發出不同聲音，或大膽表達創見，這個公司大概離關門不遠了。」他同時強調：「我們製作產品銷售的廣告，但請記住，廣告負有廣泛的社會責任。」根據以上內容，下列何者最符合李奧．貝納創立廣告公司的理念？
+
+- (A) 掌握市場動態，廣告訴求打動人心
+- (B) 服務客戶至上，營造企業優質形象
+- (C) 大膽創新改革，引領經濟發展趨勢
+- (D) 尊重多元意見，重視社會公共利益
+
+## 二、精準圖解：找出兩段話的共同答案
+
+<card gap={3}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box align="center" gap={2}>
+        <svg viewBox="0 0 160 117" width="100%">
+          <rect x="6" y="4" width="68" height="40" rx="9" fill="#80B6DE" fillOpacity=".3" stroke="#6196BC"/>
+          <path d="M23 43 L26 55 L39 43" fill="#80B6DE" stroke="#6196BC"/>
+          <rect x="86" y="4" width="68" height="40" rx="9" fill="#E6BD73" fillOpacity=".3" stroke="#C49A55"/>
+          <path d="M117 43 L130 55 L134 43" fill="#E6BD73" stroke="#C49A55"/>
+          <text x="40" y="28" fontSize="12" fill="currentColor" textAnchor="middle">我的想法</text>
+          <text x="120" y="28" fontSize="12" fill="currentColor" textAnchor="middle">不同意見</text>
+          {#each [35,80,125] as x,i}
+            <circle cx={x} cy="70" r="12" fill="#E1B18B"/>
+            <path d={`M${x-18} 109 Q${x-18} 84 ${x} 84 Q${x+18} 84 ${x+18} 109Z`} fill={["#6596B9","#77A989","#D49D61"][i]}/>
+          {/each}
+        </svg>
+        **第一段話**
+        鼓勵員工發出不同聲音、大膽表達創見
+        <icon name="arrow-down" color="secondary" size="lg"/>
+        <text color="success" weight="medium">尊重多元意見</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={2}>
+        <svg viewBox="0 0 160 117" width="100%">
+          <rect x="28" y="4" width="104" height="61" rx="5" fill="#A0C9B4" fillOpacity=".35" stroke="#6CA68D"/>
+          <path d="M47 53 V18 H113 V53Z" fill="#79AA92" fillOpacity=".5"/>
+          <path d="M80 49 C53 32 65 19 80 28 C95 19 107 32 80 49" fill="#D77D72"/>
+          <path d="M80 65 V76 M60 76 H100" stroke="#80958A" strokeWidth="3"/>
+          {#each [25,62,99,136] as x,i}
+            <circle cx={x} cy="87" r="9" fill="#E1B18B"/>
+            <path d={`M${x-13} 117 Q${x-13} 98 ${x} 98 Q${x+13} 98 ${x+13} 117Z`} fill={["#6596B9","#77A989","#D49D61","#A28BB5"][i]}/>
+          {/each}
+        </svg>
+        **第二段話**
+        廣告不只銷售產品，也負有社會責任
+        <icon name="arrow-down" color="secondary" size="lg"/>
+        <text color="success" weight="medium">重視社會公共利益</text>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <box align="center" gap={1}>
+    **兩段主旨都必須符合**
+    <icon name="arrow-down" color="secondary" size="lg"/>
+    <title size="lg" color="success">D 尊重多元意見，重視社會公共利益</title>
+  </box>
+</card>
+
+## 三、四個選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | ❌ | 文章並未強調掌握市場動態。 |
+| B | ❌ | 文章並未強調客戶至上或企業形象。 |
+| C | ❌ | 創新符合部分文意，但引領經濟發展並未提及。 |
+| D | ✅ | 完整涵蓋兩段話的核心理念。 |
+
+## 四、二選一決勝：C vs D
+
+| 原文證據 | 誤選C | 正解D |
+|---|---|---|
+| 發出不同聲音、大膽表達創見 | 部分符合 | 符合 |
+| 廣告負有廣泛的社會責任 | 不符合 | 符合 |
+| 完整涵蓋文意 | ❌ | ✅ |
+
+**可能的誤選陷阱：**看到原文的「大膽表達創見」，便選擇有「大膽創新」的C，卻忽略後半段的社會責任。
+
+這屬於閱讀理解常見的「局部符合，整體不符」干擾選項。尚未取得孩子的作答過程，因此不能確定實際錯因。
+
+## 五、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">前半句對，不代表整個選項對。</title>
+  {#each ["找出第一段主旨","找出第二段主旨","確認選項是否同時符合"] as s,i}
+    <row align="center">
+      <icon name="check-circle" color="success"/>
+      {s}
+    </row>
+  {/each}
+</box>
+
+## 六、原題短訂正
+
+文章同時強調尊重員工的不同意見，以及廣告應負有社會責任，因此選D。
+
+<caption>品質稽核：原題、選項、答案及圖解對應關係已核對。本題為閱讀理解，直接以原文作為證據，不需額外查找課本。觀念掌握程度待驗證。</caption>
+
+---
+
+# PM-01｜歷史批次成果摘要
+
+因本次已轉入國文試卷，先將前面的歷史9題視為一批結算。
+
+<grid columns={3}>
+  <grid-item>
+    <card gap={1}>
+      <caption>接收題數</caption>
+      <title size="2xl" tabularNums={true}>9</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>解析完成</caption>
+      <title size="2xl" color="success" tabularNums={true}>9</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>題目疑義</caption>
+      <title size="2xl" color="warning" tabularNums={true}>2</title>
+    </card>
+  </grid-item>
+</grid>
+
+<caption>2026/12/10｜歷史複習講義｜單元10：共黨政權在中國與當代東亞的局勢</caption>
+
+<card gap={3}>
+  **歷史錯題觀念分布**
+  {#each [{n:"中共政策與歷史年代",v:4,q:"3、18、20、21"},{n:"東約與東協",v:2,q:"10、17"},{n:"韓戰與越戰",v:2,q:"16、26"},{n:"飲食文化與殖民歷史",v:1,q:"23"}] as d,i}
+    <box gap={1}>
+      <row>
+        {d.n}
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box background="surface-tertiary" height={12} radius="full" clip>
+        <box background={i===0?"#D97736":"#719BB8"} width={`${d.v/9*100}%`} height={12} radius="full"/>
+      </box>
+      <caption>第{d.q}題</caption>
+    </box>
+  {/each}
+</card>
+
+| 管理項目 | 成果 |
+|---|---|
+| 首次作答與正解 | 依家長提供紀錄 |
+| 教材證據 | 八下歷史P.116～118、126～130；七下歷史P.131 |
+| 教學解析 | 9題完成 |
+| 答案驗收 | 7題無已知答案疑義 |
+| 待核 | 第18題法令年代、第23題D選項疑義 |
+| 完整品質驗收 | 尚未完成全部原頁版面及圖解複核 |
+| 學習成效 | 尚無補救後獨立作答證據 |
+| 實際耗時 | 無紀錄 |
+
+**教育專案主管本批優先策略：歷史年代排除法。**
+
+孩子需要逐漸養成先確認年代、再對應事件、最後檢查選項的習慣。這項能力可以同時應用於中共政策、國際組織及冷戰歷史題目。
+
+維持 @錯題 v2.1，不增加額外作業、不變更技能版本。後續以學校原有試題檢驗改善情形。
+
+[assistant]
+## 三、四個選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | ❌ | 文章並未強調掌握市場動態。 |
+| B | ❌ | 文章並未強調客戶至上或企業形象。 |
+| C | ❌ | 創新符合部分文意，但引領經濟發展並未提及。 |
+| D | ✅ | 完整涵蓋兩段話的核心理念。 |
+
+## 四、二選一決勝：C vs D
+
+| 原文證據 | 誤選C | 正解D |
+|---|---|---|
+| 發出不同聲音、大膽表達創見 | 部分符合 | 符合 |
+| 廣告負有廣泛的社會責任 | 不符合 | 符合 |
+| 完整涵蓋文意 | ❌ | ✅ |
+
+**可能的誤選陷阱：**看到原文的「大膽表達創見」，便選擇有「大膽創新」的C，卻忽略後半段的社會責任。
+
+這屬於閱讀理解常見的「局部符合，整體不符」干擾選項。尚未取得孩子的作答過程，因此不能確定實際錯因。
+
+## 五、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">前半句對，不代表整個選項對。</title>
+  {#each ["找出第一段主旨","找出第二段主旨","確認選項是否同時符合"] as s,i}
+    <row align="center">
+      <icon name="check-circle" color="success"/>
+      {s}
+    </row>
+  {/each}
+</box>
+
+## 六、原題短訂正
+
+文章同時強調尊重員工的不同意見，以及廣告應負有社會責任，因此選D。
+
+<caption>品質稽核：原題、選項、答案及圖解對應關係已核對。本題為閱讀理解，直接以原文作為證據，不需額外查找課本。觀念掌握程度待驗證。</caption>
+
+---
+
+# PM-01｜歷史批次成果摘要
+
+因本次已轉入國文試卷，先將前面的歷史9題視為一批結算。
+
+<grid columns={3}>
+  <grid-item>
+    <card gap={1}>
+      <caption>接收題數</caption>
+      <title size="2xl" tabularNums={true}>9</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>解析完成</caption>
+      <title size="2xl" color="success" tabularNums={true}>9</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>題目疑義</caption>
+      <title size="2xl" color="warning" tabularNums={true}>2</title>
+    </card>
+  </grid-item>
+</grid>
+
+<caption>2026/12/10｜歷史複習講義｜單元10：共黨政權在中國與當代東亞的局勢</caption>
+
+<card gap={3}>
+  **歷史錯題觀念分布**
+  {#each [{n:"中共政策與歷史年代",v:4,q:"3、18、20、21"},{n:"東約與東協",v:2,q:"10、17"},{n:"韓戰與越戰",v:2,q:"16、26"},{n:"飲食文化與殖民歷史",v:1,q:"23"}] as d,i}
+    <box gap={1}>
+      <row>
+        {d.n}
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box background="surface-tertiary" height={12} radius="full" clip>
+        <box background={i===0?"#D97736":"#719BB8"} width={`${d.v/9*100}%`} height={12} radius="full"/>
+      </box>
+      <caption>第{d.q}題</caption>
+    </box>
+  {/each}
+</card>
+
+| 管理項目 | 成果 |
+|---|---|
+| 首次作答與正解 | 依家長提供紀錄 |
+| 教材證據 | 八下歷史P.116～118、126～130；七下歷史P.131 |
+| 教學解析 | 9題完成 |
+| 答案驗收 | 7題無已知答案疑義 |
+| 待核 | 第18題法令年代、第23題D選項疑義 |
+| 完整品質驗收 | 尚未完成全部原頁版面及圖解複核 |
+| 學習成效 | 尚無補救後獨立作答證據 |
+| 實際耗時 | 無紀錄 |
+
+**教育專案主管本批優先策略：歷史年代排除法。**
+
+孩子需要逐漸養成先確認年代、再對應事件、最後檢查選項的習慣。這項能力可以同時應用於中共政策、國際組織及冷戰歷史題目。
+
+維持 @錯題 v2.1，不增加額外作業、不變更技能版本。後續以學校原有試題檢驗改善情形。
+
+[user]
+6@錯題A → D
+[原卷附件 9]
+
+[assistant]
+# 第6題｜國文：文章主旨與譬喻理解
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">A</title>
+    黑暗過後必有陽光
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+    寫作根植於現實生活
+  </box>
+</row>
+
+## 一、原題重現
+
+「向文學的深處擺渡之前，須先向生活的深處擺渡。寫作要從非寫作處來，文學要從非文學處來。非寫作處、非文學處便是——充滿陽光與暗影、混合花香與腥臭、交織淚光與笑痕、錯綜幸福溫暖與悲慘荒涼的人間現實，以及生活——這泥濘難行、充滿各式腐植質的沃土！」
+
+根據上文內容，關於文學寫作，下列何者最接近這段文字所傳達的觀點？
+
+- (A) 文學一如生活，黑暗與淚水之後必有陽光與歡笑
+- (B) 生活愈是晦暗悲苦，創作愈是能夠引發人心共鳴
+- (C) 生活的瑣務難登大雅之堂，實不宜納為寫作題材
+- (D) 寫作必須根植於現實生活，才能豐富文學的生命
+
+## 二、核心觀念
+
+作者將「生活」比喻成沃土，意思是無論快樂、悲傷、幸福或痛苦，都能成為文學創作的養分。
+
+| 原文 | 深層含義 |
+|---|---|
+| 向生活的深處擺渡 | 深入體驗、觀察生活 |
+| 陽光與暗影 | 人生的順境與逆境 |
+| 花香與腥臭 | 生活中的美好與醜陋 |
+| 淚光與笑痕 | 悲傷與喜悅 |
+| 充滿腐植質的沃土 | 豐富的寫作素材與養分 |
+
+## 三、精準圖解：生活是文學的沃土
+
+<card gap={2}>
+  <svg viewBox="0 0 340 306" width="100%">
+    <rect x="0" y="0" width="340" height="198" rx="10" fill="#E2EFEA"/>
+    <path d="M0 187 Q90 173 170 188 T340 187 V306 H0Z" fill="#A17A51"/>
+    <path d="M0 226 Q80 211 170 225 T340 226 V306 H0Z" fill="#79573B"/>
+    <circle cx="47" cy="40" r="20" fill="#EFC35D"/>
+    {#each [0,45,90,135,180,225,270,315] as a}
+      <line x1="47" y1="13" x2="47" y2="7" stroke="#D9A640" strokeWidth="2" transform={`rotate(${a} 47 40)`}/>
+    {/each}
+    <text x="47" y="79" textAnchor="middle" fontSize="13" fill="#796025">幸福、歡笑</text>
+    <g fill="#889EAD">
+      <circle cx="260" cy="32" r="17"/>
+      <circle cx="278" cy="27" r="22"/>
+      <circle cx="296" cy="39" r="17"/>
+      <rect x="247" y="32" width="64" height="20" rx="10"/>
+    </g>
+    {#each [256,276,296] as x}
+      <path d={`M${x} 58 l-5 10`} stroke="#6089A9" strokeWidth="3" strokeLinecap="round"/>
+    {/each}
+    <text x="278" y="86" textAnchor="middle" fontSize="13" fill="#47687D">悲傷、挫折</text>
+    <path d="M170 193 Q158 145 170 92" stroke="#47834C" strokeWidth="6" fill="none"/>
+    <path d="M166 152 Q113 111 107 145 Q132 173 166 152" fill="#659C55"/>
+    <path d="M169 130 Q218 88 229 123 Q208 152 169 130" fill="#80AE64"/>
+    {#each [0,60,120,180,240,300] as a}
+      <ellipse cx="170" cy="66" rx="15" ry="25" fill="#DC8D86" transform={`rotate(${a} 170 89)`}/>
+    {/each}
+    <circle cx="170" cy="89" r="15" fill="#F0CC75"/>
+    <rect x="128" y="18" width="84" height="27" rx="7" fill="#FAF8E9"/>
+    <text x="170" y="36" fontSize="16" textAnchor="middle" fontWeight="bold" fill="#426D45">文學創作</text>
+    {#each [-1,1] as d}
+      <path d={`M170 190 Q${170+20*d} 226 ${170+50*d} 261 M${170+20*d} 226 Q${170+50*d} 228 ${170+74*d} 244 M${170+35*d} 247 L${170+28*d} 275`} fill="none" stroke="#E7D0A7" strokeWidth="3" strokeLinecap="round"/>
+    {/each}
+    <path d="M170 191 V278" stroke="#E7D0A7" strokeWidth="3"/>
+    <rect x="15" y="201" width="95" height="31" rx="6" fill="#F1E0BE"/>
+    <text x="62" y="221" textAnchor="middle" fontSize="12" fill="#664B31">日常生活經驗</text>
+    <rect x="230" y="201" width="95" height="31" rx="6" fill="#F1E0BE"/>
+    <text x="277" y="221" textAnchor="middle" fontSize="12" fill="#664B31">真實人間情感</text>
+    <text x="170" y="296" textAnchor="middle" fontSize="15" fontWeight="bold" fill="#FFF0D8">現實生活的沃土</text>
+  </svg>
+  <grid columns={2}>
+    <grid-item>
+      <caption>沃土</caption>
+      **現實生活**
+    </grid-item>
+    <grid-item>
+      <caption>花朵</caption>
+      **文學作品**
+    </grid-item>
+  </grid>
+  <divider/>
+  <text color="success" weight="medium" textAlign="center">生活提供養分，文學才能茁壯。</text>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | ❌ | 原文強調悲喜交織，並未說苦難過後必有幸福。 |
+| B | ❌ | 原文沒有說生活愈悲苦，作品就愈能引發共鳴。 |
+| C | ❌ | 與原文相反，日常生活正是寫作素材。 |
+| D | ✅ | 完整表達生活是文學創作的根基。 |
+
+## 五、二選一決勝：A vs D
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box background="surface-secondary" radius="lg" padding={2} align="center">
+      <text color="danger" weight="medium">誤選 A</text>
+      <svg viewBox="0 0 140 80" width="100%">
+        <path d="M16 34 Q5 21 23 20 Q28 3 41 17 Q61 16 58 34Z" fill="#8899AA"/>
+        <path d="M23 41 l-5 12 M37 41 l-5 12 M51 41 l-5 12" stroke="#6094BD" strokeWidth="3"/>
+        <path d="M65 32 H89 M82 26 L89 32 L82 38" stroke="currentColor" strokeWidth="2" fill="none"/>
+        <circle cx="112" cy="30" r="17" fill="#EDC157"/>
+        <text x="70" y="75" fontSize="12" textAnchor="middle" fill="currentColor">苦盡甘來</text>
+      </svg>
+      原文沒有保證先苦後甜。
+    </box>
+  </grid-item>
+  <grid-item>
+    <box background="surface-secondary" radius="lg" padding={2} align="center">
+      <text color="success" weight="medium">正解 D</text>
+      <svg viewBox="0 0 140 80" width="100%">
+        <rect x="10" y="45" width="120" height="19" rx="3" fill="#A17A51"/>
+        <path d="M70 45 V15" stroke="#528A50" strokeWidth="4"/>
+        <path d="M70 34 Q32 8 38 34 Q55 46 70 34 M70 23 Q105 0 106 22 Q91 34 70 23" fill="#7FAF66"/>
+        <path d="M70 45 L50 58 M70 45 L89 58 M70 45 V61" stroke="#E4CEA1" strokeWidth="2"/>
+        <text x="70" y="78" fontSize="12" textAnchor="middle" fill="currentColor">生活孕育文學</text>
+      </svg>
+      符合全文的核心譬喻。
+    </box>
+  </grid-item>
+</grid>
+
+**決定性差異：「悲喜交織」不等於「先苦後甜」。**
+
+A選項雖然使用原文中的黑暗、淚水、陽光等相似詞語，卻擅自改變了它們之間的關係，加入原文沒有的「之後必有」。
+
+這是可能的誤選陷阱；因沒有實際作答過程，尚不能確認孩子的真正錯因。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">相同詞語，不一定是相同文意。</title>
+  優先找文章的核心觀點，再檢查選項有沒有擅自增加原文未提及的意思。
+</box>
+
+閱讀測驗遇到「必然、一定、完全、愈……愈……」等用語時，應特別檢查原文是否有充分證據支持。
+
+## 七、原題短訂正
+
+作者將現實生活比喻成沃土，強調生活中的悲歡與經驗都是文學創作的養分，因此選D。
+
+---
+
+## 八、學習分析師｜國文錯題觀察
+
+| 題號 | 誤選 → 正解 | 干擾選項特色 |
+|---|---|---|
+| 第4題 | C → D | 局部符合，整體不符 |
+| 第6題 | A → D | 詞語相似，文意不同 |
+
+目前兩題都涉及**選項與原文的完整文意核對能力**，值得優先觀察，而不是只訓練孩子找關鍵字。
+
+<caption>品質稽核：已放大原題照片核對題幹及全部選項；以原文作為直接證據，無須外部教材查證。答案與家長提供一致。國文批次累計2題，學習成效待後續驗證。</caption>
+
+[user]
+7@錯題C → B
+
+[assistant]
+# 第7題｜國文：形近字與正確用字
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">C</title>
+    遼原之火
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+    湮滅、集結
+  </box>
+</row>
+
+## 一、原題重現
+
+下列文句，何者用字完全正確？
+
+- (A) 在遺撼中擱淺過的人，為了得到那一點點幸福，只能奮不顧身
+- (B) 人類的文明在地上展現，乃至於湮滅，歷史卻必然在地底集結
+- (C) 身上帶著層層疊疊的傷口，只要輕輕觸碰，就會引發遼原之火
+- (D) 坦然地做一個有暇疵的平凡人吧！能力有限並不等於人格缺陷
+
+## 二、四個選項逐一訂正
+
+| 選項 | 原題用字 | 正確用字 | 判斷 |
+|---|---|---|---|
+| A | <text color="danger">遺撼</text> | <text color="success">遺憾</text> | ❌ |
+| B | 湮滅、集結 | 湮滅、集結 | ✅ |
+| C | <text color="danger">遼原之火</text> | <text color="success">燎原之火</text> | ❌ |
+| D | <text color="danger">暇疵</text> | <text color="success">瑕疵</text> | ❌ |
+
+
+
+[assistant]
+# 第7題｜國文：形近字與正確用字
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">C</title>
+    遼原之火
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+    湮滅、集結
+  </box>
+</row>
+
+## 一、原題重現
+
+下列文句，何者用字完全正確？
+
+- (A) 在遺撼中擱淺過的人，為了得到那一點點幸福，只能奮不顧身
+- (B) 人類的文明在地上展現，乃至於湮滅，歷史卻必然在地底集結
+- (C) 身上帶著層層疊疊的傷口，只要輕輕觸碰，就會引發遼原之火
+- (D) 坦然地做一個有暇疵的平凡人吧！能力有限並不等於人格缺陷
+
+## 二、四個選項逐一訂正
+
+| 選項 | 原題用字 | 正確用字 | 判斷 |
+|---|---|---|---|
+| A | <text color="danger">遺撼</text> | <text color="success">遺憾</text> | ❌ |
+| B | 湮滅、集結 | 湮滅、集結 | ✅ |
+| C | <text color="danger">遼原之火</text> | <text color="success">燎原之火</text> | ❌ |
+| D | <text color="danger">暇疵</text> | <text color="success">瑕疵</text> | ❌ |
+
+## 三、精準圖解：從部首辨認字義
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 140 105" width="100%">
+          <path d="M15 87 Q45 68 75 85 T140 83 V105 H0 V87Z" fill="#B7B67B"/>
+          <path d="M25 88 C3 66 31 52 29 31 C52 49 35 55 58 70 C47 42 83 30 75 5 C119 48 94 48 117 65 C135 89 104 98 73 98Z" fill="#E67E3E"/>
+          <path d="M49 92 C36 75 65 64 69 46 C94 69 111 80 92 95Z" fill="#F5CD63"/>
+        </svg>
+        <title size="2xl"><text color="success" inline={true}>火</text>＋尞＝燎</title>
+        **燎原**　ㄌㄧㄠˋ ㄩㄢˊ
+
+        火焰燃燒原野
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 140 105" width="100%">
+          <rect width="140" height="105" rx="6" fill="#DCECF4"/>
+          <circle cx="112" cy="20" r="12" fill="#F2CB68"/>
+          <path d="M0 64 L35 23 L68 64 L98 39 L140 70 V105 H0Z" fill="#8DA9A1"/>
+          <path d="M0 79 Q45 58 89 77 T140 78 V105 H0Z" fill="#96BD7A"/>
+          <path d="M40 105 Q93 73 78 64 L84 64 Q107 84 70 105Z" fill="#E8D7AC"/>
+        </svg>
+        <title size="2xl"><text color="secondary" inline={true}>辶</text>＋尞＝遼</title>
+        **遼闊**　ㄌㄧㄠˊ ㄎㄨㄛˋ
+
+        廣大、遙遠
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <title size="md" textAlign="center">火燒原野要用「燎」，不是「遼」。</title>
+</card>
+
+## 四、形近字延伸比較
+
+| 字形 | 注音 | 字義 | 常見詞語 |
+|---|---|---|---|
+| 燎 | ㄌㄧㄠˋ | 燃燒 | 燎原之火 |
+| 遼 | ㄌㄧㄠˊ | 廣大、遙遠 | 遼闊 |
+| 憾 | ㄏㄢˋ | 心中不滿足 | 遺憾 |
+| 撼 | ㄏㄢˋ | 搖動 | 震撼 |
+| 瑕 | ㄒㄧㄚˊ | 玉石上的斑點、缺點 | 瑕疵 |
+| 暇 | ㄒㄧㄚˊ | 空閒時間 | 閒暇 |
+| 湮 | ㄧㄣ | 埋沒、消失 | 湮滅 |
+
+## 五、二選一決勝：C vs B
+
+**C選項：**「遼原之火」的遼是廣大、遙遠的意思，應改為具有燃燒意思的「燎」。
+
+**B選項：**「湮滅」指埋沒、消失，符合文明消失的語境，用字正確。
+
+可能的誤選陷阱是只注意字形是否熟悉，沒有核對部首與字義。由於未取得孩子的作答過程，實際錯因仍待確認。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">形近字，看部首、想字義。</title>
+  <row align="center">
+    <icon name="heart" color="#C65D59" size="xl"/>
+    心中可惜 → 遺**憾**
+  </row>
+  <row align="center">
+    <icon name="flame" color="#D97736" size="xl"/>
+    火燒原野 → **燎**原
+  </row>
+  <row align="center">
+    <icon name="gem" color="#27966c" size="xl"/>
+    玉有缺點 → **瑕**疵
+  </row>
+</box>
+
+## 七、原題短訂正
+
+C選項的「遼原之火」應改為「燎原之火」，B選項用字完全正確，因此選B。
+
+---
+
+**品質稽核：**已放大原題照片核對字形，並查閱教育部《重編國語辭典修訂本》：[燎原]({turn864005search6.url.uri})、[遼闊]({turn864005search4.url.uri})、[湮滅]({turn864005search3.url.uri})。核心易錯詞已取得辭典佐證，其餘延伸詞未逐一查閱辭典原頁。
+
+<caption>@錯題 v2.1｜國文批次累計3題｜追蹤觀念：形近字、部首與字義辨析｜學習成效待驗證。</caption>
+
+[assistant]
+## 三、精準圖解：從部首辨認字義
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 140 105" width="100%">
+          <path d="M15 87 Q45 68 75 85 T140 83 V105 H0 V87Z" fill="#B7B67B"/>
+          <path d="M25 88 C3 66 31 52 29 31 C52 49 35 55 58 70 C47 42 83 30 75 5 C119 48 94 48 117 65 C135 89 104 98 73 98Z" fill="#E67E3E"/>
+          <path d="M49 92 C36 75 65 64 69 46 C94 69 111 80 92 95Z" fill="#F5CD63"/>
+        </svg>
+        <title size="2xl"><text color="success" inline={true}>火</text>＋尞＝燎</title>
+        **燎原**　ㄌㄧㄠˋ ㄩㄢˊ
+
+        火焰燃燒原野
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 140 105" width="100%">
+          <rect width="140" height="105" rx="6" fill="#DCECF4"/>
+          <circle cx="112" cy="20" r="12" fill="#F2CB68"/>
+          <path d="M0 64 L35 23 L68 64 L98 39 L140 70 V105 H0Z" fill="#8DA9A1"/>
+          <path d="M0 79 Q45 58 89 77 T140 78 V105 H0Z" fill="#96BD7A"/>
+          <path d="M40 105 Q93 73 78 64 L84 64 Q107 84 70 105Z" fill="#E8D7AC"/>
+        </svg>
+        <title size="2xl"><text color="secondary" inline={true}>辶</text>＋尞＝遼</title>
+        **遼闊**　ㄌㄧㄠˊ ㄎㄨㄛˋ
+
+        廣大、遙遠
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <title size="md" textAlign="center">火燒原野要用「燎」，不是「遼」。</title>
+</card>
+
+## 四、形近字延伸比較
+
+| 字形 | 注音 | 字義 | 常見詞語 |
+|---|---|---|---|
+| 燎 | ㄌㄧㄠˋ | 燃燒 | 燎原之火 |
+| 遼 | ㄌㄧㄠˊ | 廣大、遙遠 | 遼闊 |
+| 憾 | ㄏㄢˋ | 心中不滿足 | 遺憾 |
+| 撼 | ㄏㄢˋ | 搖動 | 震撼 |
+| 瑕 | ㄒㄧㄚˊ | 玉石上的斑點、缺點 | 瑕疵 |
+| 暇 | ㄒㄧㄚˊ | 空閒時間 | 閒暇 |
+| 湮 | ㄧㄣ | 埋沒、消失 | 湮滅 |
+
+## 五、二選一決勝：C vs B
+
+**C選項：**「遼原之火」的遼是廣大、遙遠的意思，應改為具有燃燒意思的「燎」。
+
+**B選項：**「湮滅」指埋沒、消失，符合文明消失的語境，用字正確。
+
+可能的誤選陷阱是只注意字形是否熟悉，沒有核對部首與字義。由於未取得孩子的作答過程，實際錯因仍待確認。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">形近字，看部首、想字義。</title>
+  <row align="center">
+    <icon name="heart" color="#C65D59" size="xl"/>
+    心中可惜 → 遺**憾**
+  </row>
+  <row align="center">
+    <icon name="flame" color="#D97736" size="xl"/>
+    火燒原野 → **燎**原
+  </row>
+  <row align="center">
+    <icon name="gem" color="#27966c" size="xl"/>
+    玉有缺點 → **瑕**疵
+  </row>
+</box>
+
+## 七、原題短訂正
+
+C選項的「遼原之火」應改為「燎原之火」，B選項用字完全正確，因此選B。
+
+---
+
+**品質稽核：**已放大原題照片核對字形，並查閱教育部《重編國語辭典修訂本》：[燎原]({turn864005search6.url.uri})、[遼闊]({turn864005search4.url.uri})、[湮滅]({turn864005search3.url.uri})。核心易錯詞已取得辭典佐證，其餘延伸詞未逐一查閱辭典原頁。
+
+<caption>@錯題 v2.1｜國文批次累計3題｜追蹤觀念：形近字、部首與字義辨析｜學習成效待驗證。</caption>
+
+[user]
+9@錯題A → C
+
+[assistant]
+# 第9題｜國文：語句簡潔與語意重複
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">A</title>
+    甲句
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C</title>
+    丙句
+  </box>
+</row>
+
+## 一、原題重現
+
+就讀中學時，張元植在啟蒙導師的嚴格教導下，**（甲）在充斥著高難度攀登地形的聖稜線一帶訓練，這是他認識山林的開端起點。**幾年下來，漸漸滋長出對登山的激情。
+
+國中畢業後，當其他人在網咖打電動時，他已登上北美第一高峰——德納利峰，**（乙）從此，這位青年便與高山結下了難以分開的不解之緣。**
+
+高中時，為了平撫母親的擔憂，他帶著她走了趟雪山，使母親相信：**（丙）眼前的他已不再是個孩子，而是一位遊走山林的專業嚮導。**
+
+大學畢業後，他以打工、當管理員、寫專欄賺取生活費，並儲存遠赴國外攀登八千米高山的資金，於2013年成功攀登布羅德峰。**（丁）每一次的攀登，他一定搜索資料，擬定周全完備的計畫。**他告訴母親：「相較於登頂，安全地回家是更重要的事。」
+
+上文內容中畫雙線處的文句，何者敘述最為簡潔？
+
+(A) 甲　(B) 乙　(C) 丙　(D) 丁
+
+## 二、核心觀念
+
+**語句簡潔，不是字數最少，而是沒有不必要的語意重複。**
+
+判斷方法：試著刪除某個詞語，看看原本的意思是否仍然完整。如果刪除後意思完全不變，就可能存在贅詞。
+
+## 三、精準圖解：找出多餘的詞語
+
+<card gap={3}>
+  <box gap={1}>
+    <row>
+      **A（甲）**
+      <spacer/>
+      <icon name="circle-x" color="danger" size="lg"/>
+    </row>
+    <row align="center" justify="center">
+      <box background="surface-secondary" radius="md" padding={2} align="center" flex={1}>
+        <title size="xl">開端</title>
+        <caption>開始的地方</caption>
+      </box>
+      <title size="lg">＝</title>
+      <box background="surface-secondary" radius="md" padding={2} align="center" flex={1}>
+        <title size="xl">起點</title>
+        <caption>開始的地方</caption>
+      </box>
+    </row>
+    <text color="danger">原句：認識山林的開端起點</text>
+    <text color="success">修正：認識山林的起點</text>
+  </box>
+  <divider/>
+  <box gap={1}>
+    <row>
+      **B（乙）**
+      <spacer/>
+      <icon name="circle-x" color="danger" size="lg"/>
+    </row>
+    <row align="center" justify="center">
+      <box background="surface-secondary" radius="md" padding={2} flex={1} align="center">
+        **難以分開**
+      </box>
+      <icon name="arrow-left-right" color="secondary"/>
+      <box background="surface-secondary" radius="md" padding={2} flex={1} align="center">
+        **不解之緣**
+      </box>
+    </row>
+    <caption>不解之緣本身就有難以分離的意思。</caption>
+    <text color="danger">原句：結下難以分開的不解之緣</text>
+    <text color="success">修正：結下不解之緣</text>
+  </box>
+  <divider/>
+  <box gap={1}>
+    <row>
+      **C（丙）**
+      <spacer/>
+      <icon name="circle-check" color="success" size="lg"/>
+    </row>
+    <svg viewBox="0 0 320 130" width="100%">
+      <rect x="6" y="5" width="125" height="119" rx="8" fill="#94AEC0" fillOpacity=".14"/>
+      <rect x="189" y="5" width="125" height="119" rx="8" fill="#70AB83" fillOpacity=".14"/>
+      <circle cx="68" cy="37" r="15" fill="#E2B18C"/>
+      <path d="M48 89 V66 Q48 54 68 54 Q88 54 88 66 V89Z" fill="#83A6C6"/>
+      <path d="M58 89 V103 M78 89 V103" stroke="#526F84" strokeWidth="8" strokeLinecap="round"/>
+      <path d="M195 89 L230 37 L262 89 M238 89 L280 29 L307 89" fill="#92B79C" fillOpacity=".6"/>
+      <circle cx="252" cy="34" r="13" fill="#E2B18C"/>
+      <rect x="237" y="50" width="30" height="38" rx="7" fill="#638D75"/>
+      <path d="M243 88 L239 103 M261 88 L266 103" stroke="#586F62" strokeWidth="7" strokeLinecap="round"/>
+      <rect x="264" y="52" width="13" height="30" rx="4" fill="#C69859"/>
+      <path d="M230 65 L220 102" stroke="#957549" strokeWidth="3"/>
+      <path d="M139 61 H179 M169 51 L179 61 L169 71" stroke="#27966c" strokeWidth="2.5" fill="none"/>
+      <text x="68" y="118" textAnchor="middle" fontSize="13" fill="currentColor">不再是孩子</text>
+      <text x="252" y="118" textAnchor="middle" fontSize="13" fill="currentColor">專業嚮導</text>
+    </svg>
+    <text color="success" weight="medium" textAlign="center">兩種身分形成對比，沒有明顯語意重複。</text>
+  </box>
+  <divider/>
+  <box gap={1}>
+    <row>
+      **D（丁）**
+      <spacer/>
+      <icon name="circle-x" color="danger" size="lg"/>
+    </row>
+    <row align="center" justify="center">
+      <box background="surface-secondary" radius="md" padding={2} flex={1} align="center">
+        **周全**
+        <caption>全面、完善</caption>
+      </box>
+      <icon name="arrow-left-right" color="secondary"/>
+      <box background="surface-secondary" radius="md" padding={2} flex={1} align="center">
+        **完備**
+        <caption>完整、齊備</caption>
+      </box>
+    </row>
+    <text color="danger">原句：擬定周全完備的計畫</text>
+    <text color="success">修正：擬定周全的計畫</text>
+  </box>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 語句問題 | 判斷 |
+|---|---|---|
+| A 甲 | 開端、起點語意重複 | ❌ |
+| B 乙 | 難以分開、不解之緣語意重複 | ❌ |
+| C 丙 | 孩子與專業嚮導形成對比 | ✅ |
+| D 丁 | 周全、完備語意相近，可精簡 | ❌ |
+
+## 五、二選一決勝：A vs C
+
+| 比較 | 誤選A | 正解C |
+|---|---|---|
+| 關鍵詞 | 開端、起點 | 孩子、專業嚮導 |
+| 詞語關係 | 同義重複 | 身分對比 |
+| 能否刪除而不影響原意 | 可以 | 不宜 |
+| 是否簡潔 | ❌ | ✅ |
+
+**決定性差異：同義重複可以刪除，語意對比則需要保留。**
+
+可能的誤選陷阱是只注意句子是否通順，而沒有檢查詞語的意思是否重複。由於沒有實際作答過程，尚不能確定孩子的真正錯因。
+
+## 六、常考贅詞整理
+
+| 不夠簡潔 | 精簡寫法 |
+|---|---|
+| 親眼目睹 | 目睹 |
+| 事先預約 | 預約 |
+| 共同合作 | 合作 |
+| 再度重複 | 重複 |
+| 凱旋歸來 | 凱旋 |
+| 免費贈送 | 贈送 |
+| 大約十人左右 | 大約十人 |
+
+以上為一般精簡寫作原則，實際仍須依上下文判斷，不能一律視為錯誤用語。
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">刪掉一個詞，意思有沒有改變？</title>
+  <row align="center">
+    <icon name="scissors" color="danger" size="xl"/>
+    <box gap=0>
+      意思不變
+      <caption>可能是贅詞，可以精簡。</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="check-circle" color="success" size="xl"/>
+    <box gap=0>
+      意思改變
+      <caption>具有獨立意義，應予保留。</caption>
+    </box>
+  </row>
+</box>
+
+## 八、原題短訂正
+
+甲、乙、丁皆有語意重複的詞語；丙句以「孩子」與「專業嚮導」形成對比，語意完整且無明顯贅詞，因此選C。
+
+---
+
+<caption>品質稽核：已放大原題照片重新核對四處畫線文句，以原文及語意分析作為直接證據，答案與家長提供一致。未另行查閱教材。</caption>
+
+<caption>@錯題 v2.1｜國文批次累計4題｜追蹤觀念：贅詞辨識、語意重複與語句精簡｜學習成效待驗證。</caption>
+
+[user]
+17@錯題A → B
+[原卷附件 10]
+
+[assistant]
+# 第17題｜國文：閱讀理解與原文證據判讀
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">A</title>
+    四季幻化出不同風貌
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+    悠久歷史與珍貴生物資源
+  </box>
+</row>
+
+## 一、原題重現
+
+貝加爾湖，蒙古語意為「自然」，代表貝加爾湖自然天成的壯麗。而它巨大深邃，冬季結冰時折射出藍光，使得它有「西伯利亞的藍眼睛」之美稱。
+
+貝加爾湖面積逼近臺灣大小，呈新月型，是亞洲第一大淡水湖，也是世界最深湖泊。因超過2500萬年的歷史，以及超過千種的特有種生物，在1996年被聯合國教科文組織登錄為世界自然遺產。
+
+貝加爾湖有22座島，其中奧利洪島最大，是貝加爾湖唯一有人居住的島，島上的薩滿山是薩滿教的聖地。
+
+貝加爾湖唯一流出的安加拉河，沿岸逐步拓展成伊爾庫茨克這座人口達60萬的城鎮。街道寬大，建築秀麗，也有輕軌、電車等大眾運輸系統。
+
+根據以上內容，下列對於貝加爾湖的敘述何者正確？
+
+- (A) 湖泊遼闊深邃，隨四季幻化出不同風貌
+- (B) 擁有悠久的歷史發展與珍貴的生物資源
+- (C) 支流十分眾多，沿岸陸續發展成為城鎮
+- (D) 因地處偏遠而形成杳無人煙的絕美之境
+
+## 二、精準圖解：原文與選項的證據配對
+
+<card gap={3}>
+  <svg viewBox="0 0 340 155" width="100%">
+    <rect width="340" height="155" rx="9" fill="#E0EDF5"/>
+    <path d="M0 91 L56 22 L112 80 L158 30 L222 90 L290 16 L340 78 V155 H0Z" fill="#8EA8BA"/>
+    <path d="M31 53 L56 22 L84 51 L59 43 L48 57Z M135 53 L158 30 L183 55 L160 45Z M265 45 L290 16 L316 48 L291 37Z" fill="#F4F8FA"/>
+    <path d="M0 104 Q90 75 195 104 T340 103 V155 H0Z" fill="#539BBE"/>
+    <path d="M0 122 Q70 100 160 126 T340 116 V155 H0Z" fill="#377FA8"/>
+    <path d="M27 130 L66 115 L103 134 L155 117 L196 140 L251 112 L296 128 L330 119" fill="none" stroke="#C8E9F4" strokeWidth="1.5"/>
+    <rect x="106" y="10" width="128" height="29" rx="7" fill="#F4F8FA"/>
+    <text x="170" y="30" textAnchor="middle" fontSize="16" fontWeight="bold" fill="#32617D">貝加爾湖</text>
+    <text x="170" y="145" textAnchor="middle" fontSize="12" fill="white">冬季湖泊情境示意</text>
+  </svg>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={2} align="center">
+        <icon name="history" color="#B28B45" size="2xl"/>
+        <caption>原文證據①</caption>
+        <title size="xl">2500萬年</title>
+        超過2500萬年的歷史
+        <icon name="arrow-down" color="secondary"/>
+        <text color="success" weight="medium">悠久的歷史</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={2} align="center">
+        <icon name="fish" color="#528CBF" size="2xl"/>
+        <caption>原文證據②</caption>
+        <title size="xl">超過千種</title>
+        特有種生物
+        <icon name="arrow-down" color="secondary"/>
+        <text color="success" weight="medium">珍貴生物資源</text>
+      </box>
+    </grid-item>
+  </grid>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <box align="center">
+    <title size="lg" color="success">B 的兩項敘述都有原文證據</title>
+  </box>
+</card>
+
+## 三、四個選項逐一辨析
+
+| 選項 | 原文證據 | 判斷 |
+|---|---|---|
+| A | 只描述冬季結冰的景象，未描述其他季節。 | ❌ 擴大原文範圍 |
+| B | 超過2500萬年歷史、超過千種特有種生物。 | ✅ 完全符合 |
+| C | 只提到唯一流出的安加拉河及其沿岸城鎮。 | ❌ 支流眾多並無文中證據 |
+| D | 奧利洪島有人居住，河流沿岸也有城鎮。 | ❌ 與原文矛盾 |
+
+## 四、二選一決勝：A vs B
+
+<card gap={3}>
+  <text color="danger" weight="medium">誤選 A：將冬季擴大為四季</text>
+  <grid columns={4} gap={1}>
+    {#each [{s:"春",icon:"flower-2",ok:false},{s:"夏",icon:"sun",ok:false},{s:"秋",icon:"leaf",ok:false},{s:"冬",icon:"snowflake",ok:true}] as d}
+      <grid-item>
+        <box background="surface-secondary" radius="md" padding={2} align="center">
+          <icon name={d.icon} color={d.ok?"#528CBF":"secondary"} size="2xl"/>
+          **{d.s}**
+          {#if d.ok}
+            <icon name="check-circle" color="success"/>
+          {:else}
+            <icon name="help-circle" color="secondary"/>
+          {/if}
+        </box>
+      </grid-item>
+    {/each}
+  </grid>
+  <caption>只有冬季景象有原文證據，其他季節並未描述。</caption>
+  <divider/>
+  <text color="success" weight="medium">正解 B：兩項敘述均有證據</text>
+  <row align="center">
+    <icon name="check-circle" color="success" size="lg"/>
+    悠久歷史＝超過2500萬年
+  </row>
+  <row align="center">
+    <icon name="check-circle" color="success" size="lg"/>
+    珍貴生物資源＝超過千種特有種生物
+  </row>
+</card>
+
+**決定性差異：「冬季」不等於「四季」。**
+
+A在現實生活中可能合理，但閱讀測驗要求「根據以上內容」，不能自行補充原文沒有提供的資訊。
+
+可能的誤選陷阱是將合理想像當成原文證據。由於沒有孩子的實際作答過程，目前仍不能確定真正錯因。
+
+## 五、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">合理不等於有證據。</title>
+  將選項拆成兩部分，逐一回到原文尋找證據；只要有一部分缺乏支持，就不能輕易選擇。
+</box>
+
+## 六、原題短訂正
+
+原文指出貝加爾湖具有超過2500萬年的歷史，以及超過千種特有種生物，因此選B。A將冬季景象擴大為四季風貌，缺乏原文證據。
+
+---
+
+## 七、學習分析師｜國文共同弱點追蹤
+
+目前已有三題閱讀理解錯題呈現相似的干擾選項特徵。
+
+| 題號 | 誤選 → 正解 | 干擾手法 |
+|---|---|---|
+| 第4題 | C → D | 局部符合，整體不符 |
+| 第6題 | A → D | 詞語相似，擅自改變文意 |
+| 第17題 | A → B | 擴大原文敘述範圍 |
+
+<box gap={2}>
+  **目前國文錯題分布**
+  {#each [{n:"閱讀理解與原文證據",v:3},{n:"形近字與用字",v:1},{n:"贅詞與語句簡潔",v:1}] as d,i}
+    <box gap={1}>
+      <row>
+        {d.n}
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box background="surface-tertiary" radius="full" height={12} clip={true}>
+        <box background={i===0?"#D97736":"#719BB8"} width={`${d.v/5*100}%`} height={12} radius="full"/>
+      </box>
+    </box>
+  {/each}
+</box>
+
+**優先補強方向：選項逐句核對原文證據。**
+
+目前閱讀理解占本批國文錯題的3／5（60%），值得優先追蹤，但不代表整份試卷的閱讀理解錯誤率。
+
+<caption>品質稽核：已放大原題照片核對全文及四個選項，答案與原文證據一致。本題屬閱讀理解，未另行查閱外部教材或貝加爾湖地理資料。國文批次累計5題，學習成效待驗證。</caption>
+
+[user]
+18@錯題C → D
+
+[assistant]
+# 第18題｜國文：人物形象與文章主旨
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">C</title>
+    生活不易、認清現實
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+    失去希望、放棄理想
+  </box>
+</row>
+
+## 一、原題重現
+
+臺北女生通常不真的是臺北女生。她往往有一個不是臺北的家，在過節的時候總要回去。她會從小小的租屋處，光鮮亮麗地拉著行李搭捷運，在複雜的地下道穿梭，上了高鐵坐下來，喝一口小七買的咖啡，聽 iPhone 裡的音樂。她不會離開臺北很久，因為沒有那麼好的收入四處旅行。也沒有那麼久的假期。
+
+臺北女生也有軟弱的時候——但她不是落難的公主，只是不得志的白居易，被一份雞肋般的工作勒得看不見出路。
+
+我覺得，是臺北讓人變成了臺北女生。這城苦她心志，勞她筋骨，雖然咬著牙奮鬥，卻仍然笑咪咪；別人輕賤她，卻還是心懷大志。
+
+我曾經做過臺北女生。花了很大的力氣才從臺北畢業。幸好，我可以問心無愧地說：天降大任於斯人，是這城讓我成了臺北女生，終究能了人所不能。
+
+——改寫自許菁芳〈臺北女生〉
+
+老師賞析完這篇文章後，請同學以「臺北女生」為主題，創作一段押韻的歌詞，可以發揮合理的想像，但不能違背文章內容。下列哪一個人的創作內容**最不恰當**？
+
+- (A) 杉菜：臺北不是我的根，只是個奮鬥的國度，一遍遍告訴自己，莫忘來時路
+- (B) 雅子：雖然我拿著 iPhone 手機，穿著潮牌衣褲，但錢包的鈔票其實寥寥可數
+- (C) 香織：誰說我可憐兮兮，只是臺北居大不易，南瓜變馬車或許是童話的騙局
+- (D) 千越：這無情的城市，看不見我的努力，一雙翅膀早已折翼，再也無法飛起
+
+## 二、核心觀念：處境與心態必須分開
+
+| 層面 | 臺北女生的形象 |
+|---|---|
+| 外在生活 | 光鮮亮麗，實際收入有限 |
+| 工作處境 | 不得志、生活辛苦 |
+| 內在心態 | 堅忍不拔、心懷大志 |
+| 最終結果 | 經歷磨練，突破自我 |
+
+作者並沒有否認生活的辛苦，而是強調人在逆境中仍然努力成長。
+
+## 三、精準圖解：辛苦不等於絕望
+
+<card gap={3}>
+  <svg viewBox="0 0 340 240" width="100%">
+    <rect width="340" height="240" rx="10" fill="#DFE9EF"/>
+    {#each [{x:8,w:38,h:93},{x:50,w:42,h:125},{x:98,w:37,h:72},{x:139,w:45,h:150},{x:188,w:40,h:99},{x:234,w:48,h:131},{x:287,w:46,h:81}] as b}
+      <rect x={b.x} y={180-b.h} width={b.w} height={b.h} rx="2" fill="#90A6B7"/>
+      {#each [0,1,2] as i}
+        {#each [0,1] as j}
+          <rect x={b.x+8+j*16} y={190-b.h+i*19} width="8" height="10" rx="1" fill="#E9E4C9"/>
+        {/each}
+      {/each}
+    {/each}
+    <path d="M0 180 H340 V240 H0Z" fill="#B7C6C9"/>
+    <circle cx="169" cy="91" r="24" fill="#54483F"/>
+    <circle cx="169" cy="100" r="18" fill="#E8BB96"/>
+    <path d="M151 93 Q168 94 188 82 Q180 67 163 73 Q146 78 151 93" fill="#54483F"/>
+    <path d="M163 108 Q170 114 177 108" stroke="#9E6254" strokeWidth="2" fill="none"/>
+    <path d="M144 175 L144 139 Q144 121 169 121 Q194 121 194 139 L194 175Z" fill="#668DAA"/>
+    <path d="M155 175 L150 211 M181 175 L188 211" stroke="#4A5E70" strokeWidth="12" strokeLinecap="round"/>
+    <path d="M145 132 L127 157 M194 133 L213 151" stroke="#668DAA" strokeWidth="10" strokeLinecap="round"/>
+    <rect x="201" y="165" width="37" height="45" rx="5" fill="#C49B69"/>
+    <path d="M212 165 V149 H227 V165" stroke="#806A51" strokeWidth="3" fill="none"/>
+    <circle cx="209" cy="214" r="4" fill="#4A5E70"/>
+    <circle cx="230" cy="214" r="4" fill="#4A5E70"/>
+    <rect x="8" y="12" width="109" height="52" rx="7" fill="#FAF7EE"/>
+    <text x="62" y="33" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#705844">現實生活</text>
+    <text x="62" y="51" textAnchor="middle" fontSize="12" fill="#705844">辛苦、壓力、挫折</text>
+    <rect x="225" y="12" width="107" height="52" rx="7" fill="#EDF6E9"/>
+    <text x="278" y="33" textAnchor="middle" fontSize="13" fontWeight="bold" fill="#397451">內在精神</text>
+    <text x="278" y="51" textAnchor="middle" fontSize="12" fill="#397451">努力、希望、理想</text>
+  </svg>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} align="center">
+        <icon name="cloud-rain" color="#6587AC" size="3xl"/>
+        **生活艱辛**
+        <caption>咬著牙奮鬥</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} align="center">
+        <icon name="sun" color="#D9A43E" size="3xl"/>
+        **仍然樂觀**
+        <caption>笑咪咪、心懷大志</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <box align="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+    <title size="lg" color="success">在逆境中磨練自己、突破自我</title>
+  </box>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 原文對應證據 | 判斷 |
+|---|---|---|
+| A | 有一個不是臺北的家，在臺北努力奮鬥。 | ✅ 符合 |
+| B | 外表光鮮亮麗，但收入有限。 | ✅ 合理想像 |
+| C | 不得志的白居易、不是落難的公主。 | ✅ 合理想像 |
+| D | 原文強調仍然笑咪咪、心懷大志。 | ❌ 與主旨相反 |
+
+題目問的是「最不恰當」，所以應選D。
+
+## 五、二選一決勝：C vs D
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box gap={2} align="center">
+      <svg viewBox="0 0 150 130" width="100%">
+        <rect width="150" height="130" rx="8" fill="#E8EFE5"/>
+        <path d="M0 109 Q65 80 150 105 V130 H0Z" fill="#97B28F"/>
+        <path d="M48 130 Q110 95 85 64 Q65 40 108 6" stroke="#D3C1A1" strokeWidth="25" fill="none"/>
+        <circle cx="77" cy="45" r="12" fill="#E0B18C"/>
+        <rect x="66" y="58" width="22" height="32" rx="5" fill="#648BA9"/>
+        <path d="M70 88 L61 110 M84 88 L97 104" stroke="#557184" strokeWidth="7" strokeLinecap="round"/>
+        <circle cx="116" cy="23" r="13" fill="#EDCA6B"/>
+      </svg>
+      **C：認清現實**
+      知道生活並非童話，卻不代表放棄努力。
+      <text color="success" weight="medium">沒有違背原文</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box gap={2} align="center">
+      <svg viewBox="0 0 150 130" width="100%">
+        <rect width="150" height="130" rx="8" fill="#E2E6EB"/>
+        <path d="M0 105 H150 V130 H0Z" fill="#A7AEB5"/>
+        <path d="M73 66 Q43 29 15 43 Q27 68 62 89Z" fill="#B2B9C4"/>
+        <path d="M82 65 L101 42 L97 63 L112 58 L100 84 L83 90Z" fill="#B2B9C4"/>
+        <circle cx="75" cy="52" r="14" fill="#D6AE92"/>
+        <path d="M59 51 Q75 20 90 49" fill="#5B514C"/>
+        <path d="M70 61 Q75 56 81 61" stroke="#936358" strokeWidth="2" fill="none"/>
+        <rect x="61" y="68" width="28" height="35" rx="7" fill="#798EA3"/>
+        <path d="M69 101 L48 111 M81 101 L105 111" stroke="#617284" strokeWidth="8" strokeLinecap="round"/>
+      </svg>
+      **D：徹底絕望**
+      翅膀折翼，再也無法飛起。
+      <text color="danger" weight="medium">與文章精神相反</text>
+    </box>
+  </grid-item>
+</grid>
+
+**決定性差異：對現實失望，不等於對人生絕望。**
+
+C只是表達生活不如童話般美好；D卻否定了未來的希望與成長，與作者所強調的堅毅精神相反。
+
+可能的誤選陷阱是看到C的「騙局」帶有負面情緒，就認為不符合文章。但原文並不排斥負面情緒，而是強調即使身處困境，也不放棄理想。
+
+目前沒有實際作答過程，因此尚不能確認孩子真正的錯因。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={1}>
+  <title size="lg">看人物的處境，更要看人物的態度。</title>
+  生活辛苦 → 符合原文。
+
+  徹底放棄希望 → 違背原文 → 選D。
+</box>
+
+## 七、原題短訂正
+
+文章中的臺北女生雖然生活辛苦、工作不得志，卻仍然心懷大志、努力突破自己。D的「再也無法飛起」與文章主旨相反，因此選D。
+
+---
+
+## 八、學習分析師｜國文錯題共同觀念
+
+目前已有四題閱讀理解錯題值得放在一起觀察。
+
+| 題號 | 誤選 → 正解 | 考查能力 |
+|---|---|---|
+| 第4題 | C → D | 完整掌握文章主旨 |
+| 第6題 | A → D | 區分相似詞語與真正文意 |
+| 第17題 | A → B | 不擴大原文敘述範圍 |
+| 第18題 | C → D | 分辨人物處境與內在精神 |
+
+<card gap={3}>
+  <caption>國文批次累計6題</caption>
+  {#each [{n:"閱讀理解與主旨判斷",v:4},{n:"形近字與用字",v:1},{n:"贅詞與語句簡潔",v:1}] as d,i}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        **{d.v}題**
+      </row>
+      <box background="surface-tertiary" height={12} radius="full" clip={true}>
+        <box background={i===0?"#D97736":"#719BB8"} width={`${d.v/6*100}%`} height={12} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <caption>閱讀理解占目前上傳錯題的比例</caption>
+  <title size="2xl" color="warning">66.7%</title>
+</card>
+
+**教育專案主管建議：優先加強全文主旨與選項證據的核對能力。**不要只憑局部關鍵字或詞語的正負面情緒選答案。
+
+<caption>品質稽核：已放大原題照片核對文章及選項，以原文為直接證據，答案與家長提供一致，未另查外部教材。上述比例為錯題分布，並非試卷錯誤率；訂正後的學習成效仍待驗證。</caption>
+
+[user]
+1@錯題C → B
+[原卷附件 11]
+
+[assistant]
+# 第1題｜公民：調解委員會與告訴乃論
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">C</title>
+    竊盜
+    <caption>非告訴乃論</caption>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+    公然侮辱
+    <caption>告訴乃論</caption>
+  </box>
+</row>
+
+## 一、原題重現
+
+附圖是小花在書中看到的圖片，依內容判斷，最可能是在調解下列哪一事件？
+
+<svg viewBox="0 0 340 172" width="100%">
+  <rect x="0" y="0" width="340" height="172" rx="10" fill="#94A8B7" fillOpacity=".09"/>
+  <ellipse cx="170" cy="119" rx="115" ry="39" fill="#B59A78"/>
+  {#each [{x:54,y:77,c:"#7199B8"},{x:103,y:66,c:"#7199B8"},{x:170,y:57,c:"#78A68B"},{x:237,y:66,c:"#C99568"},{x:286,y:77,c:"#C99568"}] as p}
+    <circle cx={p.x} cy={p.y} r="12" fill="#E2B38F"/>
+    <path d={`M${p.x-18} ${p.y+38} V${p.y+25} Q${p.x-18} ${p.y+14} ${p.x} ${p.y+14} Q${p.x+18} ${p.y+14} ${p.x+18} ${p.y+25} V${p.y+38}Z`} fill={p.c}/>
+  {/each}
+  <rect x="22" y="13" width="83" height="26" rx="5" fill="#E1EAF3"/>
+  <text x="63" y="30" textAnchor="middle" fontSize="13" fill="#42627E">對造人</text>
+  <rect x="123" y="7" width="94" height="26" rx="5" fill="#DFEEE3"/>
+  <text x="170" y="24" textAnchor="middle" fontSize="13" fill="#39734E">調解委員</text>
+  <rect x="235" y="13" width="83" height="26" rx="5" fill="#F3E5D6"/>
+  <text x="276" y="30" textAnchor="middle" fontSize="13" fill="#926333">聲請人</text>
+  <rect x="126" y="112" width="88" height="31" rx="3" fill="#FAF7ED"/>
+  <text x="170" y="132" fontSize="13" fontWeight="bold" textAnchor="middle" fill="#776348">協商調解</text>
+</svg>
+<caption>依原題人物角色製作的概念示意圖，非原題照片。</caption>
+
+- (A) 參與搶劫銀行和挾持人質
+- (B) 在網路上公開恥笑同班同學
+- (C) 偷竊鄰居家中所珍藏的公仔
+- (D) 加入詐騙集團詐騙老人存款
+
+## 二、核心觀念
+
+依《鄉鎮市調解條例》第1條，調解委員會主要辦理兩類事件：
+
+- 民事事件
+- 告訴乃論的刑事事件
+
+本題四個選項主要涉及刑事行為，因此要判斷哪一項屬於告訴乃論的犯罪。<Cite refs={["turn447983search0","turn447983search12"]}/>
+
+
+
+[assistant]
+# 第1題｜公民：調解委員會與告訴乃論
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">C</title>
+    竊盜
+    <caption>非告訴乃論</caption>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+    公然侮辱
+    <caption>告訴乃論</caption>
+  </box>
+</row>
+
+## 一、原題重現
+
+附圖是小花在書中看到的圖片，依內容判斷，最可能是在調解下列哪一事件？
+
+<svg viewBox="0 0 340 172" width="100%">
+  <rect x="0" y="0" width="340" height="172" rx="10" fill="#94A8B7" fillOpacity=".09"/>
+  <ellipse cx="170" cy="119" rx="115" ry="39" fill="#B59A78"/>
+  {#each [{x:54,y:77,c:"#7199B8"},{x:103,y:66,c:"#7199B8"},{x:170,y:57,c:"#78A68B"},{x:237,y:66,c:"#C99568"},{x:286,y:77,c:"#C99568"}] as p}
+    <circle cx={p.x} cy={p.y} r="12" fill="#E2B38F"/>
+    <path d={`M${p.x-18} ${p.y+38} V${p.y+25} Q${p.x-18} ${p.y+14} ${p.x} ${p.y+14} Q${p.x+18} ${p.y+14} ${p.x+18} ${p.y+25} V${p.y+38}Z`} fill={p.c}/>
+  {/each}
+  <rect x="22" y="13" width="83" height="26" rx="5" fill="#E1EAF3"/>
+  <text x="63" y="30" textAnchor="middle" fontSize="13" fill="#42627E">對造人</text>
+  <rect x="123" y="7" width="94" height="26" rx="5" fill="#DFEEE3"/>
+  <text x="170" y="24" textAnchor="middle" fontSize="13" fill="#39734E">調解委員</text>
+  <rect x="235" y="13" width="83" height="26" rx="5" fill="#F3E5D6"/>
+  <text x="276" y="30" textAnchor="middle" fontSize="13" fill="#926333">聲請人</text>
+  <rect x="126" y="112" width="88" height="31" rx="3" fill="#FAF7ED"/>
+  <text x="170" y="132" fontSize="13" fontWeight="bold" textAnchor="middle" fill="#776348">協商調解</text>
+</svg>
+<caption>依原題人物角色製作的概念示意圖，非原題照片。</caption>
+
+- (A) 參與搶劫銀行和挾持人質
+- (B) 在網路上公開恥笑同班同學
+- (C) 偷竊鄰居家中所珍藏的公仔
+- (D) 加入詐騙集團詐騙老人存款
+
+## 二、核心觀念
+
+依《鄉鎮市調解條例》第1條，調解委員會主要辦理兩類事件：
+
+- 民事事件
+- 告訴乃論的刑事事件
+
+本題四個選項主要涉及刑事行為，因此要判斷哪一項屬於告訴乃論的犯罪。<Cite refs={["turn447983search0","turn447983search12"]}/>
+
+## 三、告訴乃論 vs 非告訴乃論
+
+<card gap={3}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box align="center" gap={2}>
+        <icon name="handshake" color="#27966c" size="3xl"/>
+        **告訴乃論**
+        <caption>須有合法告訴才能追訴</caption>
+        <divider/>
+        公然侮辱
+
+        誹謗
+
+        普通傷害
+
+        毀損
+
+        <divider/>
+        <text color="success" weight="medium">可透過調解解決刑事紛爭</text>
+        <caption>依法撤回告訴後，不再追訴該罪</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={2}>
+        <icon name="scale" color="#C65D59" size="3xl"/>
+        **非告訴乃論**
+        <caption>國家依法主動追訴</caption>
+        <divider/>
+        搶劫
+
+        一般竊盜
+
+        一般詐欺
+
+        殺人
+
+        <divider/>
+        <text color="danger" weight="medium">不能僅靠調解終止刑事追訴</text>
+        <caption>即使雙方和解，仍可能受到刑事處罰</caption>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 涉及犯罪 | 刑事案件性質 | 判斷 |
+|---|---|---|---|
+| A 搶劫銀行、挾持人質 | 強盜等罪 | 非告訴乃論 | ❌ |
+| B 網路公開恥笑同學 | 可能涉及公然侮辱 | 告訴乃論 | ✅ |
+| C 偷竊鄰居公仔 | 竊盜罪 | 非告訴乃論 | ❌ |
+| D 詐騙老人存款 | 詐欺罪等 | 非告訴乃論 | ❌ |
+
+## 五、二選一決勝：C vs B
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 120" width="100%">
+          <rect x="7" y="7" width="136" height="106" rx="9" fill="#E6EAF0"/>
+          <rect x="20" y="18" width="45" height="78" fill="#AD947B"/>
+          <path d="M20 54 H65 M20 96 H65" stroke="#82684E" strokeWidth="3"/>
+          <circle cx="42" cy="33" r="10" fill="#D5AB74"/>
+          <ellipse cx="42" cy="45" rx="10" ry="13" fill="#D5AB74"/>
+          <circle cx="35" cy="25" r="5" fill="#D5AB74"/>
+          <circle cx="49" cy="25" r="5" fill="#D5AB74"/>
+          <circle cx="108" cy="41" r="15" fill="#DFB18C"/>
+          <path d="M91 37 Q104 13 124 36" fill="#51545B"/>
+          <rect x="91" y="57" width="34" height="38" rx="7" fill="#74879A"/>
+          <path d="M93 63 L70 43 L49 43" stroke="#74879A" strokeWidth="10" strokeLinecap="round" fill="none"/>
+          <path d="M99 94 L94 109 M116 94 L122 109" stroke="#51545B" strokeWidth="8" strokeLinecap="round"/>
+        </svg>
+        <text color="danger" weight="medium">C：偷竊公仔</text>
+        即使物品價值不高，仍屬一般竊盜。
+        <caption>非告訴乃論</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 120" width="100%">
+          <rect x="7" y="7" width="136" height="106" rx="9" fill="#E2EEE8"/>
+          <rect x="16" y="13" width="55" height="94" rx="7" fill="#566875"/>
+          <rect x="21" y="23" width="45" height="70" rx="2" fill="#F2F6F8"/>
+          <rect x="25" y="30" width="36" height="23" rx="5" fill="#DDA09C"/>
+          <text x="43" y="45" textAnchor="middle" fontSize="10" fill="#743D39">嘲笑！</text>
+          <rect x="25" y="61" width="33" height="18" rx="4" fill="#C4D8E7"/>
+          <circle cx="109" cy="45" r="17" fill="#E1B38D"/>
+          <path d="M92 40 Q102 13 126 39" fill="#605043"/>
+          <path d="M103 55 Q109 49 115 55" stroke="#A16C5F" fill="none" strokeWidth="2"/>
+          <path d="M85 101 V81 Q85 65 109 65 Q133 65 133 81 V101Z" fill="#79A49A"/>
+        </svg>
+        <text color="success" weight="medium">B：公開恥笑同學</text>
+        若構成公然侮辱罪，屬告訴乃論。
+        <caption>可聲請調解</caption>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+**決定性差異：不是看事情大小，而是看法律規定的犯罪類型。**
+
+孩子可能認為偷竊的只是公仔，事情不嚴重，因此可以調解。但一般竊盜即使金額很小，仍屬非告訴乃論之罪。
+
+以上為可能的誤選陷阱，尚無實際作答過程可確認錯因。
+
+## 六、會考重要陷阱
+
+非告訴乃論案件並不是完全不能調解。
+
+例如偷竊鄰居的公仔：
+
+| 法律責任 | 能否調解 |
+|---|---|
+| 民事責任：返還公仔、賠償損失 | 可以 |
+| 刑事責任：竊盜罪 | 不能僅靠調解免除刑責 |
+
+也就是說，**民事賠償與刑事責任必須分開判斷。**<Cite refs={["turn447983search13","turn447983search14"]}/>
+
+另外，親屬間竊盜另有法律上的特殊規定，本題是鄰居間竊盜，不適用該例外。網路公開恥笑也須符合公然侮辱罪的成立要件，並非所有嘲笑行為都必然構成犯罪。
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">調解看類型，不看事情大小。</title>
+  <text color="success" weight="medium">可調解刑事紛爭：傷、辱、謗、毀。</text>
+  <caption>普通傷害、公然侮辱、誹謗、毀損</caption>
+  <divider/>
+  <text color="danger" weight="medium">非告訴乃論常見例子：殺、搶、偷、騙。</text>
+  <caption>殺人、強盜、一般竊盜、一般詐欺</caption>
+</box>
+
+## 八、原題短訂正
+
+調解委員會辦理民事事件及告訴乃論的刑事事件。B可能涉及公然侮辱罪，屬告訴乃論，因此選B。
+
+## 九、教材查證與品質稽核
+
+| 查證來源 | 查證內容 |
+|---|---|
+| 114八下公民第4課 P.173 | 調解適用範圍、告訴乃論分類 |
+| 同課 P.177 | 民事與刑事事件的救濟途徑 |
+| 《鄉鎮市調解條例》第1條 | 調解委員會法定業務範圍 |
+| 法務部相關資料 | 非告訴乃論案件的民事賠償仍可調解 |
+
+已取得教材PDF原頁文字層及現行法規佐證，正解與家長提供一致。尚未核對教材原頁版面；本題圖解為概念示意。
+
+---
+
+# PM-01｜國文批次成果摘要
+
+2026/12/10｜因已轉入公民科，將前面6題國文錯題進行批次結算。
+
+<grid columns={3}>
+  <grid-item>
+    <card gap={1}>
+      <caption>接收題數</caption>
+      <title size="2xl">6</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>解析完成</caption>
+      <title size="2xl" color="success">6</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>閱讀理解錯題</caption>
+      <title size="2xl">4</title>
+    </card>
+  </grid-item>
+</grid>
+
+<card gap={3}>
+  **國文錯題觀念分布**
+  {#each [{n:"閱讀理解與主旨判斷",v:4,q:"第4、6、17、18題"},{n:"形近字與正確用字",v:1,q:"第7題"},{n:"贅詞與語句簡潔",v:1,q:"第9題"}] as d,i}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        {d.v}題
+      </row>
+      <box height={12} background="surface-tertiary" radius="full" clip={true}>
+        <box height={12} width={`${d.v/6*100}%`} background={i===0?"#D97736":"#719BB8"} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+| 成果管理項目 | 結果 |
+|---|---|
+| 首次作答及正解來源 | 家長提供 |
+| 閱讀理解證據 | 原題文章及選項 |
+| 用字查證 | 第7題核心詞語辭典查證 |
+| 答案一致性 | 6題與家長答案一致 |
+| 完整品質驗收 | 尚未進行批次獨立複核 |
+| 學習成效 | 待後續獨立作答驗證 |
+| 實際耗時 | 無紀錄 |
+
+**教育專案主管本批優先策略：原文證據核對法。**
+
+孩子下次在兩個選項之間猶豫時，應將選項拆開，確認每一部分是否符合原文，而非只看相似關鍵字。
+
+維持 @錯題 v2.1，不增加額外作業，利用後續學校試題追蹤改善情形。
+
+[assistant]
+## 三、告訴乃論 vs 非告訴乃論
+
+<card gap={3}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box align="center" gap={2}>
+        <icon name="handshake" color="#27966c" size="3xl"/>
+        **告訴乃論**
+        <caption>須有合法告訴才能追訴</caption>
+        <divider/>
+        公然侮辱
+
+        誹謗
+
+        普通傷害
+
+        毀損
+
+        <divider/>
+        <text color="success" weight="medium">可透過調解解決刑事紛爭</text>
+        <caption>依法撤回告訴後，不再追訴該罪</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={2}>
+        <icon name="scale" color="#C65D59" size="3xl"/>
+        **非告訴乃論**
+        <caption>國家依法主動追訴</caption>
+        <divider/>
+        搶劫
+
+        一般竊盜
+
+        一般詐欺
+
+        殺人
+
+        <divider/>
+        <text color="danger" weight="medium">不能僅靠調解終止刑事追訴</text>
+        <caption>即使雙方和解，仍可能受到刑事處罰</caption>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 涉及犯罪 | 刑事案件性質 | 判斷 |
+|---|---|---|---|
+| A 搶劫銀行、挾持人質 | 強盜等罪 | 非告訴乃論 | ❌ |
+| B 網路公開恥笑同學 | 可能涉及公然侮辱 | 告訴乃論 | ✅ |
+| C 偷竊鄰居公仔 | 竊盜罪 | 非告訴乃論 | ❌ |
+| D 詐騙老人存款 | 詐欺罪等 | 非告訴乃論 | ❌ |
+
+## 五、二選一決勝：C vs B
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 120" width="100%">
+          <rect x="7" y="7" width="136" height="106" rx="9" fill="#E6EAF0"/>
+          <rect x="20" y="18" width="45" height="78" fill="#AD947B"/>
+          <path d="M20 54 H65 M20 96 H65" stroke="#82684E" strokeWidth="3"/>
+          <circle cx="42" cy="33" r="10" fill="#D5AB74"/>
+          <ellipse cx="42" cy="45" rx="10" ry="13" fill="#D5AB74"/>
+          <circle cx="35" cy="25" r="5" fill="#D5AB74"/>
+          <circle cx="49" cy="25" r="5" fill="#D5AB74"/>
+          <circle cx="108" cy="41" r="15" fill="#DFB18C"/>
+          <path d="M91 37 Q104 13 124 36" fill="#51545B"/>
+          <rect x="91" y="57" width="34" height="38" rx="7" fill="#74879A"/>
+          <path d="M93 63 L70 43 L49 43" stroke="#74879A" strokeWidth="10" strokeLinecap="round" fill="none"/>
+          <path d="M99 94 L94 109 M116 94 L122 109" stroke="#51545B" strokeWidth="8" strokeLinecap="round"/>
+        </svg>
+        <text color="danger" weight="medium">C：偷竊公仔</text>
+        即使物品價值不高，仍屬一般竊盜。
+        <caption>非告訴乃論</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 120" width="100%">
+          <rect x="7" y="7" width="136" height="106" rx="9" fill="#E2EEE8"/>
+          <rect x="16" y="13" width="55" height="94" rx="7" fill="#566875"/>
+          <rect x="21" y="23" width="45" height="70" rx="2" fill="#F2F6F8"/>
+          <rect x="25" y="30" width="36" height="23" rx="5" fill="#DDA09C"/>
+          <text x="43" y="45" textAnchor="middle" fontSize="10" fill="#743D39">嘲笑！</text>
+          <rect x="25" y="61" width="33" height="18" rx="4" fill="#C4D8E7"/>
+          <circle cx="109" cy="45" r="17" fill="#E1B38D"/>
+          <path d="M92 40 Q102 13 126 39" fill="#605043"/>
+          <path d="M103 55 Q109 49 115 55" stroke="#A16C5F" fill="none" strokeWidth="2"/>
+          <path d="M85 101 V81 Q85 65 109 65 Q133 65 133 81 V101Z" fill="#79A49A"/>
+        </svg>
+        <text color="success" weight="medium">B：公開恥笑同學</text>
+        若構成公然侮辱罪，屬告訴乃論。
+        <caption>可聲請調解</caption>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+**決定性差異：不是看事情大小，而是看法律規定的犯罪類型。**
+
+孩子可能認為偷竊的只是公仔，事情不嚴重，因此可以調解。但一般竊盜即使金額很小，仍屬非告訴乃論之罪。
+
+以上為可能的誤選陷阱，尚無實際作答過程可確認錯因。
+
+## 六、會考重要陷阱
+
+非告訴乃論案件並不是完全不能調解。
+
+例如偷竊鄰居的公仔：
+
+| 法律責任 | 能否調解 |
+|---|---|
+| 民事責任：返還公仔、賠償損失 | 可以 |
+| 刑事責任：竊盜罪 | 不能僅靠調解免除刑責 |
+
+也就是說，**民事賠償與刑事責任必須分開判斷。**<Cite refs={["turn447983search13","turn447983search14"]}/>
+
+另外，親屬間竊盜另有法律上的特殊規定，本題是鄰居間竊盜，不適用該例外。網路公開恥笑也須符合公然侮辱罪的成立要件，並非所有嘲笑行為都必然構成犯罪。
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">調解看類型，不看事情大小。</title>
+  <text color="success" weight="medium">可調解刑事紛爭：傷、辱、謗、毀。</text>
+  <caption>普通傷害、公然侮辱、誹謗、毀損</caption>
+  <divider/>
+  <text color="danger" weight="medium">非告訴乃論常見例子：殺、搶、偷、騙。</text>
+  <caption>殺人、強盜、一般竊盜、一般詐欺</caption>
+</box>
+
+## 八、原題短訂正
+
+調解委員會辦理民事事件及告訴乃論的刑事事件。B可能涉及公然侮辱罪，屬告訴乃論，因此選B。
+
+## 九、教材查證與品質稽核
+
+| 查證來源 | 查證內容 |
+|---|---|
+| 114八下公民第4課 P.173 | 調解適用範圍、告訴乃論分類 |
+| 同課 P.177 | 民事與刑事事件的救濟途徑 |
+| 《鄉鎮市調解條例》第1條 | 調解委員會法定業務範圍 |
+| 法務部相關資料 | 非告訴乃論案件的民事賠償仍可調解 |
+
+已取得教材PDF原頁文字層及現行法規佐證，正解與家長提供一致。尚未核對教材原頁版面；本題圖解為概念示意。
+
+---
+
+# PM-01｜國文批次成果摘要
+
+2026/12/10｜因已轉入公民科，將前面6題國文錯題進行批次結算。
+
+<grid columns={3}>
+  <grid-item>
+    <card gap={1}>
+      <caption>接收題數</caption>
+      <title size="2xl">6</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>解析完成</caption>
+      <title size="2xl" color="success">6</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>閱讀理解錯題</caption>
+      <title size="2xl">4</title>
+    </card>
+  </grid-item>
+</grid>
+
+<card gap={3}>
+  **國文錯題觀念分布**
+  {#each [{n:"閱讀理解與主旨判斷",v:4,q:"第4、6、17、18題"},{n:"形近字與正確用字",v:1,q:"第7題"},{n:"贅詞與語句簡潔",v:1,q:"第9題"}] as d,i}
+    <box gap={1}>
+      <row>
+        **{d.n}**
+        <spacer/>
+        {d.v}題
+      </row>
+      <box height={12} background="surface-tertiary" radius="full" clip={true}>
+        <box height={12} width={`${d.v/6*100}%`} background={i===0?"#D97736":"#719BB8"} radius="full"/>
+      </box>
+      <caption>{d.q}</caption>
+    </box>
+  {/each}
+</card>
+
+| 成果管理項目 | 結果 |
+|---|---|
+| 首次作答及正解來源 | 家長提供 |
+| 閱讀理解證據 | 原題文章及選項 |
+| 用字查證 | 第7題核心詞語辭典查證 |
+| 答案一致性 | 6題與家長答案一致 |
+| 完整品質驗收 | 尚未進行批次獨立複核 |
+| 學習成效 | 待後續獨立作答驗證 |
+| 實際耗時 | 無紀錄 |
+
+**教育專案主管本批優先策略：原文證據核對法。**
+
+孩子下次在兩個選項之間猶豫時，應將選項拆開，確認每一部分是否符合原文，而非只看相似關鍵字。
+
+維持 @錯題 v2.1，不增加額外作業，利用後續學校試題追蹤改善情形。
+
+[user]
+2@錯題A → C
+
+[assistant]
+# 第2題｜公民：民主政治的特色
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">A</title>
+    民意政治
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C</title>
+    政黨政治
+  </box>
+</row>
+
+## 一、原題重現
+
+莉娜當選閃亮國改革黨黨主席，她積極向理念相近的其他政黨爭取在國會的支持，最終在選舉中拿下過半票數，正式成為閃亮國史上首位女性總理，當選後隨即著手組建以她為首的政府。上述內容凸顯何種民主政治的特色？
+
+- (A) 民意政治
+- (B) 法治政治
+- (C) 政黨政治
+- (D) 責任政治
+
+## 二、核心觀念
+
+題目雖然提到「選舉」及「過半票數」，但整段文字更著重於政黨之間的合作、競爭及取得執政權的過程。
+
+| 題幹關鍵線索 | 對應概念 |
+|---|---|
+| 當選改革黨黨主席 | 政黨組織 |
+| 向理念相近的其他政黨爭取支持 | 政黨合作 |
+| 拿下過半票數 | 取得執政所需支持 |
+| 組建政府 | 政黨取得執政權 |
+
+因此，最符合題幹整體內容的是**政黨政治**。
+
+
+
+[assistant]
+# 第2題｜公民：民主政治的特色
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">A</title>
+    民意政治
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C</title>
+    政黨政治
+  </box>
+</row>
+
+## 一、原題重現
+
+莉娜當選閃亮國改革黨黨主席，她積極向理念相近的其他政黨爭取在國會的支持，最終在選舉中拿下過半票數，正式成為閃亮國史上首位女性總理，當選後隨即著手組建以她為首的政府。上述內容凸顯何種民主政治的特色？
+
+- (A) 民意政治
+- (B) 法治政治
+- (C) 政黨政治
+- (D) 責任政治
+
+## 二、核心觀念
+
+題目雖然提到「選舉」及「過半票數」，但整段文字更著重於政黨之間的合作、競爭及取得執政權的過程。
+
+| 題幹關鍵線索 | 對應概念 |
+|---|---|
+| 當選改革黨黨主席 | 政黨組織 |
+| 向理念相近的其他政黨爭取支持 | 政黨合作 |
+| 拿下過半票數 | 取得執政所需支持 |
+| 組建政府 | 政黨取得執政權 |
+
+因此，最符合題幹整體內容的是**政黨政治**。
+
+## 三、精準圖解：民主政治的四大特色
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 104" width="100%">
+          <rect width="150" height="104" rx="8" fill="#DFEBF5"/>
+          {#each [30,75,120] as x,i}
+            <circle cx={x} cy="55" r="12" fill="#DBAD86"/>
+            <path d={`M${x-18} 99 V81 Q${x-18} 70 ${x} 70 Q${x+18} 70 ${x+18} 81 V99Z`} fill={["#7599BB","#79A88D","#CBA369"][i]}/>
+            <rect x={x-19} y="8" width="38" height="25" rx="6" fill="white"/>
+            <path d={`M${x-4} 31 l4 7 l5 -7`} fill="white"/>
+            <path d={`M${x-11} 17 h22 M${x-11} 24 h15`} stroke="#7599BB" strokeWidth="2"/>
+          {/each}
+        </svg>
+        **民意政治**
+        <text size="sm">政府聽取人民意見</text>
+        <caption>民調、公聽會、公民投票</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 104" width="100%">
+          <rect width="150" height="104" rx="8" fill="#F1EADB"/>
+          <rect x="42" y="10" width="66" height="85" rx="5" fill="#AA875F"/>
+          <rect x="50" y="15" width="50" height="75" rx="2" fill="#FAF6EA"/>
+          <text x="75" y="39" textAnchor="middle" fontSize="15" fontWeight="bold" fill="#806443">法律</text>
+          {#each [51,61,71] as y}
+            <path d={`M59 ${y} H91`} stroke="#AA987D" strokeWidth="2"/>
+          {/each}
+        </svg>
+        **法治政治**
+        <text size="sm">政府依法行政</text>
+        <caption>政府及人民都須守法</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 104" width="100%">
+          <rect width="150" height="104" rx="8" fill="#DFEFE5"/>
+          <path d="M19 12 V79 M131 12 V79" stroke="#65756C" strokeWidth="3"/>
+          <path d="M20 13 H66 L58 26 L66 39 H20Z" fill="#699BC2"/>
+          <path d="M130 13 H84 L92 26 L84 39 H130Z" fill="#D59763"/>
+          <rect x="45" y="58" width="60" height="38" rx="4" fill="#75A78C"/>
+          <path d="M61 58 H89" stroke="#315B48" strokeWidth="4"/>
+          <rect x="63" y="30" width="26" height="30" rx="2" transform="rotate(12 75 45)" fill="white" stroke="#9CBBA7"/>
+          <path d="M69 43 L75 49 L84 37" fill="none" stroke="#47956A" strokeWidth="3"/>
+        </svg>
+        <text color="success" weight="medium">政黨政治（本題）</text>
+        <text size="sm">政黨競爭、爭取執政</text>
+        <caption>政黨合作、組成政府、輪替</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 104" width="100%">
+          <rect width="150" height="104" rx="8" fill="#ECE7F2"/>
+          <circle cx="75" cy="25" r="15" fill="#D7AB88"/>
+          <path d="M49 82 V56 Q49 43 75 43 Q101 43 101 56 V82Z" fill="#8C8DA8"/>
+          <path d="M66 44 L75 70 L84 44" fill="#FAF8F3"/>
+          <rect x="30" y="73" width="90" height="24" rx="3" fill="#A28EAD"/>
+          <text x="75" y="89" textAnchor="middle" fontSize="12" fontWeight="bold" fill="white">負起責任</text>
+        </svg>
+        **責任政治**
+        <text size="sm">政府官員為施政負責</text>
+        <caption>辭職下臺、承擔法律責任</caption>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 判斷重點 | 本題是否符合 |
+|---|---|---|
+| A 民意政治 | 政府以人民意見作為施政依據 | ❌ 非題目重點 |
+| B 法治政治 | 政府依法行政、人民守法 | ❌ |
+| C 政黨政治 | 政黨競爭、合作、取得執政權 | ✅ |
+| D 責任政治 | 官員為施政成敗負責 | ❌ |
+
+## 五、二選一決勝：A vs C
+
+| 比較 | 誤選A：民意政治 | 正解C：政黨政治 |
+|---|---|---|
+| 主要對象 | 人民與政府 | 政黨與政黨 |
+| 核心目的 | 反映人民意見 | 爭取執政權 |
+| 常見情境 | 公聽會、民意調查 | 政黨競爭、聯合組閣 |
+| 本題關鍵 | 選舉只是部分線索 | 爭取其他政黨支持並組建政府 |
+
+**決定性差異：政府如何聽取民意，與政黨如何取得執政權，是不同的考查重點。**
+
+可能的誤選陷阱是看到「選舉」、「過半票數」便聯想到民意政治，忽略整段文字主要描述政黨取得執政權的過程。
+
+選舉本身可以同時體現民意政治與政黨政治，因此不能只靠「選舉」兩字決定答案。尚無孩子的作答過程，不能確認實際錯因。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">民主政治四大特色口訣</title>
+  {#each [{icon:"users",t:"民意",d:"聽民意",c:"#528CBF"},{icon:"scale",t:"法治",d:"守法律",c:"#B28B45"},{icon:"vote",t:"政黨",d:"爭執政",c:"#27966c"},{icon:"clipboard-check",t:"責任",d:"負責任",c:"#9A83B1"}] as d}
+    <row align="center">
+      <icon name={d.icon} color={d.c} size="xl"/>
+      **{d.t}**
+      <icon name="arrow-right" color="secondary"/>
+      {d.d}
+    </row>
+  {/each}
+  <divider/>
+  <text color="success" weight="medium">政黨合作＋取得執政權＋組建政府 → C</text>
+</box>
+
+## 七、原題短訂正
+
+題幹描述政黨透過合作及選舉取得執政權，進而組成政府，最能體現政黨政治，因此選C。
+
+---
+
+## 八、教材查證與品質稽核
+
+<row align="center">
+  <icon name="book-open" color="success" size="xl"/>
+  **已取得直接教材證據**
+</row>
+
+| 教材來源 | 查證內容 |
+|---|---|
+| 114八上公民第1課 | 國家與民主政治 |
+| P.142（PDF第11頁） | 民意政治、法治政治 |
+| P.143（PDF第12頁） | 政黨政治、責任政治 |
+| 答案核對 | 家長答案、獨立解題、教材一致 |
+
+課本P.143明確說明，政黨透過參與選舉爭取執政權，獲勝的政黨負責組織政府，與本題直接對應。
+
+查證限制：已核對教材PDF原頁文字層，尚未核對原頁版面。
+
+<caption>@錯題 融合模式 v2.1｜公民批次累計2題｜追蹤觀念：相似政治概念的決勝辨析｜學習成效待驗證。</caption>
+
+[assistant]
+## 三、精準圖解：民主政治的四大特色
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 104" width="100%">
+          <rect width="150" height="104" rx="8" fill="#DFEBF5"/>
+          {#each [30,75,120] as x,i}
+            <circle cx={x} cy="55" r="12" fill="#DBAD86"/>
+            <path d={`M${x-18} 99 V81 Q${x-18} 70 ${x} 70 Q${x+18} 70 ${x+18} 81 V99Z`} fill={["#7599BB","#79A88D","#CBA369"][i]}/>
+            <rect x={x-19} y="8" width="38" height="25" rx="6" fill="white"/>
+            <path d={`M${x-4} 31 l4 7 l5 -7`} fill="white"/>
+            <path d={`M${x-11} 17 h22 M${x-11} 24 h15`} stroke="#7599BB" strokeWidth="2"/>
+          {/each}
+        </svg>
+        **民意政治**
+        <text size="sm">政府聽取人民意見</text>
+        <caption>民調、公聽會、公民投票</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 104" width="100%">
+          <rect width="150" height="104" rx="8" fill="#F1EADB"/>
+          <rect x="42" y="10" width="66" height="85" rx="5" fill="#AA875F"/>
+          <rect x="50" y="15" width="50" height="75" rx="2" fill="#FAF6EA"/>
+          <text x="75" y="39" textAnchor="middle" fontSize="15" fontWeight="bold" fill="#806443">法律</text>
+          {#each [51,61,71] as y}
+            <path d={`M59 ${y} H91`} stroke="#AA987D" strokeWidth="2"/>
+          {/each}
+        </svg>
+        **法治政治**
+        <text size="sm">政府依法行政</text>
+        <caption>政府及人民都須守法</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 104" width="100%">
+          <rect width="150" height="104" rx="8" fill="#DFEFE5"/>
+          <path d="M19 12 V79 M131 12 V79" stroke="#65756C" strokeWidth="3"/>
+          <path d="M20 13 H66 L58 26 L66 39 H20Z" fill="#699BC2"/>
+          <path d="M130 13 H84 L92 26 L84 39 H130Z" fill="#D59763"/>
+          <rect x="45" y="58" width="60" height="38" rx="4" fill="#75A78C"/>
+          <path d="M61 58 H89" stroke="#315B48" strokeWidth="4"/>
+          <rect x="63" y="30" width="26" height="30" rx="2" transform="rotate(12 75 45)" fill="white" stroke="#9CBBA7"/>
+          <path d="M69 43 L75 49 L84 37" fill="none" stroke="#47956A" strokeWidth="3"/>
+        </svg>
+        <text color="success" weight="medium">政黨政治（本題）</text>
+        <text size="sm">政黨競爭、爭取執政</text>
+        <caption>政黨合作、組成政府、輪替</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <svg viewBox="0 0 150 104" width="100%">
+          <rect width="150" height="104" rx="8" fill="#ECE7F2"/>
+          <circle cx="75" cy="25" r="15" fill="#D7AB88"/>
+          <path d="M49 82 V56 Q49 43 75 43 Q101 43 101 56 V82Z" fill="#8C8DA8"/>
+          <path d="M66 44 L75 70 L84 44" fill="#FAF8F3"/>
+          <rect x="30" y="73" width="90" height="24" rx="3" fill="#A28EAD"/>
+          <text x="75" y="89" textAnchor="middle" fontSize="12" fontWeight="bold" fill="white">負起責任</text>
+        </svg>
+        **責任政治**
+        <text size="sm">政府官員為施政負責</text>
+        <caption>辭職下臺、承擔法律責任</caption>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 判斷重點 | 本題是否符合 |
+|---|---|---|
+| A 民意政治 | 政府以人民意見作為施政依據 | ❌ 非題目重點 |
+| B 法治政治 | 政府依法行政、人民守法 | ❌ |
+| C 政黨政治 | 政黨競爭、合作、取得執政權 | ✅ |
+| D 責任政治 | 官員為施政成敗負責 | ❌ |
+
+## 五、二選一決勝：A vs C
+
+| 比較 | 誤選A：民意政治 | 正解C：政黨政治 |
+|---|---|---|
+| 主要對象 | 人民與政府 | 政黨與政黨 |
+| 核心目的 | 反映人民意見 | 爭取執政權 |
+| 常見情境 | 公聽會、民意調查 | 政黨競爭、聯合組閣 |
+| 本題關鍵 | 選舉只是部分線索 | 爭取其他政黨支持並組建政府 |
+
+**決定性差異：政府如何聽取民意，與政黨如何取得執政權，是不同的考查重點。**
+
+可能的誤選陷阱是看到「選舉」、「過半票數」便聯想到民意政治，忽略整段文字主要描述政黨取得執政權的過程。
+
+選舉本身可以同時體現民意政治與政黨政治，因此不能只靠「選舉」兩字決定答案。尚無孩子的作答過程，不能確認實際錯因。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">民主政治四大特色口訣</title>
+  {#each [{icon:"users",t:"民意",d:"聽民意",c:"#528CBF"},{icon:"scale",t:"法治",d:"守法律",c:"#B28B45"},{icon:"vote",t:"政黨",d:"爭執政",c:"#27966c"},{icon:"clipboard-check",t:"責任",d:"負責任",c:"#9A83B1"}] as d}
+    <row align="center">
+      <icon name={d.icon} color={d.c} size="xl"/>
+      **{d.t}**
+      <icon name="arrow-right" color="secondary"/>
+      {d.d}
+    </row>
+  {/each}
+  <divider/>
+  <text color="success" weight="medium">政黨合作＋取得執政權＋組建政府 → C</text>
+</box>
+
+## 七、原題短訂正
+
+題幹描述政黨透過合作及選舉取得執政權，進而組成政府，最能體現政黨政治，因此選C。
+
+---
+
+## 八、教材查證與品質稽核
+
+<row align="center">
+  <icon name="book-open" color="success" size="xl"/>
+  **已取得直接教材證據**
+</row>
+
+| 教材來源 | 查證內容 |
+|---|---|
+| 114八上公民第1課 | 國家與民主政治 |
+| P.142（PDF第11頁） | 民意政治、法治政治 |
+| P.143（PDF第12頁） | 政黨政治、責任政治 |
+| 答案核對 | 家長答案、獨立解題、教材一致 |
+
+課本P.143明確說明，政黨透過參與選舉爭取執政權，獲勝的政黨負責組織政府，與本題直接對應。
+
+查證限制：已核對教材PDF原頁文字層，尚未核對原頁版面。
+
+<caption>@錯題 融合模式 v2.1｜公民批次累計2題｜追蹤觀念：相似政治概念的決勝辨析｜學習成效待驗證。</caption>
+
+[user]
+6@錯題A → B
+[原卷附件 12]
+
+[assistant]
+# 第6題｜公民：考試院與公務人員訓練
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">A</title>
+    行政院
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+    考試院
+  </box>
+</row>
+
+## 一、原題重現
+
+某政府機關表示，在今年錄取的公務人員基礎訓練，首度推出 AI 實作課程，包括寫新聞稿、企劃宣導到檢核管理等，受訓人員可在模擬工作場景中練習用 AI 解決公務習題。負責上述業務的政府機關最可能為下列何者？
+
+- (A) 行政院
+- (B) 考試院
+- (C) 司法院
+- (D) 監察院
+
+## 二、核心觀念
+
+考試院的職權不只有舉辦國家考試，也涉及公務人員的銓敘、保障及培訓等業務。
+
+本題必須區分「訓練公務人員」與「執行政府政策」。
+
+| 題幹線索 | 判斷作用 |
+|---|---|
+| 今年錄取的公務人員 | 國家考試錄取人員 |
+| 基礎訓練 | 公務人員培訓業務 |
+| AI 實作課程 | 訓練內容，而非判斷機關的關鍵 |
+| 模擬工作場景 | 尚在接受訓練 |
+
+**決定答案的是訓練的對象與性質，而不是 AI 的用途。**
+
+
+
+[assistant]
+# 第6題｜公民：考試院與公務人員訓練
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">A</title>
+    行政院
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+    考試院
+  </box>
+</row>
+
+## 一、原題重現
+
+某政府機關表示，在今年錄取的公務人員基礎訓練，首度推出 AI 實作課程，包括寫新聞稿、企劃宣導到檢核管理等，受訓人員可在模擬工作場景中練習用 AI 解決公務習題。負責上述業務的政府機關最可能為下列何者？
+
+- (A) 行政院
+- (B) 考試院
+- (C) 司法院
+- (D) 監察院
+
+## 二、核心觀念
+
+考試院的職權不只有舉辦國家考試，也涉及公務人員的銓敘、保障及培訓等業務。
+
+本題必須區分「訓練公務人員」與「執行政府政策」。
+
+| 題幹線索 | 判斷作用 |
+|---|---|
+| 今年錄取的公務人員 | 國家考試錄取人員 |
+| 基礎訓練 | 公務人員培訓業務 |
+| AI 實作課程 | 訓練內容，而非判斷機關的關鍵 |
+| 模擬工作場景 | 尚在接受訓練 |
+
+**決定答案的是訓練的對象與性質，而不是 AI 的用途。**
+
+## 三、精準圖解：考試院不只負責考試
+
+<card gap={2}>
+  <box background="surface-secondary" radius="lg" padding={3} align="center">
+    <icon name="landmark" size="3xl" color="#528CBF"/>
+    <title size="xl">考試院</title>
+    <caption>國家最高考試機關</caption>
+  </box>
+  <svg viewBox="0 0 330 37" width="100%">
+    <path d="M165 0 V16 H53 V35 M165 16 V35 M165 16 H277 V35" stroke="currentColor" strokeOpacity=".5" strokeWidth="1.6" fill="none"/>
+  </svg>
+  <grid columns={3} gap={1}>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={2} align="center">
+        <icon name="clipboard-list" color="#528CBF" size="2xl"/>
+        **考選部**
+        <text size="sm">國家考試</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={2} align="center">
+        <icon name="users" color="#B28B45" size="2xl"/>
+        **銓敘部**
+        <text size="sm">銓敘、退休等人事業務</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box border={{size:1,color:"#27966c"}} radius="md" padding={2} align="center">
+        <icon name="graduation-cap" color="success" size="2xl"/>
+        **保訓會**
+        <text size="sm">公務人員保障與培訓</text>
+        <icon name="arrow-down" color="success"/>
+        **國家文官學院**
+        <caption>執行訓練</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <row align="center">
+    <icon name="laptop" color="success" size="2xl"/>
+    <box gap={1}>
+      <text color="success" weight="medium">本題：新進公務人員AI基礎訓練</text>
+      屬於考試院體系的培訓業務。
+    </box>
+  </row>
+</card>
+
+## 四、中央政府五院職權比較
+
+| 機關 | 核心職權 | 常見考題關鍵字 |
+|---|---|---|
+| <icon name="landmark" color="#528CBF"/> 行政院 | 行政權 | 推動政策、編列預算 |
+| <icon name="file-text" color="#B28B45"/> 立法院 | 立法權 | 制定法律、審查預算 |
+| <icon name="scale" color="#9A83B1"/> 司法院 | 司法權 | 審判、違憲審查 |
+| <icon name="graduation-cap" color="success"/> **考試院** | **考試權** | **國家考試、銓敘、保障及培訓** |
+| <icon name="search" color="#C65D59"/> 監察院 | 監察權 | 彈劾、糾舉、糾正、審計 |
+
+## 五、四個選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A 行政院 | ❌ | 本題並非一般行政政策的推動，而是考試錄取人員的基礎訓練。 |
+| B 考試院 | ✅ | 所屬保訓會負責考試錄取人員的法定訓練。 |
+| C 司法院 | ❌ | 主要負責司法審判等業務。 |
+| D 監察院 | ❌ | 主要負責監督政府及公務人員。 |
+
+## 六、二選一決勝：A vs B
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box background="surface-secondary" radius="lg" padding={3} align="center">
+      <icon name="briefcase" color="#528CBF" size="3xl"/>
+      **行政院**
+      <caption>執行政策</caption>
+      實際運用AI提供公共服務
+      <text color="danger" weight="medium">非本題重點</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box background="surface-secondary" radius="lg" padding={3} align="center">
+      <icon name="graduation-cap" color="success" size="3xl"/>
+      **考試院**
+      <caption>考選及法定培訓</caption>
+      教導考試錄取人員運用AI
+      <text color="success" weight="medium">符合本題</text>
+    </box>
+  </grid-item>
+</grid>
+
+**決定性差異：正在執行公務，還是接受考試錄取後的基礎訓練？**
+
+可能的誤選陷阱：
+
+孩子可能將「公務人員」、「新聞稿」、「企劃宣導」直接聯想到行政院，或以為考試院只負責考試。
+
+不過，行政院所屬機關也可以辦理公務人員訓練，因此不能將所有公務人員訓練一律歸為考試院。本題的關鍵是**考試錄取人員的基礎訓練**。
+
+目前未取得實際作答過程，以上僅為可能錯因。
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">五院職權記憶口訣</title>
+  {#each [{t:"行政院",d:"做政策",i:"briefcase"},{t:"立法院",d:"訂法律",i:"file-text"},{t:"司法院",d:"做審判",i:"scale"},{t:"考試院",d:"考選、銓敘、保障、培訓",i:"graduation-cap"},{t:"監察院",d:"查失職",i:"search"}] as d}
+    <row align="center">
+      <icon name={d.i} color={d.t==="考試院"?"success":"secondary"} size="lg"/>
+      **{d.t}**
+      <icon name="arrow-right" color="secondary"/>
+      {d.d}
+    </row>
+  {/each}
+</box>
+
+## 八、原題短訂正
+
+公務人員考試錄取後的基礎訓練，由考試院所屬的公務人員保障暨培訓委員會負責規劃辦理，因此選B。
+
+---
+
+## 九、教材研究員與品質稽核員查證
+
+<row align="center">
+  <icon name="book-open" color="success" size="xl"/>
+  **本題已找到直接對應的政府新聞稿**
+</row>
+
+| 查證來源 | 查證內容 |
+|---|---|
+| 114八上公民第4課 P.172 | 考試院與公務人員考試任用 |
+| [保訓會官方新聞稿]({turn414224search0.url.uri}) | AI實作課程及題幹所述訓練內容 |
+| [考試院組織簡介]({turn236427search0.url.uri}) | 保訓會隸屬考試院 |
+| [國家文官學院組織法]({turn236427search2.url.uri}) | 公務人員考試錄取訓練的執行業務 |
+
+官方新聞稿的搜尋摘錄與題幹高度吻合，確認正解B。<Cite refs={["turn414224search0","turn236427search0","turn236427search2"]}/>
+
+查證限制：教材已取得PDF原頁文字層，尚未核對原頁版面；官方新聞稿完整網頁未能開啟，但已取得相關搜尋摘錄及其他官方組織資料佐證。
+
+## 十、學習分析師｜公民錯題追蹤
+
+| 題號 | 誤選 → 正解 | 追蹤觀念 |
+|---|---|---|
+| 第1題 | C → B | 告訴乃論與調解 |
+| 第2題 | A → C | 民意政治與政黨政治 |
+| 第6題 | A → B | 行政院與考試院職權 |
+
+目前三題都涉及**相似法律或政治概念的適用範圍辨析**，建議孩子先確認題幹描述的具體行為，再對應正確的制度或機關，不要只依熟悉的關鍵字選答案。
+
+<caption>@錯題 融合模式 v2.1｜公民批次累計3題｜不增加額外作業｜學習成效待驗證。</caption>
+
+[assistant]
+## 三、精準圖解：考試院不只負責考試
+
+<card gap={2}>
+  <box background="surface-secondary" radius="lg" padding={3} align="center">
+    <icon name="landmark" size="3xl" color="#528CBF"/>
+    <title size="xl">考試院</title>
+    <caption>國家最高考試機關</caption>
+  </box>
+  <svg viewBox="0 0 330 37" width="100%">
+    <path d="M165 0 V16 H53 V35 M165 16 V35 M165 16 H277 V35" stroke="currentColor" strokeOpacity=".5" strokeWidth="1.6" fill="none"/>
+  </svg>
+  <grid columns={3} gap={1}>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={2} align="center">
+        <icon name="clipboard-list" color="#528CBF" size="2xl"/>
+        **考選部**
+        <text size="sm">國家考試</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={2} align="center">
+        <icon name="users" color="#B28B45" size="2xl"/>
+        **銓敘部**
+        <text size="sm">銓敘、退休等人事業務</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box border={{size:1,color:"#27966c"}} radius="md" padding={2} align="center">
+        <icon name="graduation-cap" color="success" size="2xl"/>
+        **保訓會**
+        <text size="sm">公務人員保障與培訓</text>
+        <icon name="arrow-down" color="success"/>
+        **國家文官學院**
+        <caption>執行訓練</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <row align="center">
+    <icon name="laptop" color="success" size="2xl"/>
+    <box gap={1}>
+      <text color="success" weight="medium">本題：新進公務人員AI基礎訓練</text>
+      屬於考試院體系的培訓業務。
+    </box>
+  </row>
+</card>
+
+## 四、中央政府五院職權比較
+
+| 機關 | 核心職權 | 常見考題關鍵字 |
+|---|---|---|
+| <icon name="landmark" color="#528CBF"/> 行政院 | 行政權 | 推動政策、編列預算 |
+| <icon name="file-text" color="#B28B45"/> 立法院 | 立法權 | 制定法律、審查預算 |
+| <icon name="scale" color="#9A83B1"/> 司法院 | 司法權 | 審判、違憲審查 |
+| <icon name="graduation-cap" color="success"/> **考試院** | **考試權** | **國家考試、銓敘、保障及培訓** |
+| <icon name="search" color="#C65D59"/> 監察院 | 監察權 | 彈劾、糾舉、糾正、審計 |
+
+## 五、四個選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A 行政院 | ❌ | 本題並非一般行政政策的推動，而是考試錄取人員的基礎訓練。 |
+| B 考試院 | ✅ | 所屬保訓會負責考試錄取人員的法定訓練。 |
+| C 司法院 | ❌ | 主要負責司法審判等業務。 |
+| D 監察院 | ❌ | 主要負責監督政府及公務人員。 |
+
+## 六、二選一決勝：A vs B
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <box background="surface-secondary" radius="lg" padding={3} align="center">
+      <icon name="briefcase" color="#528CBF" size="3xl"/>
+      **行政院**
+      <caption>執行政策</caption>
+      實際運用AI提供公共服務
+      <text color="danger" weight="medium">非本題重點</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box background="surface-secondary" radius="lg" padding={3} align="center">
+      <icon name="graduation-cap" color="success" size="3xl"/>
+      **考試院**
+      <caption>考選及法定培訓</caption>
+      教導考試錄取人員運用AI
+      <text color="success" weight="medium">符合本題</text>
+    </box>
+  </grid-item>
+</grid>
+
+**決定性差異：正在執行公務，還是接受考試錄取後的基礎訓練？**
+
+可能的誤選陷阱：
+
+孩子可能將「公務人員」、「新聞稿」、「企劃宣導」直接聯想到行政院，或以為考試院只負責考試。
+
+不過，行政院所屬機關也可以辦理公務人員訓練，因此不能將所有公務人員訓練一律歸為考試院。本題的關鍵是**考試錄取人員的基礎訓練**。
+
+目前未取得實際作答過程，以上僅為可能錯因。
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">五院職權記憶口訣</title>
+  {#each [{t:"行政院",d:"做政策",i:"briefcase"},{t:"立法院",d:"訂法律",i:"file-text"},{t:"司法院",d:"做審判",i:"scale"},{t:"考試院",d:"考選、銓敘、保障、培訓",i:"graduation-cap"},{t:"監察院",d:"查失職",i:"search"}] as d}
+    <row align="center">
+      <icon name={d.i} color={d.t==="考試院"?"success":"secondary"} size="lg"/>
+      **{d.t}**
+      <icon name="arrow-right" color="secondary"/>
+      {d.d}
+    </row>
+  {/each}
+</box>
+
+## 八、原題短訂正
+
+公務人員考試錄取後的基礎訓練，由考試院所屬的公務人員保障暨培訓委員會負責規劃辦理，因此選B。
+
+---
+
+## 九、教材研究員與品質稽核員查證
+
+<row align="center">
+  <icon name="book-open" color="success" size="xl"/>
+  **本題已找到直接對應的政府新聞稿**
+</row>
+
+| 查證來源 | 查證內容 |
+|---|---|
+| 114八上公民第4課 P.172 | 考試院與公務人員考試任用 |
+| [保訓會官方新聞稿]({turn414224search0.url.uri}) | AI實作課程及題幹所述訓練內容 |
+| [考試院組織簡介]({turn236427search0.url.uri}) | 保訓會隸屬考試院 |
+| [國家文官學院組織法]({turn236427search2.url.uri}) | 公務人員考試錄取訓練的執行業務 |
+
+官方新聞稿的搜尋摘錄與題幹高度吻合，確認正解B。<Cite refs={["turn414224search0","turn236427search0","turn236427search2"]}/>
+
+查證限制：教材已取得PDF原頁文字層，尚未核對原頁版面；官方新聞稿完整網頁未能開啟，但已取得相關搜尋摘錄及其他官方組織資料佐證。
+
+## 十、學習分析師｜公民錯題追蹤
+
+| 題號 | 誤選 → 正解 | 追蹤觀念 |
+|---|---|---|
+| 第1題 | C → B | 告訴乃論與調解 |
+| 第2題 | A → C | 民意政治與政黨政治 |
+| 第6題 | A → B | 行政院與考試院職權 |
+
+目前三題都涉及**相似法律或政治概念的適用範圍辨析**，建議孩子先確認題幹描述的具體行為，再對應正確的制度或機關，不要只依熟悉的關鍵字選答案。
+
+<caption>@錯題 融合模式 v2.1｜公民批次累計3題｜不增加額外作業｜學習成效待驗證。</caption>
+
+[user]
+15@錯題A → D
+[原卷附件 13]
+
+[assistant]
+# 第15題｜公民：地方政府層級與選票數量
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">A</title>
+    臺北市信義區
+    <caption>一般直轄市行政區</caption>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+    雲林縣口湖鄉
+    <caption>具有地方自治權的鄉</caption>
+  </box>
+</row>
+
+## 一、原題重現
+
+地方選舉前，阿信檢視投票通知單，得知此次可領取五張選票，他最可能是設籍於下列何處的選民？
+
+- (A) 臺北市信義區
+- (B) 基隆市安樂區
+- (C) 新竹市香山區
+- (D) 雲林縣口湖鄉
+
+## 二、核心觀念
+
+本題考的是**地方自治團體的層級，以及哪些地方公職人員由人民直接選舉產生。**
+
+一般行政區的區長由市長依法任用，並沒有區民代表會；鄉則具有地方自治權，設有民選鄉長及鄉民代表會。
+
+因此，住在一般行政區與住在鄉的選民，能領取的地方選舉選票數量不同。
+
+
+
+[assistant]
+# 第15題｜公民：地方政府層級與選票數量
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">A</title>
+    臺北市信義區
+    <caption>一般直轄市行政區</caption>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+    雲林縣口湖鄉
+    <caption>具有地方自治權的鄉</caption>
+  </box>
+</row>
+
+## 一、原題重現
+
+地方選舉前，阿信檢視投票通知單，得知此次可領取五張選票，他最可能是設籍於下列何處的選民？
+
+- (A) 臺北市信義區
+- (B) 基隆市安樂區
+- (C) 新竹市香山區
+- (D) 雲林縣口湖鄉
+
+## 二、核心觀念
+
+本題考的是**地方自治團體的層級，以及哪些地方公職人員由人民直接選舉產生。**
+
+一般行政區的區長由市長依法任用，並沒有區民代表會；鄉則具有地方自治權，設有民選鄉長及鄉民代表會。
+
+因此，住在一般行政區與住在鄉的選民，能領取的地方選舉選票數量不同。
+
+## 三、精準圖解：三張選票 vs 五張選票
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={2}>
+        **A 臺北市信義區**
+        <caption>直轄市＋一般行政區</caption>
+        <box background="surface-secondary" radius="md" padding={2} width="100%" align="center">
+          <icon name="landmark" size="2xl" color="#528CBF"/>
+          **臺北市**
+          <text size="sm">① 直轄市長</text>
+          <text size="sm">② 直轄市議員</text>
+        </box>
+        <icon name="arrow-down" color="secondary"/>
+        <box background="surface-secondary" radius="md" padding={2} width="100%" align="center">
+          **信義區**
+          <caption>區長由市長任用</caption>
+          <caption>沒有區民代表會</caption>
+          <text color="danger" size="sm">沒有這兩張選票</text>
+        </box>
+        <icon name="arrow-down" color="secondary"/>
+        <box background="surface-secondary" radius="md" padding={2} width="100%" align="center">
+          **里**
+          <text size="sm">③ 里長</text>
+        </box>
+        <svg viewBox="0 0 150 65" width="100%">
+          {#each [0,1,2] as i}
+            <g transform={`translate(${28+i*34} 7)`}>
+              <rect width="26" height="40" rx="3" fill="#DCE7F0" stroke="#7295B6"/>
+              <rect x="5" y="7" width="16" height="10" rx="1" fill="#9BB5CC"/>
+              <path d="M7 26 L12 31 L20 22" stroke="#527DA3" strokeWidth="2" fill="none"/>
+            </g>
+          {/each}
+        </svg>
+        <title size="2xl" color="danger">3 張</title>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={2}>
+        **D 雲林縣口湖鄉**
+        <caption>縣＋鄉</caption>
+        <box background="surface-secondary" radius="md" padding={2} width="100%" align="center">
+          <icon name="landmark" size="2xl" color="#528CBF"/>
+          **雲林縣**
+          <text size="sm">① 縣長</text>
+          <text size="sm">② 縣議員</text>
+        </box>
+        <icon name="arrow-down" color="secondary"/>
+        <box border={{size:1,color:"#27966c"}} radius="md" padding={2} width="100%" align="center">
+          **口湖鄉**
+          <text color="success" size="sm">③ 鄉長</text>
+          <text color="success" size="sm">④ 鄉民代表</text>
+          <caption>皆由人民選出</caption>
+        </box>
+        <icon name="arrow-down" color="secondary"/>
+        <box background="surface-secondary" radius="md" padding={2} width="100%" align="center">
+          **村**
+          <text size="sm">⑤ 村長</text>
+        </box>
+        <svg viewBox="0 0 150 65" width="100%">
+          {#each [0,1,2,3,4] as i}
+            <g transform={`translate(${3+i*29} 7)`}>
+              <rect width="25" height="40" rx="3" fill={i===2||i===3?"#C7E3CB":"#DCE7F0"} stroke={i===2||i===3?"#27966c":"#7295B6"}/>
+              <rect x="5" y="7" width="15" height="10" rx="1" fill={i===2||i===3?"#8EC09A":"#9BB5CC"}/>
+              <path d="M6 26 L11 31 L19 22" stroke={i===2||i===3?"#27966c":"#527DA3"} strokeWidth="2" fill="none"/>
+            </g>
+          {/each}
+        </svg>
+        <title size="2xl" color="success">5 張</title>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <text weight="medium" textAlign="center">關鍵：鄉比一般行政區多了鄉長、鄉民代表兩張選票。</text>
+  <caption>選票顏色僅為分類示意，非實際選票顏色。</caption>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 地方政府類型 | 選票數 | 判斷 |
+|---|---|---:|---|
+| A 臺北市信義區 | 直轄市的一般行政區 | 3張 | ❌ |
+| B 基隆市安樂區 | 市（省轄市）的一般行政區 | 3張 | ❌ |
+| C 新竹市香山區 | 市（省轄市）的一般行政區 | 3張 | ❌ |
+| D 雲林縣口湖鄉 | 縣轄鄉 | 5張 | ✅ |
+
+## 五、會考必考：地方選舉完整比較表
+
+| 選舉項目 | 直轄市一般區 | 市（省轄市） | 縣轄鄉、鎮、市 | 直轄市山地原住民區 |
+|---|:---:|:---:|:---:|:---:|
+| 縣市長 | ✓ | ✓ | ✓ | ✓ |
+| 縣市議員 | ✓ | ✓ | ✓ | ✓ |
+| 鄉鎮市長／區長 | — | — | ✓ | ✓ |
+| 鄉鎮市民代表／區民代表 | — | — | ✓ | ✓ |
+| 村里長 | ✓ | ✓ | ✓ | ✓ |
+| **合計** | **3張** | **3張** | **5張** | **5張** |
+
+以上以具備各項選舉資格、相關地方公職同時改選為前提，不計入公民投票票數。
+
+### 特別注意：同樣叫「區」，選票數量可能不同！
+
+<card gap={2}>
+  <row align="center">
+    <icon name="building-2" size="3xl" color="#528CBF"/>
+    <box flex={1} gap={1}>
+      **新北市板橋區**
+      <caption>一般行政區，沒有地方自治團體地位</caption>
+    </box>
+    <title size="xl">3張</title>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="mountain" size="3xl" color="#27966c"/>
+    <box flex={1} gap={1}>
+      **新北市烏來區**
+      <caption>直轄市山地原住民區，具有地方自治權</caption>
+    </box>
+    <title size="xl" color="success">5張</title>
+  </row>
+</card>
+
+全臺六個直轄市山地原住民區：
+
+- 新北市：烏來區
+- 桃園市：復興區
+- 臺中市：和平區
+- 高雄市：茂林區、桃源區、那瑪夏區
+
+## 六、二選一決勝：A vs D
+
+| 比較 | 誤選A | 正解D |
+|---|---|---|
+| 地區 | 信義區 | 口湖鄉 |
+| 是否為地方自治團體 | 否 | 是 |
+| 行政首長 | 任用 | 民選 |
+| 有無民代表會 | 無 | 有 |
+| 地方選舉選票 | 3張 | 5張 |
+
+**決定性差異：區長是否由人民選出，以及有沒有民代表會。**
+
+可能的誤選陷阱是認為直轄市層級較高，所以選票比較多；但選票數量取決於地方民選公職的種類，而不是城市的大小或行政層級高低。
+
+目前沒有孩子的實際作答過程，因此不能確定真正錯因。
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">一般區三張，鄉鎮市五張。</title>
+  <row align="center">
+    <icon name="building-2" color="#528CBF" size="xl"/>
+    一般行政區 → 2＋1＝3
+  </row>
+  <row align="center">
+    <icon name="trees" color="success" size="xl"/>
+    鄉、鎮、縣轄市 → 2＋2＋1＝5
+  </row>
+  <divider/>
+  <text color="warning" weight="medium">例外：直轄市山地原住民區也是5張。</text>
+</box>
+
+## 八、原題短訂正
+
+雲林縣口湖鄉的選民可選縣長、縣議員、鄉長、鄉民代表及村長，共五張選票，因此選D。
+
+---
+
+## 九、教材查證與品質稽核
+
+| 查證來源 | 查證內容 |
+|---|---|
+| 114八上公民第5課 | 我國的地方政府 |
+| P.180（PDF第5頁） | 地方自治團體、地方行政及立法機關 |
+| 圖3-5-7 | 六個直轄市山地原住民區 |
+| 圖3-5-8 | 各級地方政府架構 |
+| 中央選舉委員會 | 地方公職人員選舉種類 <Cite refs={["turn590839search0","turn590839search3"]}/> |
+
+已取得教材PDF原頁文字層，正解與家長提供一致；尚未核對教材原頁圖像。
+
+## 十、學習分析師｜重點觀念追蹤
+
+地方政府層級、山地原住民區及地方自治團體的辨析，是先前公民訂正中也曾處理過的觀念，因此值得列入持續追蹤。
+
+本題應特別建立以下連結：
+
+**行政區名稱 → 是否具有自治權 → 民選公職種類 → 選票數量。**
+
+<caption>@錯題 融合模式 v2.1｜公民批次累計4題｜學習成效待後續獨立作答驗證，不增加額外作業。</caption><MemoryCite />
+
+[assistant]
+## 三、精準圖解：三張選票 vs 五張選票
+
+<card gap={3}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={2}>
+        **A 臺北市信義區**
+        <caption>直轄市＋一般行政區</caption>
+        <box background="surface-secondary" radius="md" padding={2} width="100%" align="center">
+          <icon name="landmark" size="2xl" color="#528CBF"/>
+          **臺北市**
+          <text size="sm">① 直轄市長</text>
+          <text size="sm">② 直轄市議員</text>
+        </box>
+        <icon name="arrow-down" color="secondary"/>
+        <box background="surface-secondary" radius="md" padding={2} width="100%" align="center">
+          **信義區**
+          <caption>區長由市長任用</caption>
+          <caption>沒有區民代表會</caption>
+          <text color="danger" size="sm">沒有這兩張選票</text>
+        </box>
+        <icon name="arrow-down" color="secondary"/>
+        <box background="surface-secondary" radius="md" padding={2} width="100%" align="center">
+          **里**
+          <text size="sm">③ 里長</text>
+        </box>
+        <svg viewBox="0 0 150 65" width="100%">
+          {#each [0,1,2] as i}
+            <g transform={`translate(${28+i*34} 7)`}>
+              <rect width="26" height="40" rx="3" fill="#DCE7F0" stroke="#7295B6"/>
+              <rect x="5" y="7" width="16" height="10" rx="1" fill="#9BB5CC"/>
+              <path d="M7 26 L12 31 L20 22" stroke="#527DA3" strokeWidth="2" fill="none"/>
+            </g>
+          {/each}
+        </svg>
+        <title size="2xl" color="danger">3 張</title>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={2}>
+        **D 雲林縣口湖鄉**
+        <caption>縣＋鄉</caption>
+        <box background="surface-secondary" radius="md" padding={2} width="100%" align="center">
+          <icon name="landmark" size="2xl" color="#528CBF"/>
+          **雲林縣**
+          <text size="sm">① 縣長</text>
+          <text size="sm">② 縣議員</text>
+        </box>
+        <icon name="arrow-down" color="secondary"/>
+        <box border={{size:1,color:"#27966c"}} radius="md" padding={2} width="100%" align="center">
+          **口湖鄉**
+          <text color="success" size="sm">③ 鄉長</text>
+          <text color="success" size="sm">④ 鄉民代表</text>
+          <caption>皆由人民選出</caption>
+        </box>
+        <icon name="arrow-down" color="secondary"/>
+        <box background="surface-secondary" radius="md" padding={2} width="100%" align="center">
+          **村**
+          <text size="sm">⑤ 村長</text>
+        </box>
+        <svg viewBox="0 0 150 65" width="100%">
+          {#each [0,1,2,3,4] as i}
+            <g transform={`translate(${3+i*29} 7)`}>
+              <rect width="25" height="40" rx="3" fill={i===2||i===3?"#C7E3CB":"#DCE7F0"} stroke={i===2||i===3?"#27966c":"#7295B6"}/>
+              <rect x="5" y="7" width="15" height="10" rx="1" fill={i===2||i===3?"#8EC09A":"#9BB5CC"}/>
+              <path d="M6 26 L11 31 L19 22" stroke={i===2||i===3?"#27966c":"#527DA3"} strokeWidth="2" fill="none"/>
+            </g>
+          {/each}
+        </svg>
+        <title size="2xl" color="success">5 張</title>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <text weight="medium" textAlign="center">關鍵：鄉比一般行政區多了鄉長、鄉民代表兩張選票。</text>
+  <caption>選票顏色僅為分類示意，非實際選票顏色。</caption>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 地方政府類型 | 選票數 | 判斷 |
+|---|---|---:|---|
+| A 臺北市信義區 | 直轄市的一般行政區 | 3張 | ❌ |
+| B 基隆市安樂區 | 市（省轄市）的一般行政區 | 3張 | ❌ |
+| C 新竹市香山區 | 市（省轄市）的一般行政區 | 3張 | ❌ |
+| D 雲林縣口湖鄉 | 縣轄鄉 | 5張 | ✅ |
+
+## 五、會考必考：地方選舉完整比較表
+
+| 選舉項目 | 直轄市一般區 | 市（省轄市） | 縣轄鄉、鎮、市 | 直轄市山地原住民區 |
+|---|:---:|:---:|:---:|:---:|
+| 縣市長 | ✓ | ✓ | ✓ | ✓ |
+| 縣市議員 | ✓ | ✓ | ✓ | ✓ |
+| 鄉鎮市長／區長 | — | — | ✓ | ✓ |
+| 鄉鎮市民代表／區民代表 | — | — | ✓ | ✓ |
+| 村里長 | ✓ | ✓ | ✓ | ✓ |
+| **合計** | **3張** | **3張** | **5張** | **5張** |
+
+以上以具備各項選舉資格、相關地方公職同時改選為前提，不計入公民投票票數。
+
+### 特別注意：同樣叫「區」，選票數量可能不同！
+
+<card gap={2}>
+  <row align="center">
+    <icon name="building-2" size="3xl" color="#528CBF"/>
+    <box flex={1} gap={1}>
+      **新北市板橋區**
+      <caption>一般行政區，沒有地方自治團體地位</caption>
+    </box>
+    <title size="xl">3張</title>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="mountain" size="3xl" color="#27966c"/>
+    <box flex={1} gap={1}>
+      **新北市烏來區**
+      <caption>直轄市山地原住民區，具有地方自治權</caption>
+    </box>
+    <title size="xl" color="success">5張</title>
+  </row>
+</card>
+
+全臺六個直轄市山地原住民區：
+
+- 新北市：烏來區
+- 桃園市：復興區
+- 臺中市：和平區
+- 高雄市：茂林區、桃源區、那瑪夏區
+
+## 六、二選一決勝：A vs D
+
+| 比較 | 誤選A | 正解D |
+|---|---|---|
+| 地區 | 信義區 | 口湖鄉 |
+| 是否為地方自治團體 | 否 | 是 |
+| 行政首長 | 任用 | 民選 |
+| 有無民代表會 | 無 | 有 |
+| 地方選舉選票 | 3張 | 5張 |
+
+**決定性差異：區長是否由人民選出，以及有沒有民代表會。**
+
+可能的誤選陷阱是認為直轄市層級較高，所以選票比較多；但選票數量取決於地方民選公職的種類，而不是城市的大小或行政層級高低。
+
+目前沒有孩子的實際作答過程，因此不能確定真正錯因。
+
+## 七、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">一般區三張，鄉鎮市五張。</title>
+  <row align="center">
+    <icon name="building-2" color="#528CBF" size="xl"/>
+    一般行政區 → 2＋1＝3
+  </row>
+  <row align="center">
+    <icon name="trees" color="success" size="xl"/>
+    鄉、鎮、縣轄市 → 2＋2＋1＝5
+  </row>
+  <divider/>
+  <text color="warning" weight="medium">例外：直轄市山地原住民區也是5張。</text>
+</box>
+
+## 八、原題短訂正
+
+雲林縣口湖鄉的選民可選縣長、縣議員、鄉長、鄉民代表及村長，共五張選票，因此選D。
+
+---
+
+## 九、教材查證與品質稽核
+
+| 查證來源 | 查證內容 |
+|---|---|
+| 114八上公民第5課 | 我國的地方政府 |
+| P.180（PDF第5頁） | 地方自治團體、地方行政及立法機關 |
+| 圖3-5-7 | 六個直轄市山地原住民區 |
+| 圖3-5-8 | 各級地方政府架構 |
+| 中央選舉委員會 | 地方公職人員選舉種類 <Cite refs={["turn590839search0","turn590839search3"]}/> |
+
+已取得教材PDF原頁文字層，正解與家長提供一致；尚未核對教材原頁圖像。
+
+## 十、學習分析師｜重點觀念追蹤
+
+地方政府層級、山地原住民區及地方自治團體的辨析，是先前公民訂正中也曾處理過的觀念，因此值得列入持續追蹤。
+
+本題應特別建立以下連結：
+
+**行政區名稱 → 是否具有自治權 → 民選公職種類 → 選票數量。**
+
+<caption>@錯題 融合模式 v2.1｜公民批次累計4題｜學習成效待後續獨立作答驗證，不增加額外作業。</caption><MemoryCite />
+
+[user]
+27@錯題B → D
+[原卷附件 14]
+
+[assistant]
+# 第27題｜公民：選舉的功能與責任政治
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">B</title>
+    影響政府政策
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+    展現責任政治
+  </box>
+</row>
+
+## 一、原題重現
+
+附圖畫底線內容最能顯示選舉的何項功能？
+
+<box border radius="md" padding={3}>
+  紐西蘭總理阿爾登在2020年選舉中，成功連任。任期內她遇到基督城清真寺屠殺慘案，她當機立斷下令禁止銷售突擊型步槍和半自動武器，此舉贏得人民的好感。<underline>在政府施政效能被人民檢視後，再次贏得人民支持。</underline>
+</box>
+
+- (A) 罷免公職人員
+- (B) 影響政府政策
+- (C) 合法轉移政權
+- (D) 展現責任政治
+
+## 二、核心觀念
+
+責任政治不只是官員做錯事必須辭職下臺，也包括人民透過選舉評價政府的施政表現，決定是否繼續支持執政者。
+
+本題畫底線的內容強調：
+
+| 原文線索 | 對應觀念 |
+|---|---|
+| 政府施政效能 | 政府的工作表現 |
+| 被人民檢視 | 接受人民監督與評價 |
+| 再次贏得人民支持 | 透過選舉獲得肯定 |
+
+因此，題目重點是**人民透過選舉檢驗政府的施政成果**，而不是要求政府改變政策。
+
+
+
+[assistant]
+# 第27題｜公民：選舉的功能與責任政治
+
+<row align="center">
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>學生誤選</caption>
+    <title size="2xl" color="danger">B</title>
+    影響政府政策
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+    展現責任政治
+  </box>
+</row>
+
+## 一、原題重現
+
+附圖畫底線內容最能顯示選舉的何項功能？
+
+<box border radius="md" padding={3}>
+  紐西蘭總理阿爾登在2020年選舉中，成功連任。任期內她遇到基督城清真寺屠殺慘案，她當機立斷下令禁止銷售突擊型步槍和半自動武器，此舉贏得人民的好感。<underline>在政府施政效能被人民檢視後，再次贏得人民支持。</underline>
+</box>
+
+- (A) 罷免公職人員
+- (B) 影響政府政策
+- (C) 合法轉移政權
+- (D) 展現責任政治
+
+## 二、核心觀念
+
+責任政治不只是官員做錯事必須辭職下臺，也包括人民透過選舉評價政府的施政表現，決定是否繼續支持執政者。
+
+本題畫底線的內容強調：
+
+| 原文線索 | 對應觀念 |
+|---|---|
+| 政府施政效能 | 政府的工作表現 |
+| 被人民檢視 | 接受人民監督與評價 |
+| 再次贏得人民支持 | 透過選舉獲得肯定 |
+
+因此，題目重點是**人民透過選舉檢驗政府的施政成果**，而不是要求政府改變政策。
+
+## 三、精準圖解：人民如何透過選舉監督政府？
+
+<card gap={2}>
+  <box background="surface-secondary" radius="lg" padding={3} align="center">
+    <icon name="landmark" size="3xl" color="#528CBF"/>
+    **政府執政、推動政策**
+    <caption>任期內的施政表現</caption>
+  </box>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <box background="surface-secondary" radius="lg" padding={3} align="center">
+    <icon name="users" size="3xl" color="#B28B45"/>
+    **人民檢視施政成果**
+    <caption>評價政府做得好不好</caption>
+  </box>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <box align="center">
+    <icon name="vote" size="2xl"/>
+    **定期選舉**
+  </box>
+  <svg viewBox="0 0 320 35" width="100%">
+    <path d="M160 0 V15 H80 V32 M160 15 H240 V32" stroke="currentColor" strokeOpacity=".5" strokeWidth="1.8" fill="none"/>
+    <path d="M74 25 L80 32 L86 25 M234 25 L240 32 L246 25" stroke="currentColor" strokeOpacity=".5" strokeWidth="1.8" fill="none"/>
+  </svg>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} align="center">
+        <icon name="thumbs-up" size="3xl" color="success"/>
+        **人民肯定**
+        繼續支持
+        <text color="success" weight="medium">可能連任</text>
+        <caption>本題情境</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} align="center">
+        <icon name="thumbs-down" size="3xl" color="danger"/>
+        **人民不滿**
+        不再支持
+        <text color="danger" weight="medium">可能落選</text>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <title size="lg" textAlign="center">兩種結果都能體現責任政治</title>
+  <caption>政府必須對人民負責，接受選民的定期檢驗。</caption>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 觀念 | 判斷 |
+|---|---|---|
+| A 罷免公職人員 | 依法使民選公職人員提前解除職務 | ❌ 本題為定期選舉 |
+| B 影響政府政策 | 人民表達意見，促使政府調整政策 | ❌ 非畫線內容重點 |
+| C 合法轉移政權 | 透過選舉合法交接政權 | ❌ 本題為原執政者連任 |
+| D 展現責任政治 | 人民透過選舉檢視政府施政 | ✅ |
+
+## 五、二選一決勝：B vs D
+
+<card gap={3}>
+  <box gap={1}>
+    <text color="danger" weight="medium">誤選 B：影響政府政策</text>
+    <row align="center">
+      <box flex={1} align="center" gap={1}>
+        <icon name="users" size="3xl" color="#528CBF"/>
+        人民表達意見
+      </box>
+      <icon name="arrow-right" size="xl" color="secondary"/>
+      <box flex={1} align="center" gap={1}>
+        <icon name="file-pen" size="3xl" color="#528CBF"/>
+        政府調整政策
+      </box>
+    </row>
+    <caption>重點：改變政府要做什麼。</caption>
+  </box>
+  <divider/>
+  <box gap={1}>
+    <text color="success" weight="medium">正解 D：展現責任政治</text>
+    <row align="center">
+      <box flex={1} align="center" gap={1}>
+        <icon name="landmark" size="3xl" color="#27966c"/>
+        政府施政
+      </box>
+      <icon name="arrow-right" size="xl" color="secondary"/>
+      <box flex={1} align="center" gap={1}>
+        <icon name="vote" size="3xl" color="#27966c"/>
+        人民投票評價
+      </box>
+    </row>
+    <caption>重點：檢驗政府做得好不好。</caption>
+  </box>
+</card>
+
+**決定性差異：改變政策 vs 檢驗施政成果。**
+
+可能的誤選陷阱是看到題幹中的政策內容，便聯想到B，卻沒有注意題目限定的是「畫底線內容」。
+
+目前尚無孩子的實際作答過程，因此不能確定真正錯因。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">政策看改變，責任看表現。</title>
+  {#each [{a:"人民要求政府改變政策",b:"影響政府政策"},{a:"人民檢視政府施政成果",b:"責任政治"},{a:"透過選舉完成政權交接",b:"合法轉移政權"}] as d,i}
+    <row align="center">
+      <box flex={1}>
+        {d.a}
+      </box>
+      <icon name="arrow-right" color="secondary"/>
+      <text color={i===1?"success":"default"} weight="medium">{d.b}</text>
+    </row>
+  {/each}
+</box>
+
+## 七、原題短訂正
+
+人民透過選舉檢視政府的施政表現，決定是否繼續支持執政者，展現責任政治，因此選D。
+
+---
+
+## 八、教材查證與品質稽核
+
+<row align="center">
+  <icon name="book-open" color="success" size="xl"/>
+  **已找到直接對應的教材證據**
+</row>
+
+| 查證項目 | 結果 |
+|---|---|
+| 教材 | 114八上公民第6課 |
+| 章節 | 民主社會的政治參與及投票 |
+| 頁碼 | P.193（PDF第10頁） |
+| 教材原文 | 「檢視政府施政、落實責任政治」 |
+| 答案核對 | 家長答案、獨立解題、教材一致 |
+
+已核對教材PDF原頁文字層，尚未核對教材原頁版面；本題以畫線內容為判斷依據，未另行查證紐西蘭政策新聞。
+
+## 九、學習分析師｜與第2題建立觀念連結
+
+| 題號 | 誤選 → 正解 | 決勝線索 |
+|---|---|---|
+| 第2題 | 民意政治 → 政黨政治 | 政黨取得執政權 |
+| 第27題 | 影響政府政策 → 責任政治 | 人民檢視施政成果 |
+
+這兩題都涉及選舉，但考查的功能不同。孩子需要加強的是辨識題目究竟在強調選舉的哪一項作用，而不是看到「選舉」就直接聯想到某個固定答案。
+
+**優先補強：相似政治概念的適用情境與決勝差異。**
+
+<caption>@錯題 融合模式 v2.1｜公民批次累計5題｜學習成效待後續獨立作答驗證｜不增加額外作業。</caption>
+
+---
+
+如果你願意，我可以：
+
+- 解析誤選原因
+- 製作記憶口訣教學
+- 補充考試院培訓細節
+
+[assistant]
+## 三、精準圖解：人民如何透過選舉監督政府？
+
+<card gap={2}>
+  <box background="surface-secondary" radius="lg" padding={3} align="center">
+    <icon name="landmark" size="3xl" color="#528CBF"/>
+    **政府執政、推動政策**
+    <caption>任期內的施政表現</caption>
+  </box>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <box background="surface-secondary" radius="lg" padding={3} align="center">
+    <icon name="users" size="3xl" color="#B28B45"/>
+    **人民檢視施政成果**
+    <caption>評價政府做得好不好</caption>
+  </box>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <box align="center">
+    <icon name="vote" size="2xl"/>
+    **定期選舉**
+  </box>
+  <svg viewBox="0 0 320 35" width="100%">
+    <path d="M160 0 V15 H80 V32 M160 15 H240 V32" stroke="currentColor" strokeOpacity=".5" strokeWidth="1.8" fill="none"/>
+    <path d="M74 25 L80 32 L86 25 M234 25 L240 32 L246 25" stroke="currentColor" strokeOpacity=".5" strokeWidth="1.8" fill="none"/>
+  </svg>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} align="center">
+        <icon name="thumbs-up" size="3xl" color="success"/>
+        **人民肯定**
+        繼續支持
+        <text color="success" weight="medium">可能連任</text>
+        <caption>本題情境</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" padding={3} align="center">
+        <icon name="thumbs-down" size="3xl" color="danger"/>
+        **人民不滿**
+        不再支持
+        <text color="danger" weight="medium">可能落選</text>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <title size="lg" textAlign="center">兩種結果都能體現責任政治</title>
+  <caption>政府必須對人民負責，接受選民的定期檢驗。</caption>
+</card>
+
+## 四、四個選項逐一辨析
+
+| 選項 | 觀念 | 判斷 |
+|---|---|---|
+| A 罷免公職人員 | 依法使民選公職人員提前解除職務 | ❌ 本題為定期選舉 |
+| B 影響政府政策 | 人民表達意見，促使政府調整政策 | ❌ 非畫線內容重點 |
+| C 合法轉移政權 | 透過選舉合法交接政權 | ❌ 本題為原執政者連任 |
+| D 展現責任政治 | 人民透過選舉檢視政府施政 | ✅ |
+
+## 五、二選一決勝：B vs D
+
+<card gap={3}>
+  <box gap={1}>
+    <text color="danger" weight="medium">誤選 B：影響政府政策</text>
+    <row align="center">
+      <box flex={1} align="center" gap={1}>
+        <icon name="users" size="3xl" color="#528CBF"/>
+        人民表達意見
+      </box>
+      <icon name="arrow-right" size="xl" color="secondary"/>
+      <box flex={1} align="center" gap={1}>
+        <icon name="file-pen" size="3xl" color="#528CBF"/>
+        政府調整政策
+      </box>
+    </row>
+    <caption>重點：改變政府要做什麼。</caption>
+  </box>
+  <divider/>
+  <box gap={1}>
+    <text color="success" weight="medium">正解 D：展現責任政治</text>
+    <row align="center">
+      <box flex={1} align="center" gap={1}>
+        <icon name="landmark" size="3xl" color="#27966c"/>
+        政府施政
+      </box>
+      <icon name="arrow-right" size="xl" color="secondary"/>
+      <box flex={1} align="center" gap={1}>
+        <icon name="vote" size="3xl" color="#27966c"/>
+        人民投票評價
+      </box>
+    </row>
+    <caption>重點：檢驗政府做得好不好。</caption>
+  </box>
+</card>
+
+**決定性差異：改變政策 vs 檢驗施政成果。**
+
+可能的誤選陷阱是看到題幹中的政策內容，便聯想到B，卻沒有注意題目限定的是「畫底線內容」。
+
+目前尚無孩子的實際作答過程，因此不能確定真正錯因。
+
+## 六、5秒解題技巧
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg">政策看改變，責任看表現。</title>
+  {#each [{a:"人民要求政府改變政策",b:"影響政府政策"},{a:"人民檢視政府施政成果",b:"責任政治"},{a:"透過選舉完成政權交接",b:"合法轉移政權"}] as d,i}
+    <row align="center">
+      <box flex={1}>
+        {d.a}
+      </box>
+      <icon name="arrow-right" color="secondary"/>
+      <text color={i===1?"success":"default"} weight="medium">{d.b}</text>
+    </row>
+  {/each}
+</box>
+
+## 七、原題短訂正
+
+人民透過選舉檢視政府的施政表現，決定是否繼續支持執政者，展現責任政治，因此選D。
+
+---
+
+## 八、教材查證與品質稽核
+
+<row align="center">
+  <icon name="book-open" color="success" size="xl"/>
+  **已找到直接對應的教材證據**
+</row>
+
+| 查證項目 | 結果 |
+|---|---|
+| 教材 | 114八上公民第6課 |
+| 章節 | 民主社會的政治參與及投票 |
+| 頁碼 | P.193（PDF第10頁） |
+| 教材原文 | 「檢視政府施政、落實責任政治」 |
+| 答案核對 | 家長答案、獨立解題、教材一致 |
+
+已核對教材PDF原頁文字層，尚未核對教材原頁版面；本題以畫線內容為判斷依據，未另行查證紐西蘭政策新聞。
+
+## 九、學習分析師｜與第2題建立觀念連結
+
+| 題號 | 誤選 → 正解 | 決勝線索 |
+|---|---|---|
+| 第2題 | 民意政治 → 政黨政治 | 政黨取得執政權 |
+| 第27題 | 影響政府政策 → 責任政治 | 人民檢視施政成果 |
+
+這兩題都涉及選舉，但考查的功能不同。孩子需要加強的是辨識題目究竟在強調選舉的哪一項作用，而不是看到「選舉」就直接聯想到某個固定答案。
+
+**優先補強：相似政治概念的適用情境與決勝差異。**
+
+<caption>@錯題 融合模式 v2.1｜公民批次累計5題｜學習成效待後續獨立作答驗證｜不增加額外作業。</caption>
+
+[user]
+30@錯題A → B
+[原卷附件 15]

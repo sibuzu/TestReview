@@ -6270,7 +6270,7 @@
       "originalAccessState": "acquired",
       "originalQuestionCount": 15,
       "questionPageCount": 13,
-      "reason": "全來源15原問／13題面及15份新四格已完成核對、查重與正式桌手機QA。q951原題完整但單選唯一性有疑義，主區及Monitor保留A／B合理讀法，不硬指定唯一答案；其餘14問核定，5項解說／作答檢視卡保留。",
+      "reason": "全來源15原問／13題面及15份新四格已完成核對、查重與正式桌手機QA。q951原題完整但單選唯一性有疑義，主區及Monitor保留A／B合理讀法，不硬指定唯一答案；其餘14問核定，5項解說／作答檢視卡保留。 依使用者指示移出待核對題目 q-951。",
       "draftDirectory": "docs/imports/new-gpt-20261104-c",
       "addedAt": "2026-11-04T15:05:29.209078+00:00",
       "acquisitionRecord": "docs/acquisition/new-gpt-20261104-c.json",
@@ -6339,7 +6339,10 @@
       "integrationReceipt": "docs/imports/new-gpt-20261104-c/integrated.json",
       "publicationState": "pushed",
       "contentCommit": "13f66e0694aa42d336adf76f4baa7a9788e99a38",
-      "pushedAt": "2026-11-04T16:10:55.225835+00:00"
+      "pushedAt": "2026-11-04T16:10:55.225835+00:00",
+      "excludedQuestionIds": [
+        "q-951"
+      ]
     },
     {
       "order": 58,
@@ -8611,7 +8614,7 @@
       "sourceId": "src-more-069",
       "url": "https://chatgpt.com/share/6af88770-de10-83ec-a2c8-a484d56becdd",
       "title": "錯題詳解整理",
-      "state": "complete",
+      "state": "complete_with_skips",
       "contentCurationComplete": true,
       "questionIds": [
         "q-1092",
@@ -8771,14 +8774,19 @@
           "userText": "6@錯題c→ B"
         }
       ],
-      "archiveMessages": 56
+      "archiveMessages": 56,
+      "excludedQuestionIds": [
+        "q-1092",
+        "q-1095"
+      ],
+      "reason": "依使用者指示移出待核對題目 q-1092、q-1095。"
     },
     {
       "order": 70,
       "sourceId": "src-more-070",
       "url": "https://chatgpt.com/share/6af9d35c-ee88-83ee-bc60-bfdc27855613",
       "title": "錯題詳解整理",
-      "state": "complete",
+      "state": "complete_with_skips",
       "contentCurationComplete": true,
       "questionIds": [
         "q-1092",
@@ -9049,15 +9057,20 @@
       "completedAt": "2026-11-15T16:29:41.769137+00:00",
       "illustrationsOutstanding": 0,
       "newIllustrationCount": 28,
-      "pendingConfirmationIds": []
+      "pendingConfirmationIds": [],
+      "excludedQuestionIds": [
+        "q-1092",
+        "q-1095"
+      ],
+      "reason": "依使用者指示移出待核對題目 q-1092、q-1095。"
     },
     {
       "order": 71,
       "sourceId": "src-more-071",
       "url": "https://chatgpt.com/share/6afb1a9c-4f5c-83e8-becb-a35cb4110073",
       "title": "錯字訂正澄清",
-      "state": "partial",
-      "contentCurationComplete": false,
+      "state": "complete_with_skips",
+      "contentCurationComplete": true,
       "questionIds": [
         "q-1106",
         "q-1107",
@@ -9093,7 +9106,7 @@
       "newOriginalQuestionCount": 27,
       "newQuestionPageCount": 27,
       "archiveImages": 28,
-      "teachingComicState": "complete_with_pending_review",
+      "teachingComicState": "complete",
       "illustrationsOutstanding": 0,
       "plan": "docs/imports/new-gpt-20261116/plan.json",
       "newQuestionIds": [
@@ -9185,24 +9198,11 @@
         "q-1131",
         "q-1132"
       ],
-      "fourImageValidatedPendingQuestionIds": [
-        "q-1122"
-      ],
+      "fourImageValidatedPendingQuestionIds": [],
       "deliveryComplete": true,
-      "pendingQuestionReviewIds": [
-        "q-1107",
-        "q-1122"
-      ],
-      "pendingConfirmationIds": [
-        "correction-q-1106-d4e5a941f092",
-        "correction-q-1107-41c531cefd07",
-        "correction-q-1111-2777d5276ac6",
-        "correction-q-1118-d81491875c9c",
-        "correction-q-1115-2b004f91cc56",
-        "correction-q-1122-f7c63de8e5a0",
-        "correction-q-1131-81d4be2f74dc"
-      ],
-      "reason": "指定補文／確認已同步，仍保留未解資料：q-1107",
+      "pendingQuestionReviewIds": [],
+      "pendingConfirmationIds": [],
+      "reason": "q-1107 原印字樣待核，依使用者指示移出題庫；其餘題目及確認已完成。",
       "updatedAt": "2026-11-16T16:04:35.461880+00:00",
       "publication": {
         "state": "published",
@@ -9220,8 +9220,9 @@
         "closingMetadataCommit": "This receipt and ledger are committed in the following normal metadata commit.",
         "verifiedAt": "2026-11-16T16:04:35.461880+00:00"
       },
-      "sourceCurationComplete": false,
-      "pendingContentQuestionIds": [
+      "sourceCurationComplete": true,
+      "pendingContentQuestionIds": [],
+      "excludedQuestionIds": [
         "q-1107"
       ]
     },

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+<rect x="1" y="1" width="238" height="238" rx="18" fill="#f5f9fc" stroke="#d1e1ef"/>
+<style>
+text{font-family:system-ui,sans-serif;font-size:17px;font-weight:650;fill:#203b51}
+.axis{stroke:#718493;stroke-width:2;fill:none}
+.kite{fill:#d6e5ff;stroke:#3e6294;stroke-width:3;stroke-linejoin:round}
+.symmetry{stroke:#007e75;stroke-width:3;stroke-dasharray:6 5;fill:none}
+.horizontal{stroke:#a54d20;stroke-width:4;fill:none}
+.vertical{stroke:#067e76;stroke-width:4;fill:none}
+.hypotenuse{stroke:#5b4ca4;stroke-width:4;fill:none}
+.point{fill:#253b55;stroke:white;stroke-width:1.5}
+.horizontal-label{fill:#983f13}.vertical-label{fill:#00685f}.purple-label{fill:#534495}
+</style>
+<path fill="#e4f2fb" d="M78 41 144 199H78Z"/>
+<path class="symmetry" d="M78 21V217"/>
+<path class="vertical" d="M78 41V199"/><path class="horizontal" d="M78 199H144"/><path class="hypotenuse" d="M78 41 144 199"/>
+<path class="axis" d="M78 184H93V199"/>
+<g class="point"><circle cx="78" cy="41" r="4"/><circle cx="78" cy="199" r="4"/><circle cx="144" cy="199" r="4"/></g>
+<text x="55" y="39">A</text><text x="151" y="207">D</text><text x="53" y="206">H</text>
+<text x="49" y="127" class="vertical-label">12</text><text x="107" y="223" class="horizontal-label">5</text>
+<text x="125" y="119" class="purple-label">13</text>
+</svg>

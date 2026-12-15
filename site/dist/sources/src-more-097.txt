@@ -1,0 +1,2352 @@
+[user]
+20@錯題C → B
+[原卷附件 1]
+
+[assistant]
+# 第20題｜@錯題 v2.1
+
+**生物：養分的檢驗——澱粉與糖**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+阿智最近想採用「減醣飲食」的方法減重，即降低飲食中醣類攝取量，以達到減重的目標。在安排早餐的飲料前，先運用生物課所學方法，檢驗市售豆漿及鮮奶的成分（各取5毫升檢驗），結果如表（三）所示。僅依據本檢驗結果，下列推論何者正確？
+
+| 檢驗試劑 | 豆漿 | 鮮奶 |
+|---|---|---|
+| 碘液 | 藍黑色 | 黃褐色 |
+| 本氏液 | 綠色 | 黃色 |
+
+- (A) 豆漿及鮮奶都含有澱粉及糖
+- (B) 豆漿含有澱粉及糖；鮮奶不含澱粉但含有糖
+- (C) 豆漿含有澱粉但不含糖；鮮奶不含澱粉但含有糖
+- (D) 豆漿不含澱粉但含有糖；鮮奶含有澱粉但不含糖
+
+## 二、核心觀念
+
+| 比較項目 | 碘液 | 本氏液 |
+|---|---|---|
+| 檢驗對象 | 澱粉 | 還原糖 |
+| 陽性反應 | 藍黑色 | 綠、黃、橙、磚紅色 |
+| 陰性反應 | 黃褐色 | 藍色 |
+| 是否需要加熱 | 不需要 | 需要 |
+
+**本題最重要的觀念：本氏液呈現綠色，就已經代表有還原糖，不一定要變成磚紅色。**
+
+
+
+[assistant]
+# 第20題｜@錯題 v2.1
+
+**生物：養分的檢驗——澱粉與糖**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">B</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+阿智最近想採用「減醣飲食」的方法減重，即降低飲食中醣類攝取量，以達到減重的目標。在安排早餐的飲料前，先運用生物課所學方法，檢驗市售豆漿及鮮奶的成分（各取5毫升檢驗），結果如表（三）所示。僅依據本檢驗結果，下列推論何者正確？
+
+| 檢驗試劑 | 豆漿 | 鮮奶 |
+|---|---|---|
+| 碘液 | 藍黑色 | 黃褐色 |
+| 本氏液 | 綠色 | 黃色 |
+
+- (A) 豆漿及鮮奶都含有澱粉及糖
+- (B) 豆漿含有澱粉及糖；鮮奶不含澱粉但含有糖
+- (C) 豆漿含有澱粉但不含糖；鮮奶不含澱粉但含有糖
+- (D) 豆漿不含澱粉但含有糖；鮮奶含有澱粉但不含糖
+
+## 二、核心觀念
+
+| 比較項目 | 碘液 | 本氏液 |
+|---|---|---|
+| 檢驗對象 | 澱粉 | 還原糖 |
+| 陽性反應 | 藍黑色 | 綠、黃、橙、磚紅色 |
+| 陰性反應 | 黃褐色 | 藍色 |
+| 是否需要加熱 | 不需要 | 需要 |
+
+**本題最重要的觀念：本氏液呈現綠色，就已經代表有還原糖，不一定要變成磚紅色。**
+
+## 三、精準觀念圖解
+
+<card gap={3}>
+  <title size="md">碘液：檢驗澱粉</title>
+  <svg viewBox="0 0 320 135" width="100%">
+    {#each [{x:90,c:"#202c63",label:"藍黑色",name:"豆漿",result:"有澱粉"},{x:230,c:"#ba8733",label:"黃褐色",name:"鮮奶",result:"未檢出澱粉"}] as t}
+      <text x={t.x} y="14" fontSize="13" fill="currentColor" textAnchor="middle">{t.name}</text>
+      <path d={`M ${t.x-17} 26 L ${t.x-17} 77 Q ${t.x} 104 ${t.x+17} 77 L ${t.x+17} 26 Z`} fill="#b7cad0" fillOpacity=".15"/>
+      <path d={`M ${t.x-16} 46 L ${t.x-16} 77 Q ${t.x} 102 ${t.x+16} 77 L ${t.x+16} 46 Z`} fill={t.c}/>
+      <path d={`M ${t.x-17} 26 L ${t.x-17} 77 Q ${t.x} 104 ${t.x+17} 77 L ${t.x+17} 26 M ${t.x-21} 26 H ${t.x+21}`} stroke="#8b969c" strokeWidth="1.6" fill="none"/>
+      <text x={t.x} y="108" fontSize="12" fill="currentColor" textAnchor="middle">{t.label}</text>
+      <text x={t.x} y="129" fontWeight="bold" fontSize="14" fill="currentColor" textAnchor="middle">{t.result}</text>
+    {/each}
+  </svg>
+  <divider/>
+  <title size="md">本氏液：檢驗還原糖</title>
+  <svg viewBox="0 0 320 188" width="100%">
+    {#each [{x:32,c:"#64b5ed",label:"藍色",name:""},{x:96,c:"#56a34b",label:"綠色",name:"豆漿"},{x:160,c:"#e5c33a",label:"黃色",name:"鮮奶"},{x:224,c:"#ed923b",label:"橙色",name:""},{x:288,c:"#b4432c",label:"磚紅色",name:""}] as t}
+      <text x={t.x} y="15" fill="currentColor" fontSize="13" fontWeight="bold" textAnchor="middle">{t.name}</text>
+      {#if t.name}
+        <rect x={t.x-25} y="22" width="50" height="102" rx="8" stroke="#2e9564" strokeWidth="1.6" strokeDasharray="4 3" fill="#2e9564" fillOpacity=".07"/>
+      {/if}
+      <path d={`M ${t.x-13} 32 L ${t.x-13} 82 Q ${t.x} 104 ${t.x+13} 82 L ${t.x+13} 32 Z`} fill="#b7cad0" fillOpacity=".15"/>
+      <path d={`M ${t.x-12} 51 L ${t.x-12} 82 Q ${t.x} 102 ${t.x+12} 82 L ${t.x+12} 51 Z`} fill={t.c}/>
+      <path d={`M ${t.x-13} 32 L ${t.x-13} 82 Q ${t.x} 104 ${t.x+13} 82 L ${t.x+13} 32 M ${t.x-17} 32 H ${t.x+17}`} stroke="#8b969c" strokeWidth="1.5" fill="none"/>
+      <text x={t.x} y="115" fontSize="12" fill="currentColor" textAnchor="middle">{t.label}</text>
+    {/each}
+    <path d="M 12 133 V 142 H 53 V 133" stroke="#c24141" strokeWidth="1.8" fill="none"/>
+    <path d="M 72 133 V 142 H 310 V 133" stroke="#239568" strokeWidth="1.8" fill="none"/>
+    <text x="32" y="160" fontSize="11" fill="#c24141" textAnchor="middle">未檢出</text>
+    <text x="191" y="161" fontSize="15" fontWeight="bold" fill="#239568" textAnchor="middle">皆含有還原糖</text>
+    <text x="191" y="180" fontSize="12" fill="currentColor" textAnchor="middle">綠色也是陽性反應！</text>
+  </svg>
+  <divider/>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box gap={1} align="center">
+        **豆漿**
+        <text color="success"><icon name="check-circle" size="sm"/> 含澱粉</text>
+        <text color="success"><icon name="check-circle" size="sm"/> 含還原糖</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box gap={1} align="center">
+        **鮮奶**
+        <text color="secondary"><icon name="x-circle" size="sm"/> 未檢出澱粉</text>
+        <text color="success"><icon name="check-circle" size="sm"/> 含還原糖</text>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+## 四、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="danger">錯誤</text> | 鮮奶的碘液呈黃褐色，未檢出澱粉。 |
+| B | <text color="success">正確</text> | 四項檢驗結果均符合。 |
+| C | <text color="danger">錯誤</text> | 豆漿的本氏液呈綠色，代表含有還原糖。 |
+| D | <text color="danger">錯誤</text> | 豆漿含有澱粉，鮮奶則未檢出澱粉且含有還原糖。 |
+
+## 五、最後二選一決勝：C vs B
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="danger" weight="medium">誤選 C</text>
+      豆漿含有澱粉
+
+      <text color="danger" weight="medium">但不含糖</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="success" weight="medium">正解 B</text>
+      豆漿含有澱粉
+
+      <text color="success" weight="medium">而且含有糖</text>
+    </box>
+  </grid-item>
+</grid>
+
+兩個選項唯一的差別，就是**豆漿是否含有糖**。
+
+只需要回頭確認豆漿的本氏液檢驗結果：
+
+綠色 → 含有還原糖 → 選 B。
+
+## 六、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 實驗結果判讀 |
+| 可能已掌握 | 碘液檢驗澱粉 |
+| 待確認觀念 | 本氏液呈綠色也是陽性反應 |
+| 改進方向 | 記住陽性與陰性反應的分界 |
+| 改進優先度 | 高 |
+
+由於沒有學生的解題過程，目前只能推測孩子可能誤認綠色代表無糖，或混淆了本氏液的顏色判讀，不能直接認定他不懂整個養分檢驗單元。
+
+## 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  **碘液看藍黑，本氏液看變色。**
+  <row align="center">
+    <box background="#64b5ed" size="22px" radius="sm"/>
+    藍色：未檢出還原糖
+  </row>
+  <row align="center" gap={1}>
+    {#each ["#56a34b","#e5c33a","#ed923b","#b4432c"] as c}
+      <box background={c} size="22px" radius="sm"/>
+    {/each}
+    <text weight="medium">皆含有還原糖</text>
+  </row>
+</box>
+
+**一句話訂正：** 豆漿加入本氏液加熱後呈綠色，表示含有還原糖，因此選 B。
+
+---
+
+<caption>教材查核：私人國中教材庫目前連線中斷，無法取得原教材頁碼；已改用翰林雲端學院及《臺灣化學教育》核對本氏液檢驗觀念，與本題提供的正解 B 一致。<Cite refs={["turn309304search0","turn309304search8"]}/></caption>
+<caption>錯題追蹤標籤：生物｜食物中的養分｜本氏液｜實驗顏色判讀｜C → B。本次維持原題訂正，不額外增加練習題。</caption>
+
+<MemoryCite />
+
+[assistant]
+## 三、精準觀念圖解
+
+<card gap={3}>
+  <title size="md">碘液：檢驗澱粉</title>
+  <svg viewBox="0 0 320 135" width="100%">
+    {#each [{x:90,c:"#202c63",label:"藍黑色",name:"豆漿",result:"有澱粉"},{x:230,c:"#ba8733",label:"黃褐色",name:"鮮奶",result:"未檢出澱粉"}] as t}
+      <text x={t.x} y="14" fontSize="13" fill="currentColor" textAnchor="middle">{t.name}</text>
+      <path d={`M ${t.x-17} 26 L ${t.x-17} 77 Q ${t.x} 104 ${t.x+17} 77 L ${t.x+17} 26 Z`} fill="#b7cad0" fillOpacity=".15"/>
+      <path d={`M ${t.x-16} 46 L ${t.x-16} 77 Q ${t.x} 102 ${t.x+16} 77 L ${t.x+16} 46 Z`} fill={t.c}/>
+      <path d={`M ${t.x-17} 26 L ${t.x-17} 77 Q ${t.x} 104 ${t.x+17} 77 L ${t.x+17} 26 M ${t.x-21} 26 H ${t.x+21}`} stroke="#8b969c" strokeWidth="1.6" fill="none"/>
+      <text x={t.x} y="108" fontSize="12" fill="currentColor" textAnchor="middle">{t.label}</text>
+      <text x={t.x} y="129" fontWeight="bold" fontSize="14" fill="currentColor" textAnchor="middle">{t.result}</text>
+    {/each}
+  </svg>
+  <divider/>
+  <title size="md">本氏液：檢驗還原糖</title>
+  <svg viewBox="0 0 320 188" width="100%">
+    {#each [{x:32,c:"#64b5ed",label:"藍色",name:""},{x:96,c:"#56a34b",label:"綠色",name:"豆漿"},{x:160,c:"#e5c33a",label:"黃色",name:"鮮奶"},{x:224,c:"#ed923b",label:"橙色",name:""},{x:288,c:"#b4432c",label:"磚紅色",name:""}] as t}
+      <text x={t.x} y="15" fill="currentColor" fontSize="13" fontWeight="bold" textAnchor="middle">{t.name}</text>
+      {#if t.name}
+        <rect x={t.x-25} y="22" width="50" height="102" rx="8" stroke="#2e9564" strokeWidth="1.6" strokeDasharray="4 3" fill="#2e9564" fillOpacity=".07"/>
+      {/if}
+      <path d={`M ${t.x-13} 32 L ${t.x-13} 82 Q ${t.x} 104 ${t.x+13} 82 L ${t.x+13} 32 Z`} fill="#b7cad0" fillOpacity=".15"/>
+      <path d={`M ${t.x-12} 51 L ${t.x-12} 82 Q ${t.x} 102 ${t.x+12} 82 L ${t.x+12} 51 Z`} fill={t.c}/>
+      <path d={`M ${t.x-13} 32 L ${t.x-13} 82 Q ${t.x} 104 ${t.x+13} 82 L ${t.x+13} 32 M ${t.x-17} 32 H ${t.x+17}`} stroke="#8b969c" strokeWidth="1.5" fill="none"/>
+      <text x={t.x} y="115" fontSize="12" fill="currentColor" textAnchor="middle">{t.label}</text>
+    {/each}
+    <path d="M 12 133 V 142 H 53 V 133" stroke="#c24141" strokeWidth="1.8" fill="none"/>
+    <path d="M 72 133 V 142 H 310 V 133" stroke="#239568" strokeWidth="1.8" fill="none"/>
+    <text x="32" y="160" fontSize="11" fill="#c24141" textAnchor="middle">未檢出</text>
+    <text x="191" y="161" fontSize="15" fontWeight="bold" fill="#239568" textAnchor="middle">皆含有還原糖</text>
+    <text x="191" y="180" fontSize="12" fill="currentColor" textAnchor="middle">綠色也是陽性反應！</text>
+  </svg>
+  <divider/>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box gap={1} align="center">
+        **豆漿**
+        <text color="success"><icon name="check-circle" size="sm"/> 含澱粉</text>
+        <text color="success"><icon name="check-circle" size="sm"/> 含還原糖</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box gap={1} align="center">
+        **鮮奶**
+        <text color="secondary"><icon name="x-circle" size="sm"/> 未檢出澱粉</text>
+        <text color="success"><icon name="check-circle" size="sm"/> 含還原糖</text>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+## 四、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="danger">錯誤</text> | 鮮奶的碘液呈黃褐色，未檢出澱粉。 |
+| B | <text color="success">正確</text> | 四項檢驗結果均符合。 |
+| C | <text color="danger">錯誤</text> | 豆漿的本氏液呈綠色，代表含有還原糖。 |
+| D | <text color="danger">錯誤</text> | 豆漿含有澱粉，鮮奶則未檢出澱粉且含有還原糖。 |
+
+## 五、最後二選一決勝：C vs B
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="danger" weight="medium">誤選 C</text>
+      豆漿含有澱粉
+
+      <text color="danger" weight="medium">但不含糖</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="success" weight="medium">正解 B</text>
+      豆漿含有澱粉
+
+      <text color="success" weight="medium">而且含有糖</text>
+    </box>
+  </grid-item>
+</grid>
+
+兩個選項唯一的差別，就是**豆漿是否含有糖**。
+
+只需要回頭確認豆漿的本氏液檢驗結果：
+
+綠色 → 含有還原糖 → 選 B。
+
+## 六、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 實驗結果判讀 |
+| 可能已掌握 | 碘液檢驗澱粉 |
+| 待確認觀念 | 本氏液呈綠色也是陽性反應 |
+| 改進方向 | 記住陽性與陰性反應的分界 |
+| 改進優先度 | 高 |
+
+由於沒有學生的解題過程，目前只能推測孩子可能誤認綠色代表無糖，或混淆了本氏液的顏色判讀，不能直接認定他不懂整個養分檢驗單元。
+
+## 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  **碘液看藍黑，本氏液看變色。**
+  <row align="center">
+    <box background="#64b5ed" size="22px" radius="sm"/>
+    藍色：未檢出還原糖
+  </row>
+  <row align="center" gap={1}>
+    {#each ["#56a34b","#e5c33a","#ed923b","#b4432c"] as c}
+      <box background={c} size="22px" radius="sm"/>
+    {/each}
+    <text weight="medium">皆含有還原糖</text>
+  </row>
+</box>
+
+**一句話訂正：** 豆漿加入本氏液加熱後呈綠色，表示含有還原糖，因此選 B。
+
+---
+
+<caption>教材查核：私人國中教材庫目前連線中斷，無法取得原教材頁碼；已改用翰林雲端學院及《臺灣化學教育》核對本氏液檢驗觀念，與本題提供的正解 B 一致。<Cite refs={["turn309304search0","turn309304search8"]}/></caption>
+<caption>錯題追蹤標籤：生物｜食物中的養分｜本氏液｜實驗顏色判讀｜C → B。本次維持原題訂正，不額外增加練習題。</caption>
+
+<MemoryCite />
+
+[user]
+24@錯題B → C
+[原卷附件 2]
+
+[assistant]
+# 第24題｜@錯題 v2.1
+
+**理化：氧化還原反應與金屬活性大小**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">B</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+鈉、鎂、銅三種金屬與各類氧化物進行氧化還原反應，得到的結果如表（四）所示，有反應為○，無反應為╳。已知此三種金屬的活性大小為鈉＞鎂＞銅，請判斷下列敘述何者正確？
+
+| 氧化物＼金屬 | 鈉 | 鎂 | 銅 |
+|---|:---:|:---:|:---:|
+| 氧化鎂 | ○ | ╳ | ╳ |
+| 氧化銅 | ○ | 甲 | ╳ |
+| 未知金屬氧化物 | 乙 | ○ | 丙 |
+
+- (A) 甲應為╳
+- (B) 乙應為╳
+- (C) 丙有可能為╳
+- (D) 未知金屬的活性大於鎂
+
+## 二、核心觀念
+
+1. 金屬活性越大，通常越容易與氧結合。
+2. 活性大的金屬可以搶走活性小的金屬氧化物中的氧（依本題反應模型判斷）。
+3. 必須區分「一定會反應」與「可能會反應」。
+
+本題最重要的已知條件：
+
+**鎂與未知金屬氧化物有反應（○），所以鎂的活性大於未知金屬。**
+
+因此：
+
+鈉 ＞ 鎂 ＞ 未知金屬
+
+但未知金屬與銅的活性大小關係，仍然無法確定。
+
+
+
+[assistant]
+# 第24題｜@錯題 v2.1
+
+**理化：氧化還原反應與金屬活性大小**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">B</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+鈉、鎂、銅三種金屬與各類氧化物進行氧化還原反應，得到的結果如表（四）所示，有反應為○，無反應為╳。已知此三種金屬的活性大小為鈉＞鎂＞銅，請判斷下列敘述何者正確？
+
+| 氧化物＼金屬 | 鈉 | 鎂 | 銅 |
+|---|:---:|:---:|:---:|
+| 氧化鎂 | ○ | ╳ | ╳ |
+| 氧化銅 | ○ | 甲 | ╳ |
+| 未知金屬氧化物 | 乙 | ○ | 丙 |
+
+- (A) 甲應為╳
+- (B) 乙應為╳
+- (C) 丙有可能為╳
+- (D) 未知金屬的活性大於鎂
+
+## 二、核心觀念
+
+1. 金屬活性越大，通常越容易與氧結合。
+2. 活性大的金屬可以搶走活性小的金屬氧化物中的氧（依本題反應模型判斷）。
+3. 必須區分「一定會反應」與「可能會反應」。
+
+本題最重要的已知條件：
+
+**鎂與未知金屬氧化物有反應（○），所以鎂的活性大於未知金屬。**
+
+因此：
+
+鈉 ＞ 鎂 ＞ 未知金屬
+
+但未知金屬與銅的活性大小關係，仍然無法確定。
+
+## 三、精準觀念圖解
+
+<card gap={3}>
+  <title size="md">金屬活性與搶氧能力</title>
+  <svg viewBox="0 0 340 140" width="100%">
+    <defs>
+      <marker id="ar24" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#888"/></marker>
+    </defs>
+    <text x="18" y="18" fontSize="12" fill="#25865b">活性大、搶氧能力強</text>
+    <text x="322" y="18" fontSize="12" fill="#b77936" textAnchor="end">活性小</text>
+    {#each [{x:15,n:"鈉",s:"Na",c:"#3478c3"},{x:135,n:"鎂",s:"Mg",c:"#25865b"},{x:255,n:"銅",s:"Cu",c:"#b77936"}] as m}
+      <rect x={m.x} y="33" width="70" height="70" rx="10" fill={m.c} fillOpacity=".12" stroke={m.c}/>
+      <text x={m.x+35} y="65" fontSize="23" fontWeight="bold" textAnchor="middle" fill={m.c}>{m.s}</text>
+      <text x={m.x+35} y="88" fontSize="16" textAnchor="middle" fill="currentColor">{m.n}</text>
+    {/each}
+    <text x="110" y="78" fontSize="25" textAnchor="middle" fill="currentColor">＞</text>
+    <text x="230" y="78" fontSize="25" textAnchor="middle" fill="currentColor">＞</text>
+    <path d="M18 120 H322" stroke="#888" strokeWidth="2" markerEnd="url(#ar24)"/>
+    <text x="170" y="137" fontSize="11" fill="currentColor" textAnchor="middle">活性由大到小</text>
+  </svg>
+  <divider/>
+  **未知金屬可能有兩種位置**
+  <svg viewBox="0 0 340 176" width="100%">
+    {#each [{y:5,n:"情況一",a:["鈉","鎂","未知","銅"],r:"銅搶不到氧 → 丙為╳",c:"#c24141"},{y:92,n:"情況二",a:["鈉","鎂","銅","未知"],r:"銅能搶到氧 → 丙為○",c:"#25865b"}] as s}
+      <text x="8" y={s.y+12} fontSize="12" fill="currentColor">{s.n}</text>
+      {#each s.a as m,i}
+        <rect x={8+i*86} y={s.y+20} width="65" height="32" rx="6" fill={m==="未知"?"#e9ab42":"#8494a7"} fillOpacity=".16" stroke={m==="未知"?"#d79b32":"#8494a7"} strokeDasharray={m==="未知"?"4 2":"none"}/>
+        <text x={40.5+i*86} y={s.y+41} textAnchor="middle" fontSize="15" fontWeight="bold" fill="currentColor">{m}</text>
+        {#if i<3}<text x={83+i*86} y={s.y+42} fontSize="17" textAnchor="middle" fill="currentColor">＞</text>{/if}
+      {/each}
+      <text x="170" y={s.y+73} fontSize="14" fontWeight="bold" fill={s.c} textAnchor="middle">{s.r}</text>
+    {/each}
+  </svg>
+  <divider/>
+  **推論後的完整表格**
+  <table>
+    <table-row>
+      <table-cell>氧化物＼金屬</table-cell>
+      <table-cell align="center">鈉</table-cell>
+      <table-cell align="center">鎂</table-cell>
+      <table-cell align="center">銅</table-cell>
+    </table-row>
+    {#each [{n:"氧化鎂",v:["○","╳","╳"]},{n:"氧化銅",v:["○","○","╳"]},{n:"未知金屬氧化物",v:["○","○","○或╳"]}] as r,i}
+      <table-row>
+        <table-cell>{r.n}</table-cell>
+        {#each r.v as v,j}
+          <table-cell align="center">
+            <text color={v==="○"?"success":v==="╳"?"danger":"warning"} weight="medium">{v}</text>
+            {#if i===1&&j===1}<caption>甲</caption>{:else if i===2&&j===0}<caption>乙</caption>{:else if i===2&&j===2}<caption>丙</caption>{/if}
+          </table-cell>
+        {/each}
+      </table-row>
+    {/each}
+  </table>
+</card>
+
+## 四、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="danger">錯誤</text> | 鎂＞銅，因此甲一定為○。 |
+| B | <text color="danger">錯誤</text> | 鎂都能搶到氧，活性更大的鈉一定也能，因此乙為○。 |
+| C | <text color="success">正確</text> | 未知金屬的活性可能大於銅，因此丙有可能為╳。 |
+| D | <text color="danger">錯誤</text> | 鎂能與未知金屬氧化物反應，表示鎂的活性大於未知金屬。 |
+
+## 五、最後二選一決勝：B vs C
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      <text color="danger" weight="medium">誤選 B</text>
+      鈉比鎂活性大。
+      鎂都能反應，鈉當然也能。
+      **乙一定為○。**
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      <text color="success" weight="medium">正解 C</text>
+      銅比鎂活性小。
+      無法確定銅與未知金屬的活性大小。
+      **丙可能為╳。**
+    </box>
+  </grid-item>
+</grid>
+
+關鍵在於選項的「應為」與「有可能為」，兩者的判斷條件不同。
+
+## 六、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 金屬活性與邏輯推論 |
+| 可能不穩定的觀念 | 活性大的金屬搶氧能力較強 |
+| 第二個待檢核觀念 | 必然性與可能性的區別 |
+| 改進方式 | 將已知條件轉換成活性大小不等式 |
+| 複習優先度 | 高 |
+
+目前沒有孩子的完整解題過程，因此上述為可能錯因，尚不能確認究竟是學科觀念不熟，還是推論方向錯誤。
+
+## 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg" textAlign="center">活性大搶活性小的氧</title>
+  <divider/>
+  <text textAlign="center">鎂能搶到氧</text>
+  <grid columns={2}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <icon name="arrow-down" color="secondary" size="lg"/>
+        **比鎂強的鈉**
+        <text color="success" weight="medium">一定能搶到</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <icon name="arrow-down" color="secondary" size="lg"/>
+        **比鎂弱的銅**
+        <text color="warning" weight="medium">不一定能搶到</text>
+      </box>
+    </grid-item>
+  </grid>
+</box>
+
+**一句話訂正：** 鎂能與未知金屬氧化物反應，鈉一定也能，但銅不一定能，所以選 C。
+
+---
+
+<caption>教材查核：私人教材庫目前連線中斷，未能取得教材頁碼；本題已依原題表格及金屬活性規則獨立推導，與提供的正解 C 一致。</caption>
+
+<caption>錯題追蹤標籤：理化｜氧化還原｜金屬活性｜推論方向｜必然與可能｜B → C。</caption>
+
+[assistant]
+## 三、精準觀念圖解
+
+<card gap={3}>
+  <title size="md">金屬活性與搶氧能力</title>
+  <svg viewBox="0 0 340 140" width="100%">
+    <defs>
+      <marker id="ar24" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#888"/></marker>
+    </defs>
+    <text x="18" y="18" fontSize="12" fill="#25865b">活性大、搶氧能力強</text>
+    <text x="322" y="18" fontSize="12" fill="#b77936" textAnchor="end">活性小</text>
+    {#each [{x:15,n:"鈉",s:"Na",c:"#3478c3"},{x:135,n:"鎂",s:"Mg",c:"#25865b"},{x:255,n:"銅",s:"Cu",c:"#b77936"}] as m}
+      <rect x={m.x} y="33" width="70" height="70" rx="10" fill={m.c} fillOpacity=".12" stroke={m.c}/>
+      <text x={m.x+35} y="65" fontSize="23" fontWeight="bold" textAnchor="middle" fill={m.c}>{m.s}</text>
+      <text x={m.x+35} y="88" fontSize="16" textAnchor="middle" fill="currentColor">{m.n}</text>
+    {/each}
+    <text x="110" y="78" fontSize="25" textAnchor="middle" fill="currentColor">＞</text>
+    <text x="230" y="78" fontSize="25" textAnchor="middle" fill="currentColor">＞</text>
+    <path d="M18 120 H322" stroke="#888" strokeWidth="2" markerEnd="url(#ar24)"/>
+    <text x="170" y="137" fontSize="11" fill="currentColor" textAnchor="middle">活性由大到小</text>
+  </svg>
+  <divider/>
+  **未知金屬可能有兩種位置**
+  <svg viewBox="0 0 340 176" width="100%">
+    {#each [{y:5,n:"情況一",a:["鈉","鎂","未知","銅"],r:"銅搶不到氧 → 丙為╳",c:"#c24141"},{y:92,n:"情況二",a:["鈉","鎂","銅","未知"],r:"銅能搶到氧 → 丙為○",c:"#25865b"}] as s}
+      <text x="8" y={s.y+12} fontSize="12" fill="currentColor">{s.n}</text>
+      {#each s.a as m,i}
+        <rect x={8+i*86} y={s.y+20} width="65" height="32" rx="6" fill={m==="未知"?"#e9ab42":"#8494a7"} fillOpacity=".16" stroke={m==="未知"?"#d79b32":"#8494a7"} strokeDasharray={m==="未知"?"4 2":"none"}/>
+        <text x={40.5+i*86} y={s.y+41} textAnchor="middle" fontSize="15" fontWeight="bold" fill="currentColor">{m}</text>
+        {#if i<3}<text x={83+i*86} y={s.y+42} fontSize="17" textAnchor="middle" fill="currentColor">＞</text>{/if}
+      {/each}
+      <text x="170" y={s.y+73} fontSize="14" fontWeight="bold" fill={s.c} textAnchor="middle">{s.r}</text>
+    {/each}
+  </svg>
+  <divider/>
+  **推論後的完整表格**
+  <table>
+    <table-row>
+      <table-cell>氧化物＼金屬</table-cell>
+      <table-cell align="center">鈉</table-cell>
+      <table-cell align="center">鎂</table-cell>
+      <table-cell align="center">銅</table-cell>
+    </table-row>
+    {#each [{n:"氧化鎂",v:["○","╳","╳"]},{n:"氧化銅",v:["○","○","╳"]},{n:"未知金屬氧化物",v:["○","○","○或╳"]}] as r,i}
+      <table-row>
+        <table-cell>{r.n}</table-cell>
+        {#each r.v as v,j}
+          <table-cell align="center">
+            <text color={v==="○"?"success":v==="╳"?"danger":"warning"} weight="medium">{v}</text>
+            {#if i===1&&j===1}<caption>甲</caption>{:else if i===2&&j===0}<caption>乙</caption>{:else if i===2&&j===2}<caption>丙</caption>{/if}
+          </table-cell>
+        {/each}
+      </table-row>
+    {/each}
+  </table>
+</card>
+
+## 四、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="danger">錯誤</text> | 鎂＞銅，因此甲一定為○。 |
+| B | <text color="danger">錯誤</text> | 鎂都能搶到氧，活性更大的鈉一定也能，因此乙為○。 |
+| C | <text color="success">正確</text> | 未知金屬的活性可能大於銅，因此丙有可能為╳。 |
+| D | <text color="danger">錯誤</text> | 鎂能與未知金屬氧化物反應，表示鎂的活性大於未知金屬。 |
+
+## 五、最後二選一決勝：B vs C
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      <text color="danger" weight="medium">誤選 B</text>
+      鈉比鎂活性大。
+      鎂都能反應，鈉當然也能。
+      **乙一定為○。**
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      <text color="success" weight="medium">正解 C</text>
+      銅比鎂活性小。
+      無法確定銅與未知金屬的活性大小。
+      **丙可能為╳。**
+    </box>
+  </grid-item>
+</grid>
+
+關鍵在於選項的「應為」與「有可能為」，兩者的判斷條件不同。
+
+## 六、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 金屬活性與邏輯推論 |
+| 可能不穩定的觀念 | 活性大的金屬搶氧能力較強 |
+| 第二個待檢核觀念 | 必然性與可能性的區別 |
+| 改進方式 | 將已知條件轉換成活性大小不等式 |
+| 複習優先度 | 高 |
+
+目前沒有孩子的完整解題過程，因此上述為可能錯因，尚不能確認究竟是學科觀念不熟，還是推論方向錯誤。
+
+## 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg" textAlign="center">活性大搶活性小的氧</title>
+  <divider/>
+  <text textAlign="center">鎂能搶到氧</text>
+  <grid columns={2}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <icon name="arrow-down" color="secondary" size="lg"/>
+        **比鎂強的鈉**
+        <text color="success" weight="medium">一定能搶到</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <icon name="arrow-down" color="secondary" size="lg"/>
+        **比鎂弱的銅**
+        <text color="warning" weight="medium">不一定能搶到</text>
+      </box>
+    </grid-item>
+  </grid>
+</box>
+
+**一句話訂正：** 鎂能與未知金屬氧化物反應，鈉一定也能，但銅不一定能，所以選 C。
+
+---
+
+<caption>教材查核：私人教材庫目前連線中斷，未能取得教材頁碼；本題已依原題表格及金屬活性規則獨立推導，與提供的正解 C 一致。</caption>
+
+<caption>錯題追蹤標籤：理化｜氧化還原｜金屬活性｜推論方向｜必然與可能｜B → C。</caption>
+
+[user]
+27@錯題C → D
+
+[assistant]
+# 第27題｜@錯題 v2.1
+
+**生物：被子植物的繁殖與果實形成**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+秋葵的果實為主要食用部位，富含各種營養素，圖（廿）為秋葵果實縱切剖面圖。請問下列關於秋葵的敘述，何者正確？
+
+<row align="center">
+  <AsyncImage query="okra pod longitudinal cut open showing many white seeds green okra" aspectRatio="4:3" maxWidth="148px"/>
+  <box gap={1} flex={1}>
+    **秋葵的構造**
+    - 外部：果實
+    - 內部：多顆種子
+
+    <caption>秋葵實物參考圖</caption>
+  </box>
+</row>
+
+(A) 屬於裸子植物
+
+(B) 果實為營養器官
+
+(C) 一個胚珠能產生多顆種子
+
+(D) 精細胞藉由花粉管與卵結合
+
+## 二、核心觀念
+
+| 植物構造 | 受精後的發育結果 |
+|---|---|
+| 子房 | 果實 |
+| 子房壁 | 果皮 |
+| 胚珠 | 種子 |
+| 受精卵 | 胚 |
+
+**一個子房可以包含多個胚珠，但一個胚珠通常只會發育成一顆種子。**
+
+秋葵有很多顆種子，是因為子房內原本就有多個胚珠，而不是一個胚珠產生多顆種子。
+
+
+
+[assistant]
+# 第27題｜@錯題 v2.1
+
+**生物：被子植物的繁殖與果實形成**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">D</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+秋葵的果實為主要食用部位，富含各種營養素，圖（廿）為秋葵果實縱切剖面圖。請問下列關於秋葵的敘述，何者正確？
+
+<row align="center">
+  <AsyncImage query="okra pod longitudinal cut open showing many white seeds green okra" aspectRatio="4:3" maxWidth="148px"/>
+  <box gap={1} flex={1}>
+    **秋葵的構造**
+    - 外部：果實
+    - 內部：多顆種子
+
+    <caption>秋葵實物參考圖</caption>
+  </box>
+</row>
+
+(A) 屬於裸子植物
+
+(B) 果實為營養器官
+
+(C) 一個胚珠能產生多顆種子
+
+(D) 精細胞藉由花粉管與卵結合
+
+## 二、核心觀念
+
+| 植物構造 | 受精後的發育結果 |
+|---|---|
+| 子房 | 果實 |
+| 子房壁 | 果皮 |
+| 胚珠 | 種子 |
+| 受精卵 | 胚 |
+
+**一個子房可以包含多個胚珠，但一個胚珠通常只會發育成一顆種子。**
+
+秋葵有很多顆種子，是因為子房內原本就有多個胚珠，而不是一個胚珠產生多顆種子。
+
+## 三、精準觀念圖解
+
+<card gap={3}>
+  <title size="md">從花朵受精到果實形成</title>
+  <svg viewBox="0 0 340 285" width="100%">
+    <defs>
+      <marker id="p27" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#77818a"/></marker>
+    </defs>
+    <path d="M80 50 C20 20 15 78 58 112 C8 121 23 165 74 144 M120 50 C180 20 185 78 142 112 C192 121 177 165 126 144" fill="#efb3c5" stroke="#d88aa7" strokeWidth="1.5"/>
+    <path d="M87 47 Q100 58 113 47 L108 115 C155 145 145 195 100 200 C55 195 45 145 92 115 Z" fill="#dcebc2" stroke="#669b48" strokeWidth="2"/>
+    <ellipse cx="100" cy="48" rx="18" ry="7" fill="#95c56c" stroke="#669b48"/>
+    {#each [91,100,109] as x}
+      <circle cx={x} cy={36-Math.abs(x-100)/3} r="4.5" fill="#eab745" stroke="#ac7d25"/>
+    {/each}
+    {#each [{x:81,y:146},{x:118,y:146},{x:81,y:175},{x:118,y:175}] as o}
+      <ellipse cx={o.x} cy={o.y} rx="9" ry="12" fill="#fff1cf" stroke="#bb9d62"/>
+      <circle cx={o.x} cy={o.y+3} r="3" fill="#de8ca5"/>
+    {/each}
+    <path d="M100 36 Q95 67 100 95 Q104 132 83 148" stroke="#d18726" strokeWidth="3.5" fill="none" markerEnd="url(#p27)"/>
+    <circle cx="96" cy="87" r="3.2" fill="#b95035"/>
+    <path d="M29 18 L86 33 M24 90 L95 85 M15 212 L73 177" stroke="#77818a" fill="none"/>
+    <text x="12" y="14" fill="currentColor" fontSize="12">花粉</text>
+    <text x="5" y="86" fill="currentColor" fontSize="12">花粉管</text>
+    <text x="8" y="225" fill="currentColor" fontSize="12">胚珠</text>
+    <path d="M149 158 L139 158" stroke="#77818a"/>
+    <text x="151" y="162" fontSize="12" fill="currentColor">子房</text>
+    <path d="M133 85 L100 87" stroke="#77818a"/>
+    <text x="135" y="80" fontSize="12" fill="#b95035">精細胞</text>
+    <path d="M182 119 H211" stroke="#77818a" strokeWidth="2" markerEnd="url(#p27)"/>
+    <text x="196" y="109" fontSize="11" textAnchor="middle" fill="currentColor">發育</text>
+    <path d="M255 34 L267 34 L270 49 Q302 72 286 139 L252 209 Q248 214 247 206 L232 102 Q224 64 251 49 Z" fill="#8fb963" stroke="#4f813c" strokeWidth="2"/>
+    <path d="M259 49 Q278 80 269 130 L252 193 L245 104 Q241 72 259 49" fill="#e2ecc6" stroke="#71974c"/>
+    {#each [{x:254,y:70},{x:264,y:89},{x:252,y:107},{x:263,y:126},{x:253,y:145},{x:252,y:166}] as s}
+      <circle cx={s.x} cy={s.y} r="6" fill="#fff6db" stroke="#b6aa7a"/>
+    {/each}
+    <path d="M287 79 H310 M266 126 L301 148" stroke="#77818a"/>
+    <text x="307" y="73" textAnchor="middle" fontSize="12" fill="currentColor">果實</text>
+    <text x="300" y="162" textAnchor="middle" fontSize="12" fill="currentColor">種子</text>
+    <text x="100" y="245" fontSize="13" fontWeight="bold" textAnchor="middle" fill="currentColor">花朵受精</text>
+    <text x="260" y="245" fontSize="13" fontWeight="bold" textAnchor="middle" fill="currentColor">秋葵果實</text>
+    <text x="170" y="275" fontSize="12" textAnchor="middle" fill="#25865b">精細胞經花粉管到達胚珠內與卵結合</text>
+  </svg>
+  <divider/>
+  <title size="md">為什麼秋葵有很多種子？</title>
+  <svg viewBox="0 0 320 140" width="100%">
+    <rect x="13" y="10" width="120" height="92" rx="42" fill="#99bd70" fillOpacity=".15" stroke="#71974c" strokeWidth="1.5"/>
+    <rect x="187" y="10" width="120" height="92" rx="42" fill="#99bd70" fillOpacity=".25" stroke="#71974c" strokeWidth="1.5"/>
+    {#each [30,56,82] as y}
+      {#each [48,98] as x}
+        <ellipse cx={x} cy={y} rx="8" ry="10" fill="#f5d99c" stroke="#b49a60"/>
+        <ellipse cx={x+174} cy={y} rx="10" ry="11" fill="#e9d6ae" stroke="#a89b6e"/>
+      {/each}
+    {/each}
+    <path d="M142 56 H174 M166 49 L174 56 L166 63" fill="none" stroke="#77818a" strokeWidth="2"/>
+    <text x="73" y="122" textAnchor="middle" fontSize="13" fill="currentColor">多個胚珠</text>
+    <text x="247" y="122" textAnchor="middle" fontSize="13" fill="currentColor">多顆種子</text>
+  </svg>
+  <text textAlign="center" weight="medium" color="success">一個胚珠 → 一顆種子</text>
+  <caption>學科構造示意圖，數量與比例僅供理解，非原題的實際剖面比例。</caption>
+</card>
+
+## 四、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="danger">錯誤</text> | 秋葵具有果實，種子包在果實內，屬於被子植物。 |
+| B | <text color="danger">錯誤</text> | 根、莖、葉是營養器官；花、果實、種子是生殖器官。 |
+| C | <text color="danger">錯誤</text> | 一個胚珠通常只發育成一顆種子。 |
+| D | <text color="success">正確</text> | 花粉萌發形成花粉管，精細胞經由花粉管到達胚珠內與卵結合。 |
+
+注意：果實富含營養素，不代表它就是營養器官。植物器官是依照功能分類。
+
+## 五、最後二選一決勝：C vs D
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box border radius="lg" padding={2} gap={2}>
+      <text color="danger" weight="medium">誤選 C</text>
+      <svg viewBox="0 0 140 100" width="100%">
+        <ellipse cx="70" cy="19" rx="11" ry="14" fill="#f5d99c" stroke="#b49a60"/>
+        <path d="M70 35 V48 M30 63 L70 48 L110 63 M70 48 V63" fill="none" stroke="#999" strokeWidth="1.5"/>
+        {#each [30,70,110] as x}
+          <ellipse cx={x} cy="76" rx="10" ry="12" fill="#e9d6ae" stroke="#a89b6e"/>
+        {/each}
+        <path d="M52 38 L88 76 M88 38 L52 76" stroke="#c24141" strokeWidth="4"/>
+      </svg>
+      一個胚珠產生多顆種子
+      <text color="danger" weight="medium">數量關係錯誤</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={2} gap={2}>
+      <text color="success" weight="medium">正解 D</text>
+      <svg viewBox="0 0 140 100" width="100%">
+        <ellipse cx="50" cy="15" rx="9" ry="8" fill="#eab745" stroke="#ac7d25"/>
+        <path d="M50 24 Q42 42 65 59 L76 76" stroke="#d18726" strokeWidth="5" fill="none"/>
+        <ellipse cx="80" cy="79" rx="20" ry="18" fill="#fff1cf" stroke="#bb9d62"/>
+        <circle cx="80" cy="80" r="6" fill="#de8ca5"/>
+        <circle cx="69" cy="65" r="4" fill="#b95035"/>
+        <path d="M72 69 L77 75" stroke="#b95035" strokeWidth="2"/>
+        <text x="92" y="37" fontSize="10" fill="currentColor">花粉管</text>
+        <path d="M90 40 L54 43" stroke="#999"/>
+      </svg>
+      精細胞經花粉管與卵結合
+      <text color="success" weight="medium">受精過程正確</text>
+    </box>
+  </grid-item>
+</grid>
+
+下次看到「一個胚珠產生多顆種子」，就可以直接排除。
+
+## 六、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 生物構造與發育關係混淆 |
+| 主要待檢核觀念 | 子房、胚珠、果實、種子的對應關係 |
+| 次要待檢核觀念 | 被子植物的受精過程 |
+| 可能錯因 | 將一個子房與一個胚珠混淆 |
+| 複習優先度 | 高 |
+
+從原題上的筆跡來看，孩子似乎已先排除 A、B，最後選擇 C。這與最後二選一的判斷問題相符，但仍須由孩子的解題過程確認。
+
+## 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg" textAlign="center">植物繁殖三大對應</title>
+  {#each [["子房","果實"],["胚珠","種子"],["受精卵","胚"]] as r}
+    <row align="center">
+      <box background="surface-secondary" radius="md" padding={2} flex={1} align="center">**{r[0]}**</box>
+      <icon name="arrow-right" color="secondary"/>
+      <box background="surface-secondary" radius="md" padding={2} flex={1} align="center">**{r[1]}**</box>
+    </row>
+  {/each}
+  <divider/>
+  <text textAlign="center" weight="medium">花粉管是精細胞前往卵細胞的通道。</text>
+</box>
+
+**一句話訂正：** 一個胚珠通常發育成一顆種子，精細胞藉由花粉管與卵結合，因此選 D。
+
+---
+
+<caption>教材查核：私人國中教材庫仍處於連線中斷狀態，未取得教材頁碼；已依原題及國中生物基本觀念獨立核對，與提供的正解 D 一致。</caption>
+
+<caption>錯題追蹤標籤：生物｜植物生殖｜胚珠與種子｜子房與果實｜花粉管｜最後二選一｜C → D。</caption>
+
+[assistant]
+## 三、精準觀念圖解
+
+<card gap={3}>
+  <title size="md">從花朵受精到果實形成</title>
+  <svg viewBox="0 0 340 285" width="100%">
+    <defs>
+      <marker id="p27" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#77818a"/></marker>
+    </defs>
+    <path d="M80 50 C20 20 15 78 58 112 C8 121 23 165 74 144 M120 50 C180 20 185 78 142 112 C192 121 177 165 126 144" fill="#efb3c5" stroke="#d88aa7" strokeWidth="1.5"/>
+    <path d="M87 47 Q100 58 113 47 L108 115 C155 145 145 195 100 200 C55 195 45 145 92 115 Z" fill="#dcebc2" stroke="#669b48" strokeWidth="2"/>
+    <ellipse cx="100" cy="48" rx="18" ry="7" fill="#95c56c" stroke="#669b48"/>
+    {#each [91,100,109] as x}
+      <circle cx={x} cy={36-Math.abs(x-100)/3} r="4.5" fill="#eab745" stroke="#ac7d25"/>
+    {/each}
+    {#each [{x:81,y:146},{x:118,y:146},{x:81,y:175},{x:118,y:175}] as o}
+      <ellipse cx={o.x} cy={o.y} rx="9" ry="12" fill="#fff1cf" stroke="#bb9d62"/>
+      <circle cx={o.x} cy={o.y+3} r="3" fill="#de8ca5"/>
+    {/each}
+    <path d="M100 36 Q95 67 100 95 Q104 132 83 148" stroke="#d18726" strokeWidth="3.5" fill="none" markerEnd="url(#p27)"/>
+    <circle cx="96" cy="87" r="3.2" fill="#b95035"/>
+    <path d="M29 18 L86 33 M24 90 L95 85 M15 212 L73 177" stroke="#77818a" fill="none"/>
+    <text x="12" y="14" fill="currentColor" fontSize="12">花粉</text>
+    <text x="5" y="86" fill="currentColor" fontSize="12">花粉管</text>
+    <text x="8" y="225" fill="currentColor" fontSize="12">胚珠</text>
+    <path d="M149 158 L139 158" stroke="#77818a"/>
+    <text x="151" y="162" fontSize="12" fill="currentColor">子房</text>
+    <path d="M133 85 L100 87" stroke="#77818a"/>
+    <text x="135" y="80" fontSize="12" fill="#b95035">精細胞</text>
+    <path d="M182 119 H211" stroke="#77818a" strokeWidth="2" markerEnd="url(#p27)"/>
+    <text x="196" y="109" fontSize="11" textAnchor="middle" fill="currentColor">發育</text>
+    <path d="M255 34 L267 34 L270 49 Q302 72 286 139 L252 209 Q248 214 247 206 L232 102 Q224 64 251 49 Z" fill="#8fb963" stroke="#4f813c" strokeWidth="2"/>
+    <path d="M259 49 Q278 80 269 130 L252 193 L245 104 Q241 72 259 49" fill="#e2ecc6" stroke="#71974c"/>
+    {#each [{x:254,y:70},{x:264,y:89},{x:252,y:107},{x:263,y:126},{x:253,y:145},{x:252,y:166}] as s}
+      <circle cx={s.x} cy={s.y} r="6" fill="#fff6db" stroke="#b6aa7a"/>
+    {/each}
+    <path d="M287 79 H310 M266 126 L301 148" stroke="#77818a"/>
+    <text x="307" y="73" textAnchor="middle" fontSize="12" fill="currentColor">果實</text>
+    <text x="300" y="162" textAnchor="middle" fontSize="12" fill="currentColor">種子</text>
+    <text x="100" y="245" fontSize="13" fontWeight="bold" textAnchor="middle" fill="currentColor">花朵受精</text>
+    <text x="260" y="245" fontSize="13" fontWeight="bold" textAnchor="middle" fill="currentColor">秋葵果實</text>
+    <text x="170" y="275" fontSize="12" textAnchor="middle" fill="#25865b">精細胞經花粉管到達胚珠內與卵結合</text>
+  </svg>
+  <divider/>
+  <title size="md">為什麼秋葵有很多種子？</title>
+  <svg viewBox="0 0 320 140" width="100%">
+    <rect x="13" y="10" width="120" height="92" rx="42" fill="#99bd70" fillOpacity=".15" stroke="#71974c" strokeWidth="1.5"/>
+    <rect x="187" y="10" width="120" height="92" rx="42" fill="#99bd70" fillOpacity=".25" stroke="#71974c" strokeWidth="1.5"/>
+    {#each [30,56,82] as y}
+      {#each [48,98] as x}
+        <ellipse cx={x} cy={y} rx="8" ry="10" fill="#f5d99c" stroke="#b49a60"/>
+        <ellipse cx={x+174} cy={y} rx="10" ry="11" fill="#e9d6ae" stroke="#a89b6e"/>
+      {/each}
+    {/each}
+    <path d="M142 56 H174 M166 49 L174 56 L166 63" fill="none" stroke="#77818a" strokeWidth="2"/>
+    <text x="73" y="122" textAnchor="middle" fontSize="13" fill="currentColor">多個胚珠</text>
+    <text x="247" y="122" textAnchor="middle" fontSize="13" fill="currentColor">多顆種子</text>
+  </svg>
+  <text textAlign="center" weight="medium" color="success">一個胚珠 → 一顆種子</text>
+  <caption>學科構造示意圖，數量與比例僅供理解，非原題的實際剖面比例。</caption>
+</card>
+
+## 四、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="danger">錯誤</text> | 秋葵具有果實，種子包在果實內，屬於被子植物。 |
+| B | <text color="danger">錯誤</text> | 根、莖、葉是營養器官；花、果實、種子是生殖器官。 |
+| C | <text color="danger">錯誤</text> | 一個胚珠通常只發育成一顆種子。 |
+| D | <text color="success">正確</text> | 花粉萌發形成花粉管，精細胞經由花粉管到達胚珠內與卵結合。 |
+
+注意：果實富含營養素，不代表它就是營養器官。植物器官是依照功能分類。
+
+## 五、最後二選一決勝：C vs D
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box border radius="lg" padding={2} gap={2}>
+      <text color="danger" weight="medium">誤選 C</text>
+      <svg viewBox="0 0 140 100" width="100%">
+        <ellipse cx="70" cy="19" rx="11" ry="14" fill="#f5d99c" stroke="#b49a60"/>
+        <path d="M70 35 V48 M30 63 L70 48 L110 63 M70 48 V63" fill="none" stroke="#999" strokeWidth="1.5"/>
+        {#each [30,70,110] as x}
+          <ellipse cx={x} cy="76" rx="10" ry="12" fill="#e9d6ae" stroke="#a89b6e"/>
+        {/each}
+        <path d="M52 38 L88 76 M88 38 L52 76" stroke="#c24141" strokeWidth="4"/>
+      </svg>
+      一個胚珠產生多顆種子
+      <text color="danger" weight="medium">數量關係錯誤</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={2} gap={2}>
+      <text color="success" weight="medium">正解 D</text>
+      <svg viewBox="0 0 140 100" width="100%">
+        <ellipse cx="50" cy="15" rx="9" ry="8" fill="#eab745" stroke="#ac7d25"/>
+        <path d="M50 24 Q42 42 65 59 L76 76" stroke="#d18726" strokeWidth="5" fill="none"/>
+        <ellipse cx="80" cy="79" rx="20" ry="18" fill="#fff1cf" stroke="#bb9d62"/>
+        <circle cx="80" cy="80" r="6" fill="#de8ca5"/>
+        <circle cx="69" cy="65" r="4" fill="#b95035"/>
+        <path d="M72 69 L77 75" stroke="#b95035" strokeWidth="2"/>
+        <text x="92" y="37" fontSize="10" fill="currentColor">花粉管</text>
+        <path d="M90 40 L54 43" stroke="#999"/>
+      </svg>
+      精細胞經花粉管與卵結合
+      <text color="success" weight="medium">受精過程正確</text>
+    </box>
+  </grid-item>
+</grid>
+
+下次看到「一個胚珠產生多顆種子」，就可以直接排除。
+
+## 六、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 生物構造與發育關係混淆 |
+| 主要待檢核觀念 | 子房、胚珠、果實、種子的對應關係 |
+| 次要待檢核觀念 | 被子植物的受精過程 |
+| 可能錯因 | 將一個子房與一個胚珠混淆 |
+| 複習優先度 | 高 |
+
+從原題上的筆跡來看，孩子似乎已先排除 A、B，最後選擇 C。這與最後二選一的判斷問題相符，但仍須由孩子的解題過程確認。
+
+## 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg" textAlign="center">植物繁殖三大對應</title>
+  {#each [["子房","果實"],["胚珠","種子"],["受精卵","胚"]] as r}
+    <row align="center">
+      <box background="surface-secondary" radius="md" padding={2} flex={1} align="center">**{r[0]}**</box>
+      <icon name="arrow-right" color="secondary"/>
+      <box background="surface-secondary" radius="md" padding={2} flex={1} align="center">**{r[1]}**</box>
+    </row>
+  {/each}
+  <divider/>
+  <text textAlign="center" weight="medium">花粉管是精細胞前往卵細胞的通道。</text>
+</box>
+
+**一句話訂正：** 一個胚珠通常發育成一顆種子，精細胞藉由花粉管與卵結合，因此選 D。
+
+---
+
+<caption>教材查核：私人國中教材庫仍處於連線中斷狀態，未取得教材頁碼；已依原題及國中生物基本觀念獨立核對，與提供的正解 D 一致。</caption>
+
+<caption>錯題追蹤標籤：生物｜植物生殖｜胚珠與種子｜子房與果實｜花粉管｜最後二選一｜C → D。</caption>
+
+[user]
+36@錯題A → C
+[原卷附件 3]
+
+[assistant]
+# 第36題｜@錯題 v2.1
+
+**生物：孟德爾遺傳法則——顯性與隱性的判斷**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">A</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+已知果蠅的體色由一對等位基因（遺傳因子）所控制，遺傳因子有顯性 G 和隱性 g 兩種，而體色表現有黑身、灰身兩種，如圖（廿九）所示。小摩利用兩隻不同體色的果蠅進行有性生殖產生子代，已知實驗過程沒有突變發生。關於此實驗結果的解讀判斷，下列何者較為合理？
+
+(A) 兩隻黑身果蠅交配後產下的後代都是黑身，代表黑身是顯性。
+
+(B) 兩隻灰身果蠅交配後產下的後代都是灰身，代表灰身是隱性。
+
+(C) 兩隻灰身果蠅交配後產下的後代出現黑身，代表灰身是顯性。
+
+(D) 黑身和灰身果蠅交配產下的後代有51隻黑身、49隻灰身，代表黑身是顯性。
+
+## 二、核心觀念
+
+| 基因型 | 性狀表現 |
+|---|---|
+| GG | 顯性 |
+| Gg | 顯性 |
+| gg | 隱性 |
+
+本題雖然已知 G 為顯性、g 為隱性，但並未直接告訴我們黑身與灰身何者為顯性。
+
+判斷顯隱性最重要的證據是：
+
+**親代性狀相同，子代卻出現另一種性狀，則親代的性狀為顯性，新出現的性狀為隱性。**
+
+
+
+[assistant]
+# 第36題｜@錯題 v2.1
+
+**生物：孟德爾遺傳法則——顯性與隱性的判斷**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">A</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">C</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+已知果蠅的體色由一對等位基因（遺傳因子）所控制，遺傳因子有顯性 G 和隱性 g 兩種，而體色表現有黑身、灰身兩種，如圖（廿九）所示。小摩利用兩隻不同體色的果蠅進行有性生殖產生子代，已知實驗過程沒有突變發生。關於此實驗結果的解讀判斷，下列何者較為合理？
+
+(A) 兩隻黑身果蠅交配後產下的後代都是黑身，代表黑身是顯性。
+
+(B) 兩隻灰身果蠅交配後產下的後代都是灰身，代表灰身是隱性。
+
+(C) 兩隻灰身果蠅交配後產下的後代出現黑身，代表灰身是顯性。
+
+(D) 黑身和灰身果蠅交配產下的後代有51隻黑身、49隻灰身，代表黑身是顯性。
+
+## 二、核心觀念
+
+| 基因型 | 性狀表現 |
+|---|---|
+| GG | 顯性 |
+| Gg | 顯性 |
+| gg | 隱性 |
+
+本題雖然已知 G 為顯性、g 為隱性，但並未直接告訴我們黑身與灰身何者為顯性。
+
+判斷顯隱性最重要的證據是：
+
+**親代性狀相同，子代卻出現另一種性狀，則親代的性狀為顯性，新出現的性狀為隱性。**
+
+## 三、精準遺傳圖解
+
+<card gap={3}>
+  <title size="md">正解 C：灰身 × 灰身，卻生出黑身</title>
+  <svg viewBox="0 0 340 315" width="100%">
+    <text x="170" y="17" fontSize="13" fill="currentColor" textAnchor="middle">親代：兩隻灰身果蠅</text>
+    {#each [90,250] as x}
+      <g transform={`translate(${x},58)`}>
+        <ellipse cx="-15" cy="-6" rx="17" ry="9" transform="rotate(-35)" fill="#b6d6e1" fillOpacity=".65" stroke="#96a9b3"/>
+        <ellipse cx="15" cy="-6" rx="17" ry="9" transform="rotate(35)" fill="#b6d6e1" fillOpacity=".65" stroke="#96a9b3"/>
+        <path d="M-5 0 L-22 12 M5 0 L22 12 M-5 8 L-18 23 M5 8 L18 23" stroke="#777" strokeWidth="1.6" fill="none"/>
+        <ellipse cy="9" rx="9" ry="18" fill="#999ca3" stroke="#555"/>
+        <path d="M-8 7 H8 M-7 15 H7" stroke="#666" strokeWidth="1.5"/>
+        <circle cy="-11" r="8" fill="#85888d"/>
+        <circle cx="-5" cy="-13" r="3.5" fill="#bd5140"/>
+        <circle cx="5" cy="-13" r="3.5" fill="#bd5140"/>
+      </g>
+      <text x={x} y="101" fontSize="20" fontWeight="bold" fill="currentColor" textAnchor="middle">Gg</text>
+    {/each}
+    <text x="170" y="66" textAnchor="middle" fontSize="24" fill="currentColor">×</text>
+    <path d="M90 110 V122 H250 V110 M170 122 V140 M164 133 L170 140 L176 133" fill="none" stroke="#929292" strokeWidth="1.7"/>
+    <text x="170" y="158" fontSize="13" fill="currentColor" textAnchor="middle">子代可能的基因型</text>
+    {#each [{x:44,g:"GG",b:false},{x:128,g:"Gg",b:false},{x:212,g:"Gg",b:false},{x:296,g:"gg",b:true}] as f}
+      <rect x={f.x-37} y="170" width="74" height="110" rx="9" fill={f.b?"#db9e43":"#999999"} fillOpacity=".10" stroke={f.b?"#d4942e":"#999999"} strokeWidth={f.b?2:1}/>
+      <g transform={`translate(${f.x},210)`}>
+        <ellipse cx="-12" cy="-7" rx="15" ry="8" transform="rotate(-35)" fill="#c0d9e3" fillOpacity=".7" stroke="#96a9b3"/>
+        <ellipse cx="12" cy="-7" rx="15" ry="8" transform="rotate(35)" fill="#c0d9e3" fillOpacity=".7" stroke="#96a9b3"/>
+        <path d="M-5 0 L-18 12 M5 0 L18 12 M-5 8 L-15 20 M5 8 L15 20" stroke="#777" strokeWidth="1.3"/>
+        <ellipse cy="7" rx="8" ry="16" fill={f.b?"#303039":"#999ca3"} stroke="#555"/>
+        <circle cy="-10" r="7" fill={f.b?"#303039":"#85888d"}/>
+        <circle cx="-4" cy="-12" r="3" fill="#bd5140"/>
+        <circle cx="4" cy="-12" r="3" fill="#bd5140"/>
+      </g>
+      <text x={f.x} y="247" fontSize="18" fontWeight="bold" fill="currentColor" textAnchor="middle">{f.g}</text>
+      <text x={f.x} y="267" fontSize="13" fill="currentColor" textAnchor="middle">{f.b?"黑身":"灰身"}</text>
+    {/each}
+    <text x="170" y="304" fontSize="13" fontWeight="bold" fill="#259568" textAnchor="middle">理論機率：灰身 75％、黑身 25％</text>
+  </svg>
+  <divider/>
+  **棋盤法（龐氏方格）**
+  <grid columns={3} gap={1}>
+    {#each ["配子","G","g","G","GG","Gg","g","Gg","gg"] as v,i}
+      <grid-item>
+        <box background={i===8?"#d59b3920":"surface-secondary"} border={i===8?{size:2,color:"#d59b39"}:false} radius="sm" padding={2} align="center">
+          <title size="lg">{v}</title>
+          {#if [4,5,7,8].includes(i)}
+            <caption>{i===8?"黑身（隱性）":"灰身（顯性）"}</caption>
+          {/if}
+        </box>
+      </grid-item>
+    {/each}
+  </grid>
+  兩隻灰身果蠅都帶有隱性基因 g，當子代同時從父母各得到一個 g，就會出現黑身果蠅。
+</card>
+
+## 四、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="danger">錯誤</text> | 黑身親代生出全黑身子代，黑身可能是顯性，也可能是隱性。 |
+| B | <text color="danger">錯誤</text> | 灰身親代生出全灰身子代，無法確定灰身是顯性或隱性。 |
+| C | <text color="success">正確</text> | 灰身親代生出黑身子代，表示灰身為顯性，黑身為隱性。 |
+| D | <text color="danger">錯誤</text> | 子代比例接近1：1，符合 Gg × gg，但無法判斷哪一種體色是顯性。 |
+
+## 五、最後二選一決勝：A vs C
+
+<card gap={2}>
+  <text color="danger" weight="medium">誤選 A：黑身 × 黑身 → 全部黑身</text>
+  <grid columns={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={2} align="center">
+        **GG × GG**
+        <icon name="arrow-down" color="secondary"/>
+        **全部 GG**
+        <caption>黑身可以是顯性</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={2} align="center">
+        **gg × gg**
+        <icon name="arrow-down" color="secondary"/>
+        **全部 gg**
+        <caption>黑身也可以是隱性</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <text color="danger" textAlign="center" weight="medium">兩種情況都成立，無法確定。</text>
+  <divider/>
+  <text color="success" weight="medium">正解 C：灰身 × 灰身 → 出現黑身</text>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    **Gg × Gg**
+    <icon name="arrow-down" color="secondary"/>
+    **GG、Gg、Gg、gg**
+    <text color="success">灰身為顯性，黑身為隱性</text>
+  </box>
+  <text textAlign="center" weight="medium">若灰身是隱性，gg × gg 就不可能生出另一種體色。</text>
+</card>
+
+這題的決勝關鍵不是哪種體色的果蠅比較多，而是**哪一項實驗結果具有足夠的證據，可以確定顯性與隱性。**
+
+## 六、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 遺傳觀念與實驗證據推論 |
+| 主要待檢核觀念 | 顯性與隱性的判斷條件 |
+| 次要待檢核觀念 | 顯性個體可能為 GG 或 Gg |
+| 可能錯因 | 誤以為子代全部表現相同性狀，就代表該性狀是顯性 |
+| 複習優先度 | 高 |
+
+目前僅能根據誤選 A 推測錯因，尚無法確定孩子是否已熟練棋盤法。
+
+## 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg" textAlign="center">同親生異，親顯子隱</title>
+  <svg viewBox="0 0 320 120" width="100%">
+    <circle cx="100" cy="27" r="18" fill="#a1a3a8" stroke="#777"/>
+    <circle cx="220" cy="27" r="18" fill="#a1a3a8" stroke="#777"/>
+    <text x="160" y="34" textAnchor="middle" fontSize="22" fill="currentColor">×</text>
+    <path d="M100 51 V61 H220 V51 M160 61 V76 M153 69 L160 76 L167 69" stroke="#888" strokeWidth="1.7" fill="none"/>
+    <circle cx="160" cy="99" r="17" fill="#303039" stroke="#777"/>
+    <text x="14" y="30" fontSize="13" fill="currentColor">親代相同</text>
+    <text x="250" y="30" fontSize="13" fill="#259568">顯性</text>
+    <text x="14" y="103" fontSize="13" fill="currentColor">子代出現異型</text>
+    <text x="196" y="103" fontSize="13" fill="#259568">隱性</text>
+  </svg>
+  <divider/>
+  <text textAlign="center">親子性狀全部相同 → 無法確定顯隱性</text>
+  <text textAlign="center" weight="medium" color="success">相同性狀親代生出不同性狀子代 → 可以確定</text>
+  <caption>適用於本題的一對等位基因、完全顯性且無突變的遺傳模型。</caption>
+</box>
+
+**一句話訂正：** 兩隻灰身果蠅交配卻出現黑身子代，表示灰身為顯性（Gg），黑身為隱性（gg），因此選 C。
+
+---
+
+<caption>教材查核：私人教材庫連線中斷，未取得教材頁碼。原題果蠅圖片遭遮蔽，圖解採基因型推導示意，不影響答案判斷。已獨立核對正解 C。</caption>
+
+<caption>錯題追蹤標籤：生物｜遺傳｜孟德爾遺傳法則｜顯性與隱性｜實驗證據判讀｜A → C。</caption>
+
+[assistant]
+## 三、精準遺傳圖解
+
+<card gap={3}>
+  <title size="md">正解 C：灰身 × 灰身，卻生出黑身</title>
+  <svg viewBox="0 0 340 315" width="100%">
+    <text x="170" y="17" fontSize="13" fill="currentColor" textAnchor="middle">親代：兩隻灰身果蠅</text>
+    {#each [90,250] as x}
+      <g transform={`translate(${x},58)`}>
+        <ellipse cx="-15" cy="-6" rx="17" ry="9" transform="rotate(-35)" fill="#b6d6e1" fillOpacity=".65" stroke="#96a9b3"/>
+        <ellipse cx="15" cy="-6" rx="17" ry="9" transform="rotate(35)" fill="#b6d6e1" fillOpacity=".65" stroke="#96a9b3"/>
+        <path d="M-5 0 L-22 12 M5 0 L22 12 M-5 8 L-18 23 M5 8 L18 23" stroke="#777" strokeWidth="1.6" fill="none"/>
+        <ellipse cy="9" rx="9" ry="18" fill="#999ca3" stroke="#555"/>
+        <path d="M-8 7 H8 M-7 15 H7" stroke="#666" strokeWidth="1.5"/>
+        <circle cy="-11" r="8" fill="#85888d"/>
+        <circle cx="-5" cy="-13" r="3.5" fill="#bd5140"/>
+        <circle cx="5" cy="-13" r="3.5" fill="#bd5140"/>
+      </g>
+      <text x={x} y="101" fontSize="20" fontWeight="bold" fill="currentColor" textAnchor="middle">Gg</text>
+    {/each}
+    <text x="170" y="66" textAnchor="middle" fontSize="24" fill="currentColor">×</text>
+    <path d="M90 110 V122 H250 V110 M170 122 V140 M164 133 L170 140 L176 133" fill="none" stroke="#929292" strokeWidth="1.7"/>
+    <text x="170" y="158" fontSize="13" fill="currentColor" textAnchor="middle">子代可能的基因型</text>
+    {#each [{x:44,g:"GG",b:false},{x:128,g:"Gg",b:false},{x:212,g:"Gg",b:false},{x:296,g:"gg",b:true}] as f}
+      <rect x={f.x-37} y="170" width="74" height="110" rx="9" fill={f.b?"#db9e43":"#999999"} fillOpacity=".10" stroke={f.b?"#d4942e":"#999999"} strokeWidth={f.b?2:1}/>
+      <g transform={`translate(${f.x},210)`}>
+        <ellipse cx="-12" cy="-7" rx="15" ry="8" transform="rotate(-35)" fill="#c0d9e3" fillOpacity=".7" stroke="#96a9b3"/>
+        <ellipse cx="12" cy="-7" rx="15" ry="8" transform="rotate(35)" fill="#c0d9e3" fillOpacity=".7" stroke="#96a9b3"/>
+        <path d="M-5 0 L-18 12 M5 0 L18 12 M-5 8 L-15 20 M5 8 L15 20" stroke="#777" strokeWidth="1.3"/>
+        <ellipse cy="7" rx="8" ry="16" fill={f.b?"#303039":"#999ca3"} stroke="#555"/>
+        <circle cy="-10" r="7" fill={f.b?"#303039":"#85888d"}/>
+        <circle cx="-4" cy="-12" r="3" fill="#bd5140"/>
+        <circle cx="4" cy="-12" r="3" fill="#bd5140"/>
+      </g>
+      <text x={f.x} y="247" fontSize="18" fontWeight="bold" fill="currentColor" textAnchor="middle">{f.g}</text>
+      <text x={f.x} y="267" fontSize="13" fill="currentColor" textAnchor="middle">{f.b?"黑身":"灰身"}</text>
+    {/each}
+    <text x="170" y="304" fontSize="13" fontWeight="bold" fill="#259568" textAnchor="middle">理論機率：灰身 75％、黑身 25％</text>
+  </svg>
+  <divider/>
+  **棋盤法（龐氏方格）**
+  <grid columns={3} gap={1}>
+    {#each ["配子","G","g","G","GG","Gg","g","Gg","gg"] as v,i}
+      <grid-item>
+        <box background={i===8?"#d59b3920":"surface-secondary"} border={i===8?{size:2,color:"#d59b39"}:false} radius="sm" padding={2} align="center">
+          <title size="lg">{v}</title>
+          {#if [4,5,7,8].includes(i)}
+            <caption>{i===8?"黑身（隱性）":"灰身（顯性）"}</caption>
+          {/if}
+        </box>
+      </grid-item>
+    {/each}
+  </grid>
+  兩隻灰身果蠅都帶有隱性基因 g，當子代同時從父母各得到一個 g，就會出現黑身果蠅。
+</card>
+
+## 四、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="danger">錯誤</text> | 黑身親代生出全黑身子代，黑身可能是顯性，也可能是隱性。 |
+| B | <text color="danger">錯誤</text> | 灰身親代生出全灰身子代，無法確定灰身是顯性或隱性。 |
+| C | <text color="success">正確</text> | 灰身親代生出黑身子代，表示灰身為顯性，黑身為隱性。 |
+| D | <text color="danger">錯誤</text> | 子代比例接近1：1，符合 Gg × gg，但無法判斷哪一種體色是顯性。 |
+
+## 五、最後二選一決勝：A vs C
+
+<card gap={2}>
+  <text color="danger" weight="medium">誤選 A：黑身 × 黑身 → 全部黑身</text>
+  <grid columns={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={2} align="center">
+        **GG × GG**
+        <icon name="arrow-down" color="secondary"/>
+        **全部 GG**
+        <caption>黑身可以是顯性</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={2} align="center">
+        **gg × gg**
+        <icon name="arrow-down" color="secondary"/>
+        **全部 gg**
+        <caption>黑身也可以是隱性</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <text color="danger" textAlign="center" weight="medium">兩種情況都成立，無法確定。</text>
+  <divider/>
+  <text color="success" weight="medium">正解 C：灰身 × 灰身 → 出現黑身</text>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    **Gg × Gg**
+    <icon name="arrow-down" color="secondary"/>
+    **GG、Gg、Gg、gg**
+    <text color="success">灰身為顯性，黑身為隱性</text>
+  </box>
+  <text textAlign="center" weight="medium">若灰身是隱性，gg × gg 就不可能生出另一種體色。</text>
+</card>
+
+這題的決勝關鍵不是哪種體色的果蠅比較多，而是**哪一項實驗結果具有足夠的證據，可以確定顯性與隱性。**
+
+## 六、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 遺傳觀念與實驗證據推論 |
+| 主要待檢核觀念 | 顯性與隱性的判斷條件 |
+| 次要待檢核觀念 | 顯性個體可能為 GG 或 Gg |
+| 可能錯因 | 誤以為子代全部表現相同性狀，就代表該性狀是顯性 |
+| 複習優先度 | 高 |
+
+目前僅能根據誤選 A 推測錯因，尚無法確定孩子是否已熟練棋盤法。
+
+## 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg" textAlign="center">同親生異，親顯子隱</title>
+  <svg viewBox="0 0 320 120" width="100%">
+    <circle cx="100" cy="27" r="18" fill="#a1a3a8" stroke="#777"/>
+    <circle cx="220" cy="27" r="18" fill="#a1a3a8" stroke="#777"/>
+    <text x="160" y="34" textAnchor="middle" fontSize="22" fill="currentColor">×</text>
+    <path d="M100 51 V61 H220 V51 M160 61 V76 M153 69 L160 76 L167 69" stroke="#888" strokeWidth="1.7" fill="none"/>
+    <circle cx="160" cy="99" r="17" fill="#303039" stroke="#777"/>
+    <text x="14" y="30" fontSize="13" fill="currentColor">親代相同</text>
+    <text x="250" y="30" fontSize="13" fill="#259568">顯性</text>
+    <text x="14" y="103" fontSize="13" fill="currentColor">子代出現異型</text>
+    <text x="196" y="103" fontSize="13" fill="#259568">隱性</text>
+  </svg>
+  <divider/>
+  <text textAlign="center">親子性狀全部相同 → 無法確定顯隱性</text>
+  <text textAlign="center" weight="medium" color="success">相同性狀親代生出不同性狀子代 → 可以確定</text>
+  <caption>適用於本題的一對等位基因、完全顯性且無突變的遺傳模型。</caption>
+</box>
+
+**一句話訂正：** 兩隻灰身果蠅交配卻出現黑身子代，表示灰身為顯性（Gg），黑身為隱性（gg），因此選 C。
+
+---
+
+<caption>教材查核：私人教材庫連線中斷，未取得教材頁碼。原題果蠅圖片遭遮蔽，圖解採基因型推導示意，不影響答案判斷。已獨立核對正解 C。</caption>
+
+<caption>錯題追蹤標籤：生物｜遺傳｜孟德爾遺傳法則｜顯性與隱性｜實驗證據判讀｜A → C。</caption>
+
+[user]
+38@錯題C → A
+[原卷附件 4]
+
+[assistant]
+# 第38題｜@錯題 v2.1
+
+**理化：酸鹼性質與碳酸鹽的化學反應**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+營養師表示：「市售鈣片成分有分以下種類：碳酸鈣、檸檬酸鈣、磷酸鈣、乳酸鈣，其中含碳酸鈣成分的鈣片最好隨餐服用，或是餐後30分鐘內服用，因為餐後胃液分泌增加，有利於碳酸鈣鈣片的分解與吸收。」小萍與小智對營養師的建議提出以下看法：
+
+**小萍：** 胃液應該是酸性的，所以胃液的 [H⁺]＞[OH⁻]，且 pH＜7。
+
+**小智：** 碳酸鈣鈣片與胃液作用，應該會產生二氧化碳氣體。
+
+下列對於兩人看法的敘述何者正確？
+
+(A) 兩人皆正確
+
+(B) 兩人皆不正確
+
+(C) 只有小萍正確
+
+(D) 只有小智正確
+
+## 二、核心觀念
+
+### 觀念①：酸、鹼與氫離子濃度
+
+| 性質 | 離子濃度關係 | pH（25°C） |
+|---|---|---|
+| 酸性 | [H⁺]＞[OH⁻] | 小於7 |
+| 中性 | [H⁺]＝[OH⁻] | 等於7 |
+| 鹼性 | [H⁺]＜[OH⁻] | 大於7 |
+
+胃液含有鹽酸（HCl），呈酸性，所以小萍正確。
+
+### 觀念②：碳酸鹽遇酸會產生二氧化碳
+
+碳酸鈣＋鹽酸 → 氯化鈣＋水＋二氧化碳
+
+\[
+\mathrm{CaCO_3+2HCl}
+\]
+
+\[
+\mathrm{\longrightarrow CaCl_2+H_2O+CO_2\uparrow}
+\]
+
+碳酸鈣鈣片與胃酸反應會產生二氧化碳，所以小智也正確。
+
+
+
+[assistant]
+# 第38題｜@錯題 v2.1
+
+**理化：酸鹼性質與碳酸鹽的化學反應**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+營養師表示：「市售鈣片成分有分以下種類：碳酸鈣、檸檬酸鈣、磷酸鈣、乳酸鈣，其中含碳酸鈣成分的鈣片最好隨餐服用，或是餐後30分鐘內服用，因為餐後胃液分泌增加，有利於碳酸鈣鈣片的分解與吸收。」小萍與小智對營養師的建議提出以下看法：
+
+**小萍：** 胃液應該是酸性的，所以胃液的 [H⁺]＞[OH⁻]，且 pH＜7。
+
+**小智：** 碳酸鈣鈣片與胃液作用，應該會產生二氧化碳氣體。
+
+下列對於兩人看法的敘述何者正確？
+
+(A) 兩人皆正確
+
+(B) 兩人皆不正確
+
+(C) 只有小萍正確
+
+(D) 只有小智正確
+
+## 二、核心觀念
+
+### 觀念①：酸、鹼與氫離子濃度
+
+| 性質 | 離子濃度關係 | pH（25°C） |
+|---|---|---|
+| 酸性 | [H⁺]＞[OH⁻] | 小於7 |
+| 中性 | [H⁺]＝[OH⁻] | 等於7 |
+| 鹼性 | [H⁺]＜[OH⁻] | 大於7 |
+
+胃液含有鹽酸（HCl），呈酸性，所以小萍正確。
+
+### 觀念②：碳酸鹽遇酸會產生二氧化碳
+
+碳酸鈣＋鹽酸 → 氯化鈣＋水＋二氧化碳
+
+\[
+\mathrm{CaCO_3+2HCl}
+\]
+
+\[
+\mathrm{\longrightarrow CaCl_2+H_2O+CO_2\uparrow}
+\]
+
+碳酸鈣鈣片與胃酸反應會產生二氧化碳，所以小智也正確。
+
+## 三、精準觀念圖解
+
+<card gap={3}>
+  <title size="md">小萍的觀念：胃液呈酸性</title>
+  <svg viewBox="0 0 340 117" width="100%">
+    {#each Array.from({length:15},(_,i)=>i) as i}
+      <rect x={13+i*21} y="33" width="20" height="25" rx="2" fill={["#bc302d","#d84c30","#e67332","#ee963b","#e8b43d","#d5c43f","#a7c64c","#66b65d","#45ad81","#38a4a2","#398cba","#4779bf","#575ab4","#6949a3","#793c91"][i]}/>
+      <text x={23+i*21} y="73" fontSize="10" fill="currentColor" textAnchor="middle">{i}</text>
+    {/each}
+    <path d="M54 18 L54 30 L48 24 M54 30 L60 24" stroke="#c24141" strokeWidth="2.3" fill="none"/>
+    <text x="54" y="13" fill="#c24141" fontSize="13" textAnchor="middle" fontWeight="bold">胃液</text>
+    <path d="M14 82 V90 H158 V82 M182 82 V90 H327 V82" fill="none" stroke="#999"/>
+    <text x="85" y="108" fill="#c24141" fontSize="13" textAnchor="middle">酸性</text>
+    <text x="170" y="108" fill="currentColor" fontSize="13" textAnchor="middle">中性</text>
+    <text x="255" y="108" fill="#4779bf" fontSize="13" textAnchor="middle">鹼性</text>
+  </svg>
+  <text textAlign="center" weight="medium" color="success">H⁺ 濃度大於 OH⁻ 濃度，小萍正確。</text>
+  <divider/>
+  <title size="md">小智的觀念：碳酸鈣遇胃酸</title>
+  <svg viewBox="0 0 340 245" width="100%">
+    <defs>
+      <marker id="q38ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#888"/></marker>
+    </defs>
+    <g transform="rotate(-28 74 35)">
+      <rect x="50" y="22" width="48" height="26" rx="13" fill="#f4e8d2" stroke="#b4a58f" strokeWidth="1.5"/>
+      <path d="M74 24 V46" stroke="#b4a58f"/>
+    </g>
+    <text x="110" y="30" fontSize="14" fill="currentColor">碳酸鈣鈣片</text>
+    <text x="110" y="49" fontSize="12" fill="currentColor">CaCO₃</text>
+    <path d="M79 55 V79" stroke="#888" strokeWidth="1.8" strokeDasharray="4 3" markerEnd="url(#q38ar)"/>
+    <path d="M76 83 V115 C76 138 43 137 44 166 C45 201 80 216 123 204 C169 191 177 147 151 124 C132 107 113 120 111 95 L111 83 Z" fill="#edb8b0" stroke="#bf7d75" strokeWidth="2"/>
+    <path d="M49 162 Q74 146 98 162 T161 156 C160 186 146 199 120 204 C77 216 46 192 49 162 Z" fill="#ecc65d" fillOpacity=".8"/>
+    <rect x="82" y="182" width="29" height="12" rx="6" fill="#f5ebd8" stroke="#b6aa94"/>
+    {#each [{x:95,y:169,r:5},{x:109,y:153,r:7},{x:90,y:141,r:5},{x:121,y:135,r:4},{x:102,y:118,r:6}] as b}
+      <circle cx={b.x} cy={b.y} r={b.r} fill="#fff" fillOpacity=".8" stroke="#b49c65"/>
+    {/each}
+    <path d="M118 134 L199 105" stroke="#888" strokeWidth="1.4"/>
+    <text x="203" y="102" fontSize="14" fill="#25865b" fontWeight="bold">CO₂ 氣泡</text>
+    <text x="203" y="121" fontSize="12" fill="currentColor">二氧化碳</text>
+    <path d="M145 176 L198 176" stroke="#888" strokeWidth="1.4"/>
+    <text x="203" y="171" fontSize="14" fill="currentColor">胃酸 HCl</text>
+    <text x="203" y="191" fontSize="12" fill="currentColor">與碳酸鈣反應</text>
+    <text x="106" y="233" fontSize="13" fill="currentColor" textAnchor="middle">胃部反應示意圖</text>
+  </svg>
+  <divider/>
+  <box align="center" gap={1}>
+    **碳酸鈣＋鹽酸**
+    <icon name="arrow-down" color="secondary"/>
+    **氯化鈣＋水＋二氧化碳**
+    <text color="success" weight="medium">小智也正確。</text>
+  </box>
+</card>
+
+## 四、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="success">正確</text> | 兩人的酸鹼及化學反應觀念皆正確。 |
+| B | <text color="danger">錯誤</text> | 兩人的敘述皆正確。 |
+| C | <text color="danger">錯誤</text> | 小智的敘述也是正確的。 |
+| D | <text color="danger">錯誤</text> | 小萍的酸鹼判斷也是正確的。 |
+
+## 五、最後二選一決勝：C vs A
+
+| 判斷內容 | 誤選 C | 正解 A |
+|---|:---:|:---:|
+| 胃液呈酸性 | <icon name="check-circle" color="success"/> | <icon name="check-circle" color="success"/> |
+| 碳酸鈣遇胃酸產生 CO₂ | <icon name="x-circle" color="danger"/> | <icon name="check-circle" color="success"/> |
+
+兩個選項唯一的差別，就是小智的敘述是否正確。
+
+這個反應與課本中的下列實驗原理相同：
+
+<card gap={2}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <AsyncImage query="eggshell pieces in vinegar bubbles carbon dioxide science experiment close up" aspectRatio="4:3"/>
+      **蛋殼遇醋酸**
+      <caption>產生二氧化碳</caption>
+    </grid-item>
+    <grid-item>
+      <AsyncImage query="limestone marble calcium carbonate hydrochloric acid effervescence laboratory experiment test tube" aspectRatio="4:3"/>
+      **石灰石遇鹽酸**
+      <caption>產生二氧化碳</caption>
+    </grid-item>
+  </grid>
+  <divider/>
+  蛋殼、石灰石、碳酸鈣鈣片，都含有碳酸鈣，遇酸皆可產生二氧化碳。
+</card>
+
+會考經常將課本中的實驗改成生活情境，考驗學生能否辨認出相同的化學反應。
+
+## 六、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 化學反應與生活情境的連結 |
+| 可能已掌握 | 酸鹼性質、pH值與氫離子濃度 |
+| 主要待檢核觀念 | 碳酸鹽遇酸產生二氧化碳 |
+| 可能錯因 | 未能將碳酸鈣鈣片連結到課本實驗 |
+| 複習優先度 | 高 |
+
+孩子選擇 C，表示作答時接受了小萍的敘述，卻沒有接受小智的敘述。
+
+因此，應優先檢核「碳酸鹽與酸的反應」，而不必重新複習整個酸鹼單元。實際錯因仍須由孩子的解題過程確認。
+
+## 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg" textAlign="center">碳酸鹽遇酸，產生 CO₂</title>
+  <divider/>
+  {#each ["蛋殼","石灰石","碳酸鈣鈣片"] as n}
+    <row align="center">
+      <box flex={1} background="surface-secondary" radius="md" padding={2} align="center">**{n}**</box>
+      <text>＋酸</text>
+      <icon name="arrow-right" color="secondary"/>
+      <box flex={1} align="center">
+        <text color="success" weight="medium">CO₂ ↑</text>
+      </box>
+    </row>
+  {/each}
+  <divider/>
+  <text textAlign="center" weight="medium">物品不同，化學反應原理相同。</text>
+</box>
+
+**一句話訂正：** 胃液呈酸性，碳酸鈣與胃酸反應會產生二氧化碳，因此兩人皆正確，選 A。
+
+---
+
+<caption>教材查核：私人教材庫連線中斷，未取得教材頁碼；已依酸鹼性質及化學反應式獨立核對，與提供的正解 A 一致。</caption>
+
+<caption>錯題追蹤標籤：理化｜酸鹼鹽｜碳酸鈣｜二氧化碳｜生活情境應用｜C → A。</caption>
+
+[assistant]
+## 三、精準觀念圖解
+
+<card gap={3}>
+  <title size="md">小萍的觀念：胃液呈酸性</title>
+  <svg viewBox="0 0 340 117" width="100%">
+    {#each Array.from({length:15},(_,i)=>i) as i}
+      <rect x={13+i*21} y="33" width="20" height="25" rx="2" fill={["#bc302d","#d84c30","#e67332","#ee963b","#e8b43d","#d5c43f","#a7c64c","#66b65d","#45ad81","#38a4a2","#398cba","#4779bf","#575ab4","#6949a3","#793c91"][i]}/>
+      <text x={23+i*21} y="73" fontSize="10" fill="currentColor" textAnchor="middle">{i}</text>
+    {/each}
+    <path d="M54 18 L54 30 L48 24 M54 30 L60 24" stroke="#c24141" strokeWidth="2.3" fill="none"/>
+    <text x="54" y="13" fill="#c24141" fontSize="13" textAnchor="middle" fontWeight="bold">胃液</text>
+    <path d="M14 82 V90 H158 V82 M182 82 V90 H327 V82" fill="none" stroke="#999"/>
+    <text x="85" y="108" fill="#c24141" fontSize="13" textAnchor="middle">酸性</text>
+    <text x="170" y="108" fill="currentColor" fontSize="13" textAnchor="middle">中性</text>
+    <text x="255" y="108" fill="#4779bf" fontSize="13" textAnchor="middle">鹼性</text>
+  </svg>
+  <text textAlign="center" weight="medium" color="success">H⁺ 濃度大於 OH⁻ 濃度，小萍正確。</text>
+  <divider/>
+  <title size="md">小智的觀念：碳酸鈣遇胃酸</title>
+  <svg viewBox="0 0 340 245" width="100%">
+    <defs>
+      <marker id="q38ar" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#888"/></marker>
+    </defs>
+    <g transform="rotate(-28 74 35)">
+      <rect x="50" y="22" width="48" height="26" rx="13" fill="#f4e8d2" stroke="#b4a58f" strokeWidth="1.5"/>
+      <path d="M74 24 V46" stroke="#b4a58f"/>
+    </g>
+    <text x="110" y="30" fontSize="14" fill="currentColor">碳酸鈣鈣片</text>
+    <text x="110" y="49" fontSize="12" fill="currentColor">CaCO₃</text>
+    <path d="M79 55 V79" stroke="#888" strokeWidth="1.8" strokeDasharray="4 3" markerEnd="url(#q38ar)"/>
+    <path d="M76 83 V115 C76 138 43 137 44 166 C45 201 80 216 123 204 C169 191 177 147 151 124 C132 107 113 120 111 95 L111 83 Z" fill="#edb8b0" stroke="#bf7d75" strokeWidth="2"/>
+    <path d="M49 162 Q74 146 98 162 T161 156 C160 186 146 199 120 204 C77 216 46 192 49 162 Z" fill="#ecc65d" fillOpacity=".8"/>
+    <rect x="82" y="182" width="29" height="12" rx="6" fill="#f5ebd8" stroke="#b6aa94"/>
+    {#each [{x:95,y:169,r:5},{x:109,y:153,r:7},{x:90,y:141,r:5},{x:121,y:135,r:4},{x:102,y:118,r:6}] as b}
+      <circle cx={b.x} cy={b.y} r={b.r} fill="#fff" fillOpacity=".8" stroke="#b49c65"/>
+    {/each}
+    <path d="M118 134 L199 105" stroke="#888" strokeWidth="1.4"/>
+    <text x="203" y="102" fontSize="14" fill="#25865b" fontWeight="bold">CO₂ 氣泡</text>
+    <text x="203" y="121" fontSize="12" fill="currentColor">二氧化碳</text>
+    <path d="M145 176 L198 176" stroke="#888" strokeWidth="1.4"/>
+    <text x="203" y="171" fontSize="14" fill="currentColor">胃酸 HCl</text>
+    <text x="203" y="191" fontSize="12" fill="currentColor">與碳酸鈣反應</text>
+    <text x="106" y="233" fontSize="13" fill="currentColor" textAnchor="middle">胃部反應示意圖</text>
+  </svg>
+  <divider/>
+  <box align="center" gap={1}>
+    **碳酸鈣＋鹽酸**
+    <icon name="arrow-down" color="secondary"/>
+    **氯化鈣＋水＋二氧化碳**
+    <text color="success" weight="medium">小智也正確。</text>
+  </box>
+</card>
+
+## 四、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="success">正確</text> | 兩人的酸鹼及化學反應觀念皆正確。 |
+| B | <text color="danger">錯誤</text> | 兩人的敘述皆正確。 |
+| C | <text color="danger">錯誤</text> | 小智的敘述也是正確的。 |
+| D | <text color="danger">錯誤</text> | 小萍的酸鹼判斷也是正確的。 |
+
+## 五、最後二選一決勝：C vs A
+
+| 判斷內容 | 誤選 C | 正解 A |
+|---|:---:|:---:|
+| 胃液呈酸性 | <icon name="check-circle" color="success"/> | <icon name="check-circle" color="success"/> |
+| 碳酸鈣遇胃酸產生 CO₂ | <icon name="x-circle" color="danger"/> | <icon name="check-circle" color="success"/> |
+
+兩個選項唯一的差別，就是小智的敘述是否正確。
+
+這個反應與課本中的下列實驗原理相同：
+
+<card gap={2}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <AsyncImage query="eggshell pieces in vinegar bubbles carbon dioxide science experiment close up" aspectRatio="4:3"/>
+      **蛋殼遇醋酸**
+      <caption>產生二氧化碳</caption>
+    </grid-item>
+    <grid-item>
+      <AsyncImage query="limestone marble calcium carbonate hydrochloric acid effervescence laboratory experiment test tube" aspectRatio="4:3"/>
+      **石灰石遇鹽酸**
+      <caption>產生二氧化碳</caption>
+    </grid-item>
+  </grid>
+  <divider/>
+  蛋殼、石灰石、碳酸鈣鈣片，都含有碳酸鈣，遇酸皆可產生二氧化碳。
+</card>
+
+會考經常將課本中的實驗改成生活情境，考驗學生能否辨認出相同的化學反應。
+
+## 六、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 化學反應與生活情境的連結 |
+| 可能已掌握 | 酸鹼性質、pH值與氫離子濃度 |
+| 主要待檢核觀念 | 碳酸鹽遇酸產生二氧化碳 |
+| 可能錯因 | 未能將碳酸鈣鈣片連結到課本實驗 |
+| 複習優先度 | 高 |
+
+孩子選擇 C，表示作答時接受了小萍的敘述，卻沒有接受小智的敘述。
+
+因此，應優先檢核「碳酸鹽與酸的反應」，而不必重新複習整個酸鹼單元。實際錯因仍須由孩子的解題過程確認。
+
+## 七、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={2}>
+  <title size="lg" textAlign="center">碳酸鹽遇酸，產生 CO₂</title>
+  <divider/>
+  {#each ["蛋殼","石灰石","碳酸鈣鈣片"] as n}
+    <row align="center">
+      <box flex={1} background="surface-secondary" radius="md" padding={2} align="center">**{n}**</box>
+      <text>＋酸</text>
+      <icon name="arrow-right" color="secondary"/>
+      <box flex={1} align="center">
+        <text color="success" weight="medium">CO₂ ↑</text>
+      </box>
+    </row>
+  {/each}
+  <divider/>
+  <text textAlign="center" weight="medium">物品不同，化學反應原理相同。</text>
+</box>
+
+**一句話訂正：** 胃液呈酸性，碳酸鈣與胃酸反應會產生二氧化碳，因此兩人皆正確，選 A。
+
+---
+
+<caption>教材查核：私人教材庫連線中斷，未取得教材頁碼；已依酸鹼性質及化學反應式獨立核對，與提供的正解 A 一致。</caption>
+
+<caption>錯題追蹤標籤：理化｜酸鹼鹽｜碳酸鈣｜二氧化碳｜生活情境應用｜C → A。</caption>
+
+[user]
+46@錯題C → A
+[原卷附件 5]
+
+[assistant]
+# 第46題｜@錯題 v2.1
+
+**理化：浮力、物體密度與沉浮判斷**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+已知 A 物體的質量為 50 g，放入盛裝 40 mL 水的燒杯中會沉入水裡，若將 B 物體放入相同條件的盛水燒杯中則會浮起，兩者置於天平上維持平衡狀態，如圖所示。
+
+今改將 A、B 兩物體分別放入盛裝 50 mL 酒精的燒杯中皆會沉入酒精裡，兩者置於天平上仍維持平衡狀態，如圖所示。已知酒精密度為 0.8 g/cm³，根據上述實驗結果進行推論，下列何者正確？
+
+| 選項 | 在水中的浮力 | 在酒精中的浮力 |
+|---|:---:|:---:|
+| (A) | A＜B | A＜B |
+| (B) | A＜B | A＝B |
+| (C) | A＞B | A＜B |
+| (D) | A＝B | A＝B |
+
+## 二、核心觀念
+
+本題需要同時運用三個觀念：
+
+- **天平平衡：** 兩側原本的燒杯及液體質量相同，加入物體後仍平衡，表示 A、B 質量相同，皆為 50 g。
+- **沉浮判斷：** 漂浮時浮力等於重量；沉底時浮力小於重量（依本題的一般浮力模型）。
+- **浮力公式：** 浮力等於排開液體的重量，與液體密度及排開液體的體積有關。
+
+\[
+F_b=\rho_{\text{液體}}\times V_{\text{排開}}\times g
+\]
+
+特別注意：**物體質量相同，不代表受到的浮力相同。**
+
+
+
+[assistant]
+# 第46題｜@錯題 v2.1
+
+**理化：浮力、物體密度與沉浮判斷**
+
+<row align="center" gap={4}>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>原選答案</caption>
+    <title size="2xl" color="danger">C</title>
+  </box>
+  <icon name="arrow-right" color="secondary" size="xl"/>
+  <box background="surface-secondary" radius="lg" padding={3} flex={1} align="center">
+    <caption>正確答案</caption>
+    <title size="2xl" color="success">A</title>
+  </box>
+</row>
+
+## 一、完整原題
+
+已知 A 物體的質量為 50 g，放入盛裝 40 mL 水的燒杯中會沉入水裡，若將 B 物體放入相同條件的盛水燒杯中則會浮起，兩者置於天平上維持平衡狀態，如圖所示。
+
+今改將 A、B 兩物體分別放入盛裝 50 mL 酒精的燒杯中皆會沉入酒精裡，兩者置於天平上仍維持平衡狀態，如圖所示。已知酒精密度為 0.8 g/cm³，根據上述實驗結果進行推論，下列何者正確？
+
+| 選項 | 在水中的浮力 | 在酒精中的浮力 |
+|---|:---:|:---:|
+| (A) | A＜B | A＜B |
+| (B) | A＜B | A＝B |
+| (C) | A＞B | A＜B |
+| (D) | A＝B | A＝B |
+
+## 二、核心觀念
+
+本題需要同時運用三個觀念：
+
+- **天平平衡：** 兩側原本的燒杯及液體質量相同，加入物體後仍平衡，表示 A、B 質量相同，皆為 50 g。
+- **沉浮判斷：** 漂浮時浮力等於重量；沉底時浮力小於重量（依本題的一般浮力模型）。
+- **浮力公式：** 浮力等於排開液體的重量，與液體密度及排開液體的體積有關。
+
+\[
+F_b=\rho_{\text{液體}}\times V_{\text{排開}}\times g
+\]
+
+特別注意：**物體質量相同，不代表受到的浮力相同。**
+
+## 三、精準觀念圖解
+
+<card gap={3}>
+  <title size="md">第一階段：放入水中</title>
+  <svg viewBox="0 0 340 225" width="100%">
+    <defs>
+      <marker id="f46up" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#26865b"/></marker>
+      <marker id="f46down" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#c24141"/></marker>
+    </defs>
+    {#each [15,195] as x}
+      <path d={`M${x} 64 V151 H${x+130} V64`} fill="none" stroke="#8c969e" strokeWidth="2"/>
+      <rect x={x+2} y="91" width="126" height="58" fill="#70b7e6" fillOpacity=".32"/>
+      <path d={`M${x+2} 91 H${x+128}`} stroke="#70b7e6" strokeWidth="1.4"/>
+    {/each}
+    <text x="80" y="19" fontSize="15" fontWeight="bold" fill="currentColor" textAnchor="middle">A：沉底</text>
+    <text x="260" y="19" fontSize="15" fontWeight="bold" fill="currentColor" textAnchor="middle">B：漂浮</text>
+    <rect x="65" y="122" width="30" height="28" rx="2" fill="#8795a3" stroke="#56616e"/>
+    <circle cx="260" cy="87" r="23" fill="#e1b86d" stroke="#ad8744" strokeWidth="1.5"/>
+    <path d="M80 129 V92" stroke="#26865b" strokeWidth="3" markerEnd="url(#f46up)"/>
+    <path d="M80 139 V197" stroke="#c24141" strokeWidth="3" markerEnd="url(#f46down)"/>
+    <path d="M260 82 V24" stroke="#26865b" strokeWidth="3" markerEnd="url(#f46up)"/>
+    <path d="M260 96 V154" stroke="#c24141" strokeWidth="3" markerEnd="url(#f46down)"/>
+    <text x="20" y="83" fontSize="11" fill="#26865b">浮力小於重量</text>
+    <text x="274" y="48" fontSize="11" fill="#26865b">浮力</text>
+    <text x="94" y="181" fontSize="11" fill="#c24141">重量</text>
+    <text x="274" y="142" fontSize="11" fill="#c24141">重量</text>
+    <text x="80" y="215" textAnchor="middle" fontSize="14" fill="#26865b" fontWeight="bold">浮力＜50 gw</text>
+    <text x="260" y="215" textAnchor="middle" fontSize="14" fill="#26865b" fontWeight="bold">浮力＝50 gw</text>
+  </svg>
+  <text textAlign="center" weight="medium">在水中的浮力：A ＜ B</text>
+  <caption>A 沉底時，杯底還提供向上的支持力；上圖為浮力與重量比較，未繪出支持力。</caption>
+  <divider/>
+  <title size="md">第二階段：比較物體的密度及體積</title>
+  <svg viewBox="0 0 340 170" width="100%">
+    <rect x="22" y="17" width="296" height="31" rx="6" fill="#8494a7" fillOpacity=".12"/>
+    <text x="170" y="38" fontSize="14" fontWeight="bold" fill="currentColor" textAnchor="middle">密度：A ＞ 水 ＞ B ＞ 酒精</text>
+    <rect x="60" y="86" width="41" height="41" rx="3" fill="#8795a3" stroke="#56616e"/>
+    <circle cx="260" cy="96" r="31" fill="#e1b86d" stroke="#ad8744"/>
+    <text x="80" y="77" fontSize="13" fill="currentColor" textAnchor="middle">A：密度大</text>
+    <text x="260" y="56" fontSize="13" fill="currentColor" textAnchor="middle">B：密度小</text>
+    <text x="80" y="145" fontSize="13" fill="currentColor" textAnchor="middle">50 g</text>
+    <text x="260" y="145" fontSize="13" fill="currentColor" textAnchor="middle">50 g</text>
+    <text x="170" y="108" fontSize="26" fill="currentColor" textAnchor="middle">＜</text>
+    <text x="170" y="166" fontSize="13" fontWeight="bold" fill="#26865b" textAnchor="middle">體積：A ＜ B</text>
+  </svg>
+  <math block value="V=\\frac{m}{\\rho}"/>
+  質量相同時，密度越大，體積越小。
+  <divider/>
+  <title size="md">第三階段：放入酒精中</title>
+  <svg viewBox="0 0 340 180" width="100%">
+    {#each [15,195] as x}
+      <path d={`M${x} 35 V143 H${x+130} V35`} fill="none" stroke="#8c969e" strokeWidth="2"/>
+      <rect x={x+2} y="57" width="126" height="84" fill="#e6ca80" fillOpacity=".3"/>
+      <path d={`M${x+2} 57 H${x+128}`} stroke="#c9ae65" strokeWidth="1.4"/>
+    {/each}
+    <text x="80" y="18" fontSize="14" fill="currentColor" textAnchor="middle">A：完全沉入</text>
+    <text x="260" y="18" fontSize="14" fill="currentColor" textAnchor="middle">B：完全沉入</text>
+    <rect x="65" y="111" width="30" height="31" rx="2" fill="#8795a3" stroke="#56616e"/>
+    <circle cx="260" cy="113" r="29" fill="#e1b86d" stroke="#ad8744"/>
+    <path d="M80 111 V77" stroke="#26865b" strokeWidth="3.5"/>
+    <path d="M73 83 L80 73 L87 83 Z" fill="#26865b"/>
+    <path d="M260 97 V43" stroke="#26865b" strokeWidth="3.5"/>
+    <path d="M253 49 L260 39 L267 49 Z" fill="#26865b"/>
+    <text x="105" y="81" fontSize="12" fill="#26865b">浮力小</text>
+    <text x="275" y="49" fontSize="12" fill="#26865b">浮力大</text>
+    <text x="80" y="166" fontSize="13" fill="currentColor" textAnchor="middle">排開體積小</text>
+    <text x="260" y="166" fontSize="13" fill="currentColor" textAnchor="middle">排開體積大</text>
+  </svg>
+  <text textAlign="center" weight="medium">在酒精中的浮力：A ＜ B</text>
+  <divider/>
+  <grid columns={2}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <caption>水中浮力</caption>
+        <title size="2xl" color="success">A ＜ B</title>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <caption>酒精中浮力</caption>
+        <title size="2xl" color="success">A ＜ B</title>
+      </box>
+    </grid-item>
+  </grid>
+  <text textAlign="center" weight="medium">答案 A</text>
+  <caption>依原題沉浮狀態重建的示意圖，物體大小及液面高度非實際比例。</caption>
+</card>
+
+## 四、進一步用數值驗證
+
+已知水的密度為 1 g/cm³，酒精的密度為 0.8 g/cm³。
+
+| 比較項目 | A 物體 | B 物體 |
+|---|---|---|
+| 質量 | 50 g | 50 g |
+| 密度 | 大於 1 | 介於 0.8 與 1 之間 |
+| 體積 | 小於 50 cm³ | 大於 50 cm³、小於 62.5 cm³ |
+| 水中浮力 | 小於 50 gw | 等於 50 gw |
+| 酒精中浮力 | 小於 40 gw | 大於 40 gw、小於 50 gw |
+
+所以無論在水中或酒精中，B 所受的浮力都比較大。
+
+## 五、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="success">正確</text> | 在水中與酒精中，皆為 A 的浮力小於 B。 |
+| B | <text color="danger">錯誤</text> | 兩者體積不同，在酒精中的浮力不相等。 |
+| C | <text color="danger">錯誤</text> | A 在水中沉底，浮力小於重量；B 漂浮，浮力等於重量。 |
+| D | <text color="danger">錯誤</text> | 質量相同並不代表浮力相同。 |
+
+## 六、最後二選一決勝：C vs A
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="danger" weight="medium">誤選 C</text>
+      <caption>水中浮力</caption>
+      <title size="2xl" color="danger">A ＞ B</title>
+      <caption>酒精中浮力</caption>
+      <title size="xl">A ＜ B</title>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="success" weight="medium">正解 A</text>
+      <caption>水中浮力</caption>
+      <title size="2xl" color="success">A ＜ B</title>
+      <caption>酒精中浮力</caption>
+      <title size="xl">A ＜ B</title>
+    </box>
+  </grid-item>
+</grid>
+
+兩個選項唯一的差別是「在水中的浮力」。
+
+孩子可能認為 A 完全浸入水中，而 B 只有部分浸入水中，所以 A 的浮力比較大。
+
+但是，**浸入水中的比例比較大，不代表排開水的實際體積比較大。** 因為 A、B 本身的體積不同。
+
+這就是本題最大的陷阱。
+
+## 七、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 浮力大小與沉浮狀態混淆 |
+| 可能已掌握 | 完全浸入相同液體時的浮力比較 |
+| 主要待檢核觀念 | 漂浮時浮力等於重量 |
+| 次要待檢核觀念 | 浸入比例與排開體積的區別 |
+| 複習優先度 | 高 |
+
+從 C → A 的誤選結果來看，應優先檢核孩子是否真正理解物體漂浮與沉底時的受力關係，而不是單純要求背誦浮力公式。實際錯因仍需透過解題過程確認。
+
+## 八、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="lg" textAlign="center">同重量物體的浮力比較</title>
+  {#each [{n:"漂浮",s:"浮力＝重量",c:"#d8b36b",y:34},{n:"懸浮",s:"浮力＝重量",c:"#9aabb6",y:53},{n:"沉底",s:"浮力＜重量",c:"#8795a3",y:75}] as t}
+    <row align="center" gap={3}>
+      <svg viewBox="0 0 100 100" width="85px">
+        <rect x="12" y="36" width="76" height="52" fill="#70b7e6" fillOpacity=".3"/>
+        <path d="M11 14 V88 H89 V14" stroke="#89969e" strokeWidth="2" fill="none"/>
+        <path d="M12 36 H88" stroke="#70b7e6"/>
+        <circle cx="50" cy={t.y} r="13" fill={t.c} stroke="#666"/>
+      </svg>
+      <box flex={1} gap={1}>
+        **{t.n}**
+        <text weight="medium" color={t.n==="沉底"?"danger":"success"}>{t.s}</text>
+      </box>
+    </row>
+  {/each}
+  <divider/>
+  <text textAlign="center" weight="medium">重量相同時，漂浮物的浮力大於沉底物。</text>
+</box>
+
+**一句話訂正：** A、B 重量相同，A 在水中沉底而 B 漂浮，因此 A 的浮力小於 B；在酒精中兩者完全浸入，A 的體積較小，浮力仍小於 B，所以選 A。
+
+---
+
+<caption>教材查核：私人教材庫連線中斷，未取得教材頁碼；已利用阿基米德原理、密度公式及受力平衡獨立核對，與提供的正解 A 一致。</caption>
+
+<caption>錯題追蹤標籤：理化｜浮力｜密度｜沉浮判斷｜排開液體體積｜C → A。</caption>
+
+---
+
+如果你願意，我可以：
+
+- 解釋為何C錯誤
+- 比較被子植物與裸子植物
+- 說明花粉管和受精過程
+
+[assistant]
+## 三、精準觀念圖解
+
+<card gap={3}>
+  <title size="md">第一階段：放入水中</title>
+  <svg viewBox="0 0 340 225" width="100%">
+    <defs>
+      <marker id="f46up" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#26865b"/></marker>
+      <marker id="f46down" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#c24141"/></marker>
+    </defs>
+    {#each [15,195] as x}
+      <path d={`M${x} 64 V151 H${x+130} V64`} fill="none" stroke="#8c969e" strokeWidth="2"/>
+      <rect x={x+2} y="91" width="126" height="58" fill="#70b7e6" fillOpacity=".32"/>
+      <path d={`M${x+2} 91 H${x+128}`} stroke="#70b7e6" strokeWidth="1.4"/>
+    {/each}
+    <text x="80" y="19" fontSize="15" fontWeight="bold" fill="currentColor" textAnchor="middle">A：沉底</text>
+    <text x="260" y="19" fontSize="15" fontWeight="bold" fill="currentColor" textAnchor="middle">B：漂浮</text>
+    <rect x="65" y="122" width="30" height="28" rx="2" fill="#8795a3" stroke="#56616e"/>
+    <circle cx="260" cy="87" r="23" fill="#e1b86d" stroke="#ad8744" strokeWidth="1.5"/>
+    <path d="M80 129 V92" stroke="#26865b" strokeWidth="3" markerEnd="url(#f46up)"/>
+    <path d="M80 139 V197" stroke="#c24141" strokeWidth="3" markerEnd="url(#f46down)"/>
+    <path d="M260 82 V24" stroke="#26865b" strokeWidth="3" markerEnd="url(#f46up)"/>
+    <path d="M260 96 V154" stroke="#c24141" strokeWidth="3" markerEnd="url(#f46down)"/>
+    <text x="20" y="83" fontSize="11" fill="#26865b">浮力小於重量</text>
+    <text x="274" y="48" fontSize="11" fill="#26865b">浮力</text>
+    <text x="94" y="181" fontSize="11" fill="#c24141">重量</text>
+    <text x="274" y="142" fontSize="11" fill="#c24141">重量</text>
+    <text x="80" y="215" textAnchor="middle" fontSize="14" fill="#26865b" fontWeight="bold">浮力＜50 gw</text>
+    <text x="260" y="215" textAnchor="middle" fontSize="14" fill="#26865b" fontWeight="bold">浮力＝50 gw</text>
+  </svg>
+  <text textAlign="center" weight="medium">在水中的浮力：A ＜ B</text>
+  <caption>A 沉底時，杯底還提供向上的支持力；上圖為浮力與重量比較，未繪出支持力。</caption>
+  <divider/>
+  <title size="md">第二階段：比較物體的密度及體積</title>
+  <svg viewBox="0 0 340 170" width="100%">
+    <rect x="22" y="17" width="296" height="31" rx="6" fill="#8494a7" fillOpacity=".12"/>
+    <text x="170" y="38" fontSize="14" fontWeight="bold" fill="currentColor" textAnchor="middle">密度：A ＞ 水 ＞ B ＞ 酒精</text>
+    <rect x="60" y="86" width="41" height="41" rx="3" fill="#8795a3" stroke="#56616e"/>
+    <circle cx="260" cy="96" r="31" fill="#e1b86d" stroke="#ad8744"/>
+    <text x="80" y="77" fontSize="13" fill="currentColor" textAnchor="middle">A：密度大</text>
+    <text x="260" y="56" fontSize="13" fill="currentColor" textAnchor="middle">B：密度小</text>
+    <text x="80" y="145" fontSize="13" fill="currentColor" textAnchor="middle">50 g</text>
+    <text x="260" y="145" fontSize="13" fill="currentColor" textAnchor="middle">50 g</text>
+    <text x="170" y="108" fontSize="26" fill="currentColor" textAnchor="middle">＜</text>
+    <text x="170" y="166" fontSize="13" fontWeight="bold" fill="#26865b" textAnchor="middle">體積：A ＜ B</text>
+  </svg>
+  <math block value="V=\\frac{m}{\\rho}"/>
+  質量相同時，密度越大，體積越小。
+  <divider/>
+  <title size="md">第三階段：放入酒精中</title>
+  <svg viewBox="0 0 340 180" width="100%">
+    {#each [15,195] as x}
+      <path d={`M${x} 35 V143 H${x+130} V35`} fill="none" stroke="#8c969e" strokeWidth="2"/>
+      <rect x={x+2} y="57" width="126" height="84" fill="#e6ca80" fillOpacity=".3"/>
+      <path d={`M${x+2} 57 H${x+128}`} stroke="#c9ae65" strokeWidth="1.4"/>
+    {/each}
+    <text x="80" y="18" fontSize="14" fill="currentColor" textAnchor="middle">A：完全沉入</text>
+    <text x="260" y="18" fontSize="14" fill="currentColor" textAnchor="middle">B：完全沉入</text>
+    <rect x="65" y="111" width="30" height="31" rx="2" fill="#8795a3" stroke="#56616e"/>
+    <circle cx="260" cy="113" r="29" fill="#e1b86d" stroke="#ad8744"/>
+    <path d="M80 111 V77" stroke="#26865b" strokeWidth="3.5"/>
+    <path d="M73 83 L80 73 L87 83 Z" fill="#26865b"/>
+    <path d="M260 97 V43" stroke="#26865b" strokeWidth="3.5"/>
+    <path d="M253 49 L260 39 L267 49 Z" fill="#26865b"/>
+    <text x="105" y="81" fontSize="12" fill="#26865b">浮力小</text>
+    <text x="275" y="49" fontSize="12" fill="#26865b">浮力大</text>
+    <text x="80" y="166" fontSize="13" fill="currentColor" textAnchor="middle">排開體積小</text>
+    <text x="260" y="166" fontSize="13" fill="currentColor" textAnchor="middle">排開體積大</text>
+  </svg>
+  <text textAlign="center" weight="medium">在酒精中的浮力：A ＜ B</text>
+  <divider/>
+  <grid columns={2}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <caption>水中浮力</caption>
+        <title size="2xl" color="success">A ＜ B</title>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <caption>酒精中浮力</caption>
+        <title size="2xl" color="success">A ＜ B</title>
+      </box>
+    </grid-item>
+  </grid>
+  <text textAlign="center" weight="medium">答案 A</text>
+  <caption>依原題沉浮狀態重建的示意圖，物體大小及液面高度非實際比例。</caption>
+</card>
+
+## 四、進一步用數值驗證
+
+已知水的密度為 1 g/cm³，酒精的密度為 0.8 g/cm³。
+
+| 比較項目 | A 物體 | B 物體 |
+|---|---|---|
+| 質量 | 50 g | 50 g |
+| 密度 | 大於 1 | 介於 0.8 與 1 之間 |
+| 體積 | 小於 50 cm³ | 大於 50 cm³、小於 62.5 cm³ |
+| 水中浮力 | 小於 50 gw | 等於 50 gw |
+| 酒精中浮力 | 小於 40 gw | 大於 40 gw、小於 50 gw |
+
+所以無論在水中或酒精中，B 所受的浮力都比較大。
+
+## 五、四選項逐一辨析
+
+| 選項 | 判斷 | 原因 |
+|---|---|---|
+| A | <text color="success">正確</text> | 在水中與酒精中，皆為 A 的浮力小於 B。 |
+| B | <text color="danger">錯誤</text> | 兩者體積不同，在酒精中的浮力不相等。 |
+| C | <text color="danger">錯誤</text> | A 在水中沉底，浮力小於重量；B 漂浮，浮力等於重量。 |
+| D | <text color="danger">錯誤</text> | 質量相同並不代表浮力相同。 |
+
+## 六、最後二選一決勝：C vs A
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="danger" weight="medium">誤選 C</text>
+      <caption>水中浮力</caption>
+      <title size="2xl" color="danger">A ＞ B</title>
+      <caption>酒精中浮力</caption>
+      <title size="xl">A ＜ B</title>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={1}>
+      <text color="success" weight="medium">正解 A</text>
+      <caption>水中浮力</caption>
+      <title size="2xl" color="success">A ＜ B</title>
+      <caption>酒精中浮力</caption>
+      <title size="xl">A ＜ B</title>
+    </box>
+  </grid-item>
+</grid>
+
+兩個選項唯一的差別是「在水中的浮力」。
+
+孩子可能認為 A 完全浸入水中，而 B 只有部分浸入水中，所以 A 的浮力比較大。
+
+但是，**浸入水中的比例比較大，不代表排開水的實際體積比較大。** 因為 A、B 本身的體積不同。
+
+這就是本題最大的陷阱。
+
+## 七、學生錯因分析
+
+| 分析項目 | 判斷 |
+|---|---|
+| 錯誤類型 | 浮力大小與沉浮狀態混淆 |
+| 可能已掌握 | 完全浸入相同液體時的浮力比較 |
+| 主要待檢核觀念 | 漂浮時浮力等於重量 |
+| 次要待檢核觀念 | 浸入比例與排開體積的區別 |
+| 複習優先度 | 高 |
+
+從 C → A 的誤選結果來看，應優先檢核孩子是否真正理解物體漂浮與沉底時的受力關係，而不是單純要求背誦浮力公式。實際錯因仍需透過解題過程確認。
+
+## 八、5 秒解題入口
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="lg" textAlign="center">同重量物體的浮力比較</title>
+  {#each [{n:"漂浮",s:"浮力＝重量",c:"#d8b36b",y:34},{n:"懸浮",s:"浮力＝重量",c:"#9aabb6",y:53},{n:"沉底",s:"浮力＜重量",c:"#8795a3",y:75}] as t}
+    <row align="center" gap={3}>
+      <svg viewBox="0 0 100 100" width="85px">
+        <rect x="12" y="36" width="76" height="52" fill="#70b7e6" fillOpacity=".3"/>
+        <path d="M11 14 V88 H89 V14" stroke="#89969e" strokeWidth="2" fill="none"/>
+        <path d="M12 36 H88" stroke="#70b7e6"/>
+        <circle cx="50" cy={t.y} r="13" fill={t.c} stroke="#666"/>
+      </svg>
+      <box flex={1} gap={1}>
+        **{t.n}**
+        <text weight="medium" color={t.n==="沉底"?"danger":"success"}>{t.s}</text>
+      </box>
+    </row>
+  {/each}
+  <divider/>
+  <text textAlign="center" weight="medium">重量相同時，漂浮物的浮力大於沉底物。</text>
+</box>
+
+**一句話訂正：** A、B 重量相同，A 在水中沉底而 B 漂浮，因此 A 的浮力小於 B；在酒精中兩者完全浸入，A 的體積較小，浮力仍小於 B，所以選 A。
+
+---
+
+<caption>教材查核：私人教材庫連線中斷，未取得教材頁碼；已利用阿基米德原理、密度公式及受力平衡獨立核對，與提供的正解 A 一致。</caption>
+
+<caption>錯題追蹤標籤：理化｜浮力｜密度｜沉浮判斷｜排開液體體積｜C → A。</caption>

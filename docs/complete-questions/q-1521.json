@@ -13,7 +13,7 @@
   "explanation": "提出公因數：a＝5⁵(1＋5＋5²)＝5⁵×31，所以 b＝31。31 不能被不大於 √31 的質數 2、3、5 整除，故為質數，D 正確；a 為奇數，也不是 3 的倍數，而 31 不是 5 的倍數。",
   "trap": "",
   "verification": "原卷逐題核對",
-  "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+  "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
   "diagram": "",
   "notes": "",
   "status": "todo",
@@ -31,5 +31,37 @@
   "passage": "",
   "tables": [],
   "questionFigures": [],
-  "explanationFigures": []
+  "explanationFigures": [],
+  "teachingComic": {
+    "title": "數學第13題｜提取次方公因數與質數",
+    "art": "assets/comics/q-1521-art-7b0cd35ba4.svg",
+    "panels": [
+      {
+        "heading": "找相同的因數",
+        "text": "三項分別是 5⁵ 的 1 倍、5 倍、25 倍。每一點代表一份 5⁵。",
+        "alt": "三項分別是 5⁵ 的 1 倍、5 倍、25 倍。每一點代表一份 5⁵。",
+        "image": "assets/comics/q-1521-art-7b0cd35ba4.svg"
+      },
+      {
+        "heading": "把份數加起來",
+        "text": "提出 5⁵ 後，括號中是 1＋5＋25＝31，所以 b＝31。",
+        "alt": "提出 5⁵ 後，括號中是 1＋5＋25＝31，所以 b＝31。",
+        "image": "assets/comics/q-1521-panel-2-art-ba605ecfdc.svg"
+      },
+      {
+        "heading": "只試不大於 √31 的質數",
+        "text": "√31 介於 5 與 6，只需試 2、3、5。31 除以它們的餘數都不是 0。",
+        "alt": "√31 介於 5 與 6，只需試 2、3、5。31 除以它們的餘數都不是 0。",
+        "image": "assets/comics/q-1521-panel-3-art-fc50c51a8b.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(D) b 是質數",
+      "points": [
+        "31 的正因數只有 1 與 31，因此選 b 是質數。"
+      ],
+      "image": "assets/comics/q-1521-panel-4-art-44a5336a32.svg",
+      "alt": "31 的正因數只有 1 與 31，因此選 b 是質數。"
+    }
+  }
 }

@@ -108,6 +108,28 @@ class NewSourceExecutionTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     assert_work_allowed(root, 'q-1133')
 
+    def test_normal_claim_prioritizes_new_source_and_preserves_old_queue_pauses(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            self.fixture(root)
+            pipeline = root/'docs/comics/pipeline.json'
+            parallel = root/'monitor/parallel.json'
+            write(pipeline, dict(jobs=[], claimsPaused=True))
+            write(parallel, dict(lanes=[dict(lane=1, role='integration', claimsPaused=True),
+                                        dict(lane=3, role='production', claimsPaused=True)]))
+            write(root/'docs/comics/progress.json', dict(entries=[
+                dict(id=qid, title=qid, subject='Math', state='queued', date='2026-11-17')
+                for qid in ('q-969', 'q-1133', 'q-1134')]))
+            self.assertIsNone(claim(root, 1, qid='q-969'))
+            job = claim(root, 1)
+            self.assertEqual(job['id'], 'q-1133')
+            self.assertTrue(job['explicitNewSourceClaim'])
+            self.assertEqual(claim(root, 1, qid='q-1133')['jobId'], job['jobId'])
+            self.assertIsNone(claim(root, 1, qid='q-1134'))
+            self.assertIsNone(claim(root, 3, qid='q-1133'))
+            self.assertTrue(json.loads(pipeline.read_text())['claimsPaused'])
+            self.assertTrue(all(lane['claimsPaused'] for lane in json.loads(parallel.read_text())['lanes']))
+
     def test_missing_or_modified_original_and_false_validation_refuse(self):
         for change in ['missing', 'changed', 'decode', 'archive_size', 'partial']:
             with self.subTest(change=change), tempfile.TemporaryDirectory() as d:

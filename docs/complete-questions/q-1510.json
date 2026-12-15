@@ -13,7 +13,7 @@
   "explanation": "A 在對稱軸上，故 x＝－3。D 到軸的水平距離為 2－(－3)＝5；由畢氏定理，A 與 D 的鉛直距離為 √(13²－5²)＝12。依圖 A 在 D 上方，所以 A 的 y 坐標為－1＋12＝11，選 C。",
   "trap": "",
   "verification": "原卷逐題核對",
-  "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+  "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
   "diagram": "",
   "notes": "",
   "status": "todo",
@@ -37,5 +37,43 @@
       "caption": "原卷附圖，保留原有筆跡。"
     }
   ],
-  "explanationFigures": []
+  "explanationFigures": [],
+  "teachingComic": {
+    "title": "數學第5題｜對稱軸與座標距離",
+    "art": "assets/comics/q-1510-art-08b6a7dc5b.svg",
+    "panels": [
+      {
+        "heading": "先找對稱軸",
+        "text": "箏形的 A、C 在對稱軸 x＝−3 上，先確定 A 的 x 坐標。",
+        "alt": "箏形的 A 和 C 落在綠色虛線 x＝−3 上，B 與 D 位於軸的兩側。",
+        "image": "assets/comics/q-1510-art-08b6a7dc5b.svg"
+      },
+      {
+        "heading": "算水平距離",
+        "text": "D 的 x 坐標是 2。從對稱軸到 D 水平走 2－(−3)＝5 個單位。",
+        "alt": "從 x＝−3 水平走到 D，跨過 x＝0，到達 x＝2，共 5 個單位。",
+        "image": "assets/comics/q-1510-panel-2-art-da2cc3b8b9.svg"
+      },
+      {
+        "heading": "用畢氏定理",
+        "text": "設 H 是 D 到對稱軸的垂足。AD＝13、HD＝5，所以 AH＝√(13²－5²)＝12。",
+        "alt": "直角三角形 AHD 的斜邊 AD 長 13，水平直角邊 HD 長 5，垂直直角邊 AH 長 12。",
+        "image": "assets/comics/q-1510-panel-3-art-d713c0e50e.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(C)（－3，11）",
+      "points": [
+        "原圖的 A 在 D 上方，所以 y＝−1＋12＝11。",
+        "A 在 x＝−3 上，坐標為（−3，11）。"
+      ],
+      "image": "assets/comics/q-1510-panel-4-art-5e843d2fbe.svg",
+      "alt": "在對稱軸 x＝−3 上，從 D 的高度 −1 向上 12 個單位到 A，標出 A 的坐標（−3，11）。"
+    },
+    "protectedWords": [
+      "對稱軸",
+      "坐標",
+      "畢氏定理"
+    ]
+  }
 }

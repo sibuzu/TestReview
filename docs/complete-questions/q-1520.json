@@ -13,7 +13,7 @@
   "explanation": "先化簡 √32＝4√2、√16＝4、√8＝2√2、√4＝2。乘除同級，由左至右計算：(2√2÷2)×√2＝2。故原式＝4√2＋4－2＝4√2＋2，選 A。",
   "trap": "",
   "verification": "原卷逐題核對",
-  "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+  "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
   "diagram": "",
   "notes": "",
   "status": "todo",
@@ -31,5 +31,37 @@
   "passage": "",
   "tables": [],
   "questionFigures": [],
-  "explanationFigures": []
+  "explanationFigures": [],
+  "teachingComic": {
+    "title": "數學第7題｜根式與乘除順序",
+    "art": "assets/comics/q-1520-art-f1c441bcb0.svg",
+    "panels": [
+      {
+        "heading": "先把根式化簡",
+        "text": "把 32 分成 16×2，√32＝4√2；√16＝4。圖中每小格的面積分別為 2 和 1。",
+        "alt": "把 32 分成 16×2，√32＝4√2；√16＝4。圖中每小格的面積分別為 2 和 1。",
+        "image": "assets/comics/q-1520-art-f1c441bcb0.svg"
+      },
+      {
+        "heading": "先算除法再乘",
+        "text": "原式的乘除同級、由左至右。先化簡 √8＝2√2、√4＝2，再算 2√2÷2。",
+        "alt": "原式的乘除同級、由左至右。先化簡 √8＝2√2、√4＝2，再算 2√2÷2。",
+        "image": "assets/comics/q-1520-panel-2-art-9c4407d0ae.svg"
+      },
+      {
+        "heading": "剩下 √2×√2",
+        "text": "相同兩條邊都是 √2，正方形面積為 2。所以整段乘除的結果是 2。",
+        "alt": "相同兩條邊都是 √2，正方形面積為 2。所以整段乘除的結果是 2。",
+        "image": "assets/comics/q-1520-panel-3-art-0a33777f38.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(A) 4√2＋2",
+      "points": [
+        "把乘除結果 2 代回，得到 4√2＋4－2＝4√2＋2。"
+      ],
+      "image": "assets/comics/q-1520-panel-4-art-da182f5c2d.svg",
+      "alt": "把乘除結果 2 代回，得到 4√2＋4－2＝4√2＋2。"
+    }
+  }
 }

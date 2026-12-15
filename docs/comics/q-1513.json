@@ -1,0 +1,49 @@
+{
+  "id": "q-1513",
+  "title": "數學第13題｜重疊紙片面積與周長",
+  "art": "docs/imports/new-gpt-20261210-90/art/q-1513-panel-1.svg",
+  "panels": [
+    {
+      "heading": "辨認聯集和重疊",
+      "text": "外圍多邊形的面積是 264；兩張紙各是 24×8＝192。",
+      "alt": "外圍多邊形的面積是 264；兩張紙各是 24×8＝192。",
+      "image": "docs/imports/new-gpt-20261210-90/art/q-1513-panel-1.svg"
+    },
+    {
+      "heading": "扣掉多算的一份",
+      "text": "把 192 加 192 時，綠色重疊區算了兩次；重疊面積等於 384−264＝120。",
+      "alt": "把 192 加 192 時，綠色重疊區算了兩次；重疊面積等於 384−264＝120。",
+      "image": "docs/imports/new-gpt-20261210-90/art/q-1513-panel-2.svg"
+    },
+    {
+      "heading": "算出每段內部邊長",
+      "text": "重疊菱形的高是 8，邊長等於 120÷8＝15；四段菱形邊都在外圍內部。",
+      "alt": "重疊菱形的高是 8，邊長等於 120÷8＝15；四段菱形邊都在外圍內部。",
+      "image": "docs/imports/new-gpt-20261210-90/art/q-1513-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "(A) 68",
+    "points": [
+      "依原卷假設，外圍周長是 128−4×15＝68。實際上，長 24 的紙片容不下這塊菱形，見詳解。"
+    ],
+    "image": "docs/imports/new-gpt-20261210-90/art/q-1513-panel-4.svg",
+    "alt": "依原卷假設，外圍周長是 128−4×15＝68。實際上，長 24 的紙片容不下這塊菱形，見詳解。"
+  },
+  "nativeArt": "assets/comics/q-1513-art-70cca811a3.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-15T15:22:51.910795+00:00",
+  "validationFile": "docs/comics/q-1513-validation.json"
+}

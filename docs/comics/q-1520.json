@@ -1,0 +1,49 @@
+{
+  "id": "q-1520",
+  "title": "數學第7題｜根式與乘除順序",
+  "art": "docs/imports/new-gpt-20261210-90/art/q-1520-panel-1.svg",
+  "panels": [
+    {
+      "heading": "先把根式化簡",
+      "text": "把 32 分成 16×2，√32＝4√2；√16＝4。圖中每小格的面積分別為 2 和 1。",
+      "alt": "把 32 分成 16×2，√32＝4√2；√16＝4。圖中每小格的面積分別為 2 和 1。",
+      "image": "docs/imports/new-gpt-20261210-90/art/q-1520-panel-1.svg"
+    },
+    {
+      "heading": "先算除法再乘",
+      "text": "原式的乘除同級、由左至右。先化簡 √8＝2√2、√4＝2，再算 2√2÷2。",
+      "alt": "原式的乘除同級、由左至右。先化簡 √8＝2√2、√4＝2，再算 2√2÷2。",
+      "image": "docs/imports/new-gpt-20261210-90/art/q-1520-panel-2.svg"
+    },
+    {
+      "heading": "剩下 √2×√2",
+      "text": "相同兩條邊都是 √2，正方形面積為 2。所以整段乘除的結果是 2。",
+      "alt": "相同兩條邊都是 √2，正方形面積為 2。所以整段乘除的結果是 2。",
+      "image": "docs/imports/new-gpt-20261210-90/art/q-1520-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "(A) 4√2＋2",
+    "points": [
+      "把乘除結果 2 代回，得到 4√2＋4－2＝4√2＋2。"
+    ],
+    "image": "docs/imports/new-gpt-20261210-90/art/q-1520-panel-4.svg",
+    "alt": "把乘除結果 2 代回，得到 4√2＋4－2＝4√2＋2。"
+  },
+  "nativeArt": "assets/comics/q-1520-art-f1c441bcb0.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-15T15:22:53.303732+00:00",
+  "validationFile": "docs/comics/q-1520-validation.json"
+}

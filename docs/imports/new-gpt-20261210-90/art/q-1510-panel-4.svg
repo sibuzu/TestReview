@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+<rect x="1" y="1" width="238" height="238" rx="18" fill="#f5f9fc" stroke="#d1e1ef"/>
+<style>
+text{font-family:system-ui,sans-serif;font-size:17px;font-weight:650;fill:#203b51}
+.axis{stroke:#718493;stroke-width:2;fill:none}
+.kite{fill:#d6e5ff;stroke:#3e6294;stroke-width:3;stroke-linejoin:round}
+.symmetry{stroke:#007e75;stroke-width:3;stroke-dasharray:6 5;fill:none}
+.horizontal{stroke:#a54d20;stroke-width:4;fill:none}
+.vertical{stroke:#067e76;stroke-width:4;fill:none}
+.hypotenuse{stroke:#5b4ca4;stroke-width:4;fill:none}
+.point{fill:#253b55;stroke:white;stroke-width:1.5}
+.horizontal-label{fill:#983f13}.vertical-label{fill:#00685f}.purple-label{fill:#534495}
+</style>
+<path class="axis" d="M25 168H217l-6-4m6 4-6 4 M132 204V25l-4 6m4-6 4 6"/>
+<path class="symmetry" d="M99 22V213"/>
+<path d="M34 47H132M34 179H154" stroke="#718493" stroke-width="2" stroke-dasharray="4 5" fill="none"/>
+<path class="vertical" d="M99 179V47l-5 8m5-8 5 8"/>
+<path class="horizontal" d="M99 179H154"/>
+<g class="point"><circle cx="99" cy="47" r="5"/><circle cx="154" cy="179" r="4"/></g>
+<text x="112" y="42">A(−3, 11)</text><text x="152" y="203">D(2, −1)</text>
+<text x="29" y="53" text-anchor="end">11</text><text x="29" y="184" text-anchor="end">−1</text>
+<rect x="53" y="98" width="40" height="26" rx="7" fill="#d6f4eb"/>
+<text x="73" y="117" text-anchor="middle" class="vertical-label">+12</text>
+<text x="99" y="231" text-anchor="middle" class="vertical-label">x = −3</text>
+</svg>

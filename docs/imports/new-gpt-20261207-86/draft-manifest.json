@@ -13,12 +13,7 @@
     "original-40",
     "original-44"
   ],
-  "pending": [
-    {
-      "id": "original-8",
-      "reason": "原卷人名第二字不清，已列 monitor 確認 gpt086-original-8-name"
-    }
-  ],
+  "pending": [],
   "qa": "drafts/isolated-qa.json",
   "scope": "獨立草稿，無正式題號及正式題庫異動；整合時須比對其他同批新來源",
   "files": {
@@ -292,5 +287,13 @@
         "sha256": "170314c4c3e0138722262188ced68095e5d399345d3114b64c45ee254b1a925f"
       }
     ]
-  }
+  },
+  "skippedMissingOriginals": [
+    {
+      "exclusionId": "gpt086-original-8-name",
+      "confirmationId": "gpt086-original-8-name",
+      "reason": "請查看原卷第8題B選項的人名，並在意見欄填寫完整人名後送出。其餘來源題目繼續整理。",
+      "doNotReimport": true
+    }
+  ]
 }

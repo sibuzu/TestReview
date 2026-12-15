@@ -13310,8 +13310,8 @@
         "q-1327"
       ],
       "draftDirectory": "docs/imports/new-gpt-20261127-77",
-      "reason": "29張原卷與33個提問已核對。32個原問已上架為31個題面，含1個兩小題題組。128張新圖解通過驗版，5題訂正／疑義及1題缺選項待確認。",
-      "checkedAt": "2026-11-27T15:00:13.988766+00:00",
+      "reason": "32 個原問已收入為 31 個題面，128 張四格圖解已驗版。缺完整選項的金屬球第 12 題依使用者指示永久略過；先前 5 題內容已確認，待同步圖解結案。",
+      "checkedAt": "2026-12-15T15:13:55.540779+00:00",
       "newQuestionIds": [
         "q-1295",
         "q-1296",
@@ -13349,7 +13349,7 @@
       "newQuestionPageCount": 31,
       "questionPageCount": 31,
       "newOriginalQuestionCount": 32,
-      "missingOriginalQuestionCount": 1,
+      "missingOriginalQuestionCount": 0,
       "duplicateOriginalCount": 0,
       "duplicateQuestionIds": [],
       "requiredIllustrationCount": 128,
@@ -13437,7 +13437,16 @@
       "pendingMissingOriginalIds": [
         "gpt077-missing-options-12"
       ],
-      "teachingComicState": "complete_with_pending_review"
+      "teachingComicState": "complete_with_pending_review",
+      "skippedMissingOriginalQuestionCount": 1,
+      "skippedMissingOriginals": [
+        {
+          "exclusionId": "q-1311",
+          "confirmationId": "gpt077-missing-options-12",
+          "reason": "板橋國中卷第12題位於照片頁尾。選項 C 印到「重力對甲球所作的功比乙球」後在本頁終止，頁尾「大」為手寫；未見選項 D。已檢視本來源 29 張附件的頁面縮圖與同份試卷第14～17張原卷，並以題幹精確關鍵詞查找同份原卷，未取得下一頁。",
+          "doNotReimport": true
+        }
+      ]
     },
     {
       "order": 78,
@@ -14179,9 +14188,9 @@
         "q-1423",
         "q-1424"
       ],
-      "reason": "48張原卷與66個題目提問已核對。62個原問已上架為59個題面，含原卷共用材料題組。248張新圖解通過驗版。14題訂正／疑義待確認；5題待補原卷；1題未見訂正暫不收入。",
+      "reason": "62 個原問已收入為 59 個題面，248 張四格圖解已驗版。5 題原印字無法完整辨識，依使用者指示永久略過；1 題未見訂正亦未收入。先前 14 題內容已確認，待同步圖解結案。",
       "draftDirectory": "docs/imports/new-gpt-20261130-79",
-      "checkedAt": "2026-11-30T16:48:41.996016+00:00",
+      "checkedAt": "2026-12-15T15:13:55.540779+00:00",
       "archiveImages": 48,
       "downloadedImages": [
         {
@@ -15070,7 +15079,7 @@
       "newQuestionPageCount": 59,
       "questionPageCount": 59,
       "newOriginalQuestionCount": 62,
-      "missingOriginalQuestionCount": 5,
+      "missingOriginalQuestionCount": 0,
       "duplicateOriginalCount": 0,
       "duplicateQuestionIds": [],
       "requiredIllustrationCount": 248,
@@ -15231,7 +15240,40 @@
         "gpt079-q-1412-missing-original",
         "gpt079-q-1413-missing-original"
       ],
-      "teachingComicState": "complete_with_pending_review"
+      "teachingComicState": "complete_with_pending_review",
+      "skippedMissingOriginalQuestionCount": 5,
+      "skippedMissingOriginals": [
+        {
+          "exclusionId": "q-1379",
+          "confirmationId": "gpt079-q-1379-missing-original",
+          "reason": "原卷是找出錯別字的題型，數個待辨認的原印字與手寫圈痕重疊，不能可靠辨明字形。",
+          "doNotReimport": true
+        },
+        {
+          "exclusionId": "q-1389",
+          "confirmationId": "gpt079-q-1389-missing-original",
+          "reason": "原卷是找出錯別字的題型，數個待辨認的原印字與手寫圈痕重疊，不能可靠辨明字形。",
+          "doNotReimport": true
+        },
+        {
+          "exclusionId": "q-1403",
+          "confirmationId": "gpt079-q-1403-missing-original",
+          "reason": "第8題是改錯。兩處原印錯字被手寫圈選重疊，完整改錯前文字目前無法確定。「歡膝」及紅筆「騰」可辨，原卷「耀燦」可辨。需更清楚原卷以保留完整出題文字。",
+          "doNotReimport": true
+        },
+        {
+          "exclusionId": "q-1412",
+          "confirmationId": "gpt079-q-1412-missing-original",
+          "reason": "兩張同卷原圖（附件37、38）都有圈改。海豚後方的原印字被筆跡覆蓋，無法逐字核對三個原印錯字。",
+          "doNotReimport": true
+        },
+        {
+          "exclusionId": "q-1413",
+          "confirmationId": "gpt079-q-1413-missing-original",
+          "reason": "附件37、38為同卷，四個原印錯字多處重疊圈改，紅筆訂正不能反推原印字。原 AI 將字組成「茫忙、靜淨」，未核實原句。",
+          "doNotReimport": true
+        }
+      ]
     },
     {
       "order": 80,
@@ -15763,8 +15805,8 @@
       "sourceId": "src-more-086",
       "url": "https://chatgpt.com/share/6b16c2fb-2db0-83ee-9e90-427e6eb6c10c",
       "title": "錯題解析答錯地點",
-      "state": "partial",
-      "reason": "第8題人名待使用者核對；其餘原題已整合。",
+      "state": "complete_with_skips",
+      "reason": "其餘 9 題及 36 張圖解已整合。社會科第 8 題的選項人名無法完整辨識，依使用者指示永久略過。",
       "draftDirectory": "docs/imports/new-gpt-20261207-86",
       "archive": "docs/sources/6b16c2fb-2db0-83ee-9e90-427e6eb6c10c.json",
       "archiveImages": 9,
@@ -15794,14 +15836,23 @@
       "newQuestionPageCount": 9,
       "questionPageCount": 9,
       "newOriginalQuestionCount": 9,
-      "missingOriginalQuestionCount": 1,
+      "missingOriginalQuestionCount": 0,
       "duplicateOriginalCount": 0,
       "duplicateQuestionIds": [],
       "requiredIllustrationCount": 36,
-      "sourceCurationComplete": false,
+      "sourceCurationComplete": true,
       "contentCurationComplete": true,
-      "checkedAt": "2026-12-07T16:03:46.579406+00:00",
-      "newIllustrationCount": 36
+      "checkedAt": "2026-12-15T15:13:55.540779+00:00",
+      "newIllustrationCount": 36,
+      "skippedMissingOriginalQuestionCount": 1,
+      "skippedMissingOriginals": [
+        {
+          "exclusionId": "gpt086-original-8-name",
+          "confirmationId": "gpt086-original-8-name",
+          "reason": "請查看原卷第8題B選項的人名，並在意見欄填寫完整人名後送出。其餘來源題目繼續整理。",
+          "doNotReimport": true
+        }
+      ]
     },
     {
       "order": 89,
@@ -15858,7 +15909,7 @@
       "url": "https://chatgpt.com/share/6b1961ec-67b0-83ee-b701-e37e38a0b44d",
       "title": "錯題解析整理",
       "state": "partial",
-      "reason": "15道原題已整理，一題缺文待核對，四圖與正式QA待完成。",
+      "reason": "15 題共 60 張四格圖解均已整合並通過正式桌機及手機驗版。q-1513 的原卷尺寸矛盾待確認；另有 1 題缺共同文章，已依使用者指示永久略過。",
       "draftDirectory": "docs/imports/new-gpt-20261210-90",
       "archive": "docs/sources/6b1961ec-67b0-83ee-b701-e37e38a0b44d.json",
       "archiveImages": 15,
@@ -15900,17 +15951,252 @@
       "newQuestionPageCount": 15,
       "questionPageCount": 15,
       "newOriginalQuestionCount": 15,
-      "missingOriginalQuestionCount": 1,
+      "missingOriginalQuestionCount": 0,
       "duplicateOriginalCount": 0,
       "duplicateQuestionIds": [],
       "requiredIllustrationCount": 60,
       "sourceCurationComplete": false,
-      "contentCurationComplete": false,
-      "checkedAt": "2026-12-09T16:54:07.007491+00:00"
+      "contentCurationComplete": true,
+      "checkedAt": "2026-12-15T15:22:54.359148+00:00",
+      "newIllustrationCount": 60,
+      "skippedMissingOriginalQuestionCount": 1,
+      "skippedMissingOriginals": [
+        {
+          "exclusionId": "gpt090-missing-reading-45",
+          "confirmationId": "gpt090-missing-reading-45",
+          "reason": "共同文章開頭未出現在分享的原卷附件中；請補上包含完整文章的原卷，或留言指示略過。其他題目繼續整理。",
+          "doNotReimport": true
+        }
+      ],
+      "verifiedIllustrationQuestionCount": 15
+    },
+    {
+      "order": 97,
+      "sourceId": "src-more-097",
+      "url": "https://chatgpt.com/share/6b1f4492-9e00-83ee-96c0-ebecef0c933a",
+      "originalUrl": "https://chatgpt.com/share/6b1f4492-9e00-83ee-96c0-ebecef0c933a?ogimg=plain",
+      "title": "錯題解析",
+      "state": "partial",
+      "questionIds": [
+        "q-1525",
+        "q-1526",
+        "q-1527",
+        "q-1528",
+        "q-1529",
+        "q-1530"
+      ],
+      "newQuestionIds": [
+        "q-1525",
+        "q-1526",
+        "q-1527",
+        "q-1528",
+        "q-1529",
+        "q-1530"
+      ],
+      "archiveImages": 5,
+      "downloadedImages": [
+        {
+          "index": 1,
+          "fileId": "file_0000000076d48206921666da2b20f1f3",
+          "path": "docs/source-pages/6b1f4492-9e00-83ee-96c0-ebecef0c933a-original-01.jpg",
+          "bytes": 356490,
+          "sha256": "6f23e7b73d5c1419cdf488364fc9fb7525233bc1d6f67831bb0725e4fbe935c6",
+          "width": 1080,
+          "height": 1440,
+          "format": "JPEG",
+          "archiveSizeMatched": true,
+          "messageId": "c9db660b-2d01-4cb3-8339-bf71392e5e54",
+          "firstQuestionTimestamp": 1797210865.929605,
+          "origin": "authenticated_share_file_retry",
+          "decoded": true
+        },
+        {
+          "index": 2,
+          "fileId": "file_0000000068e082069bc8fd70469f31d8",
+          "path": "docs/source-pages/6b1f4492-9e00-83ee-96c0-ebecef0c933a-original-02.jpg",
+          "bytes": 305545,
+          "sha256": "7003129d8546f1d54bb8d761e2fca06cbf1078ce4ae3d5bd0d14a01d07ae2a95",
+          "width": 1080,
+          "height": 1440,
+          "format": "JPEG",
+          "archiveSizeMatched": true,
+          "messageId": "2713328c-3c66-4fb8-a3e6-784004de15a6",
+          "firstQuestionTimestamp": 1797210933.585712,
+          "origin": "authenticated_share_file_retry",
+          "decoded": true
+        },
+        {
+          "index": 3,
+          "fileId": "file_0000000033e48206bf524d7a90f500e5",
+          "path": "docs/source-pages/6b1f4492-9e00-83ee-96c0-ebecef0c933a-original-03.jpg",
+          "bytes": 379077,
+          "sha256": "872bf49e021e6382fcce77d8ea355f84f6404b829dc33813884e2a7a1549b76e",
+          "width": 1080,
+          "height": 1440,
+          "format": "JPEG",
+          "archiveSizeMatched": true,
+          "messageId": "e7936c2f-5a1e-423d-bcf4-c2d598ec7cdd",
+          "firstQuestionTimestamp": 1797211064.366703,
+          "decoded": true
+        },
+        {
+          "index": 4,
+          "fileId": "file_000000002af48211ac49893286c6d5ab",
+          "path": "docs/source-pages/6b1f4492-9e00-83ee-96c0-ebecef0c933a-original-04.jpg",
+          "bytes": 318505,
+          "sha256": "daebcf36d97b04062279a461dadf5144a8498f2a6057ff9b4fac77abcb3c622d",
+          "width": 1080,
+          "height": 1440,
+          "format": "JPEG",
+          "archiveSizeMatched": true,
+          "messageId": "aedda1a7-6699-43ef-8542-61a85669b7dd",
+          "firstQuestionTimestamp": 1797211149.0786061,
+          "origin": "authenticated_share_file_retry",
+          "decoded": true
+        },
+        {
+          "index": 5,
+          "fileId": "file_000000004c8c8206b791ca2ce3771710",
+          "path": "docs/source-pages/6b1f4492-9e00-83ee-96c0-ebecef0c933a-original-05.jpg",
+          "bytes": 323979,
+          "sha256": "434e62bec770b861497541aae9f2b54b5d56e20580a09a066e69853cd38afdf6",
+          "width": 1080,
+          "height": 1440,
+          "format": "JPEG",
+          "archiveSizeMatched": true,
+          "messageId": "ce35af3f-a92c-4c7e-8434-6085c33041de",
+          "firstQuestionTimestamp": 1797211204.2826471,
+          "decoded": true
+        }
+      ],
+      "archive": "docs/sources/6b1f4492-9e00-83ee-96c0-ebecef0c933a.json",
+      "acquisitionRecord": "docs/imports/new-gpt-20261214-97/acquisition.json",
+      "draftDirectory": "docs/imports/new-gpt-20261214-97",
+      "createdDate": "2026-12-14",
+      "textComplete": true,
+      "contentCurationComplete": true,
+      "sourceCurationComplete": false,
+      "originalQuestionCount": 6,
+      "questionPageCount": 6,
+      "requiredIllustrationCount": 24,
+      "teachingComicState": "complete_with_pending_review",
+      "reason": "已核對 6 題的原卷、選項、解答與 24 張新製圖解，並通過桌機及手機版面驗證。果蠅題 q-1528 的題幹與選項假設已列監看確認。",
+      "pendingQuestionReviewIds": [
+        "q-1528"
+      ],
+      "verifiedIllustrationCount": 24,
+      "completedQuestionIds": [
+        "q-1525",
+        "q-1526",
+        "q-1527",
+        "q-1529",
+        "q-1530"
+      ],
+      "reviewedAt": "2026-12-14T16:48:57.549313+00:00"
+    },
+    {
+      "order": 98,
+      "sourceId": "src-more-098",
+      "url": "https://chatgpt.com/share/6b201833-4d18-83e8-b581-5158558b1260",
+      "originalUrl": "https://chatgpt.com/share/6b201833-4d18-83e8-b581-5158558b1260?ogimg=plain",
+      "title": "錯題解析",
+      "state": "complete",
+      "questionIds": [
+        "q-1531",
+        "q-1532",
+        "q-1533",
+        "q-1534"
+      ],
+      "newQuestionIds": [
+        "q-1531",
+        "q-1532",
+        "q-1533",
+        "q-1534"
+      ],
+      "archiveImages": 4,
+      "downloadedImages": [
+        {
+          "index": 1,
+          "fileId": "file_00000000b5788206aa62e761ab916ba7",
+          "path": "docs/source-pages/6b201833-4d18-83e8-b581-5158558b1260-original-01.jpg",
+          "bytes": 325579,
+          "sha256": "83b6d267bc5c8d9958942bc1033c0d8dc22324fed06c7de879273d147b162542",
+          "width": 1080,
+          "height": 1440,
+          "format": "JPEG",
+          "archiveSizeMatched": true,
+          "messageId": "6bcd0918-7255-4f71-9ad3-bef1453ef114",
+          "firstQuestionTimestamp": 1797238394.752792,
+          "decoded": true
+        },
+        {
+          "index": 2,
+          "fileId": "file_0000000061188206b196aa46a92ddb02",
+          "path": "docs/source-pages/6b201833-4d18-83e8-b581-5158558b1260-original-02.jpg",
+          "bytes": 288740,
+          "sha256": "10c366b6376e9f2006c8b6462770edd3493af76aa8ed674e70de129b0ace6ea5",
+          "width": 1080,
+          "height": 1440,
+          "format": "JPEG",
+          "archiveSizeMatched": true,
+          "messageId": "83f29153-daa2-44eb-b193-39530087b5e2",
+          "firstQuestionTimestamp": 1797238534.9722462,
+          "decoded": true
+        },
+        {
+          "index": 3,
+          "fileId": "file_0000000092fc8206a86a7d56c04e6594",
+          "path": "docs/source-pages/6b201833-4d18-83e8-b581-5158558b1260-original-03.jpg",
+          "bytes": 422722,
+          "sha256": "83f58a7c5076056918b7000a790f74cea4f4aa82ccba3f1c0d0d50f5dec7213e",
+          "width": 1080,
+          "height": 1440,
+          "format": "JPEG",
+          "archiveSizeMatched": true,
+          "messageId": "d0eb1484-a40c-412d-ac34-d727e92d3ed8",
+          "firstQuestionTimestamp": 1797238642.8213139,
+          "decoded": true
+        },
+        {
+          "index": 4,
+          "fileId": "file_00000000d9d482069eb00cbfd32a3a5a",
+          "path": "docs/source-pages/6b201833-4d18-83e8-b581-5158558b1260-original-04.jpg",
+          "bytes": 325641,
+          "sha256": "469b4a213dd16fa8259aebab9c121d076cfb5b022fb759e9e08b3575bd1c50f9",
+          "width": 1080,
+          "height": 1440,
+          "format": "JPEG",
+          "archiveSizeMatched": true,
+          "messageId": "713fafb0-28ac-444d-b523-11edba6b6288",
+          "firstQuestionTimestamp": 1797238754.169004,
+          "decoded": true
+        }
+      ],
+      "archive": "docs/sources/6b201833-4d18-83e8-b581-5158558b1260.json",
+      "acquisitionRecord": "docs/imports/new-gpt-20261215-98/acquisition.json",
+      "draftDirectory": "docs/imports/new-gpt-20261215-98",
+      "createdDate": "2026-12-14",
+      "textComplete": true,
+      "contentCurationComplete": true,
+      "sourceCurationComplete": true,
+      "originalQuestionCount": 4,
+      "questionPageCount": 4,
+      "requiredIllustrationCount": 16,
+      "teachingComicState": "complete",
+      "reason": "已核對 4 題的原卷、選項、解答與 16 張新製圖解，並通過桌機及手機版面驗證。",
+      "pendingQuestionReviewIds": [],
+      "verifiedIllustrationCount": 16,
+      "completedQuestionIds": [
+        "q-1531",
+        "q-1532",
+        "q-1533",
+        "q-1534"
+      ],
+      "reviewedAt": "2026-12-14T16:48:57.549313+00:00"
     }
   ],
   "previousDuplicateLinks": [
     "https://chatgpt.com/share/6ae057df-3f50-83ee-930a-caeb6fbc0560"
   ],
-  "updatedAt": "2026-12-09T16:54:07.007491+00:00"
+  "updatedAt": "2026-12-14T16:48:57.549313+00:00"
 }

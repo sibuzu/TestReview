@@ -13,15 +13,15 @@ def _local_file(root, relative, directory):
     return target
 
 
-def authorized_new_source(root, qid):
+def active_new_source_questions(root, qid=None):
     """A frozen, acquired new source never grants permission to resume old work."""
     pointer = root/'monitor/new-source-authorization.json'
     if not pointer.exists():
-        return False
+        return None
     try:
         config = json.loads(pointer.read_text())
         if config.get('state') != 'active':
-            return False
+            return None
         scope_path = _local_file(root, config['scopePath'], 'docs/imports')
         if hashlib.sha256(scope_path.read_bytes()).hexdigest() != config['scopeSHA256']:
             raise ValueError('新來源凍結白名單雜湊不符。')
@@ -46,17 +46,23 @@ def authorized_new_source(root, qid):
                        for q in e.get('originalQuestionIds', [e['id']])}
             if old_ids.intersection(ids):
                 raise ValueError('新來源授權不得包含舊重製題。')
-        if qid not in ids:
-            return False
+        if qid is not None and qid not in ids:
+            return frozenset()
         progress_path = _local_file(root, config['progressPath'], 'docs/imports')
         progress = json.loads(progress_path.read_text())
         completed = progress.get('completedQuestionIds', [])
         awaiting = progress.get('awaitingConfirmationQuestionIds', [])
-        if (progress.get('state') != 'active' or progress.get('sourceId') != scope['sourceId']
+        if (progress.get('sourceId') != scope['sourceId']
                 or not set(completed) <= set(ids) or len(completed) != len(set(completed))
                 or not set(awaiting) <= set(ids) or len(awaiting) != len(set(awaiting))
-                or set(completed).intersection(awaiting)
-                or qid in completed or qid in awaiting or len(completed)+len(awaiting) == len(ids)):
+                or set(completed).intersection(awaiting)):
+            raise ValueError('新來源題號與進度不一致。')
+        pending = frozenset(ids) - set(completed) - set(awaiting)
+        if progress.get('state') != 'active' or not pending:
+            if qid is None:
+                return frozenset()
+            raise ValueError('新來源本題已完成或授權已停止。')
+        if qid is not None and qid not in pending:
             raise ValueError('新來源本題已完成或授權已停止。')
         acquisition_directory = ('docs/acquisition' if str(scope['acquisitionPath']).startswith('docs/acquisition/')
                                  else str(scope_path.parent.relative_to(root)))
@@ -79,9 +85,13 @@ def authorized_new_source(root, qid):
                     or path.stat().st_size != image['bytes']
                     or hashlib.sha256(path.read_bytes()).hexdigest() != image['sha256']):
                 raise ValueError('新來源原圖缺漏或大小、雜湊、解碼驗證不符。')
-        return True
+        return pending
     except (KeyError, TypeError, OSError, json.JSONDecodeError) as error:
         raise ValueError('新來源授權證據不完整；維持停止。') from error
+
+
+def authorized_new_source(root, qid):
+    return qid in (active_new_source_questions(root, qid) or ())
 
 
 def authorized_question_update(root, qid):

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-10-27.85318ae2e06d",
+  "revision": "2026-10-27.b701db87b665",
   "subjects": [
     {
       "id": "Chinese",
@@ -3091,7 +3091,7 @@
         "assets/originals/gpt077-q-1327-original-26d4438aa2ba.jpg"
       ],
       "content": "",
-      "note": "29張原卷與33個提問已核對。32個原問已上架為31個題面，含1個兩小題題組。128張新圖解通過驗版，5題訂正／疑義及1題缺選項待確認。"
+      "note": "32 個原問已收入為 31 個題面，128 張四格圖解已驗版。缺完整選項的金屬球第 12 題依使用者指示永久略過；先前 5 題內容已確認，待同步圖解結案。"
     },
     {
       "id": "src-more-078",
@@ -3223,7 +3223,7 @@
         "assets/originals/gpt079-q-1424-original-504ecf581eb9.jpg"
       ],
       "content": "",
-      "note": "48張原卷與66個題目提問已核對。62個原問已上架為59個題面，含原卷共用材料題組。248張新圖解通過驗版。14題訂正／疑義待確認；5題待補原卷；1題未見訂正暫不收入。"
+      "note": "62 個原問已收入為 59 個題面，248 張四格圖解已驗版。5 題原印字無法完整辨識，依使用者指示永久略過；1 題未見訂正亦未收入。先前 14 題內容已確認，待同步圖解結案。"
     },
     {
       "id": "src-more-080",
@@ -3413,11 +3413,11 @@
       "platform": "ChatGPT",
       "date": "2026-12-07",
       "addedAt": "2026-12-07",
-      "status": "pending",
+      "status": "read",
       "content": "",
       "transcript": "sources/6b16c2fb-2db0-83ee-9e90-427e6eb6c10c.txt",
       "images": [],
-      "note": "第8題人名待使用者核對；其餘原題已整合。"
+      "note": "其餘 9 題及 36 張圖解已整合。社會科第 8 題的選項人名無法完整辨識，依使用者指示永久略過。"
     },
     {
       "id": "src-more-089",
@@ -3443,7 +3443,45 @@
       "content": "",
       "transcript": "sources/6b1961ec-67b0-83ee-b701-e37e38a0b44d.txt",
       "images": [],
-      "note": "15道原題已整理，一題缺文待核對，四圖與正式QA待完成。"
+      "note": "15 題共 60 張四格圖解均已整合並通過正式桌機及手機驗版。q-1513 的原卷尺寸矛盾待確認；另有 1 題缺共同文章，已依使用者指示永久略過。"
+    },
+    {
+      "id": "src-more-097",
+      "url": "https://chatgpt.com/share/6b1f4492-9e00-83ee-96c0-ebecef0c933a",
+      "title": "錯題解析",
+      "platform": "ChatGPT",
+      "status": "pending",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-15",
+      "note": "已核對 6 題的原卷、選項、解答與 24 張新製圖解，並通過桌機及手機版面驗證。果蠅題 q-1528 的題幹與選項假設已列監看確認。",
+      "content": "",
+      "transcript": "sources/src-more-097.txt",
+      "images": [
+        "assets/originals/q-1525-original-631013ced663.png",
+        "assets/originals/q-1526-original-50a3e12f379a.png",
+        "assets/originals/q-1527-original-ebfddd235420.png",
+        "assets/originals/q-1528-original-fcaf741fba19.png",
+        "assets/originals/q-1529-original-472bd9babc13.png",
+        "assets/originals/q-1530-original-b7a1ecfc8737.png"
+      ]
+    },
+    {
+      "id": "src-more-098",
+      "url": "https://chatgpt.com/share/6b201833-4d18-83e8-b581-5158558b1260",
+      "title": "錯題解析",
+      "platform": "ChatGPT",
+      "status": "read",
+      "date": "2026-12-14",
+      "addedAt": "2026-12-15",
+      "note": "已核對 4 題的原卷、選項、解答與 16 張新製圖解，並通過桌機及手機版面驗證。",
+      "content": "",
+      "transcript": "sources/src-more-098.txt",
+      "images": [
+        "assets/originals/q-1531-original-6ba074588afd.png",
+        "assets/originals/q-1532-original-6f5d0b5d5b82.png",
+        "assets/originals/q-1533-original-82dfcf2ce5c6.png",
+        "assets/originals/q-1534-original-76044b2ae8e1.png"
+      ]
     }
   ],
   "questions": [
@@ -149556,7 +149594,7 @@
       "explanation": "A 在對稱軸上，故 x＝－3。D 到軸的水平距離為 2－(－3)＝5；由畢氏定理，A 與 D 的鉛直距離為 √(13²－5²)＝12。依圖 A 在 D 上方，所以 A 的 y 坐標為－1＋12＝11，選 C。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -149580,7 +149618,45 @@
           "caption": "原卷附圖，保留原有筆跡。"
         }
       ],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "數學第5題｜對稱軸與座標距離",
+        "art": "assets/comics/q-1510-art-08b6a7dc5b.svg",
+        "panels": [
+          {
+            "heading": "先找對稱軸",
+            "text": "箏形的 A、C 在對稱軸 x＝−3 上，先確定 A 的 x 坐標。",
+            "alt": "箏形的 A 和 C 落在綠色虛線 x＝−3 上，B 與 D 位於軸的兩側。",
+            "image": "assets/comics/q-1510-art-08b6a7dc5b.svg"
+          },
+          {
+            "heading": "算水平距離",
+            "text": "D 的 x 坐標是 2。從對稱軸到 D 水平走 2－(−3)＝5 個單位。",
+            "alt": "從 x＝−3 水平走到 D，跨過 x＝0，到達 x＝2，共 5 個單位。",
+            "image": "assets/comics/q-1510-panel-2-art-da2cc3b8b9.svg"
+          },
+          {
+            "heading": "用畢氏定理",
+            "text": "設 H 是 D 到對稱軸的垂足。AD＝13、HD＝5，所以 AH＝√(13²－5²)＝12。",
+            "alt": "直角三角形 AHD 的斜邊 AD 長 13，水平直角邊 HD 長 5，垂直直角邊 AH 長 12。",
+            "image": "assets/comics/q-1510-panel-3-art-d713c0e50e.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C)（－3，11）",
+          "points": [
+            "原圖的 A 在 D 上方，所以 y＝−1＋12＝11。",
+            "A 在 x＝−3 上，坐標為（−3，11）。"
+          ],
+          "image": "assets/comics/q-1510-panel-4-art-5e843d2fbe.svg",
+          "alt": "在對稱軸 x＝−3 上，從 D 的高度 −1 向上 12 個單位到 A，標出 A 的坐標（−3，11）。"
+        },
+        "protectedWords": [
+          "對稱軸",
+          "坐標",
+          "畢氏定理"
+        ]
+      }
     },
     {
       "id": "q-1511",
@@ -149597,7 +149673,7 @@
       "explanation": "因 DE∥BC，對應角可得 ∠BA′D＝45°。A′ 在直線 BC 上，且另一側角為 70°，所以 ∠DA′E＝180°－45°－70°＝65°。摺疊保角，∠DA′E 對應原來的 ∠A，因此選 C。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -149621,7 +149697,39 @@
           "caption": "原卷附圖，保留原有筆跡。"
         }
       ],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "數學第10題｜摺疊與平行線角度",
+        "art": "assets/comics/q-1511-art-b9f7d23861.svg",
+        "panels": [
+          {
+            "heading": "沿平行線摺疊",
+            "text": "沿 DE 摺疊，上方頂點 A 落到直線 BC 上的 A′。",
+            "alt": "沿 DE 摺疊，上方頂點 A 落到直線 BC 上的 A′。",
+            "image": "assets/comics/q-1511-art-b9f7d23861.svg"
+          },
+          {
+            "heading": "把 45° 移到 A′",
+            "text": "DA′ 截兩條平行線，∠1 與 ∠BA′D 相等，都是 45°。",
+            "alt": "DA′ 截兩條平行線，∠1 與 ∠BA′D 相等，都是 45°。",
+            "image": "assets/comics/q-1511-panel-2-art-64dfde92c4.svg"
+          },
+          {
+            "heading": "在平角內相減",
+            "text": "A′ 處三個相鄰角合計 180°。扣掉 45° 和 70°，中間角是 65°。",
+            "alt": "A′ 處三個相鄰角合計 180°。扣掉 45° 和 70°，中間角是 65°。",
+            "image": "assets/comics/q-1511-panel-3-art-382693c8aa.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 65",
+          "points": [
+            "∠DA′E 是 ∠A 摺下來的對應角，所以 ∠A＝65°。"
+          ],
+          "image": "assets/comics/q-1511-panel-4-art-0fbc405173.svg",
+          "alt": "∠DA′E 是 ∠A 摺下來的對應角，所以 ∠A＝65°。"
+        }
+      }
     },
     {
       "id": "q-1512",
@@ -149638,7 +149746,7 @@
       "explanation": "兩張長方形紙片的對邊分別平行，重疊的 ABCD 是平行四邊形。以相鄰兩邊為底時，高都等於紙片寬 8；由同一面積可知兩底相等，因此四邊相等，是菱形，選 D。菱形同時也是平行四邊形，A 屬較廣的分類；此題採較精確的 D。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -149663,7 +149771,39 @@
           "caption": "原卷附圖，保留原有筆跡。"
         }
       ],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "數學第12題｜同寬長方形紙片重疊",
+        "art": "assets/comics/q-1512-art-c959725ab0.svg",
+        "panels": [
+          {
+            "heading": "找出兩張同寬紙片",
+            "text": "兩張長方形都長 24、寬 8；綠色區域是重疊的 ABCD。",
+            "alt": "兩張長方形都長 24、寬 8；綠色區域是重疊的 ABCD。",
+            "image": "assets/comics/q-1512-art-c959725ab0.svg"
+          },
+          {
+            "heading": "認出兩組對邊平行",
+            "text": "AD∥BC，AB∥DC，所以 ABCD 先可判定為平行四邊形。",
+            "alt": "AD∥BC，AB∥DC，所以 ABCD 先可判定為平行四邊形。",
+            "image": "assets/comics/q-1512-panel-2-art-6c2661ddad.svg"
+          },
+          {
+            "heading": "用同一個面積比較",
+            "text": "分別以 AD 和 AB 作底，兩個對應的高都是紙片寬 8，所以兩底等長。",
+            "alt": "分別以 AD 和 AB 作底，兩個對應的高都是紙片寬 8，所以兩底等長。",
+            "image": "assets/comics/q-1512-panel-3-art-3a41508a30.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 菱形",
+          "points": [
+            "相鄰兩邊相等，加上對邊等長，可判定為菱形。"
+          ],
+          "image": "assets/comics/q-1512-panel-4-art-4d177432cb.svg",
+          "alt": "相鄰兩邊相等，加上對邊等長，可判定為菱形。"
+        }
+      }
     },
     {
       "id": "q-1513",
@@ -149677,10 +149817,10 @@
       "addedAt": "2026-12-10",
       "question": "若兩塊紙片重疊所形成的多邊形區域的面積為 264，求此多邊形區域的周長為何？\n\n(A) 68\n(B) 78\n(C) 88\n(D) 98",
       "answer": "(A) 68",
-      "explanation": "每張紙片面積為 24×8＝192，兩張合計 384；重疊面積為 384－264＝120。重疊部分為菱形，高為 8，因此邊長為 120÷8＝15。兩張長方形周長合計 2×2(24＋8)＝128，扣除落在內部的四段菱形邊，共 4×15，外圍周長為 128－60＝68，選 A。",
+      "explanation": "每張紙片面積為 24×8＝192，兩張合計 384；重疊面積為 384－264＝120。重疊部分為菱形，高為 8，因此邊長為 120÷8＝15。兩張長方形周長合計 2×2(24＋8)＝128，扣除落在內部的四段菱形邊，共 4×15，外圍周長為 128－60＝68，選 A。\n\n原卷尺寸有一處矛盾。若重疊確為邊長 15、高 8 的菱形，將一條斜邊投影到長邊方向，長度為 √(15²−8²)＝√161。菱形沿紙片長邊方向所需的總長度為 15＋√161，約 27.69，大於紙片長 24，因此無法依圖形成這樣的完整重疊。68 是依原卷預期算式得到的選項；四格是解題示意圖，紙片長度未依矛盾的尺寸繪製。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。原卷數據的幾何矛盾已列入監看確認。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -149705,7 +149845,39 @@
           "caption": "原卷附圖，保留原有筆跡。"
         }
       ],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "數學第13題｜重疊紙片面積與周長",
+        "art": "assets/comics/q-1513-art-70cca811a3.svg",
+        "panels": [
+          {
+            "heading": "辨認聯集和重疊",
+            "text": "外圍多邊形的面積是 264；兩張紙各是 24×8＝192。",
+            "alt": "外圍多邊形的面積是 264；兩張紙各是 24×8＝192。",
+            "image": "assets/comics/q-1513-art-70cca811a3.svg"
+          },
+          {
+            "heading": "扣掉多算的一份",
+            "text": "把 192 加 192 時，綠色重疊區算了兩次；重疊面積等於 384−264＝120。",
+            "alt": "把 192 加 192 時，綠色重疊區算了兩次；重疊面積等於 384−264＝120。",
+            "image": "assets/comics/q-1513-panel-2-art-1eaaa8b836.svg"
+          },
+          {
+            "heading": "算出每段內部邊長",
+            "text": "重疊菱形的高是 8，邊長等於 120÷8＝15；四段菱形邊都在外圍內部。",
+            "alt": "重疊菱形的高是 8，邊長等於 120÷8＝15；四段菱形邊都在外圍內部。",
+            "image": "assets/comics/q-1513-panel-3-art-c7b880e322.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 68",
+          "points": [
+            "依原卷假設，外圍周長是 128−4×15＝68。實際上，長 24 的紙片容不下這塊菱形，見詳解。"
+          ],
+          "image": "assets/comics/q-1513-panel-4-art-4464a3137a.svg",
+          "alt": "依原卷假設，外圍周長是 128−4×15＝68。實際上，長 24 的紙片容不下這塊菱形，見詳解。"
+        }
+      }
     },
     {
       "id": "q-1514",
@@ -149722,7 +149894,7 @@
       "explanation": "由圖中鄰近印度、阿富汗、中國並面向阿拉伯海，可辨識為巴基斯坦。小麥是該國重要糧食作物，選 D。季風洪災是特定期間的災害，不能直接推論當地全年都適合高溫多雨的橡膠種植。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -149746,7 +149918,39 @@
           "caption": "原卷附圖，保留原有筆跡。"
         }
       ],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "地理第3題｜南亞洪災與主要作物",
+        "art": "assets/comics/q-1514-art-704d717dcd.svg",
+        "panels": [
+          {
+            "heading": "讀出國家位置",
+            "text": "原卷地圖中，這個國家鄰近阿富汗、中國和印度，南臨阿拉伯海。",
+            "alt": "原卷地圖中，這個國家鄰近阿富汗、中國和印度，南臨阿拉伯海。",
+            "image": "assets/comics/q-1514-art-704d717dcd.svg"
+          },
+          {
+            "heading": "從事件辨認線索",
+            "text": "季風強降雨形成洪災，農田受淹，耽誤作物播種。",
+            "alt": "季風強降雨形成洪災，農田受淹，耽誤作物播種。",
+            "image": "assets/comics/q-1514-panel-2-art-ec1bc33868.svg"
+          },
+          {
+            "heading": "題目問主要作物",
+            "text": "巴基斯坦的重要糧食作物包含小麥，可由地圖與題意推定。",
+            "alt": "巴基斯坦的重要糧食作物包含小麥，可由地圖與題意推定。",
+            "image": "assets/comics/q-1514-panel-3-art-a262a281a5.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 小麥",
+          "points": [
+            "洪災只說明當時的降雨。題目問主要糧食作物，答案是小麥。"
+          ],
+          "image": "assets/comics/q-1514-panel-4-art-d1a9d5bff8.svg",
+          "alt": "洪災只說明當時的降雨。題目問主要糧食作物，答案是小麥。"
+        }
+      }
     },
     {
       "id": "q-1515",
@@ -149763,7 +149967,7 @@
       "explanation": "白話文、新知識與婦女解放等線索，指向五四前後的新文化運動。《婦女雜誌》在 1919 年後受到新文化運動衝擊並進行改革，四個選項中以 1920 年代最符合，選 C。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -149781,7 +149985,39 @@
       "passage": "",
       "tables": [],
       "questionFigures": [],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "歷史第9題｜《婦女雜誌》與新文化運動",
+        "art": "assets/comics/q-1515-art-202e10feb1.svg",
+        "panels": [
+          {
+            "heading": "認出期刊主題",
+            "text": "商務印書館在上海出版《婦女雜誌》，創刊之初重視女子教育和家庭角色。",
+            "alt": "商務印書館在上海出版《婦女雜誌》，創刊之初重視女子教育和家庭角色。",
+            "image": "assets/comics/q-1515-art-202e10feb1.svg"
+          },
+          {
+            "heading": "看見內容轉型",
+            "text": "後來以白話文翻譯各國婦女狀況，介紹新知與新的社會角色。",
+            "alt": "後來以白話文翻譯各國婦女狀況，介紹新知與新的社會角色。",
+            "image": "assets/comics/q-1515-panel-2-art-cc74c9d98a.svg"
+          },
+          {
+            "heading": "從線索推知年代",
+            "text": "白話文、婦女解放及革新家庭的主張，和五四前後的新文化運動相符。",
+            "alt": "白話文、婦女解放及革新家庭的主張，和五四前後的新文化運動相符。",
+            "image": "assets/comics/q-1515-panel-3-art-80d3ed679e.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 1920 年代",
+          "points": [
+            "題目問期刊轉型，四個選項中以 1920 年代最符合。"
+          ],
+          "image": "assets/comics/q-1515-panel-4-art-ab63993f30.svg",
+          "alt": "題目問期刊轉型，四個選項中以 1920 年代最符合。"
+        }
+      }
     },
     {
       "id": "q-1516",
@@ -149798,7 +150034,7 @@
       "explanation": "疫情源頭調查與 2020 年中澳貿易爭議的脈絡指向澳洲，選 B。原題列出鐵礦受到進口禁令，但澳洲生產力委員會 2019–20 貿易檢討指出，鐵礦當時並未受到中國的貿易措施；煤炭、葡萄酒、牛肉等受影響的方式也並非完全相同。原題照錄，不能將鐵礦一併視為受禁史實。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -149816,7 +150052,39 @@
       "passage": "",
       "tables": [],
       "questionFigures": [],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "地理第20題｜澳洲對中貿易與產品",
+        "art": "assets/comics/q-1516-art-7cae5b9412.svg",
+        "panels": [
+          {
+            "heading": "抓住時間與事件",
+            "text": "題幹的 2020 年、疫源調查與對中貿易爭議，是辨認國家的線索。",
+            "alt": "題幹的 2020 年、疫源調查與對中貿易爭議，是辨認國家的線索。",
+            "image": "assets/comics/q-1516-art-7cae5b9412.svg"
+          },
+          {
+            "heading": "結合出口品辨認",
+            "text": "煤炭、鐵礦、葡萄酒、牛肉是題幹列出的出口品，都能當作辨認線索。",
+            "alt": "煤炭、鐵礦、葡萄酒、牛肉是題幹列出的出口品，都能當作辨認線索。",
+            "image": "assets/comics/q-1516-panel-2-art-67a28f8de1.svg"
+          },
+          {
+            "heading": "分開原題與史實",
+            "text": "出口品線索可用來辨認澳洲；鐵礦當時未受到中國的貿易措施。",
+            "alt": "出口品線索可用來辨認澳洲；鐵礦當時未受到中國的貿易措施。",
+            "image": "assets/comics/q-1516-panel-3-art-ec026f3f0c.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 澳洲",
+          "points": [
+            "2020 年貿易爭議與出口品組合共同指向澳洲。"
+          ],
+          "image": "assets/comics/q-1516-panel-4-art-70fcbb81e4.svg",
+          "alt": "2020 年貿易爭議與出口品組合共同指向澳洲。"
+        }
+      }
     },
     {
       "id": "q-1517",
@@ -149833,7 +150101,7 @@
       "explanation": "題目把冊封、進貢與官方貿易並列，對應教材常以明代前期海禁與朝貢貿易說明的制度，選 D。冊封或朝貢並非明代獨有；唐代也曾有冊封關係，本題採教材強調的明代朝貢貿易脈絡。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -149857,7 +150125,39 @@
           "caption": "原卷附圖，保留原有筆跡。"
         }
       ],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "歷史第35題｜冊封與朝貢貿易",
+        "art": "assets/comics/q-1517-art-ffc8fbb7e9.svg",
+        "panels": [
+          {
+            "heading": "讀表的冊封線索",
+            "text": "表格先提到冊封，再說這種往來能協助建立友好關係。",
+            "alt": "表格先提到冊封，再說這種往來能協助建立友好關係。",
+            "image": "assets/comics/q-1517-art-ffc8fbb7e9.svg"
+          },
+          {
+            "heading": "讀表的使節線索",
+            "text": "派外使節能蒐集資訊、了解各地資源，表格稱為外交優勢。",
+            "alt": "派外使節能蒐集資訊、了解各地資源，表格稱為外交優勢。",
+            "image": "assets/comics/q-1517-panel-2-art-c75f379f0e.svg"
+          },
+          {
+            "heading": "貿易連著進貢",
+            "text": "表中說外國使節藉進貢名義通商。題目把外交儀節和官方貿易放在一起。",
+            "alt": "表中說外國使節藉進貢名義通商。題目把外交儀節和官方貿易放在一起。",
+            "image": "assets/comics/q-1517-panel-3-art-6ec81ef402.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 明代",
+          "points": [
+            "冊封本身並非明代獨有；題目強調的朝貢貿易對應到明代。"
+          ],
+          "image": "assets/comics/q-1517-panel-4-art-51eef58056.svg",
+          "alt": "冊封本身並非明代獨有；題目強調的朝貢貿易對應到明代。"
+        }
+      }
     },
     {
       "id": "q-1518",
@@ -149874,7 +150174,7 @@
       "explanation": "對話中大智提出行政計畫與經費，佑昌則參與審議，分別呈現行政與議會審議職責。區公所可能位於直轄市的區，故 D 可能。B、C 把對話中的提案與審議角色反置；縣的自治層級與區公所不相對應。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -149899,7 +150199,39 @@
           "caption": "原卷附圖，保留原有筆跡。"
         }
       ],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "公民第40題｜地方政府的行政與預算審議",
+        "art": "assets/comics/q-1518-art-0d924c44c4.svg",
+        "panels": [
+          {
+            "heading": "找到重建對象",
+            "text": "大智提到設備老舊的區公所，並提出重建計畫和所需經費。",
+            "alt": "大智提到設備老舊的區公所，並提出重建計畫和所需經費。",
+            "image": "assets/comics/q-1518-art-0d924c44c4.svg"
+          },
+          {
+            "heading": "辨認行政機關",
+            "text": "大智提出重建計畫並請求審核，呈現行政一方擬案、提出預算的職責。",
+            "alt": "大智提出重建計畫並請求審核，呈現行政一方擬案、提出預算的職責。",
+            "image": "assets/comics/q-1518-panel-2-art-6b702f1185.svg"
+          },
+          {
+            "heading": "辨認議會",
+            "text": "佑昌說會審查內容再決定能否通過，呈現議會審議的職責。",
+            "alt": "佑昌說會審查內容再決定能否通過，呈現議會審議的職責。",
+            "image": "assets/comics/q-1518-panel-3-art-162477dded.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 圖中的重建案所在地可能位於直轄市",
+          "points": [
+            "題幹提到「區公所」，所在地可能是直轄市的區，因此選 D。"
+          ],
+          "image": "assets/comics/q-1518-panel-4-art-23641e3aa1.svg",
+          "alt": "題幹提到「區公所」，所在地可能是直轄市的區，因此選 D。"
+        }
+      }
     },
     {
       "id": "q-1519",
@@ -149983,7 +150315,7 @@
       "explanation": "先化簡 √32＝4√2、√16＝4、√8＝2√2、√4＝2。乘除同級，由左至右計算：(2√2÷2)×√2＝2。故原式＝4√2＋4－2＝4√2＋2，選 A。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -150001,7 +150333,39 @@
       "passage": "",
       "tables": [],
       "questionFigures": [],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "數學第7題｜根式與乘除順序",
+        "art": "assets/comics/q-1520-art-f1c441bcb0.svg",
+        "panels": [
+          {
+            "heading": "先把根式化簡",
+            "text": "把 32 分成 16×2，√32＝4√2；√16＝4。圖中每小格的面積分別為 2 和 1。",
+            "alt": "把 32 分成 16×2，√32＝4√2；√16＝4。圖中每小格的面積分別為 2 和 1。",
+            "image": "assets/comics/q-1520-art-f1c441bcb0.svg"
+          },
+          {
+            "heading": "先算除法再乘",
+            "text": "原式的乘除同級、由左至右。先化簡 √8＝2√2、√4＝2，再算 2√2÷2。",
+            "alt": "原式的乘除同級、由左至右。先化簡 √8＝2√2、√4＝2，再算 2√2÷2。",
+            "image": "assets/comics/q-1520-panel-2-art-9c4407d0ae.svg"
+          },
+          {
+            "heading": "剩下 √2×√2",
+            "text": "相同兩條邊都是 √2，正方形面積為 2。所以整段乘除的結果是 2。",
+            "alt": "相同兩條邊都是 √2，正方形面積為 2。所以整段乘除的結果是 2。",
+            "image": "assets/comics/q-1520-panel-3-art-0a33777f38.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 4√2＋2",
+          "points": [
+            "把乘除結果 2 代回，得到 4√2＋4－2＝4√2＋2。"
+          ],
+          "image": "assets/comics/q-1520-panel-4-art-da182f5c2d.svg",
+          "alt": "把乘除結果 2 代回，得到 4√2＋4－2＝4√2＋2。"
+        }
+      }
     },
     {
       "id": "q-1521",
@@ -150018,7 +150382,7 @@
       "explanation": "提出公因數：a＝5⁵(1＋5＋5²)＝5⁵×31，所以 b＝31。31 不能被不大於 √31 的質數 2、3、5 整除，故為質數，D 正確；a 為奇數，也不是 3 的倍數，而 31 不是 5 的倍數。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -150036,7 +150400,39 @@
       "passage": "",
       "tables": [],
       "questionFigures": [],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "數學第13題｜提取次方公因數與質數",
+        "art": "assets/comics/q-1521-art-7b0cd35ba4.svg",
+        "panels": [
+          {
+            "heading": "找相同的因數",
+            "text": "三項分別是 5⁵ 的 1 倍、5 倍、25 倍。每一點代表一份 5⁵。",
+            "alt": "三項分別是 5⁵ 的 1 倍、5 倍、25 倍。每一點代表一份 5⁵。",
+            "image": "assets/comics/q-1521-art-7b0cd35ba4.svg"
+          },
+          {
+            "heading": "把份數加起來",
+            "text": "提出 5⁵ 後，括號中是 1＋5＋25＝31，所以 b＝31。",
+            "alt": "提出 5⁵ 後，括號中是 1＋5＋25＝31，所以 b＝31。",
+            "image": "assets/comics/q-1521-panel-2-art-ba605ecfdc.svg"
+          },
+          {
+            "heading": "只試不大於 √31 的質數",
+            "text": "√31 介於 5 與 6，只需試 2、3、5。31 除以它們的餘數都不是 0。",
+            "alt": "√31 介於 5 與 6，只需試 2、3、5。31 除以它們的餘數都不是 0。",
+            "image": "assets/comics/q-1521-panel-3-art-fc50c51a8b.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) b 是質數",
+          "points": [
+            "31 的正因數只有 1 與 31，因此選 b 是質數。"
+          ],
+          "image": "assets/comics/q-1521-panel-4-art-44a5336a32.svg",
+          "alt": "31 的正因數只有 1 與 31，因此選 b 是質數。"
+        }
+      }
     },
     {
       "id": "q-1522",
@@ -150053,7 +150449,7 @@
       "explanation": "由等差條件 2(b＋2)＝(a＋1)＋(c＋3)，整理得 2b＝a＋c，因此 a、b、c 為等差。等比部分可用反例：令 x、2y、3z 為 1、2、4，則 x、y、z 為 1、1、4/3，並非等比。因此小雯對、阿洋錯，選 C。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -150071,7 +150467,39 @@
       "passage": "",
       "tables": [],
       "questionFigures": [],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "數學第17題｜等差與等比數列的性質",
+        "art": "assets/comics/q-1522-art-9a260608f6.svg",
+        "panels": [
+          {
+            "heading": "等差用中項等式",
+            "text": "a＋1、b＋2、c＋3 等差，所以首末兩項之和等於中項的兩倍。",
+            "alt": "a＋1、b＋2、c＋3 等差，所以首末兩項之和等於中項的兩倍。",
+            "image": "assets/comics/q-1522-art-9a260608f6.svg"
+          },
+          {
+            "heading": "退回 a、b、c",
+            "text": "2(b＋2)＝(a＋1)＋(c＋3)，兩邊的 4 抵消，得到 2b＝a＋c。",
+            "alt": "2(b＋2)＝(a＋1)＋(c＋3)，兩邊的 4 抵消，得到 2b＝a＋c。",
+            "image": "assets/comics/q-1522-panel-2-art-1eac0ed510.svg"
+          },
+          {
+            "heading": "用一組等比當反例",
+            "text": "令 x、2y、3z 為 1、2、4，還原後 x、y、z 為 1、1、4/3，兩個相鄰公比分別是 1 和 4/3。",
+            "alt": "令 x、2y、3z 為 1、2、4，還原後 x、y、z 為 1、1、4/3，兩個相鄰公比分別是 1 和 4/3。",
+            "image": "assets/comics/q-1522-panel-3-art-3ec0b2a149.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 小雯正確，阿洋錯誤",
+          "points": [
+            "小雯的等差說法成立；阿洋的等比說法已有反例，所以選 C。"
+          ],
+          "image": "assets/comics/q-1522-panel-4-art-a64a623c24.svg",
+          "alt": "小雯的等差說法成立；阿洋的等比說法已有反例，所以選 C。"
+        }
+      }
     },
     {
       "id": "q-1523",
@@ -150088,7 +150516,7 @@
       "explanation": "由 BA＝BC 可得 ∠C＝∠A＝75°、∠B＝30°；BP 平分 ∠B，所以兩個夾角均為 15°。BA＝BC、BP 為共同邊，依 SAS 得 △PBA≅△PBC，因此 PA＝PC。又 P 在 BC 的中垂線上，PB＝PC，所以 PA＝PB；△PBA 的底角 ∠PAB＝∠PBA＝15°。故 ∠PAC＝75°－15°＝60°，配合 PA＝PC，可知 △PAC 為正三角形，選 A。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -150112,7 +150540,39 @@
           "caption": "原卷附圖，保留原有筆跡。"
         }
       ],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "數學第20題｜等腰三角形與中垂線",
+        "art": "assets/comics/q-1523-art-f45c420b23.svg",
+        "panels": [
+          {
+            "heading": "先求頂角與半角",
+            "text": "BA＝BC，兩底角都是 75°，因此 B 是 30°；BP 把它分成兩個 15°。",
+            "alt": "BA＝BC，兩底角都是 75°，因此 B 是 30°；BP 把它分成兩個 15°。",
+            "image": "assets/comics/q-1523-art-f45c420b23.svg"
+          },
+          {
+            "heading": "用 SAS 證全等",
+            "text": "BA＝BC、BP 是共用邊，且夾角相等，所以 △PBA 與 △PBC 全等，得到 PA＝PC。",
+            "alt": "BA＝BC、BP 是共用邊，且夾角相等，所以 △PBA 與 △PBC 全等，得到 PA＝PC。",
+            "image": "assets/comics/q-1523-panel-2-art-05427d47d0.svg"
+          },
+          {
+            "heading": "再用中垂線",
+            "text": "P 在 BC 的中垂線上，所以 PB＝PC。結合 PA＝PC，得 PA＝PB、∠PAB＝15°。",
+            "alt": "P 在 BC 的中垂線上，所以 PB＝PC。結合 PA＝PC，得 PA＝PB、∠PAB＝15°。",
+            "image": "assets/comics/q-1523-panel-3-art-835bf7c838.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) △PBA 與 △PBC 全等，△PAC 是正三角形",
+          "points": [
+            "∠PAC＝75°−15°＝60°；又 PA＝PC，所以 △PAC 是正三角形。"
+          ],
+          "image": "assets/comics/q-1523-panel-4-art-cac7327b8a.svg",
+          "alt": "∠PAC＝75°−15°＝60°；又 PA＝PC，所以 △PAC 是正三角形。"
+        }
+      }
     },
     {
       "id": "q-1524",
@@ -150129,7 +150589,7 @@
       "explanation": "丙為邊長 1 的正方形，面積為 1。依原圖將乙分成長方形與兩個直角等腰三角形：中間長方形面積為 √2，兩三角形面積各為 1/2，所以乙的面積為 √2＋1，乙：丙＝(√2＋1)：1，選 D。正八邊形甲的面積為 2(1＋√2)，亦可排除 A 與 B。",
       "trap": "",
       "verification": "原卷逐題核對",
-      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+      "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
       "diagram": "",
       "notes": "",
       "status": "todo",
@@ -150153,8 +150613,875 @@
           "caption": "原卷附圖，保留原有筆跡。"
         }
       ],
-      "explanationFigures": []
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "數學第23題｜正八邊形拼磚面積比",
+        "art": "assets/comics/q-1524-art-0e7265c01e.svg",
+        "panels": [
+          {
+            "heading": "找正方形當單位",
+            "text": "丙是邊長 1 的正方形，所以面積為 1。",
+            "alt": "丙是邊長 1 的正方形，所以面積為 1。",
+            "image": "assets/comics/q-1524-art-0e7265c01e.svg"
+          },
+          {
+            "heading": "把乙拆成三塊",
+            "text": "沿圖中兩條平行分割線，乙可分為中間長方形及兩個直角等腰三角形。",
+            "alt": "沿圖中兩條平行分割線，乙可分為中間長方形及兩個直角等腰三角形。",
+            "image": "assets/comics/q-1524-panel-2-art-b7c07fa9f0.svg"
+          },
+          {
+            "heading": "算長方形和兩個半塊",
+            "text": "每個三角形的兩直角邊都是 1，面積各 1/2。長方形一邊是斜邊 √2，另一邊長 1。",
+            "alt": "每個三角形的兩直角邊都是 1，面積各 1/2。長方形一邊是斜邊 √2，另一邊長 1。",
+            "image": "assets/comics/q-1524-panel-3-art-be1cd31194.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 乙的面積：丙的面積＝(√2＋1)：1",
+          "points": [
+            "乙的面積是 √2＋1，與丙相比為（√2＋1）：1。"
+          ],
+          "image": "assets/comics/q-1524-panel-4-art-711b00608e.svg",
+          "alt": "乙的面積是 √2＋1，與丙相比為（√2＋1）：1。"
+        }
+      }
+    },
+    {
+      "id": "q-1525",
+      "sourceId": "src-more-097",
+      "subject": "Biology",
+      "title": "生物第20題｜碘液與本氏液的顏色判讀",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-14",
+      "dateLabel": "首次出題日期",
+      "addedAt": "2026-12-15",
+      "question": "阿智最近想採用「減醣飲食」的方法減重，即降低飲食中醣類攝取量，以達到減重的目標。在安排早餐的飲料前，先運用生物課所學方法，檢驗市售豆漿及鮮奶的成分（各取 5 毫升檢驗），結果如表（三）所示。僅依據本檢驗結果，下列推論何者正確？\n(A) 豆漿及鮮奶都含有澱粉及糖\n(B) 豆漿含有澱粉及糖；鮮奶不含澱粉但含有糖\n(C) 豆漿含有澱粉但不含糖；鮮奶不含澱粉但含有糖\n(D) 豆漿不含澱粉但含有糖；鮮奶含有澱粉但不含糖",
+      "correctOption": "B",
+      "answer": "(B) 豆漿含有澱粉及糖；鮮奶不含澱粉但含有糖",
+      "explanation": "先橫讀碘液這列：豆漿呈藍黑色，表示檢出澱粉；鮮奶仍是黃褐色，表示在本次條件下未檢出澱粉。再讀本氏液這列：綠色與黃色都是陽性結果，兩份樣本都檢出還原糖。\n\n(A) 把鮮奶也當成有澱粉；(C) 把豆漿的綠色誤作陰性；(D) 把澱粉結果對調，也漏掉鮮奶的糖。只有 (B) 符合兩列。題幹的「糖」依這項檢驗是可由本氏液測得的還原糖；本題只比較這兩份樣本。",
+      "trap": "碘液和本氏液檢測的對象不同。綠色的本氏反應仍表示有還原糖。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已實開來源原卷與題目裁圖，核對完整題幹、選項、必要材料及紅筆訂正。日期取臺灣時間首次提問。冊次與課次未確認。",
+      "sourceLabel": "原卷第20題",
+      "studentAnswer": "原作答 (C)；原卷紅筆 (B)。",
+      "status": "todo",
+      "starred": false,
+      "tags": [
+        "澱粉",
+        "還原糖",
+        "食物檢驗"
+      ],
+      "images": [
+        "assets/originals/q-1525-original-631013ced663.png"
+      ],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [
+        {
+          "caption": "表（三）",
+          "headers": [
+            "檢驗試劑",
+            "豆漿",
+            "鮮奶"
+          ],
+          "rows": [
+            [
+              "碘液",
+              "藍黑色",
+              "黃褐色"
+            ],
+            [
+              "本氏液",
+              "綠色",
+              "黃色"
+            ]
+          ]
+        }
+      ],
+      "diagram": "",
+      "notes": "",
+      "originalQuestionNumber": "20",
+      "teachingComic": {
+        "title": "生物第20題｜碘液與本氏液的顏色判讀",
+        "art": "assets/comics/q-1525-art-70edce342b-web.webp",
+        "panels": [
+          {
+            "heading": "同量樣本",
+            "text": "左右是各取 5 毫升的豆漿、鮮奶。",
+            "alt": "左右是各取 5 毫升的豆漿、鮮奶。",
+            "image": "assets/comics/q-1525-art-70edce342b-web.webp"
+          },
+          {
+            "heading": "先看澱粉",
+            "text": "左側藍黑代表豆漿檢出澱粉；右側黃褐是鮮奶未檢出。",
+            "alt": "左側藍黑代表豆漿檢出澱粉；右側黃褐是鮮奶未檢出。",
+            "image": "assets/comics/q-1525-panel-2-art-3ea672cdf9-web.webp"
+          },
+          {
+            "heading": "再看還原糖",
+            "text": "左綠、右黃均屬本氏液的陽性反應。",
+            "alt": "左綠、右黃均屬本氏液的陽性反應。",
+            "image": "assets/comics/q-1525-panel-3-art-596fd4f656-web.webp"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 豆漿含有澱粉及糖；鮮奶不含澱粉但含有糖",
+          "points": [
+            "豆漿：有澱粉、檢出還原糖。",
+            "鮮奶：未檢出澱粉、檢出還原糖。"
+          ],
+          "image": "assets/comics/q-1525-panel-4-art-9f8badf199-web.webp",
+          "alt": "上排是碘液；下排是本氏液。左豆漿兩項陽性，右鮮奶只有還原糖陽性。"
+        },
+        "protectedWords": [
+          "澱粉",
+          "還原糖",
+          "食物檢驗"
+        ]
+      }
+    },
+    {
+      "id": "q-1526",
+      "sourceId": "src-more-097",
+      "subject": "Physics-Chemistry",
+      "title": "理化第24題｜從氧化物置換判斷金屬活性",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-14",
+      "dateLabel": "首次出題日期",
+      "addedAt": "2026-12-15",
+      "question": "鈉、鎂、銅三種金屬與各類氧化物進行氧化還原反應，得到的結果如表（四）所示，有反應為○，無反應為×。已知此三種金屬的活性大小為鈉＞鎂＞銅，請判斷下列敘述何者正確？\n(A) 甲應為×\n(B) 乙應為×\n(C) 丙有可能為×\n(D) 未知金屬的活性大於鎂",
+      "correctOption": "C",
+      "answer": "(C) 丙有可能為×",
+      "explanation": "在本題的比較模型中，較活潑的金屬能從較不活潑金屬的氧化物中奪氧。鎂比銅活潑，所以甲為○。(A) 錯。未知氧化物和鎂會反應，表示未知金屬比鎂不活潑，(D) 錯。鈉比鎂更活潑，所以也能反應，乙為○，(B) 錯。\n\n未知金屬和銅的相對順序仍未確定。若未知金屬比銅活潑，銅不能從其氧化物奪氧，丙可以是×；若比銅不活潑，丙可以是○。因此 (C) 的「有可能」成立。",
+      "trap": "表格的○表示行列對應的金屬與氧化物反應；一個已知的位置只決定可推出的活性關係。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已實開來源原卷與題目裁圖，核對完整題幹、選項、必要材料及紅筆訂正。日期取臺灣時間首次提問。冊次與課次未確認。",
+      "sourceLabel": "原卷第24題",
+      "studentAnswer": "原作答 (B)；原卷紅筆 (C)。",
+      "status": "todo",
+      "starred": false,
+      "tags": [
+        "金屬活性",
+        "氧化還原",
+        "置換反應"
+      ],
+      "images": [
+        "assets/originals/q-1526-original-50a3e12f379a.png"
+      ],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [
+        {
+          "caption": "表（四）",
+          "headers": [
+            "氧化物＼金屬",
+            "鈉",
+            "鎂",
+            "銅"
+          ],
+          "rows": [
+            [
+              "氧化鎂",
+              "○",
+              "×",
+              "×"
+            ],
+            [
+              "氧化銅",
+              "○",
+              "甲",
+              "×"
+            ],
+            [
+              "未知金屬氧化物",
+              "乙",
+              "○",
+              "丙"
+            ]
+          ]
+        }
+      ],
+      "diagram": "",
+      "notes": "",
+      "originalQuestionNumber": "24",
+      "teachingComic": {
+        "title": "理化第24題｜從氧化物置換判斷金屬活性",
+        "art": "assets/comics/q-1526-art-de6d1af8c3.svg",
+        "panels": [
+          {
+            "heading": "先讀已知活性",
+            "text": "固定鈉＞鎂＞銅；用比較方向判斷誰能奪氧。",
+            "alt": "固定鈉＞鎂＞銅；用比較方向判斷誰能奪氧。",
+            "image": "assets/comics/q-1526-art-de6d1af8c3.svg"
+          },
+          {
+            "heading": "判斷甲",
+            "text": "鎂比銅活潑，能和氧化銅反應。",
+            "alt": "鎂比銅活潑，能和氧化銅反應。",
+            "image": "assets/comics/q-1526-panel-2-art-a03da55478.svg"
+          },
+          {
+            "heading": "判斷乙",
+            "text": "鎂能置換未知金屬，鈉更活潑，也能反應。",
+            "alt": "鎂能置換未知金屬，鈉更活潑，也能反應。",
+            "image": "assets/comics/q-1526-panel-3-art-077a32704d.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 丙有可能為×",
+          "points": [
+            "甲、乙必為○。",
+            "丙可為×，因此選 C。"
+          ],
+          "image": "assets/comics/q-1526-panel-4-art-8c61a152e6.svg",
+          "alt": "未知金屬可以位於鎂與銅之間，銅此時不反應。"
+        },
+        "protectedWords": [
+          "金屬活性",
+          "氧化還原",
+          "置換反應"
+        ]
+      }
+    },
+    {
+      "id": "q-1527",
+      "sourceId": "src-more-097",
+      "subject": "Biology",
+      "title": "生物第27題｜秋葵的果實、種子與花粉管",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-14",
+      "dateLabel": "首次出題日期",
+      "addedAt": "2026-12-15",
+      "question": "秋葵的果實為主要食用部位，富含各種營養素，圖（廿）為秋葵果實縱切剖面圖。請問下列關於秋葵的敘述，何者正確？\n(A) 屬於裸子植物\n(B) 果實為營養器官\n(C) 一個胚珠能產生多顆種子\n(D) 精細胞藉由花粉管與卵結合",
+      "correctOption": "D",
+      "answer": "(D) 精細胞藉由花粉管與卵結合",
+      "explanation": "秋葵開花，也會形成包住種子的果實，屬於被子植物，(A) 錯。根、莖、葉是營養器官；果實和種子與繁殖相關，(B) 錯。子房中的多個胚珠受精後各自發育，一個胚珠通常只形成一顆種子；看到一個果實裡有許多種子，表示原本有多個胚珠，(C) 錯。\n\n花粉落到柱頭後可萌發花粉管，精細胞經花粉管到達胚珠內，與卵細胞結合，所以選 (D)。",
+      "trap": "整個子房發育成果實；子房內的每一個胚珠各自發育成一顆種子。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已實開來源原卷與題目裁圖，核對完整題幹、選項、必要材料及紅筆訂正。日期取臺灣時間首次提問。冊次與課次未確認。",
+      "sourceLabel": "原卷第27題",
+      "studentAnswer": "原作答 (C)；原卷紅筆 (D)。",
+      "status": "todo",
+      "starred": false,
+      "tags": [
+        "被子植物",
+        "果實",
+        "受精"
+      ],
+      "images": [
+        "assets/originals/q-1527-original-ebfddd235420.png"
+      ],
+      "questionFigures": [
+        {
+          "src": "assets/originals/q-1527-figure-bb196ed0e8ed.png",
+          "alt": "秋葵果實縱切原圖，圖中標出果實與種子。",
+          "caption": "秋葵果實縱切原圖，圖中標出果實與種子。"
+        }
+      ],
+      "explanationFigures": [],
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "diagram": "",
+      "notes": "",
+      "originalQuestionNumber": "27",
+      "teachingComic": {
+        "title": "生物第27題｜秋葵的果實、種子與花粉管",
+        "art": "assets/comics/q-1527-art-7f460bfbb4-web.webp",
+        "panels": [
+          {
+            "heading": "讀秋葵縱剖",
+            "text": "剖面內的種子由果實包住，可辨認秋葵為被子植物。",
+            "alt": "剖面內的種子由果實包住，可辨認秋葵為被子植物。",
+            "image": "assets/comics/q-1527-art-7f460bfbb4-web.webp"
+          },
+          {
+            "heading": "找繁殖器官",
+            "text": "花和果實都參與繁殖；根、莖、葉才屬營養器官。",
+            "alt": "花和果實都參與繁殖；根、莖、葉才屬營養器官。",
+            "image": "assets/comics/q-1527-panel-2-art-0a27d7da96-web.webp"
+          },
+          {
+            "heading": "追蹤花中構造",
+            "text": "花粉在柱頭萌發成花粉管，精細胞經花粉管到胚珠。",
+            "alt": "花粉在柱頭萌發成花粉管，精細胞經花粉管到胚珠。",
+            "image": "assets/comics/q-1527-panel-3-art-3fd3a3b6c6-web.webp"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 精細胞藉由花粉管與卵結合",
+          "points": [
+            "精細胞藉花粉管到達胚珠內，再和卵結合。",
+            "一個胚珠形成一顆種子。"
+          ],
+          "image": "assets/comics/q-1527-panel-4-art-ffe7c02c48-web.webp",
+          "alt": "同一果實有多顆種子，來自子房內多個胚珠。"
+        },
+        "protectedWords": [
+          "被子植物",
+          "果實",
+          "受精"
+        ]
+      }
+    },
+    {
+      "id": "q-1528",
+      "sourceId": "src-more-097",
+      "subject": "Biology",
+      "title": "生物第36題｜由果蠅後代判斷顯性體色",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-14",
+      "dateLabel": "首次出題日期",
+      "addedAt": "2026-12-15",
+      "question": "已知果蠅的體色由一對等位基因（遺傳因子）所控制，遺傳因子有顯性 G 和隱性 g 兩種，而體色表現有黑身、灰身兩種，如圖（廿九）所示。小摩利用兩隻不同體色的果蠅進行有性生殖產生子代，已知實驗過程沒有突變發生。關於此實驗結果的解讀判斷，下列何者較為合理？\n(A) 兩隻黑身果蠅交配後產下的後代都是黑身，代表黑身是顯性\n(B) 兩隻灰身果蠅交配後產下的後代都是灰身，代表灰身是隱性\n(C) 兩隻灰身果蠅交配後產下的後代出現黑身，代表灰身是顯性\n(D) 黑身和灰身果蠅交配產下的後代有 51 隻黑身、49 隻灰身，代表黑身是顯性",
+      "correctOption": "C",
+      "answer": "(C) 兩隻灰身果蠅交配後產下的後代出現黑身，代表灰身是顯性",
+      "explanation": "在不發生突變且符合題設的單基因完全顯性模型中，若兩隻灰身親代生出黑身，黑身子代必須從親代各得到一個沒有在灰身表現出來的等位基因。因此灰身為顯性，灰身親代可為 Gg，黑身子代為 gg。Gg × Gg 的子代基因型機率為 1 GG：2 Gg：1 gg。\n\n(A)、(B) 的子代都與親代同色，純合顯性或純合隱性都可能產生這種結果；(D) 約 1：1 可由雜合顯性 × 純合隱性的交配得到，光看比例無法確定顯性體色。題幹說實驗使用不同體色，(C) 卻描述兩隻灰身；依原卷單選，(C) 是四個選項中唯一合理的遺傳判讀，視為另一組假設交配。",
+      "trap": "選項是在比較不同假設交配。親代同色、子代出現另一色，才有足夠線索判斷顯隱性。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已實開來源原卷與題目裁圖，核對完整題幹、選項、必要材料及紅筆訂正。日期取臺灣時間首次提問。冊次與課次未確認。",
+      "sourceLabel": "原卷第36題",
+      "studentAnswer": "原作答 (A)；原卷紅筆 (C)。",
+      "status": "todo",
+      "starred": false,
+      "tags": [
+        "孟德爾遺傳",
+        "顯性與隱性",
+        "果蠅"
+      ],
+      "images": [
+        "assets/originals/q-1528-original-fcaf741fba19.png"
+      ],
+      "questionFigures": [
+        {
+          "src": "assets/originals/q-1528-figure-41f6732e76b5.png",
+          "alt": "黑身與灰身的原圖標籤。原卷照片中，兩種果蠅外觀的位置被遮住。",
+          "caption": "黑身與灰身的原圖標籤。原卷照片中，兩種果蠅外觀的位置被遮住。"
+        }
+      ],
+      "explanationFigures": [],
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "diagram": "",
+      "notes": "",
+      "originalQuestionNumber": "36",
+      "teachingComic": {
+        "title": "生物第36題｜由果蠅後代判斷顯性體色",
+        "art": "assets/comics/q-1528-art-46cae674b2-web.webp",
+        "panels": [
+          {
+            "heading": "體色是表型",
+            "text": "黑身與灰身是看得到的性狀，題目未先指定顯性體色。",
+            "alt": "黑身與灰身是看得到的性狀，題目未先指定顯性體色。",
+            "image": "assets/comics/q-1528-art-46cae674b2-web.webp"
+          },
+          {
+            "heading": "看同色親代的異色子代",
+            "text": "灰身親代皆未表現黑身，但可各帶一個黑身等位基因。",
+            "alt": "灰身親代皆未表現黑身，但可各帶一個黑身等位基因。",
+            "image": "assets/comics/q-1528-panel-2-art-bec4f95555-web.webp"
+          },
+          {
+            "heading": "灰身也能帶有 g",
+            "text": "Gg 因 G 表現灰身；黑身需要子代同時得到兩個 g。",
+            "alt": "Gg 因 G 表現灰身；黑身需要子代同時得到兩個 g。",
+            "image": "assets/comics/q-1528-panel-3-art-0fac70aa6f-web.webp"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 兩隻灰身果蠅交配後產下的後代出現黑身，代表灰身是顯性",
+          "points": [
+            "兩隻灰身產生黑身子代，顯示灰身為顯性。",
+            "約 1：1 只說明可能是雜合顯性和隱性的交配。"
+          ],
+          "image": "assets/comics/q-1528-panel-4-art-1eea7252b2-web.webp",
+          "alt": "Gg × Gg 可出現灰身與黑身，機率為 3：1；單次實驗的數量不必剛好等於此比例。"
+        },
+        "protectedWords": [
+          "孟德爾遺傳",
+          "顯性與隱性",
+          "果蠅"
+        ]
+      }
+    },
+    {
+      "id": "q-1529",
+      "sourceId": "src-more-097",
+      "subject": "Physics-Chemistry",
+      "title": "理化第38題｜胃酸與碳酸鈣的反應",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-14",
+      "dateLabel": "首次出題日期",
+      "addedAt": "2026-12-15",
+      "question": "營養師表示：「市售鈣片成分有分以下種類：碳酸鈣、檸檬酸鈣、磷酸鈣、乳酸鈣，其中含碳酸鈣成分的鈣片最好隨餐服用，或是餐後 30 分鐘內服用，因為餐後胃液分泌增加，有利於碳酸鈣鈣片的分解與吸收。」小萍與小智對營養師的建議提出以下看法：\n小萍：胃液應該是酸性的，所以胃液的 [H⁺]＞[OH⁻]，且 pH＜7。\n小智：碳酸鈣鈣片與胃液作用，應該會產生二氧化碳氣體。\n下列對於兩人看法的敘述何者正確？\n(A) 兩人皆正確\n(B) 兩人皆不正確\n(C) 只有小萍正確\n(D) 只有小智正確",
+      "correctOption": "A",
+      "answer": "(A) 兩人皆正確",
+      "explanation": "小萍比較的是酸性溶液中兩種離子的濃度。依國中題目採用的常溫判準，胃液呈酸性，H⁺ 濃度高於 OH⁻，pH 小於 7。小智辨認出碳酸鈣和酸反應會放出 CO₂，淨離子式為 CaCO₃＋2H⁺ → Ca²⁺＋H₂O＋CO₂↑。兩個判斷均成立，選 (A)，其餘三項至少漏掉一人。\n\n引文用於提供化學情境，作答依酸性與碳酸鹽的反應判斷。",
+      "trap": "不是所有鈣鹽遇酸都會冒出二氧化碳。本題的成分是碳酸鈣。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已實開來源原卷與題目裁圖，核對完整題幹、選項、必要材料及紅筆訂正。日期取臺灣時間首次提問。冊次與課次未確認。",
+      "sourceLabel": "原卷第38題",
+      "studentAnswer": "原作答 (C)；原卷紅筆 (A)。",
+      "status": "todo",
+      "starred": false,
+      "tags": [
+        "酸鹼",
+        "碳酸鹽",
+        "氣體生成"
+      ],
+      "images": [
+        "assets/originals/q-1529-original-472bd9babc13.png"
+      ],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "diagram": "",
+      "notes": "",
+      "originalQuestionNumber": "38",
+      "teachingComic": {
+        "title": "理化第38題｜胃酸與碳酸鈣的反應",
+        "art": "assets/comics/q-1529-art-d17ad06dec.svg",
+        "panels": [
+          {
+            "heading": "胃液呈酸性",
+            "text": "先辨認題目使用胃酸作為反應物。",
+            "alt": "先辨認題目使用胃酸作為反應物。",
+            "image": "assets/comics/q-1529-art-d17ad06dec.svg"
+          },
+          {
+            "heading": "比較離子與 pH",
+            "text": "酸性溶液的 H⁺ 多於 OH⁻，常溫 pH 小於 7。",
+            "alt": "酸性溶液的 H⁺ 多於 OH⁻，常溫 pH 小於 7。",
+            "image": "assets/comics/q-1529-panel-2-art-bf801e7092.svg"
+          },
+          {
+            "heading": "觀察氣泡",
+            "text": "碳酸鈣遇酸會放出 CO₂。",
+            "alt": "碳酸鈣遇酸會放出 CO₂。",
+            "image": "assets/comics/q-1529-panel-3-art-943026adbd.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 兩人皆正確",
+          "points": [
+            "酸性：H⁺ 較多，pH＜7。",
+            "CaCO₃ 遇酸放出 CO₂。"
+          ],
+          "image": "assets/comics/q-1529-panel-4-art-82bc6fe280.svg",
+          "alt": "酸鹼判斷與氣體判斷可以各自驗證，兩人的說法都成立。"
+        },
+        "protectedWords": [
+          "酸鹼",
+          "碳酸鹽",
+          "氣體生成"
+        ]
+      }
+    },
+    {
+      "id": "q-1530",
+      "sourceId": "src-more-097",
+      "subject": "Physics-Chemistry",
+      "title": "理化第46題｜水與酒精中的浮力比較",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-14",
+      "dateLabel": "首次出題日期",
+      "addedAt": "2026-12-15",
+      "question": "已知 A 物體的質量為 50 g，放入盛裝 40 mL 水的燒杯中會沉入水裡，若將 B 物體放入相同條件的盛水燒杯中則會浮起，兩者置於天平上維持平衡狀態，如圖（卅）所示。今改將 A、B 兩物體分別放入盛裝 50 mL 酒精的燒杯中皆會沉入酒精裡，兩者置於天平上仍維持平衡狀態，如圖（卅一）所示。已知酒精密度為 0.8 g/cm³，根據上述實驗結果進行推論，下列何者正確？\n(A) 在水中的浮力：A＜B，在酒精中的浮力：A＜B\n(B) 在水中的浮力：A＜B，在酒精中的浮力：A＝B\n(C) 在水中的浮力：A＞B，在酒精中的浮力：A＜B\n(D) 在水中的浮力：A＝B，在酒精中的浮力：A＝B",
+      "correctOption": "A",
+      "answer": "(A) 在水中的浮力：A＜B，在酒精中的浮力：A＜B",
+      "explanation": "比較整個燒杯系統。相同的杯與液量加上物體後仍平衡，且液體沒有溢出，表示 A、B 質量相同。A 在水中沉底，浮力小於物重，並由杯底支持剩餘重量；B 漂浮，浮力等於物重，因此水中 A 的浮力小於 B。\n\n在水中 A 下沉、B 漂浮，表示 A 的平均密度大於水，B 的平均密度小於水。等質量下 A 的體積比 B 小。兩者在同一種酒精中都完全沒入，排開體積等於各自的體積，浮力＝液體密度×重力加速度×排開體積，因此 A 的浮力仍小於 B。(B)、(D) 把酒精中的浮力想成相等，(C) 把水中的大小顛倒。",
+      "trap": "天平比較整組重量。物體的浮力要看漂浮時的平衡條件或實際排液量。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已實開來源原卷與題目裁圖，核對完整題幹、選項、必要材料及紅筆訂正。日期取臺灣時間首次提問。冊次與課次未確認。",
+      "sourceLabel": "原卷第46題",
+      "studentAnswer": "原作答 (C)；原卷紅筆 (A)。",
+      "status": "todo",
+      "starred": false,
+      "tags": [
+        "浮力",
+        "天平",
+        "密度"
+      ],
+      "images": [
+        "assets/originals/q-1530-original-b7a1ecfc8737.png"
+      ],
+      "questionFigures": [
+        {
+          "src": "assets/originals/q-1530-figure-78631519c567.png",
+          "alt": "水與酒精的兩組天平原圖，顯示物體沉浮與放置方式。",
+          "caption": "水與酒精的兩組天平原圖，顯示物體沉浮與放置方式。"
+        }
+      ],
+      "explanationFigures": [],
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "diagram": "",
+      "notes": "",
+      "originalQuestionNumber": "46",
+      "teachingComic": {
+        "title": "理化第46題｜水與酒精中的浮力比較",
+        "art": "assets/comics/q-1530-art-d7deb9eab1.svg",
+        "panels": [
+          {
+            "heading": "天平比整組重量",
+            "text": "相同杯與液量，總重量平衡推出物體等質量。",
+            "alt": "相同杯與液量，總重量平衡推出物體等質量。",
+            "image": "assets/comics/q-1530-art-d7deb9eab1.svg"
+          },
+          {
+            "heading": "水中看支持力",
+            "text": "A 沉底，B 漂浮；只有 B 的浮力等於整個物重。",
+            "alt": "A 沉底，B 漂浮；只有 B 的浮力等於整個物重。",
+            "image": "assets/comics/q-1530-panel-2-art-7902519a01.svg"
+          },
+          {
+            "heading": "從密度推體積",
+            "text": "A 比水密，B 比水疏；質量相等時 A 體積較小。",
+            "alt": "A 比水密，B 比水疏；質量相等時 A 體積較小。",
+            "image": "assets/comics/q-1530-panel-3-art-87b6ba359e.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 在水中的浮力：A＜B，在酒精中的浮力：A＜B",
+          "points": [
+            "水中 A＜B。",
+            "酒精中 A＜B。"
+          ],
+          "image": "assets/comics/q-1530-panel-4-art-f23c001682.svg",
+          "alt": "液體相同時，排液量較小的 A 浮力仍較小。"
+        },
+        "protectedWords": [
+          "浮力",
+          "天平",
+          "密度"
+        ]
+      }
+    },
+    {
+      "id": "q-1531",
+      "sourceId": "src-more-098",
+      "subject": "Geography",
+      "title": "地理第3題｜協和電廠與第四天然氣接收站位置",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-14",
+      "dateLabel": "首次出題日期",
+      "addedAt": "2026-12-15",
+      "question": "為符合國際減碳的趨勢，政府積極推動能源轉型政策，大幅增加天然氣發電來取代高排放碳的燃煤發電。台電計畫將原定除役的協和電廠，更新改建為燃氣發電，在沿海進行填海造陸來設置第四天然氣接收站，也就是俗稱的「四接」。然而相關環保團體卻擔心該工程將破壞其岩岸的生態環境、鄰近港口大量商船進出的安全性。上述地點最可能位於圖（三）中何處？\n(A) 甲\n(B) 乙\n(C) 丙\n(D) 丁",
+      "correctOption": "D",
+      "answer": "(D) 丁",
+      "explanation": "先用地名定位。協和電廠在基隆，計畫中的第四天然氣接收站與基隆港口及北海岸岩岸環境有關。再看圖（三）：丁位於臺灣北端一帶，符合基隆所在位置；甲、乙在西部沿海，丙在南端，均不符合。\n\n答題可先圈「協和電廠」和「四接」，定位到基隆後再讀原圖代號。題目描述的是計畫內容，選答只需確認位置。",
+      "trap": "天然氣接收站不只一座。本題的定位線索是協和電廠和四接。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已實開來源原卷與題目裁圖，核對完整題幹、選項、必要材料及紅筆訂正。日期取臺灣時間首次提問。冊次與課次未確認。",
+      "sourceLabel": "原卷第3題",
+      "studentAnswer": "原作答 (B)；原卷紅筆 (D)。",
+      "status": "todo",
+      "starred": false,
+      "tags": [
+        "基隆",
+        "臺灣地圖",
+        "能源"
+      ],
+      "images": [
+        "assets/originals/q-1531-original-6ba074588afd.png"
+      ],
+      "questionFigures": [
+        {
+          "src": "assets/originals/q-1531-figure-82e763c82b14.png",
+          "alt": "圖（三）：臺灣外形及甲、乙、丙、丁的位置。",
+          "caption": "圖（三）：臺灣外形及甲、乙、丙、丁的位置。"
+        }
+      ],
+      "explanationFigures": [],
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "diagram": "",
+      "notes": "",
+      "originalQuestionNumber": "3",
+      "teachingComic": {
+        "title": "地理第3題｜協和電廠與第四天然氣接收站位置",
+        "art": "assets/comics/q-1531-art-a16c722fd6.svg",
+        "panels": [
+          {
+            "heading": "先讀設施線索",
+            "text": "協和電廠、第四天然氣接收站、岩岸、港區。",
+            "alt": "協和電廠、第四天然氣接收站、岩岸、港區。",
+            "image": "assets/comics/q-1531-art-a16c722fd6.svg"
+          },
+          {
+            "heading": "從港口定位",
+            "text": "基隆港在臺灣北部，與北海岸及商船進出相符。",
+            "alt": "基隆港在臺灣北部，與北海岸及商船進出相符。",
+            "image": "assets/comics/q-1531-panel-2-art-7f78fe8a71.svg"
+          },
+          {
+            "heading": "在原圖排除三處",
+            "text": "原卷甲、乙、丙都不在臺灣北端。",
+            "alt": "原卷甲、乙、丙都不在臺灣北端。",
+            "image": "assets/comics/q-1531-panel-3-art-4fbb0c60b3.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 丁",
+          "points": [
+            "協和電廠位於基隆。",
+            "對應原卷圖（三）的丁。"
+          ],
+          "image": "assets/comics/q-1531-panel-4-art-f576e4da95.svg",
+          "alt": "把基隆位置對回圖（三），選 (D) 丁。"
+        },
+        "protectedWords": [
+          "基隆",
+          "臺灣地圖",
+          "能源"
+        ]
+      }
+    },
+    {
+      "id": "q-1532",
+      "sourceId": "src-more-098",
+      "subject": "History",
+      "title": "歷史第7題｜四六事件與戰後臺灣人權",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-14",
+      "dateLabel": "首次出題日期",
+      "addedAt": "2026-12-15",
+      "question": "1949 年 4 月 6 日，臺北市爆發「四六事件」，事件起因是兩位騎自行車的師大學生和警察起了衝突，後續引發臺大、師大學生聚集抗議等一連串事件，最後警察衝進臺大、師大校園抓人，前後被抓了一百多個學生。時任臺大校長傅斯年找當局交涉，要求逮捕臺大師生必須經過校長批准。他說：「若有學生流血，我要跟你拚命！」但最終仍有七人被槍斃。根據上述內容，下列哪一項最能反映「四六事件」在臺灣歷史上的意義？\n(A) 政府依《憲法》保障人民自由\n(B) 二二八事件後警察清鄉的過程\n(C) 為了防止共產擴張而侵害人權\n(D) 學生運動成功促成政府民主化",
+      "correctOption": "C",
+      "answer": "(C) 為了防止共產擴張而侵害人權",
+      "explanation": "題文說明學生由抗議遭到校園逮捕。結合國共內戰後期及政府防範共產勢力的政治背景，四六事件是戰後戒嚴前後威權整肅與校園白色恐怖的重要例子，(C) 最符合。政府的大規模逮捕不能說明自由受到保障，排除 (A)；(B) 指向 1947 年二二八後的清鄉，與 1949 年這次校園事件不同；題文也未顯示學生運動使政府轉向民主，排除 (D)。\n\n原卷保留死亡人數的敘述。閱讀史料時要區分四月六日的校園逮捕與後續審判或相關政治案件；判斷 (C) 不依賴死刑人數。",
+      "trap": "以事件及年代分辨二二八事件、四六事件，並把政府手段和人民權利放在一起看。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已實開來源原卷與題目裁圖，核對完整題幹、選項、必要材料及紅筆訂正。日期取臺灣時間首次提問。冊次與課次未確認。",
+      "sourceLabel": "原卷第7題",
+      "studentAnswer": "原作答 (D)；原卷紅筆 (C)。",
+      "status": "todo",
+      "starred": false,
+      "tags": [
+        "白色恐怖",
+        "四六事件",
+        "人權"
+      ],
+      "images": [
+        "assets/originals/q-1532-original-6f5d0b5d5b82.png"
+      ],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "diagram": "",
+      "notes": "",
+      "originalQuestionNumber": "7",
+      "teachingComic": {
+        "title": "歷史第7題｜四六事件與戰後臺灣人權",
+        "art": "assets/comics/q-1532-art-5398f72abb.svg",
+        "panels": [
+          {
+            "heading": "定位到 1949 年",
+            "text": "題文開頭給日期和臺大、師大，先確定是哪一次歷史事件。",
+            "alt": "題文開頭給日期和臺大、師大，先確定是哪一次歷史事件。",
+            "image": "assets/comics/q-1532-art-5398f72abb.svg"
+          },
+          {
+            "heading": "依次讀取行動",
+            "text": "自行車衝突、學生抗議、軍警進校逮捕，須分開讀成不同階段。",
+            "alt": "自行車衝突、學生抗議、軍警進校逮捕，須分開讀成不同階段。",
+            "image": "assets/comics/q-1532-panel-2-art-3a958aeac2.svg"
+          },
+          {
+            "heading": "連結政治背景",
+            "text": "國共內戰後期及反共整肅，讓抗議轉為國家強制處置。",
+            "alt": "國共內戰後期及反共整肅，讓抗議轉為國家強制處置。",
+            "image": "assets/comics/q-1532-panel-3-art-127135fd6f.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 為了防止共產擴張而侵害人權",
+          "points": [
+            "1949 年發生於臺北的校園事件。",
+            "反共整肅與人權受侵害是本題對應的意義。"
+          ],
+          "image": "assets/comics/q-1532-panel-4-art-acd1621f1f.svg",
+          "alt": "根據逮捕和校園自由受限的證據，選侵害人權。"
+        },
+        "protectedWords": [
+          "白色恐怖",
+          "四六事件",
+          "人權"
+        ]
+      }
+    },
+    {
+      "id": "q-1533",
+      "sourceId": "src-more-098",
+      "subject": "Physics-Chemistry",
+      "title": "理化第16題｜鹽類解離式的係數和電荷",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-14",
+      "dateLabel": "首次出題日期",
+      "addedAt": "2026-12-15",
+      "question": "天天將四種常見鹽類各取 1 莫耳，已知皆可溶於水中且完全解離，他寫下甲、乙、丙、丁水溶液的解離反應式：\n甲：NaCl → Na⁺＋Cl⁻\n乙：CaCl₂ → Ca²⁺＋Cl²⁻\n丙：AlCl₃ → Al³⁺＋3Cl⁻\n丁：K₂SO₄ → K₂⁺＋SO₄²⁻\n關於甲、乙、丙、丁水溶液的敘述，下列何者正確？\n(A) 甲的反應式正確，產生的總離子數最多\n(B) 乙的反應式錯誤，應該為 CaCl₂ → Ca²⁺＋2Cl⁻\n(C) 丙的反應式正確，導電性最弱\n(D) 丁的反應式正確，與乙產生的總離子數相等",
+      "correctOption": "B",
+      "answer": "(B) 乙的反應式錯誤，應該為 CaCl₂ → Ca²⁺＋2Cl⁻",
+      "explanation": "乙每個化學式單位含一個 Ca 和兩個 Cl，故解離為一個 Ca²⁺ 和兩個 Cl⁻；右側總電荷為＋2−2＝0，(B) 正確。原卷中的 Cl²⁻ 是題目給出的錯寫，表示一個氯粒子帶兩個負電，與兩個各帶一個負電的 Cl⁻ 不同。\n\n(A) NaCl 正確，每莫耳共形成 2 莫耳離子，丙則形成 4 莫耳。(C) AlCl₃ 的式子正確，但題目未給溶液濃度等條件，不能逕說導電性最弱。(D) 正式寫法為 K₂SO₄ → 2K⁺＋SO₄²⁻；改正後與乙同為 3 莫耳離子，但原列反應式錯誤。",
+      "trap": "係數表示有幾個粒子，右上角的上標表示每個粒子的電荷。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已實開來源原卷與題目裁圖，核對完整題幹、選項、必要材料及紅筆訂正。日期取臺灣時間首次提問。冊次與課次未確認。",
+      "sourceLabel": "原卷第16題",
+      "studentAnswer": "原作答 (D)；原卷紅筆 (B)。",
+      "status": "todo",
+      "starred": false,
+      "tags": [
+        "電解質",
+        "離子",
+        "電荷守恆"
+      ],
+      "images": [
+        "assets/originals/q-1533-original-82dfcf2ce5c6.png"
+      ],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "diagram": "",
+      "notes": "",
+      "originalQuestionNumber": "16",
+      "teachingComic": {
+        "title": "理化第16題｜鹽類解離式的係數和電荷",
+        "art": "assets/comics/q-1533-art-987b30a113.svg",
+        "panels": [
+          {
+            "heading": "分清下標",
+            "text": "CaCl₂ 的下標 2 給出兩個氯原子的比例。",
+            "alt": "CaCl₂ 的下標 2 給出兩個氯原子的比例。",
+            "image": "assets/comics/q-1533-art-987b30a113.svg"
+          },
+          {
+            "heading": "畫出解離的三個離子",
+            "text": "一個 Ca²⁺ 和兩個分開的 Cl⁻。",
+            "alt": "一個 Ca²⁺ 和兩個分開的 Cl⁻。",
+            "image": "assets/comics/q-1533-panel-2-art-f2711c687a.svg"
+          },
+          {
+            "heading": "核對電荷與原子數",
+            "text": "鈣帶 +2，兩個氯各帶 −1，左右總電荷一致。",
+            "alt": "鈣帶 +2，兩個氯各帶 −1，左右總電荷一致。",
+            "image": "assets/comics/q-1533-panel-3-art-bc33f3744b.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 乙的反應式錯誤，應該為 CaCl₂ → Ca²⁺＋2Cl⁻",
+          "points": [
+            "CaCl₂ → Ca²⁺＋2Cl⁻。",
+            "硫酸根在本題作為 SO₄²⁻ 整體解離。"
+          ],
+          "image": "assets/comics/q-1533-panel-4-art-0d597b6627.svg",
+          "alt": "正確配平後甲 2、乙 3、丙 4、丁 3；乙的改正式就是 B。"
+        },
+        "protectedWords": [
+          "電解質",
+          "離子",
+          "電荷守恆"
+        ]
+      }
+    },
+    {
+      "id": "q-1534",
+      "sourceId": "src-more-098",
+      "subject": "Physics-Chemistry",
+      "title": "理化第40題｜用溶解、遇酸與加熱區分四種白粉",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-14",
+      "dateLabel": "首次出題日期",
+      "addedAt": "2026-12-15",
+      "question": "今有四種白色粉末藥品，分別是硫酸鈣、碳酸鈣、碳酸氫鈉、碳酸鈉，任意標示為甲、乙、丙、丁（未按順序），各取少許粉末進行下列三個實驗：\n(1) 將粉末加少許水溶解，發現甲、丁不太能溶解，而乙、丙能夠溶解。\n(2) 在粉末上分別滴加稀鹽酸，甲、乙、丙會產生氣泡。\n(3) 將粉末裝在試管中加熱，甲、丙會分解產生氣體，並使澄清石灰水變混濁。\n則依據實驗結果，判斷甲、乙、丙、丁所含的成分，下列何者正確？\n(A) 甲：硫酸鈣，乙：碳酸鈉\n(B) 乙：碳酸鈉，丙：碳酸氫鈉\n(C) 丙：碳酸鈉，丁：硫酸鈣\n(D) 甲：碳酸鈣，丁：碳酸鈉",
+      "correctOption": "B",
+      "answer": "(B) 乙：碳酸鈉，丙：碳酸氫鈉",
+      "explanation": "先用水分組：甲、丁是較難溶的兩種鈣鹽，乙、丙是能溶的兩種鈉鹽。甲加酸冒泡而丁不冒泡，所以甲是碳酸鈣，丁是硫酸鈣。乙、丙加酸都冒泡，只靠稀鹽酸無法區分。\n\n乙、丙中只有丙加熱會放出使石灰水變混濁的二氧化碳；碳酸氫鈉受熱分解，碳酸鈉在本題條件下較穩定。因此丙是碳酸氫鈉、乙是碳酸鈉，選 (B)。原卷也列出甲受熱放 CO₂；碳酸鈣需強熱才明顯分解，勿推成任何程度加熱均會冒泡。",
+      "trap": "先用溶解性把候選縮成兩組，再挑能分辨各組的實驗。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已實開來源原卷與題目裁圖，核對完整題幹、選項、必要材料及紅筆訂正。日期取臺灣時間首次提問。冊次與課次未確認。",
+      "sourceLabel": "原卷第40題",
+      "studentAnswer": "原作答 (C)；原卷紅筆 (B)。",
+      "status": "todo",
+      "starred": false,
+      "tags": [
+        "鹽類",
+        "溶解性",
+        "熱分解"
+      ],
+      "images": [
+        "assets/originals/q-1534-original-76044b2ae8e1.png"
+      ],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "diagram": "",
+      "notes": "",
+      "originalQuestionNumber": "40",
+      "teachingComic": {
+        "title": "理化第40題｜用溶解、遇酸與加熱區分四種白粉",
+        "art": "assets/comics/q-1534-art-29185f04bd.svg",
+        "panels": [
+          {
+            "heading": "先看水溶性",
+            "text": "甲、丁較難溶，乙、丙可溶；先分成鈣鹽與鈉鹽兩組。",
+            "alt": "甲、丁較難溶，乙、丙可溶；先分成鈣鹽與鈉鹽兩組。",
+            "image": "assets/comics/q-1534-art-29185f04bd.svg"
+          },
+          {
+            "heading": "用加酸分辨鈣鹽",
+            "text": "甲冒氣泡為碳酸鈣，丁是硫酸鈣。",
+            "alt": "甲冒氣泡為碳酸鈣，丁是硫酸鈣。",
+            "image": "assets/comics/q-1534-panel-2-art-cd40707fac.svg"
+          },
+          {
+            "heading": "用加熱分辨鈉鹽",
+            "text": "乙、丙遇酸都冒泡；只有丙加熱能放出讓石灰水混濁的氣體。",
+            "alt": "乙、丙遇酸都冒泡；只有丙加熱能放出讓石灰水混濁的氣體。",
+            "image": "assets/comics/q-1534-panel-3-art-f117e9d7fe.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 乙：碳酸鈉，丙：碳酸氫鈉",
+          "points": [
+            "乙為 Na₂CO₃，丙為 NaHCO₃。",
+            "其餘為甲 CaCO₃、丁 CaSO₄。"
+          ],
+          "image": "assets/comics/q-1534-panel-4-art-221ccd0947.svg",
+          "alt": "甲碳酸鈣，乙碳酸鈉，丙碳酸氫鈉，丁硫酸鈣。"
+        },
+        "protectedWords": [
+          "鹽類",
+          "溶解性",
+          "熱分解"
+        ]
+      }
     }
   ],
-  "dataUpdatedAt": "2026-12-12T04:59:57+00:00"
+  "dataUpdatedAt": "2026-12-15T15:22:55+00:00"
 }

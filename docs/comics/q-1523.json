@@ -1,0 +1,49 @@
+{
+  "id": "q-1523",
+  "title": "數學第20題｜等腰三角形與中垂線",
+  "art": "docs/imports/new-gpt-20261210-90/art/q-1523-panel-1.svg",
+  "panels": [
+    {
+      "heading": "先求頂角與半角",
+      "text": "BA＝BC，兩底角都是 75°，因此 B 是 30°；BP 把它分成兩個 15°。",
+      "alt": "BA＝BC，兩底角都是 75°，因此 B 是 30°；BP 把它分成兩個 15°。",
+      "image": "docs/imports/new-gpt-20261210-90/art/q-1523-panel-1.svg"
+    },
+    {
+      "heading": "用 SAS 證全等",
+      "text": "BA＝BC、BP 是共用邊，且夾角相等，所以 △PBA 與 △PBC 全等，得到 PA＝PC。",
+      "alt": "BA＝BC、BP 是共用邊，且夾角相等，所以 △PBA 與 △PBC 全等，得到 PA＝PC。",
+      "image": "docs/imports/new-gpt-20261210-90/art/q-1523-panel-2.svg"
+    },
+    {
+      "heading": "再用中垂線",
+      "text": "P 在 BC 的中垂線上，所以 PB＝PC。結合 PA＝PC，得 PA＝PB、∠PAB＝15°。",
+      "alt": "P 在 BC 的中垂線上，所以 PB＝PC。結合 PA＝PC，得 PA＝PB、∠PAB＝15°。",
+      "image": "docs/imports/new-gpt-20261210-90/art/q-1523-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "(A) △PBA 與 △PBC 全等，△PAC 是正三角形",
+    "points": [
+      "∠PAC＝75°−15°＝60°；又 PA＝PC，所以 △PAC 是正三角形。"
+    ],
+    "image": "docs/imports/new-gpt-20261210-90/art/q-1523-panel-4.svg",
+    "alt": "∠PAC＝75°−15°＝60°；又 PA＝PC，所以 △PAC 是正三角形。"
+  },
+  "nativeArt": "assets/comics/q-1523-art-f45c420b23.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-15T15:22:53.994571+00:00",
+  "validationFile": "docs/comics/q-1523-validation.json"
+}

@@ -11,7 +11,7 @@ import time
 import uuid
 from pathlib import Path
 from .comic_queue import SETTLED, next_entry
-from .comic_execution import assert_work_allowed
+from .comic_execution import active_new_source_questions, assert_work_allowed
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -151,32 +151,51 @@ def integration_has_pending_work(root, pipeline, configuration):
     return False
 
 
-def claim(root, lane):
+def claim(root, lane, qid=None):
+    """Prioritize the acquired new source without resuming paused legacy work."""
     with locked(root):
         pipeline = load(root/'docs/comics/pipeline.json')
+        source_questions = active_new_source_questions(root)
         existing = next((j for j in pipeline['jobs'] if j['lane'] == lane and j['state'] == 'claimed'), None)
         if existing:
+            if qid is not None and existing['id'] != qid:
+                return None
+            if source_questions is not None and existing['id'] not in source_questions:
+                return None
+            if qid is not None and source_questions is None:
+                return None
             try:
                 assert_work_allowed(root, existing['id'])
             except ValueError:
                 return None
+            if source_questions and not existing.get('explicitNewSourceClaim'):
+                existing['explicitNewSourceClaim'] = True
+                save(root/'docs/comics/pipeline.json', pipeline)
             return existing
         configuration = load(root/'monitor/parallel.json')
         lane_configuration = next((item for item in configuration.get('lanes', []) if item['lane'] == lane), {})
-        if lane_configuration.get('claimsPaused'):
+        if source_questions is not None:
+            if (not source_questions or not lane_configuration
+                    or (lane != 1 and lane_configuration.get('claimsPaused'))):
+                return None
+            if qid is not None:
+                source_questions &= {qid}
+        elif qid is not None:
             return None
-        if lane_configuration.get('role') == 'import':
+        elif lane_configuration.get('claimsPaused') or pipeline.get('claimsPaused'):
             return None
-        if lane_configuration.get('role') == 'integration' and (
+        if lane_configuration.get('role') in ('import', 'group_review'):
+            return None
+        if source_questions is None and lane_configuration.get('role') == 'integration' and (
                 lane != 1 or integration_has_pending_work(root, pipeline, configuration)):
-            return None
-        if pipeline.get('claimsPaused'):
             return None
         progress = load(root/'docs/comics/progress.json')
         reserved = {j['id'] for j in pipeline['jobs'] if j['state'] != 'integrated'}
         entries = progress['entries']
         priority = active_priority(root)
-        if priority:
+        if source_questions is not None:
+            entries = [e for e in entries if e['id'] in source_questions]
+        elif priority:
             allowed = set(priority.get('questionIds', []))
             assignments = priority.get('laneAssignments', {})
             if assignments:
@@ -193,6 +212,8 @@ def claim(root, lane):
             return None
         job = dict(id=candidate['id'], title=candidate['title'], subject=candidate['subject'], lane=lane,
                    state='claimed', startedAt=now())
+        if source_questions is not None:
+            job['explicitNewSourceClaim'] = True
         ensure_job_identity(job)
         pipeline['jobs'].append(job)
         save(root/'docs/comics/pipeline.json', pipeline)
@@ -221,6 +242,28 @@ def stage(root, qid, decision, reason, evidence):
         return job
 
 
+def validate_new_source_comic(root, qid):
+    """Require published art and evidence from the app and the reading page."""
+    validation = load(root/'docs/comics'/f'{qid}-validation.json')
+    expected_views = {(standalone, width) for standalone in (False, True) for width in (1440, 390)}
+    verified_views = set()
+    bank = load(root/'site/dist/data.json')
+    question = next(q for page in bank['questions'] for q in page.get('groupQuestions') or [page]
+                    if q['id'] == qid)
+    comic = question.get('teachingComic') or {}
+    images = [p.get('image') for p in comic.get('panels', [])] + [(comic.get('fourth') or {}).get('image')]
+    assert len(images) == 4 and len(set(images)) == 4 and all(
+        path and (root/'site/dist'/path).is_file() for path in images
+    ), '需要四張已掛載且可獨立載入的新圖。'
+    for result in validation['results']:
+        if (result.get('id') == qid and result.get('docOverflow') is False
+                and result.get('wrapErrors') == 0 and not result.get('overflow')
+                and all(image.get('loaded') and image.get('single') for image in result['artImages'])
+                and [image['src'] for image in result['artImages']] == images):
+            verified_views.add((result['standalone'], result['viewport']))
+    assert expected_views <= verified_views, '需要正式題目頁及單題頁的桌機與手機驗版。'
+
+
 def integrated(root, qid):
     """The single integration owner, after artifact review and formal QA."""
     assert_work_allowed(root, qid)
@@ -247,10 +290,13 @@ def integrated(root, qid):
                      integrationQueueSeconds=queue_seconds if queue_seconds >= 0 else None,
                      integrationQueueUTCLabelDifferenceSeconds=queue_seconds,
                      integrationQueueTimingReliable=False, **timing)
-        if job['decision'] == 'complete':
+        if job['decision'] == 'complete' or (
+                job.get('explicitNewSourceClaim') and job['decision'] == 'awaiting_confirmation'):
             spec_path = root/'docs/comics'/f'{qid}.json'
             spec = load(spec_path)
             assert spec.get('nativeArt') and (root/'docs/comics'/f'{qid}-validation.json').exists()
+            if job.get('explicitNewSourceClaim'):
+                validate_new_source_comic(root, qid)
             spec.update(visualChecked=True, checkedAt=finished, validationFile=f'docs/comics/{qid}-validation.json')
             save(spec_path, spec)
             entry.update(nativeArt=spec['nativeArt'], layoutVersion=spec['layoutVersion'],
@@ -278,7 +324,7 @@ def integrated(root, qid):
             return job
         save(root/'monitor/activity.json', {
             'title': f'分工製作與整合：已完成檢查{settled}／{len(progress["entries"])}題',
-            'detail': f'剛整合{qid}。新製圖文{counts["complete"]}題、無需新漫畫{counts["not_suitable"]}題；插畫製作與題庫整合持續，主代理保留回應與派工。',
+            'detail': f'剛整合{qid}。已結案圖文{counts["complete"]}題，待確認{counts["awaiting_confirmation"]}題。',
             'goalStatus': 'active', 'updatedAt': finished})
         return job
 
@@ -312,7 +358,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     if args.action == 'claim':
         assert args.lane
-        result = claim(ROOT, args.lane)
+        result = claim(ROOT, args.lane, qid=args.id)
     elif args.action == 'stage':
         assert args.id and args.decision and args.reason
         result = stage(ROOT, args.id, args.decision, args.reason, args.evidence)

@@ -45,8 +45,9 @@ def current_sources(root, source_rows, questions, entries, confirmations, paths,
                {q['id'] for q in questions if q.get('sourceId') == source_id}) & published
         # A re-shared source can cover canonical old questions as well as new
         # ones. Only its explicitly assigned new questions need new artwork.
-        if isinstance(item.get('questionIds'), list):
-            ids.intersection_update(item['questionIds'])
+        assigned = item.get('questionIds')
+        if isinstance(assigned, list):
+            ids.intersection_update(assigned)
         all_ids.update(ids)
         original_ids = {child['id'] for qid in ids
                         for child in (by_id[qid].get('groupQuestions') or [by_id[qid]])}
@@ -62,11 +63,17 @@ def current_sources(root, source_rows, questions, entries, confirmations, paths,
             state = 'awaiting_transcription'
             reason = ('對話與原圖已保存本機，待逐題整理。'
                       '取回圖文不代表已完成錄題或插畫。')
+        settled = bool(source.get('sourceCurationComplete')) or state in terminal
+        if settled and assigned:
+            if set(assigned) - ids or any(states.get(qid) != 'complete' for qid in original_ids):
+                settled = False
+                state = 'partial'
+                reason = '仍有指定原題未收入，或四格圖解尚未完成正式驗版與整合。'
         rows.append({'batch': batch, 'lane': item.get('lane'),
                      'order': item['suggestedOrder'], 'url': item['url'],
                      'title': next((r['title'] for r in reports if r.get('title')), source.get('title', item['key'])),
                      'state': state, 'reason': reason,
-                     'settled': bool(source.get('sourceCurationComplete')) or source.get('state') in terminal,
+                     'settled': settled,
                      'imagesAvailable': len(images), 'imagesExpected': expected or None,
                      'originalsExpected': item.get('expectedOriginalQuestions'),
                      'originalsPublished': len(original_ids),

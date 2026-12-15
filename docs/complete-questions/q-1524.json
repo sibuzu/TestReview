@@ -13,7 +13,7 @@
   "explanation": "丙為邊長 1 的正方形，面積為 1。依原圖將乙分成長方形與兩個直角等腰三角形：中間長方形面積為 √2，兩三角形面積各為 1/2，所以乙的面積為 √2＋1，乙：丙＝(√2＋1)：1，選 D。正八邊形甲的面積為 2(1＋√2)，亦可排除 A 與 B。",
   "trap": "",
   "verification": "原卷逐題核對",
-  "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話，插畫待製。",
+  "verificationNote": "已核對原卷題幹、全部選項及必要圖表；日期取首次對話。",
   "diagram": "",
   "notes": "",
   "status": "todo",
@@ -37,5 +37,37 @@
       "caption": "原卷附圖，保留原有筆跡。"
     }
   ],
-  "explanationFigures": []
+  "explanationFigures": [],
+  "teachingComic": {
+    "title": "數學第23題｜正八邊形拼磚面積比",
+    "art": "assets/comics/q-1524-art-0e7265c01e.svg",
+    "panels": [
+      {
+        "heading": "找正方形當單位",
+        "text": "丙是邊長 1 的正方形，所以面積為 1。",
+        "alt": "丙是邊長 1 的正方形，所以面積為 1。",
+        "image": "assets/comics/q-1524-art-0e7265c01e.svg"
+      },
+      {
+        "heading": "把乙拆成三塊",
+        "text": "沿圖中兩條平行分割線，乙可分為中間長方形及兩個直角等腰三角形。",
+        "alt": "沿圖中兩條平行分割線，乙可分為中間長方形及兩個直角等腰三角形。",
+        "image": "assets/comics/q-1524-panel-2-art-b7c07fa9f0.svg"
+      },
+      {
+        "heading": "算長方形和兩個半塊",
+        "text": "每個三角形的兩直角邊都是 1，面積各 1/2。長方形一邊是斜邊 √2，另一邊長 1。",
+        "alt": "每個三角形的兩直角邊都是 1，面積各 1/2。長方形一邊是斜邊 √2，另一邊長 1。",
+        "image": "assets/comics/q-1524-panel-3-art-be1cd31194.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(D) 乙的面積：丙的面積＝(√2＋1)：1",
+      "points": [
+        "乙的面積是 √2＋1，與丙相比為（√2＋1）：1。"
+      ],
+      "image": "assets/comics/q-1524-panel-4-art-711b00608e.svg",
+      "alt": "乙的面積是 √2＋1，與丙相比為（√2＋1）：1。"
+    }
+  }
 }

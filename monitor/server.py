@@ -293,10 +293,12 @@ def build_status(root=ROOT):
     if comics:
         waiting_ids = {e['id'] for e in entries if e['state']=='awaiting_confirmation'}
         pipeline_path = root/'docs/comics/pipeline.json'
+        jobs = []
         if pipeline_path.exists():
             paths.append(pipeline_path)
             published_comic_ids = {e['id'] for e in entries}
-            waiting_ids.update(j['id'] for j in read_json(pipeline_path).get('jobs', [])
+            jobs = read_json(pipeline_path).get('jobs', [])
+            waiting_ids.update(j['id'] for j in jobs
                                if j.get('state')=='blocked' and j.get('decision')=='awaiting_confirmation'
                                and j.get('id') in published_comic_ids)
         review_ids = {c.get('questionId') or c['id'] for c in confirmations}
@@ -304,6 +306,14 @@ def build_status(root=ROOT):
                            if c.get('kind')=='漫畫排版確認')
         # Count questions once, and stop asking after OK even while integration is pending.
         comics['awaitingConfirmation'] = len(waiting_ids & review_ids)
+        resolved_ids = {r.get('questionId') or r['id'] for r in requests.get('resolved', [])
+                        if r.get('state') == 'resolved'}
+        comics['confirmedAwaitingIntegration'] = len((waiting_ids & resolved_ids) - review_ids)
+        assigned_ids = {job['id'] for job in jobs if job['state'] in ('claimed', 'ready', 'blocked')}
+        comics['unassigned'] = [
+            {'id': e['id'], 'title': e['title']} for e in entries
+            if e['state'] == 'queued' and e['id'] not in assigned_ids
+        ]
     new_sources = current_sources(root, gemini['sources'], questions,
                                   comic_data.get('entries', []) if comics else [], confirmations, paths,
                                   source_catalog={'gpt': gpt['sources'], 'gemini': gemini['sources']})

@@ -87,6 +87,26 @@ class MonitorTest(unittest.TestCase):
     def test_current_new_sources_absent_without_assignment_plan(self):
         self.assertIsNone(server.build_status(self.root)['newSources'])
 
+    def test_explicit_source_stays_open_and_shows_queued_questions_without_a_claim(self):
+        self.write('docs/imports/new-source-plan-2026-10-29.json', {'sources': [
+            {'key': 'new1', 'batch': 'gpt', 'suggestedOrder': 1, 'url': 'https://example.com/1',
+             'questionIds': ['q-001']}]})
+        entries = [{'id': 'q-001', 'title': '新題', 'subject': 'Math',
+                    'date': '2026-12-15', 'state': 'queued'}]
+        self.write('docs/comics/progress.json', {'entries': entries})
+        status = server.build_status(self.root)
+        self.assertFalse(status['newSources']['sources'][0]['settled'])
+        self.assertEqual([q['id'] for q in status['comics']['unassigned']], ['q-001'])
+
+        self.write('docs/comics/pipeline.json', {'jobs': [{'id': 'q-001', 'state': 'claimed'}]})
+        status = server.build_status(self.root)
+        self.assertFalse(status['newSources']['complete'])
+        self.assertEqual(status['comics']['unassigned'], [])
+
+        entries[0]['state'] = 'complete'
+        self.write('docs/comics/progress.json', {'entries': entries})
+        self.assertTrue(server.build_status(self.root)['newSources']['complete'])
+
     def test_reshared_source_counts_only_assigned_new_questions_for_artwork(self):
         self.write('monitor/active-source-plan.json', {'path': 'docs/imports/reshare.json'})
         self.write('docs/imports/reshare.json', {'expectedOriginalQuestions': 1, 'sources': [

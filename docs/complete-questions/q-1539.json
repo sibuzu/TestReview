@@ -1,0 +1,75 @@
+{
+  "id": "q-1539",
+  "sourceId": "src-more-100",
+  "subject": "Biology",
+  "title": "生物第30題｜ABO 血型與性別聯合機率",
+  "originalQuestionNumber": "30",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-16",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-17",
+  "question": "若丙和血型為 O 型之男性結婚，生下血型為 A 型女兒的機率為何？\n\n(A) 100%\n(B) 75%\n(C) 50%\n(D) 25%",
+  "answer": "(D) 25%",
+  "explanation": "丙是 IᴬIᴮ，O 型男性為 ii。丙提供 Iᴬ 的機率是 1/2，父親固定提供 i，因而 A 型（Iᴬi）的機率為 1/2。依題目採用的獨立遺傳模型，父親的精子提供 X 或 Y 各 1/2；女兒須得到父方 X。兩個條件同時成立為 1/2×1/2＝1/4＝25%。",
+  "trap": "",
+  "verification": "原卷逐題核對",
+  "verificationNote": "逐題核對原卷、完整選項及必要圖文；日期取臺灣時間首次對話。",
+  "status": "todo",
+  "starred": false,
+  "notes": "",
+  "diagram": "",
+  "tags": [
+    "ABO 血型與性別聯合機率"
+  ],
+  "images": [
+    "assets/originals/gpt100-q-1539-original-21305d629962.jpg",
+    "assets/originals/gpt100-material-2-331-966edb6bc8b8.jpg"
+  ],
+  "sourceLabel": "原卷第30題",
+  "studentAnswer": "原作答 (C)，原卷訂正 (D)。",
+  "contentStatus": "完整原題",
+  "passage": "右圖為一家四口的 ABO 血型示意圖，圖中○表示男性；□表示女性。試回答第28～30題：",
+  "tables": [],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt100-gpt100-shared-fig-2-348-f0d88bcfeb1e.jpg",
+      "alt": "原卷家系圖。甲 A 型為方形，乙 B 型為圓形；丙 AB 型、丁血型未知，兩者均為方形。",
+      "caption": "原卷作答附圖，保留原有筆跡。"
+    }
+  ],
+  "explanationFigures": [],
+  "correctOption": "D",
+  "teachingComic": {
+    "title": "生物第30題｜ABO 血型與性別聯合機率",
+    "art": "assets/comics/q-1539-art-34ce623511-web.webp",
+    "panels": [
+      {
+        "heading": "列出親代的 ABO 基因",
+        "text": "AB 型的丙為 IᴬIᴮ，O 型男性為 ii。",
+        "alt": "AB 型的丙為 IᴬIᴮ，O 型男性為 ii。",
+        "image": "assets/comics/q-1539-art-34ce623511-web.webp"
+      },
+      {
+        "heading": "先看 A 型條件",
+        "text": "若卵提供 Iᴬ、精子提供 i，子代是 Iᴬi。這件事的機率為 1/2。",
+        "alt": "若卵提供 Iᴬ、精子提供 i，子代是 Iᴬi。這件事的機率為 1/2。",
+        "image": "assets/comics/q-1539-panel-2-art-fc12131dc2-web.webp"
+      },
+      {
+        "heading": "再看女兒條件",
+        "text": "父方精子提供 X 的機率為 1/2，與 ABO 的判斷分開。",
+        "alt": "父方精子提供 X 的機率為 1/2，與 ABO 的判斷分開。",
+        "image": "assets/comics/q-1539-panel-3-art-fd8d965841-web.webp"
+      }
+    ],
+    "fourth": {
+      "answer": "(D) 25%",
+      "points": [
+        "A 型及女兒兩條件同時成立為 1/2×1/2＝25%。色彩只作識別示意。"
+      ],
+      "image": "assets/comics/q-1539-panel-4-art-c832707660-web.webp",
+      "alt": "A 型及女兒兩條件同時成立為 1/2×1/2＝25%。色彩只作識別示意。"
+    }
+  }
+}

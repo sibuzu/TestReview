@@ -1,0 +1,74 @@
+{
+  "id": "q-1548",
+  "sourceId": "src-more-100",
+  "subject": "Math",
+  "title": "數學第7題｜正方體積木三視圖",
+  "originalQuestionNumber": "7",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-16",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-17",
+  "question": "小凱利用 17 個相同大小的正方體積木疊出如圖（二）的立體圖形，並將此圖形的三視圖繪製在每格為 1 平方公分的 3×3 方格紙上。已知此圖形前視圖、右視圖、上視圖的面積分別為 a、b、c 平方公分，則 a、b、c 三數的大小關係，何者正確？\n\n(A) a＝b＝c\n(B) a＝b＞c\n(C) b＞a＝c\n(D) b＞a＞c",
+  "answer": "(A) a＝b＝c",
+  "explanation": "從正面看，同一前後方向的積木只算一次；三欄的最高層可數為 3、3、2 層，面積 8。從右面看，各深度最高層可數為 2、3、3 層，面積也是 8。最上面看的是有無積木占地，3×3 的底面只有中間排靠右的一格空著，因此也是 8。圖中不能只數看得見的頂面；前、中、後三排由左至右的一種讀法為（1,2,2）、（1,3,0）、（3,3,2），總數 5＋4＋8＝17。",
+  "trap": "",
+  "verification": "原卷逐題核對",
+  "verificationNote": "逐題核對原卷、完整選項及必要圖文；日期取臺灣時間首次對話。",
+  "status": "todo",
+  "starred": false,
+  "notes": "",
+  "diagram": "",
+  "tags": [
+    "正方體積木三視圖"
+  ],
+  "images": [
+    "assets/originals/gpt100-q-1548-original-974057140e60.jpg"
+  ],
+  "sourceLabel": "原卷第7題",
+  "studentAnswer": "原作答 (B)，原卷訂正 (A)。",
+  "contentStatus": "完整原題",
+  "passage": "",
+  "tables": [],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt100-gpt100-shared-fig-11-648-3044abbb06a1.jpg",
+      "alt": "圖（二）17 個積木和前面方向箭頭。",
+      "caption": "原卷作答附圖，保留原有筆跡。"
+    }
+  ],
+  "explanationFigures": [],
+  "correctOption": "A",
+  "teachingComic": {
+    "title": "數學第7題｜正方體積木三視圖",
+    "art": "assets/comics/q-1548-art-43cb8e3235.svg",
+    "panels": [
+      {
+        "heading": "先看正面方向",
+        "text": "沿原卷箭頭看，三欄最高分別 3、3、2，合計 8 格。",
+        "alt": "沿原卷箭頭看，三欄最高分別 3、3、2，合計 8 格。",
+        "image": "assets/comics/q-1548-art-43cb8e3235.svg"
+      },
+      {
+        "heading": "從右面投影",
+        "text": "各排最高分別 2、3、3，在投影格中不重複計數。",
+        "alt": "各排最高分別 2、3、3，在投影格中不重複計數。",
+        "image": "assets/comics/q-1548-panel-2-art-1f003fbab3.svg"
+      },
+      {
+        "heading": "從上面數占地",
+        "text": "同一格只看是否有積木，空的是中間排靠右的一格。",
+        "alt": "同一格只看是否有積木，空的是中間排靠右的一格。",
+        "image": "assets/comics/q-1548-panel-3-art-19dd58f506.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(A) a＝b＝c",
+      "points": [
+        "共有 17 個積木，三視圖卻各占 8 格，因此 a＝b＝c。"
+      ],
+      "image": "assets/comics/q-1548-panel-4-art-6960468b17.svg",
+      "alt": "共有 17 個積木，三視圖卻各占 8 格，因此 a＝b＝c。"
+    }
+  }
+}

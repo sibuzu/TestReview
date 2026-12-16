@@ -1,0 +1,74 @@
+{
+  "id": "q-1551",
+  "sourceId": "src-more-100",
+  "subject": "Math",
+  "title": "數學第20題｜滿水位線與所需時間",
+  "originalQuestionNumber": "20",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-16",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-17",
+  "question": "如圖（十），小宇打開水龍頭以固定流速將一個空的大水池裝到滿水位線的位置，且圖（十一）表示水位與滿水位線的距離和所經時間的線型函數關係。若小宇在 10：00 時查看，發現水位離池底有 48 公分深，則何時恰可達到滿水位線？\n\n(A) 10：10\n(B) 10：12\n(C) 10：15\n(D) 10：20",
+  "answer": "(C) 10：15",
+  "explanation": "圖（十一）表示開始時距滿水位 120 公分，25 分鐘後距滿水位 0。10：00 水深是 48 公分，尚差 120−48＝72 公分。距離隨時間等速減少，剩餘時間為 25×72/120＝15 分鐘，故 10：15。以 48÷(120/25) 算出來的 10 分鐘是已注水時間。",
+  "trap": "",
+  "verification": "原卷逐題核對",
+  "verificationNote": "逐題核對原卷、完整選項及必要圖文；日期取臺灣時間首次對話。",
+  "status": "todo",
+  "starred": false,
+  "notes": "",
+  "diagram": "",
+  "tags": [
+    "滿水位線與所需時間"
+  ],
+  "images": [
+    "assets/originals/gpt100-q-1551-original-6ff9161fd1c8.jpg"
+  ],
+  "sourceLabel": "原卷第20題",
+  "studentAnswer": "原作答 (A)，原卷訂正 (C)。",
+  "contentStatus": "完整原題",
+  "passage": "",
+  "tables": [],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt100-gpt100-shared-fig-13-250-eec2e7bc01a6.jpg",
+      "alt": "圖（十）水池滿水位線，以及圖（十一）水位與滿水位線的距離—時間圖。",
+      "caption": "原卷作答附圖，保留原有筆跡。"
+    }
+  ],
+  "explanationFigures": [],
+  "correctOption": "C",
+  "teachingComic": {
+    "title": "數學第20題｜滿水位線與所需時間",
+    "art": "assets/comics/q-1551-art-2816a5cd7c.svg",
+    "panels": [
+      {
+        "heading": "分清深度與距滿水",
+        "text": "水池總深 120。10:00 水深 48，距滿水 72。",
+        "alt": "水池總深 120。10:00 水深 48，距滿水 72。",
+        "image": "assets/comics/q-1551-art-2816a5cd7c.svg"
+      },
+      {
+        "heading": "讀滿水圖線",
+        "text": "由距滿水 120 減到 0，一共 25 分鐘。",
+        "alt": "由距滿水 120 減到 0，一共 25 分鐘。",
+        "image": "assets/comics/q-1551-panel-2-art-3e8e5f829a.svg"
+      },
+      {
+        "heading": "用剩餘距離換算",
+        "text": "還差 72 是全深度的 72/120，剩 15 分鐘。",
+        "alt": "還差 72 是全深度的 72/120，剩 15 分鐘。",
+        "image": "assets/comics/q-1551-panel-3-art-3a71188319.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(C) 10：15",
+      "points": [
+        "10:00 再等 15 分鐘，恰好 10:15。"
+      ],
+      "image": "assets/comics/q-1551-panel-4-art-0fa36005e1.svg",
+      "alt": "10:00 再等 15 分鐘，恰好 10:15。"
+    }
+  }
+}

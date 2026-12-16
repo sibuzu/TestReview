@@ -1,0 +1,74 @@
+{
+  "id": "q-1550",
+  "sourceId": "src-more-100",
+  "subject": "Math",
+  "title": "數學第18題｜用全等與畢氏定理求 AD",
+  "originalQuestionNumber": "18",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-16",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-17",
+  "question": "如圖（九），已知△ABC≅△EDC，其中 A、B、C 的對應點依序為 E、D、C。若 DE＝3，BC＝6，CD∥AB，且∠E＝90°，則 AD 的長度為多少？\n\n(A) 6√2\n(B) 3√13\n(C) 3√7\n(D) 3√6",
+  "answer": "(C) 3√7",
+  "explanation": "全等的對應邊給 AB＝DE＝3、CD＝BC＝6，且∠A＝∠E＝90°。所以 AC²＝BC²−AB²＝36−9＝27。AB⊥AC，且 AB∥CD，因此 AC⊥CD，△ACD 在 C 處為直角。得 AD²＝AC²＋CD²＝27＋36＝63，AD＝3√7。",
+  "trap": "",
+  "verification": "原卷逐題核對",
+  "verificationNote": "逐題核對原卷、完整選項及必要圖文；日期取臺灣時間首次對話。",
+  "status": "todo",
+  "starred": false,
+  "notes": "",
+  "diagram": "",
+  "tags": [
+    "用全等與畢氏定理求 AD"
+  ],
+  "images": [
+    "assets/originals/gpt100-q-1550-original-4017c21eac47.jpg"
+  ],
+  "sourceLabel": "原卷第18題",
+  "studentAnswer": "原作答 (D)，原卷訂正 (C)。",
+  "contentStatus": "完整原題",
+  "passage": "",
+  "tables": [],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt100-gpt100-shared-fig-12-801-2a0bcf8422ac.jpg",
+      "alt": "圖（九）兩個全等直角三角形及線段 AD。",
+      "caption": "原卷作答附圖，保留原有筆跡。"
+    }
+  ],
+  "explanationFigures": [],
+  "correctOption": "C",
+  "teachingComic": {
+    "title": "數學第18題｜用全等與畢氏定理求 AD",
+    "art": "assets/comics/q-1550-art-a1e5156af4.svg",
+    "panels": [
+      {
+        "heading": "先對應全等邊",
+        "text": "△ABC≅△EDC，AB＝DE＝3，BC＝DC＝6。",
+        "alt": "△ABC≅△EDC，AB＝DE＝3，BC＝DC＝6。",
+        "image": "assets/comics/q-1550-art-a1e5156af4.svg"
+      },
+      {
+        "heading": "第一個直角三角形",
+        "text": "∠A 是直角，AC²＝6²−3²＝27。",
+        "alt": "∠A 是直角，AC²＝6²−3²＝27。",
+        "image": "assets/comics/q-1550-panel-2-art-356f8c02af.svg"
+      },
+      {
+        "heading": "判斷 C 的夾角",
+        "text": "AB∥CD 且 AB⊥AC，所以 AC⊥CD。",
+        "alt": "AB∥CD 且 AB⊥AC，所以 AC⊥CD。",
+        "image": "assets/comics/q-1550-panel-3-art-4ed40e73ce.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(C) 3√7",
+      "points": [
+        "AD²＝27＋36＝63，所以 AD＝3√7。"
+      ],
+      "image": "assets/comics/q-1550-panel-4-art-341a0df5f3.svg",
+      "alt": "AD²＝27＋36＝63，所以 AD＝3√7。"
+    }
+  }
+}

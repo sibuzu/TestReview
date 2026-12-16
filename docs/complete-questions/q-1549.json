@@ -1,0 +1,94 @@
+{
+  "id": "q-1549",
+  "sourceId": "src-more-100",
+  "subject": "Math",
+  "title": "數學第17題｜用代數消去丙丁包裝數",
+  "originalQuestionNumber": "17",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-16",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-17",
+  "question": "已知有跑車、警車、消防車和卡車四種玩具車，廠商任選三種車款做成甲、乙、丙、丁四種包裝盒出售，如表（一）所示。小亮先買了甲 6 盒、乙 8 盒，後來又買了丙和丁各若干盒，若小亮拆開所有他買的玩具車包裝盒，統計不同車款的數量，則下列敘述何者正確？\n\n(A) 卡車的數量比跑車少 2 臺\n(B) 卡車的數量比跑車多 4 臺\n(C) 警車與消防車的總數比跑車多 20 臺\n(D) 警車與消防車的總數比跑車多 22 臺",
+  "answer": "(D) 警車與消防車的總數比跑車多 22 臺",
+  "explanation": "設丙 x 盒、丁 y 盒。跑車＝6＋x＋y，卡車＝8＋x＋y，因此卡車比跑車多 2 臺，A、B 皆錯。警車＝14＋x，消防車＝14＋y。兩者合計減跑車＝28＋x＋y−(6＋x＋y)＝22，故選 D。x 和 y 不必相等；未知數在差值中各自抵消。",
+  "trap": "",
+  "verification": "原卷逐題核對",
+  "verificationNote": "逐題核對原卷、完整選項及必要圖文；日期取臺灣時間首次對話。",
+  "status": "todo",
+  "starred": false,
+  "notes": "",
+  "diagram": "",
+  "tags": [
+    "用代數消去丙丁包裝數"
+  ],
+  "images": [
+    "assets/originals/gpt100-q-1549-original-327008161df3.jpg"
+  ],
+  "sourceLabel": "原卷第17題",
+  "studentAnswer": "原作答 (C)，原卷訂正 (D)。",
+  "contentStatus": "完整原題",
+  "passage": "",
+  "tables": [
+    {
+      "caption": "表（一）",
+      "headers": [
+        "包裝盒代號",
+        "甲",
+        "乙",
+        "丙",
+        "丁"
+      ],
+      "rows": [
+        [
+          "內容物",
+          "跑車、警車、消防車",
+          "警車、消防車、卡車",
+          "跑車、警車、卡車",
+          "跑車、消防車、卡車"
+        ]
+      ]
+    }
+  ],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt100-gpt100-shared-fig-12-405-cb27bf76c7be.jpg",
+      "alt": "原卷表（一）。列出四款包裝盒及各自包含的三種車。",
+      "caption": "原卷作答附圖，保留原有筆跡。"
+    }
+  ],
+  "explanationFigures": [],
+  "correctOption": "D",
+  "teachingComic": {
+    "title": "數學第17題｜用代數消去丙丁包裝數",
+    "art": "assets/comics/q-1549-art-bd9fbddb07.svg",
+    "panels": [
+      {
+        "heading": "先分清盒子和車款",
+        "text": "甲乙是固定盒數，丙設 x 盒、丁設 y 盒。",
+        "alt": "甲乙是固定盒數，丙設 x 盒、丁設 y 盒。",
+        "image": "assets/comics/q-1549-art-bd9fbddb07.svg"
+      },
+      {
+        "heading": "比較卡車與跑車",
+        "text": "兩種車都含丙、丁各一份，所以比較 8 和 6 就好。",
+        "alt": "兩種車都含丙、丁各一份，所以比較 8 和 6 就好。",
+        "image": "assets/comics/q-1549-panel-2-art-4738f516de.svg"
+      },
+      {
+        "heading": "把兩種車合計",
+        "text": "警車 14＋x，消防車 14＋y；合起來是 28＋x＋y。",
+        "alt": "警車 14＋x，消防車 14＋y；合起來是 28＋x＋y。",
+        "image": "assets/comics/q-1549-panel-3-art-bfe3724e45.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(D) 警車與消防車的總數比跑車多 22 臺",
+      "points": [
+        "兩車合計減跑車，剩 28−6＝22，選 D。"
+      ],
+      "image": "assets/comics/q-1549-panel-4-art-da9d5b7c88.svg",
+      "alt": "兩車合計減跑車，剩 28−6＝22，選 D。"
+    }
+  }
+}

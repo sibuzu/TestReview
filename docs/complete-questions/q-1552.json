@@ -1,0 +1,68 @@
+{
+  "id": "q-1552",
+  "sourceId": "src-more-100",
+  "subject": "Math",
+  "title": "數學第21題｜根乘 3 後的新二次方程式",
+  "originalQuestionNumber": "21",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-16",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-17",
+  "question": "已知一元二次方程式 (x＋2)²＝5 的兩根為 m、n，且 m＞n。若 3m、3n 為方程式 (x−a)²＝b 的兩根，且 a、b 皆為整數，則下列敘述何者正確？\n\n(A) a＝6，b＝15\n(B) a＝6，b＝45\n(C) a＝−6，b＝15\n(D) a＝−6，b＝45",
+  "answer": "(D) a＝−6，b＝45",
+  "explanation": "原兩根為 −2±√5，中心是 −2，離中心的距離是 √5。兩根都乘 3 後，中心變 −6，兩側距離變 3√5。把兩側距離平方，得到 b＝(3√5)²＝45，新方程式為 (x＋6)²＝45，即 a＝−6。也可用新根的 1/3 代入原式：(x/3＋2)²＝5，乘 9 整理成同一式。",
+  "trap": "",
+  "verification": "原卷逐題核對",
+  "verificationNote": "逐題核對原卷、完整選項及必要圖文；日期取臺灣時間首次對話。",
+  "status": "todo",
+  "starred": false,
+  "notes": "",
+  "diagram": "",
+  "tags": [
+    "根乘 3 後的新二次方程式"
+  ],
+  "images": [
+    "assets/originals/gpt100-q-1552-original-d1ed3a9a5a92.jpg"
+  ],
+  "sourceLabel": "原卷第21題",
+  "studentAnswer": "原作答 (C)，原卷訂正 (D)。",
+  "contentStatus": "完整原題",
+  "passage": "",
+  "tables": [],
+  "questionFigures": [],
+  "explanationFigures": [],
+  "correctOption": "D",
+  "teachingComic": {
+    "title": "數學第21題｜根乘 3 後的新二次方程式",
+    "art": "assets/comics/q-1552-art-7fb638d229.svg",
+    "panels": [
+      {
+        "heading": "先看原根的中點",
+        "text": "兩根 −2±√5，各距中心 −2 一個 √5。",
+        "alt": "兩根 −2±√5，各距中心 −2 一個 √5。",
+        "image": "assets/comics/q-1552-art-7fb638d229.svg"
+      },
+      {
+        "heading": "兩根一同乘 3",
+        "text": "中心與到中心的距離都乘 3。",
+        "alt": "中心與到中心的距離都乘 3。",
+        "image": "assets/comics/q-1552-panel-2-art-b90d33aa22.svg"
+      },
+      {
+        "heading": "把距離平方",
+        "text": "新式右邊是 b，等於 (3√5)²＝45。",
+        "alt": "新式右邊是 b，等於 (3√5)²＝45。",
+        "image": "assets/comics/q-1552-panel-3-art-aed940d5a1.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(D) a＝−6，b＝45",
+      "points": [
+        "新式 (x＋6)²＝45，和 x−a 對照得到 a＝−6。"
+      ],
+      "image": "assets/comics/q-1552-panel-4-art-793a1dc8d3.svg",
+      "alt": "新式 (x＋6)²＝45，和 x−a 對照得到 a＝−6。"
+    }
+  }
+}

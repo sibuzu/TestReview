@@ -150,6 +150,23 @@ class NewSourceExecutionTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     assert_work_allowed(root, 'q-1133')
 
+    def test_user_supplied_original_can_have_a_different_encoding(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            pointer, scope, _, acquisition, image, *_ = self.fixture(root)
+            data = json.loads(acquisition.read_text())
+            data['downloadedImages'][0].update(origin='user_upload', archiveSizeMatched=False)
+            write(acquisition, data)
+            frozen = json.loads(scope.read_text())
+            frozen['acquisitionSHA256'] = hashlib.sha256(acquisition.read_bytes()).hexdigest()
+            write(scope, frozen)
+            self.refreeze(pointer, scope)
+            assert_work_allowed(root, 'q-1133')
+
+            image.write_bytes(b'altered upload')
+            with self.assertRaises(ValueError):
+                assert_work_allowed(root, 'q-1133')
+
     def test_scope_edit_unchecked_source_and_old_ids_fail_closed(self):
         for change in ['hash', 'unchecked', 'old_id', 'old_source', 'wrong_source', 'path_escape']:
             with self.subTest(change=change), tempfile.TemporaryDirectory() as d:

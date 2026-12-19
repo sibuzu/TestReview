@@ -80,7 +80,10 @@ def active_new_source_questions(root, qid=None):
             raise ValueError('新來源原卷清單重複。')
         for image in images:
             path = _local_file(root, image['path'], 'docs/source-pages')
-            if (image.get('decoded') is not True or image.get('archiveSizeMatched') is not True
+            # A replacement supplied in the conversation can have a different
+            # encoding from the file listed in the share archive.
+            has_original = image.get('archiveSizeMatched') is True or image.get('origin') == 'user_upload'
+            if (image.get('decoded') is not True or not has_original
                     or min(image.get('width', 0), image.get('height', 0)) <= 0
                     or path.stat().st_size != image['bytes']
                     or hashlib.sha256(path.read_bytes()).hexdigest() != image['sha256']):

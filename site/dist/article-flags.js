@@ -43,6 +43,11 @@ export function dailyCounts(events){
  const counts=new Map();for(const {day,delta} of checkedPractice(events))counts.set(day,(counts.get(day)||0)+delta);
  return [...counts].map(([day,count])=>({day,count})).sort((a,b)=>b.day.localeCompare(a.day));
 }
+export function flagCounts(questions,flagOf){
+ const counts=Object.fromEntries(FLAG_OPTIONS.map(o=>[o.value,0]));
+ for(const q of questions){const value=flagOf(q);if(value in counts)counts[value]++;}
+ return counts;
+}
 export function changedFlag(flags,events,id,value,day=practiceDay(),eventId=globalThis.crypto.randomUUID()){
  if(!validQuestionId(id)||!validFlag(value)||!validDay(day))throw Error('FLAG格式不正確。');
  const next=checkedFlags(flags),key=canonicalMarkQuestionId(id),previous=next[key]??DEFAULT_FLAG;

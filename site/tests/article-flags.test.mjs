@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {FLAGS_KEY,PRACTICE_KEY,checkedFlags,checkedPractice,changedFlag,dailyCounts,practiceDay,persistFlagState,discardLegacyMarks} from '../dist/article-flags.js';
+import {FLAGS_KEY,PRACTICE_KEY,checkedFlags,checkedPractice,changedFlag,dailyCounts,flagCounts,practiceDay,persistFlagState,discardLegacyMarks} from '../dist/article-flags.js';
 import {checkedFlagOperations} from '../dist/flag-protocol.js';
 import {FlagSync,FLAG_OUTBOX_KEY} from '../dist/flag-sync.js';
 import {SESSION_KEY,signIn,signOut,restoreSession,accountStorage} from '../dist/auth.js';
@@ -105,4 +105,20 @@ test('offline shared-doubt cancellation syncs when either account next signs in,
  const demo=await device(db,'demo',raw,async()=>{throw Error('offline');});demo.act('q-001',5);demo.sync.queueAll([{kind:'doubt',id:'q-002',on:false}]);await idle(demo.sync);
  const weiru=await device(db,'weiru',raw);await weiru.sync.refresh();assert.deepEqual(weiru.local.flags,{});assert.deepEqual(weiru.local.practice,[]);assert.deepEqual(weiru.local.doubts,[]);assert.equal(db.values.get('v1/doubt/q-002').on,false);
  assert.ok(demo.storage.getItem(FLAG_OUTBOX_KEY),'Demo private work remains in Demo outbox');
+});
+
+test('flagCounts counts flags 1..5 accurately for full dataset and filtered subject subset',()=>{
+ const questions=[
+  {id:'q-001',subject:'Earth'},
+  {id:'q-002',subject:'Earth'},
+  {id:'q-003',subject:'Earth'},
+  {id:'q-004',subject:'Math'},
+  {id:'q-005',subject:'Math'},
+  {id:'q-006',subject:'Chinese'},
+ ];
+ const flags={'q-001':1,'q-002':2,'q-003':5,'q-004':2,'q-005':3};
+ const flagOf=q=>flags[q.id]??3;
+ assert.deepEqual(flagCounts(questions,flagOf),{1:1,2:2,3:2,4:0,5:1});
+ assert.deepEqual(flagCounts(questions.filter(q=>q.subject==='Earth'),flagOf),{1:1,2:1,3:0,4:0,5:1});
+ assert.deepEqual(flagCounts([],flagOf),{1:0,2:0,3:0,4:0,5:0});
 });

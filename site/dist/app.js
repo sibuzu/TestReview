@@ -5,7 +5,7 @@ import {parseRoute,questionHash,listHash} from './routes.js';
 import {DOUBTS_KEY,loadDoubts} from './marks.js';
 import {FlagSync,FLAG_OUTBOX_KEY} from './flag-sync.js';
 import {hasQuestionMark,toggleQuestionMark,canonicalQuestionId,canonicalMarkQuestionId,equivalentQuestionIds} from './question-identity.js';
-import {FLAGS_KEY,PRACTICE_KEY,FLAG_OPTIONS,DEFAULT_FLAG,checkedFlags,checkedPractice,changedFlag,persistFlagState,discardLegacyMarks,flagIcon,practiceDay,dailyCounts} from './article-flags.js';
+import {FLAGS_KEY,PRACTICE_KEY,FLAG_OPTIONS,DEFAULT_FLAG,checkedFlags,checkedPractice,changedFlag,persistFlagState,discardLegacyMarks,flagIcon,practiceDay,dailyCounts,flagCounts} from './article-flags.js';
 import {formatDataUpdatedAt} from './data-updated.js';
 import {SESSION_KEY,readSession,restoreSession,signIn,signOut,accountStorage} from './auth.js';
 import {QuestionOrder} from './question-order.js';
@@ -109,8 +109,11 @@ function updateNav(){
 }
 function renderFlagFilters(){
  $('date-order').setAttribute('aria-pressed',ordering.mode==='newest');$('shuffle-order').setAttribute('aria-pressed',ordering.mode==='shuffle');
- const counts=Object.fromEntries(FLAG_OPTIONS.map(o=>[o.value,0]));for(const q of data.questions)counts[flagFor(q.id)]++;
- $('flag-filters').innerHTML=`<table class="flag-filter-table" aria-label="全域FLAG篩選"><thead><tr><th scope="col">FLAG</th><th scope="col">題數</th><th scope="col">顯示</th></tr></thead><tbody>${FLAG_OPTIONS.map(o=>`<tr><th scope="row"><label for="flag-filter-${o.value}"><span class="flag-row-icon" style="color:${o.color}">${flagIcon(o.value)}</span><span>${o.value} ${o.label}</span></label></th><td data-flag-count="${o.value}">${counts[o.value]}</td><td><input id="flag-filter-${o.value}" type="checkbox" data-flag-filter="${o.value}" ${selectedFlags.has(o.value)?'checked':''} aria-label="顯示${o.value} ${o.label}"></td></tr>`).join('')}</tbody></table>`;
+ const scopeLabel=filters.subject?subject(filters.subject).name:filters.doubt?'疑義':filters.issue?'待核對':'';
+ const allCounts=flagCounts(data.questions,q=>flagFor(q.id));
+ const scopeCounts=scopeLabel?flagCounts(selectQuestions(data.questions,{subject:filters.subject||'',doubt:!!filters.doubt,issue:!!filters.issue}),q=>flagFor(q.id)):null;
+ const scopeHead=scopeCounts?`<th scope="col" class="flag-count-col">${e(scopeLabel)}</th>`:'';
+ $('flag-filters').innerHTML=`<table class="flag-filter-table" aria-label="全域FLAG篩選"><thead><tr><th scope="col">FLAG</th>${scopeHead}<th scope="col" class="flag-count-col">全部</th><th scope="col">顯示</th></tr></thead><tbody>${FLAG_OPTIONS.map(o=>`<tr><th scope="row"><label for="flag-filter-${o.value}"><span class="flag-row-icon" style="color:${o.color}">${flagIcon(o.value)}</span><span>${o.value} ${o.label}</span></label></th>${scopeCounts?`<td class="flag-count-col" data-flag-scope-count="${o.value}">${scopeCounts[o.value]}</td>`:''}<td class="flag-count-col" data-flag-count="${o.value}">${allCounts[o.value]}</td><td><input id="flag-filter-${o.value}" type="checkbox" data-flag-filter="${o.value}" ${selectedFlags.has(o.value)?'checked':''} aria-label="顯示${o.value} ${o.label}"></td></tr>`).join('')}</tbody></table>`;
 }
 function renderProgress(){
  const rows=dailyCounts(practice),today=rows.find(row=>row.day===practiceDay())?.count||0,total=rows.reduce((sum,row)=>sum+row.count,0);

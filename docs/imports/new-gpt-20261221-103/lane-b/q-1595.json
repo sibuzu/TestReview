@@ -1,0 +1,77 @@
+{
+  "id": "q-1595",
+  "sourceId": "src-more-103",
+  "subject": "Physics-Chemistry",
+  "title": "理化第27題｜由碳原子數求燃燒生成物",
+  "originalQuestionNumber": "27",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-21",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-21",
+  "question": "當人緊張時，身體會分泌腎上腺素促使心跳加快、血壓升高。已知腎上腺素的化學式為C₉H₁₃NO₃，則完全燃燒0.5莫耳的腎上腺素可以產生多少克的二氧化碳？（原子量：H＝1，C＝12，N＝14，O＝16）\n\n(A) 48\n(B) 96\n(C) 132\n(D) 198",
+  "answer": "(D) 198",
+  "explanation": "完全燃燒時，分子中的碳都轉成二氧化碳。C₉H₁₃NO₃ 每個分子含 9 個 C，而每個 CO₂ 只含 1 個 C。故 0.5 mol 腎上腺素含 0.5×9＝4.5 mol 碳原子，生成 4.5 mol CO₂。CO₂ 的莫耳質量為 12＋2×16＝44 g/mol，生成物質量 4.5×44＝198 g，選 D。其餘選項與碳守恆計得的質量不同。",
+  "trap": "",
+  "verification": "原卷逐題核對",
+  "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+  "status": "todo",
+  "starred": false,
+  "notes": "",
+  "diagram": "",
+  "tags": [
+    "莫耳",
+    "燃燒",
+    "質量"
+  ],
+  "images": [
+    "assets/originals/gpt103-q-1595-original.jpg"
+  ],
+  "sourceLabel": "原卷第27題",
+  "studentAnswer": "原作答 (C)，原卷訂正 (D)。",
+  "contentStatus": "完整原題",
+  "passage": "",
+  "tables": [],
+  "questionFigures": [],
+  "explanationFigures": [],
+  "correctOption": "D",
+  "teachingComic": {
+    "title": "理化第27題｜由碳原子數求燃燒生成物",
+    "art": "assets/comics/gpt103-q-1595-panel-1.svg",
+    "panels": [
+      {
+        "heading": "在化學式找 C₉",
+        "text": "每個腎上腺素分子含 9 個碳原子。",
+        "alt": "以九顆黑點表示分子中九個碳原子。",
+        "image": "assets/comics/gpt103-q-1595-panel-1.svg"
+      },
+      {
+        "heading": "追蹤碳的去向",
+        "text": "完全燃燒時，1 個碳原子對應 1 個 CO₂。",
+        "alt": "一個 C 對應一組 O–C–O。",
+        "image": "assets/comics/gpt103-q-1595-panel-2.svg"
+      },
+      {
+        "heading": "換算生成物莫耳數",
+        "text": "0.5 mol 腎上腺素共有 4.5 mol 碳原子，因此生成 4.5 mol CO₂。",
+        "alt": "半莫耳分子經 9 倍碳原子數換算為 4.5 mol 二氧化碳。",
+        "image": "assets/comics/gpt103-q-1595-panel-3.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(D) 198",
+      "points": [
+        "CO₂ 每莫耳 44 克，4.5×44＝198 克。"
+      ],
+      "image": "assets/comics/gpt103-q-1595-panel-4.svg",
+      "alt": "二氧化碳球棍圖與 4.5 mol 到 198 g 的換算圖。"
+    },
+    "protectedWords": [
+      "C₉H₁₃NO₃",
+      "CO₂",
+      "0.5 mol",
+      "4.5 mol",
+      "44 g/mol"
+    ]
+  }
+}

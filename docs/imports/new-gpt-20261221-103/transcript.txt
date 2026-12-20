@@ -1,0 +1,2012 @@
+[user]
+[附件]
+[附件]
+[附件]
+[附件]
+[附件]
+5@錯題C→D 8@錯題b → C 12@錯題C → A 14@錯題A → D 21@錯題B → C23@錯題B → A24@錯題C → A 26@錯題C → B
+
+[user]
+原題目請列出
+
+[assistant]
+# 理化錯題訂正｜共 8 題
+
+<row wrap="wrap" align="center">
+  <badge color="success">PM-00 V1.0 已載入</badge>
+  <badge color="success">PM-01 已載入</badge>
+  <badge color="info">融合模式 v2.1</badge>
+</row>
+
+依照最新學習方向，以學校原題的觀念理解及選項辨析為主，不額外增加練習題、影片或冗長報告。
+
+## 一、答案總覽
+
+| 題號 | 原選 → 正解 | 核心觀念 |
+|---|---|---|
+| 5 | C → **D** | 原子結構與質量 |
+| 8 | B → **C** | 吸熱與放熱反應 |
+| 12 | C → **A** | 金屬性質與物質三態 |
+| 14 | A → **D** | 元素的判定 |
+| 21 | B → **C** | 原子序與質量數 |
+| 23 | B → **A** | 電子與化學性質 |
+| 24 | C → **A** | 摩擦起電 |
+| 26 | C → **B** | 靜電排斥與導體帶電（有條件） |
+
+## 第 5 題｜原子結構
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 D</badge>
+</row>
+
+**原題：** 有關原子結構的敘述，下列何者正確？
+
+<card gap={2}>
+<svg viewBox="0 0 320 180" width="100%">
+  <ellipse cx="110" cy="90" rx="80" ry="65" fill="none" stroke="#94a3b8" strokeDasharray="4 4"/>
+  <circle cx="95" cy="79" r="18" fill="#e66b59"/><circle cx="123" cy="79" r="18" fill="#9ca3af"/>
+  <circle cx="95" cy="105" r="18" fill="#9ca3af"/><circle cx="123" cy="105" r="18" fill="#e66b59"/>
+  <g fill="white" fontSize="16" textAnchor="middle"><text x="95" y="85">+</text><text x="123" y="85">0</text><text x="95" y="111">0</text><text x="123" y="111">+</text></g>
+  <circle cx="30" cy="90" r="9" fill="#3b82f6"/><circle cx="190" cy="90" r="9" fill="#3b82f6"/>
+  <g fill="white" fontSize="13" textAnchor="middle"><text x="30" y="94">−</text><text x="190" y="94">−</text></g>
+  <g fontSize="12" fill="currentColor"><circle cx="220" cy="36" r="7" fill="#e66b59"/><text x="233" y="40">質子：正電</text><circle cx="220" cy="66" r="7" fill="#9ca3af"/><text x="233" y="70">中子：不帶電</text><circle cx="220" cy="96" r="7" fill="#3b82f6"/><text x="233" y="100">電子：負電</text><text x="210" y="139" fontSize="11">質子＋中子</text><text x="210" y="155" fontSize="11">構成原子核</text></g>
+</svg>
+| 粒子 | 電性 | 相對質量（約） |
+|---|---|---:|
+| 質子 | 正 | 1 |
+| 中子 | 不帶電 | 1 |
+| 電子 | 負 | 1/1840 |
+</card>
+
+**四選項辨析**
+
+- (A) ❌ 電荷的最小單位並不是原子；國中考題應認識基本電荷。
+- (B) ❌ 原子呈電中性是因為質子數＝電子數，與中子數無關。
+- (C) ❌ 質子的質量約為電子的 1840 倍沒錯，但忽略了中子的質量。
+- (D) ✅ 不同元素的質子數不同，並具有不同的電子組態，因此化學性質不同。
+
+**誤選 C vs 正解 D：** C 的前半句正確，後半句卻漏掉中子，是典型的半對半錯選項。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  原子質量主要來自 **質子＋中子**，不是只有質子。
+</box>
+
+---
+
+## 第 8 題｜反應與能量
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**原題：** 下列有關反應與能量的敘述，何者錯誤？
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={2}>
+      <AsyncImage query="burning firewood flames campfire close up" aspectRatio="16:9"/>
+      **木材燃燒**
+
+      <badge color="danger">放熱反應</badge>
+      <caption>點火只是提供反應開始所需的能量。</caption>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={2}>
+      <AsyncImage query="cobalt chloride test paper pink hydrated blue anhydrous chemistry" aspectRatio="16:9"/>
+      **氯化亞鈷脫水**
+
+      <badge color="info">吸熱過程</badge>
+      <caption>加熱脫水，由粉紅色變為藍色。</caption>
+    </card>
+  </grid-item>
+</grid>
+
+| 選項 | 判斷與理由 |
+|---|---|
+| A | ✅ 氫氧化鈉與稀硫酸進行中和反應，溫度升高，屬放熱反應。 |
+| B | ✅ 粉紅色氯化亞鈷受熱脫水變成藍色。 |
+| C | ❌ 木材需要點火才能開始燃燒，但燃燒本身是放熱反應。 |
+| D | ✅ 依本題國中教材的能量分類，電解水必須輸入電能，屬吸收能量的反應；嚴格而言，輸入電能不等於直接吸收熱量。 |
+
+**誤選 B vs 正解 C：** 不要把反應開始前需要加熱，誤認為整個反應都是吸熱反應。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  **點火 ≠ 吸熱反應；燃燒＝放熱反應。**
+</box>
+
+## 補列第 5、8 題完整原題
+
+**第 5 題**　有關原子結構的敘述，下列何者正確？
+
+- (A) 電荷的最小單位是原子
+- (B) 原子核內的質子數必等於中子數，才能保持電中性
+- (C) 質子質量為電子質量的 1840 倍，故原子的質量約等於原子核中質子質量之和
+- (D) 氯原子和氧原子的化學性質不同，是取決於質子數不同
+
+**第 8 題**　下列有關反應與能量的敘述，何者錯誤？
+
+- (A) 氫氧化鈉溶液與稀硫酸混合後，溶液的溫度升高，故為放熱的化學反應
+- (B) 用吹風機將沾了粉紅色氯化亞鈷溶液的濾紙吹乾，則濾紙上的顏色逐漸變成藍色，此為吸熱的化學變化
+- (C) 木材燃燒之前必須點火，故木材燃燒是一種吸熱的化學變化
+- (D) 電解水時須通入電能，所以是吸熱反應
+
+以下各題直接採用「完整原題 → 選項解析 → 快速判斷」格式。
+
+---
+
+## 第 12 題｜金屬元素的判斷
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**原題：** 已知甲、乙、丙三物質實驗的結果如下表，則在常溫下為固體金屬元素的是哪一物質？
+
+| 物質 | 導電性 | 熔點 | 沸點 | 性質 |
+|---|---|---:|---:|---|
+| 甲 | 固態、液態都能導電 | 97℃ | 889℃ | 燃燒後氧化物在水中呈鹼性 |
+| 乙 | 不導電 | 113℃ | 444℃ | 燃燒後氧化物在水中呈酸性 |
+| 丙 | 不導電 | −35℃ | 80℃ | 燃燒後生成二氧化碳和水 |
+
+(A) 甲　(B) 乙　(C) 丙　(D) 乙丙
+
+**解題圖解**
+
+<card>
+  <svg viewBox="0 0 320 177" width="100%">
+    {#each [{n:"甲",m:97,b:889},{n:"乙",m:113,b:444},{n:"丙",m:-35,b:80}] as a,i}
+      <text x="10" y={44+i*46} fontSize="13" fill="currentColor">{a.n}</text>
+      <rect x="35" y={28+i*46} width={(a.m+60)*1.45} height="23" rx="3" fill="#6aa5e8"/>
+      <rect x={35+(a.m+60)*1.45} y={28+i*46} width={(Math.min(a.b,128)-a.m)*1.45} height="23" fill="#efb64c"/>
+      {#if a.b<128}<rect x={35+(a.b+60)*1.45} y={28+i*46} width={(128-a.b)*1.45} height="23" fill="#d1d5db"/>{/if}
+      <text x={35+(a.m+60)*1.45} y={24+i*46} fontSize="10" textAnchor="middle" fill="currentColor">{a.m}℃</text>
+    {/each}
+    <line x1="158.25" y1="12" x2="158.25" y2="152" stroke="#e06450" strokeWidth="2" strokeDasharray="4 3"/>
+    <text x="158.25" y="169" fill="#e06450" fontSize="12" textAnchor="middle">常溫 25℃</text>
+  </svg>
+  <row justify="center">
+    <badge color="info">固態</badge>
+    <badge color="warning">液態</badge>
+    <badge color="secondary">氣態</badge>
+  </row>
+</card>
+
+- (A) ✅ 甲的熔點為 97℃，常溫時是固態，而且能導電，符合本題的固體金屬條件。
+- (B) ❌ 乙雖然在常溫為固態，但不導電，其他性質也偏向非金屬。
+- (C) ❌ 丙在常溫為液態，且不導電。
+- (D) ❌ 乙、丙皆不符合題目條件。
+
+**C vs A：** 丙的熔點為 −35℃，25℃ 已超過其熔點，因此為液態；甲才是固態。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  先看常溫是否低於熔點，再看固態能否導電。
+</box>
+
+---
+
+## 第 14 題｜同一元素
+
+<row align="center">
+  <badge color="danger">誤選 A</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 D</badge>
+</row>
+
+**原題：** 若有甲、乙、丙、丁四種原子，其質子數、中子數、質量數如右表所示，哪一組原子屬於同一種元素？
+
+<table>
+  <table-row>
+    <table-cell>原子</table-cell>
+    <table-cell>質子數</table-cell>
+    <table-cell>中子數</table-cell>
+    <table-cell>質量數</table-cell>
+  </table-row>
+  {#each [["甲",23,30,53],["乙",27,28,55],["丙",25,28,53],["丁",25,29,54]] as a,i}
+    <table-row>
+      <table-cell>{a[0]}</table-cell>
+      <table-cell>{#if i>=2}<text color="success" weight="semibold">{a[1]}</text>{:else}{a[1]}{/if}</table-cell>
+      <table-cell>{a[2]}</table-cell>
+      <table-cell>{a[3]}</table-cell>
+    </table-row>
+  {/each}
+</table>
+
+(A) 甲、丙　(B) 乙、丙　(C) 甲、丁　(D) 丙、丁
+
+**四選項辨析**
+
+- (A) ❌ 甲、丙的質量數同為 53，但質子數不同。
+- (B) ❌ 乙、丙的中子數同為 28，但質子數不同。
+- (C) ❌ 甲、丁的質子數不同。
+- (D) ✅ 丙、丁都具有 25 個質子，屬於同一元素，為不同同位素。
+
+<card gap={2}>
+  <grid columns={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={3} align="center">
+        **丙**
+        <title size="2xl" color="success">25</title>
+        <caption>質子數</caption>
+        28 個中子
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface-secondary" radius="md" padding={3} align="center">
+        **丁**
+        <title size="2xl" color="success">25</title>
+        <caption>質子數</caption>
+        29 個中子
+      </box>
+    </grid-item>
+  </grid>
+  <text textAlign="center" color="success" weight="medium">質子數相同 → 同一種元素</text>
+</card>
+
+**A vs D：** 相同的質量數不代表相同元素，必須比較質子數。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  問是不是同一元素，直接找**質子數**，其他欄位先不看。
+</box>
+
+---
+
+## 第 21、23 題共用題組
+
+**原題：** 右圖為某原子的原子模型，△、○、●代表構成原子的三種基本粒子，試回答第 21～23 題。
+
+<card gap={2}>
+  <svg viewBox="0 0 320 218" width="100%">
+    <circle cx="106" cy="106" r="87" stroke="#94a3b8" fill="none" strokeWidth="1.5"/>
+    <circle cx="106" cy="106" r="64" stroke="#94a3b8" fill="none" strokeWidth="1.5"/>
+    {#each [[106,42],[106,170],[19,106],[193,106]] as p}
+      <path d={`M ${p[0]} ${p[1]-8} L ${p[0]-7} ${p[1]+6} L ${p[0]+7} ${p[1]+6} Z`} stroke="#2563eb" strokeWidth="2" fill="#dbeafe"/>
+    {/each}
+    {#each [[106,77,1],[91,89,0],[117,91,0],[132,101,1],[80,105,1],[106,106,1],[119,119,0],[91,120,0],[106,135,1]] as a}
+      <circle cx={a[0]} cy={a[1]} r="9.5" fill={a[2]?"#64748b":"#ffffff"} stroke="#64748b" strokeWidth="1.5"/>
+    {/each}
+    <g fill="currentColor" fontSize="12">
+      <text x="210" y="51">△ 電子 4 個</text>
+      <text x="210" y="91">○ 質子 4 個</text>
+      <text x="210" y="131">● 中子 5 個</text>
+      <text x="210" y="174" fill="#16a34a">核內共 9 個</text>
+    </g>
+  </svg>
+  <caption>依原圖的粒子數重建的判讀示意圖。</caption>
+</card>
+
+先看位置：△ 分布在核外，因此是電子。原子呈電中性，質子數也必須是 4，所以 ○ 為質子，● 為中子。
+
+## 第 21 題｜原子符號
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**原題：** 如以 A 表示該原子的元素符號，關於該原子組成，下列符號何者正確？
+
+<grid columns={4} gap={2}>
+  {#each [[5,4],[4,9],[9,4],[5,9]] as a,i}
+    <grid-item>
+      <box border={{size:1,color:i===2?"#16a34a":"default"}} radius="md" padding={2} align="center">
+        <caption>({["A","B","C","D"][i]})</caption>
+        <math value={String.raw`{}^{${a[0]}}_{${a[1]}}\mathrm{A}`}/>
+      </box>
+    </grid-item>
+  {/each}
+</grid>
+
+**解題步驟**
+
+1. 電子數＝4，因此質子數＝4。
+2. 質量數＝質子數＋中子數＝4＋5＝9。
+3. 左上角寫質量數，左下角寫原子序。
+
+<card>
+  <svg viewBox="0 0 300 116" width="100%">
+    <text x="150" y="84" fontSize="57" fill="currentColor" textAnchor="middle">A</text>
+    <text x="111" y="48" fontSize="28" fontWeight="bold" fill="#2563eb" textAnchor="middle">9</text>
+    <text x="111" y="96" fontSize="28" fontWeight="bold" fill="#16a34a" textAnchor="middle">4</text>
+    <path d="M 96 37 H 72 V 25 H 14" fill="none" stroke="#2563eb" strokeWidth="1.5"/>
+    <text x="13" y="18" fill="#2563eb" fontSize="12">質量數</text>
+    <path d="M 96 87 H 70 V 99 H 14" fill="none" stroke="#16a34a" strokeWidth="1.5"/>
+    <text x="13" y="112" fill="#16a34a" fontSize="12">原子序</text>
+    <text x="184" y="43" fontSize="12" fill="currentColor">質子＋中子</text>
+    <text x="184" y="92" fontSize="12" fill="currentColor">質子數</text>
+  </svg>
+</card>
+
+- (A) ❌ 把中子數 5 當成質量數。
+- (B) ❌ 將質量數和原子序的位置顛倒。
+- (C) ✅ 質量數為 9，原子序為 4。
+- (D) ❌ 左上角及左下角數值皆不正確。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  **上面是質子＋中子，下面只有質子。** 質量數不可能小於原子序。
+</box>
+
+---
+
+## 第 23 題｜決定化學性質的粒子
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**原題：** 決定一個原子的化學性質的粒子為何？
+
+(A) △　(B) ○　(C) ●　(D) △＋○
+
+- (A) ✅ △ 代表電子，電子的排列，尤其是最外層電子，直接影響化學性質。
+- (B) ❌ ○ 代表質子。質子數決定元素種類，但化學反應直接涉及的是電子。
+- (C) ❌ ● 代表中子，不是一般化學反應直接轉移或重新排列的粒子。
+- (D) ❌ 本題考查直接影響化學反應的粒子，應選電子，而非電子與質子的組合。
+
+### 第 5 題與第 23 題為什麼不矛盾？
+
+<card gap={2}>
+  <box background="surface" radius="md" padding={3} align="center">
+    **質子數**
+    <caption>決定元素的身分</caption>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary"/></row>
+  <box background="surface" radius="md" padding={3} align="center">
+    **中性原子的電子數與電子排列**
+    <caption>影響化學反應方式</caption>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary"/></row>
+  <box background="#dcfce7" radius="md" padding={3} align="center" theme="light">
+    <text color="#166534" weight="semibold">化學性質</text>
+  </box>
+</card>
+
+| 問的是什麼？ | 要看什麼？ |
+|---|---|
+| 元素種類、原子序 | 質子 |
+| 原子的主要質量 | 質子＋中子 |
+| 直接參與化學反應的粒子 | 電子 |
+| 直接影響化學性質 | 電子排列 |
+
+**5 秒判斷：質子定身分，電子定反應。**
+
+---
+
+## 第 24、26 題共用題組
+
+**原題：** 文寧想知道 A、B、C、D 四個塑膠球是否帶電？且電性如何？故取一用毛皮摩擦過的塑膠尺（帶負電）去實驗，結果記錄如下圖，試回答第 24～26 題。
+
+<card>
+  <svg viewBox="0 0 360 155" width="100%">
+    {#each [0,1,2,3,4] as i}
+      <text x={i*72+36} y="15" fontSize="12" textAnchor="middle" fill="currentColor">（{["一","二","三","四","五"][i]}）</text>
+      <rect x={i*72+7} y="27" width="58" height="11" rx="1" fill="#64748b"/>
+    {/each}
+    {#each [[36,20,"C"],[84,99,"A"],[132,117,"B"],[180,162,"B"],[180,198,"C"],[226,243,"C"],[278,261,"D"],[324,306,"A"],[324,342,"D"]] as a}
+      <line x1={a[0]} y1="38" x2={a[1]} y2="99" stroke="#94a3b8" strokeWidth="1.5"/>
+      <circle cx={a[1]} cy="106" r="9" fill="#94a3b8" stroke="#64748b"/>
+      <text x={a[1]} y="130" textAnchor="middle" fontSize="12" fill="currentColor">{a[2]}</text>
+    {/each}
+    <rect x="34" y="102" width="29" height="8" transform="rotate(17 34 102)" fill="#bfdbfe" stroke="#2563eb"/>
+    <text x="48" y="148" fontSize="9" fill="#2563eb" textAnchor="middle">負電塑膠尺</text>
+  </svg>
+  <caption>依原圖重建的吸斥關係示意。</caption>
+</card>
+
+| 圖號 | 原圖的作用關係 |
+|---|---|
+| 一 | 負電塑膠尺排斥 C |
+| 二 | A、B 相互吸引 |
+| 三 | B、C 相互排斥 |
+| 四 | C、D 相互吸引 |
+| 五 | A、D 相互排斥 |
+
+## 第 24 題｜摩擦起電
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**原題：** 塑膠尺帶負電的原因為何？
+
+- (A) 毛皮上的一部分電子轉移到塑膠尺上
+- (B) 毛皮上的一部分質子轉移到塑膠尺上
+- (C) 塑膠尺上的一部分電子轉移到毛皮上
+- (D) 塑膠尺上的一部分質子轉移到毛皮上
+
+<card>
+  <svg viewBox="0 0 320 145" width="100%">
+    <rect x="12" y="30" width="91" height="68" rx="12" fill="#d2a77c" stroke="#aa825d"/>
+    {#each Array.from({length:12},(_,i)=>i) as i}
+      <path d={`M ${17+i*7} 42 l 4 12 l -3 12 l 4 12`} stroke="#a67c52" strokeWidth="2" fill="none"/>
+    {/each}
+    <rect x="217" y="43" width="91" height="36" rx="5" fill="#bfdbfe" stroke="#2563eb"/>
+    {#each Array.from({length:9},(_,i)=>i) as i}
+      <line x1={225+i*9} y1="44" x2={225+i*9} y2={i%2?50:55} stroke="#2563eb"/>
+    {/each}
+    <line x1="109" y1="62" x2="204" y2="62" stroke="#3b82f6" strokeWidth="2.5"/>
+    <path d="M 204 62 L 194 56 L 194 68 Z" fill="#3b82f6"/>
+    {#each [130,155,180] as x}
+      <circle cx={x} cy="62" r="9" fill="#2563eb"/><text x={x} y="66" fill="white" fontSize="12" textAnchor="middle">−</text>
+    {/each}
+    <text x="156" y="39" fontSize="12" fill="#2563eb" textAnchor="middle">電子轉移</text>
+    <g fontSize="13" textAnchor="middle">
+      <text x="58" y="20" fill="currentColor">毛皮</text>
+      <text x="260" y="20" fill="currentColor">塑膠尺</text>
+      <text x="58" y="117" fill="#dc2626">失去電子</text>
+      <text x="58" y="134" fill="#dc2626">帶正電</text>
+      <text x="260" y="117" fill="#2563eb">得到電子</text>
+      <text x="260" y="134" fill="#2563eb">帶負電</text>
+    </g>
+  </svg>
+</card>
+
+**四選項辨析**
+
+- (A) ✅ 塑膠尺得到電子，負電荷增加，所以帶負電。
+- (B) ❌ 摩擦起電時轉移的不是原子核中的質子。
+- (C) ❌ 塑膠尺如果失去電子，反而會帶正電。
+- (D) ❌ 質子不會因一般摩擦起電而轉移。
+
+**C vs A：** 兩者只差在電子移動方向，題目已說塑膠尺帶負電，必須選擇電子移入塑膠尺。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  得到電子帶負電，失去電子帶正電。
+</box>
+
+---
+
+## 第 26 題｜導體與靜電
+
+<row align="center">
+  <badge color="danger">原選 C</badge>
+  <icon name="arrow-right"/>
+  <badge color="warning">提供正解 B（有條件）</badge>
+</row>
+
+**原題：** 若文寧改取毛皮摩擦銅棒後，以銅棒靠近塑膠球 C，如圖（一），則塑膠球 C 會有什麼現象？
+
+(A) 被吸引　(B) 被排斥　(C) 無靜電力作用　(D) 先吸引後排斥
+
+### 第一步：先確定 C 球電性
+
+<card>
+  <svg viewBox="0 0 320 110" width="100%">
+    <circle cx="73" cy="55" r="33" fill="#dbeafe" stroke="#2563eb" strokeWidth="1.5"/>
+    <g fill="#2563eb" fontSize="16" textAnchor="middle"><text x="61" y="48">−</text><text x="84" y="48">−</text><text x="73" y="72">−</text></g>
+    <rect x="222" y="40" width="80" height="30" rx="4" stroke="#2563eb" fill="#bfdbfe"/>
+    <text x="262" y="59" fill="#2563eb" fontSize="16" textAnchor="middle">− − −</text>
+    <path d="M 136 55 H 111 M 111 55 l 9 -6 M 111 55 l 9 6 M 185 55 H 210 M 210 55 l -9 -6 M 210 55 l -9 6" stroke="#dc2626" strokeWidth="2" fill="none"/>
+    <text x="73" y="103" textAnchor="middle" fill="currentColor" fontSize="12">C 球</text>
+    <text x="262" y="103" textAnchor="middle" fill="currentColor" fontSize="12">負電塑膠尺</text>
+    <text x="160" y="36" textAnchor="middle" fill="#dc2626" fontSize="12">同性相斥</text>
+  </svg>
+</card>
+
+C 球被負電塑膠尺排斥，因此可以確定 C 球也帶負電。
+
+### 第二步：考慮銅棒是否帶電
+
+本題提供的正解是 B，其成立的條件是銅棒與毛皮摩擦後帶負電，且電荷沒有經由人體或其他途徑流失。
+
+- (A) 若銅棒帶正電，或中性導體發生靜電感應，可能產生吸引。
+- (B) 若銅棒保有足夠的負電荷，依本題的簡化模型，會排斥帶負電的 C 球。
+- (C) 銅棒是導體，不代表一定沒有靜電力作用。
+- (D) 題目只說靠近，未提供接觸或電荷轉移的條件，不能直接判定先吸引後排斥。
+
+<box border={{size:1,color:"#d97706"}} padding={3} radius="lg">
+  <text color="warning" weight="medium">本題須注意題意限制</text>
+  銅棒可以帶電，但題目沒有明確交代其絕緣方式及摩擦後的電性。B 可作為學校提供的預期答案，但不能把「銅棒一定帶負電」當成普遍定律。本題暫不據此認定孩子的觀念錯誤。
+</box>
+
+---
+
+## 本批最重要的觀念整理
+
+<card gap={3}>
+  <row align="center">
+    <title size="xl" color="#dc7057">4 題</title>
+    <box flex={1}>
+      **原子結構（5、14、21、23）**
+      <caption>分清質子數、中子數、電子數及質量數的用途。</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <title size="xl" color="#4285d4">2 題</title>
+    <box flex={1}>
+      **靜電（24、26）**
+      <caption>掌握電子移動方向與同性相斥的成立條件。</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <title size="xl" color="#26966b">2 題</title>
+    <box flex={1}>
+      **化學反應與物質性質（8、12）**
+      <caption>確認反應能量及固態金屬的判斷條件。</caption>
+    </box>
+  </row>
+</card>
+
+## 教材查證
+
+已透過國中教材唯讀搜尋取得以下課本原頁文字層：
+
+| 教材 | 印刷頁碼 | 觀念 |
+|---|---:|---|
+| 八上自然第 6 章 | 184 | 金屬性質 |
+| 八上自然第 6 章 | 198–199 | 質量數、原子序 |
+| 八下自然第 1 章 | 14 | 吸熱、放熱反應 |
+| 七上自然第 6 章 | 181 | 氯化亞鈷顏色變化 |
+| 九上自然第 4 章 | 101 | 摩擦起電 |
+
+第 23 題的電子排列觀念採獨立解題；第 26 題的銅棒帶電條件仍待查證。
+
+## PM-01 精簡結案
+
+- 原題與選項：8 題均已列出。
+- 答案核對：7 題確認，第 26 題有條件、待核。
+- 已有紀錄：7 題為相同原題的補充訂正，不重複計算失分。
+- 成果保存：已回寫既有索引並重新讀取驗證，未重啟錯誤率追蹤。
+- 額外補救題：0 題。
+
+**今天優先記住：質子決定元素種類，電子影響化學性質，質子加中子等於質量數。** 這三句可以直接解決本批四道原子結構題的核心疑問。
+
+[user]
+[附件]
+[附件]
+[附件]
+[附件]
+5@錯題C → B 7@錯題A → C11@錯題B → D 13@錯題D → C15@錯題B → C18@錯題C → D20@錯題D → C
+
+[assistant]
+# 理化錯題訂正｜第 2 批，共 7 題
+
+<caption>依 PM-00 V1.0、PM-01 與 @錯題融合模式 v2.1 執行。</caption>
+
+| 題號 | 原選 → 正解 | 核心觀念 |
+|---|---|---|
+| 5 | C → **B** | 原子數與分子數 |
+| 7 | A → **C** | 物理變化與化學變化 |
+| 11 | B → **D** | 化學反應式平衡 |
+| 13 | D → **C** | 石油與天然氣 |
+| 15 | B → **C** | 肥皂與清潔劑 |
+| 18 | C → **D** | 正、負離子結合 |
+| 20 | D → **C** | 肥皂構造與去污原理 |
+
+## 第 5 題｜氧氣與臭氧
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 B</badge>
+</row>
+
+**完整原題：** 關於氧氣（O₂）和臭氧（O₃）的比較，下列敘述何者正確？
+
+- (A) O₂ 和 O₃ 為同素異形體，化學性質相同
+- (B) 1 克的 O₂ 所含的原子數和 1 克的 O₃ 所含的原子數相等
+- (C) 1 克的 O₂ 所含的分子數和 1 克的 O₃ 所含的分子數相等
+- (D) O₂ 比 O₃ 更容易吸收紫外線
+
+**核心觀念圖解**
+
+<card gap={3}>
+  <svg viewBox="0 0 320 185" width="100%">
+    <g fill="currentColor" fontSize="13" textAnchor="middle">
+      <text x="82" y="20">氧氣 O₂</text>
+      <text x="238" y="20">臭氧 O₃</text>
+    </g>
+    {#each [48,88,128] as y}
+      <circle cx="69" cy={y} r="12" fill="#ef7773" stroke="#c94c4c"/><circle cx="93" cy={y} r="12" fill="#ef7773" stroke="#c94c4c"/>
+    {/each}
+    {#each [57,112] as y}
+      {#each [212,236,260] as x}
+        <circle cx={x} cy={y} r="12" fill="#ef7773" stroke="#c94c4c"/>
+      {/each}
+    {/each}
+    <line x1="160" y1="22" x2="160" y2="170" stroke="#94a3b8" strokeDasharray="4 4"/>
+    <g fontSize="12" textAnchor="middle" fill="currentColor">
+      <text x="82" y="157">3 個分子</text>
+      <text x="238" y="157">2 個分子</text>
+      <text x="82" y="175" fill="#16a34a">6 個氧原子</text>
+      <text x="238" y="175" fill="#16a34a">6 個氧原子</text>
+    </g>
+  </svg>
+  <caption>相同質量的比例示意：原子數相同，但組成的分子數不同。</caption>
+</card>
+
+| 比較項目 | 氧氣 O₂ | 臭氧 O₃ |
+|---|---:|---:|
+| 分子量 | 32 | 48 |
+| 每個分子含氧原子 | 2 | 3 |
+| 1 克的分子莫耳數 | 1/32 | 1/48 |
+| 1 克的氧原子莫耳數 | 1/16 | 1/16 |
+
+**四選項辨析**
+
+- (A) ❌ 兩者是同素異形體，但化學性質不同。
+- (B) ✅ 都只由氧原子組成，因此相同質量含有相同數量的氧原子。
+- (C) ❌ 氧氣的分子量較小，同樣 1 克可含有更多分子。
+- (D) ❌ 在國中教材討論大氣保護作用的情境中，臭氧具有重要的吸收紫外線作用。
+
+**C vs B：** 原子數相同，不代表分子數也相同。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  同質量、同元素 → **原子數相同**；分子量不同 → 分子數不同。
+</box>
+
+---
+
+## 第 7 題｜水蒸氣凝結
+
+<row align="center">
+  <badge color="danger">誤選 A</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**完整原題：** 冬天洗熱水澡時，浴室內煙霧瀰漫，鏡子常變得模糊，關於這個現象，下列敘述何者錯誤？
+
+- (A) 浴室內煙霧瀰漫是因為水蒸氣凝結成水
+- (B) 水分子的質量不變
+- (C) 水分子內的原子重新排列
+- (D) 水分子間的距離變小
+
+<card>
+  <svg viewBox="0 0 320 166" width="100%">
+    <g fill="currentColor" textAnchor="middle" fontSize="13"><text x="72" y="18">氣態水</text><text x="249" y="18">液態水</text></g>
+    <rect x="8" y="28" width="130" height="103" rx="8" fill="#eaf3fb" stroke="#93c5fd"/>
+    <rect x="183" y="28" width="130" height="103" rx="8" fill="#eaf3fb" stroke="#93c5fd"/>
+    {#each [[28,50],[93,51],[49,98],[113,107],[24,121],[83,83]] as p}
+      <circle cx={p[0]} cy={p[1]} r="6" fill="#ef7773"/><circle cx={p[0]-6} cy={p[1]+5} r="3.4" fill="white" stroke="#94a3b8"/><circle cx={p[0]+6} cy={p[1]+5} r="3.4" fill="white" stroke="#94a3b8"/>
+    {/each}
+    {#each [[211,88],[237,88],[263,88],[224,112],[250,112],[276,112]] as p}
+      <circle cx={p[0]} cy={p[1]} r="6" fill="#ef7773"/><circle cx={p[0]-6} cy={p[1]+5} r="3.4" fill="white" stroke="#94a3b8"/><circle cx={p[0]+6} cy={p[1]+5} r="3.4" fill="white" stroke="#94a3b8"/>
+    {/each}
+    <path d="M144 74 H176 L168 67 M176 74 L168 81" fill="none" stroke="#64748b" strokeWidth="2"/>
+    <text x="160" y="59" fontSize="10" fill="currentColor" textAnchor="middle">凝結</text>
+    <text x="73" y="150" fontSize="12" textAnchor="middle" fill="currentColor">分子距離大</text>
+    <text x="248" y="150" fontSize="12" textAnchor="middle" fill="currentColor">分子距離小</text>
+  </svg>
+  <text textAlign="center" weight="medium" color="success">凝結前後都是 H₂O，分子內部不變。</text>
+</card>
+
+- (A) ✅ 看得到的白霧是水蒸氣凝結形成的小水滴。
+- (B) ✅ 每個水分子仍是 H₂O，質量不變。
+- (C) ❌ 原子沒有重新排列，因為凝結是物理變化。
+- (D) ✅ 氣態變成液態，分子間的平均距離變小。
+
+**A vs C：** 看得到的白霧不是氣態水，而是凝結的小水滴；這個過程沒有生成新物質。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  三態變化只改變分子間的距離與排列，不改變分子內的原子組合。
+</box>
+
+---
+
+## 第 11 題｜化學反應式的正確寫法
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 D</badge>
+</row>
+
+**完整原題：** 下列化學反應平衡式的寫法，何者正確？
+
+(A) 2H₂O₂＋MnO₂ → 2H₂O＋O₂
+
+(B) Mg＋O₂ → MgO₂
+
+(C) CaCO₃＋HCl → CaCl₂＋CO₂＋H₂O
+
+(D) 4Na＋O₂ → 2Na₂O
+
+### 四選項逐一訂正
+
+| 選項 | 問題 | 正確寫法 |
+|---|---|---|
+| A ❌ | 二氧化錳是催化劑 | \(\mathrm{2H_2O_2\xrightarrow{MnO_2}2H_2O+O_2}\) |
+| B ❌ | 鎂燃燒生成的氧化鎂應為 MgO | \(\mathrm{2Mg+O_2\rightarrow2MgO}\) |
+| C ❌ | 鹽酸係數缺少 2 | \(\mathrm{CaCO_3+2HCl\rightarrow CaCl_2+CO_2+H_2O}\) |
+| D ✅ | 化學式及原子數符合本題設定 | \(\mathrm{4Na+O_2\rightarrow2Na_2O}\) |
+
+<card>
+  <math block value="\\mathrm{4Na+O_2\\rightarrow2Na_2O}"/>
+  <svg viewBox="0 0 320 126" width="100%">
+    {#each [[18,43],[47,43],[18,72],[47,72]] as p}
+      <circle cx={p[0]} cy={p[1]} r="12" fill="#e6bc61" stroke="#bb861a"/><text x={p[0]} y={p[1]+4} textAnchor="middle" fontSize="10" fill="#4b3713">Na</text>
+    {/each}
+    <text x="74" y="59" fill="currentColor" fontSize="20">+</text>
+    {#each [103,128] as x}
+      <circle cx={x} cy="52" r="12" fill="#ee7773"/><text x={x} y="56" fill="white" textAnchor="middle" fontSize="10">O</text>
+    {/each}
+    <path d="M151 52 H178 L169 45 M178 52 L169 59" stroke="currentColor" strokeWidth="2" fill="none"/>
+    {#each [[199,223,247],[261,285,309]] as p}
+      <circle cx={p[0]} cy="52" r="11" fill="#e6bc61"/><text x={p[0]} y="56" fontSize="9" textAnchor="middle" fill="#4b3713">Na</text>
+      <circle cx={p[1]} cy="52" r="12" fill="#ee7773"/><text x={p[1]} y="56" fontSize="10" textAnchor="middle" fill="white">O</text>
+      <circle cx={p[2]} cy="52" r="10" fill="#e6bc61"/><text x={p[2]} y="56" fontSize="9" textAnchor="middle" fill="#4b3713">Na</text>
+    {/each}
+    <text x="75" y="108" textAnchor="middle" fill="currentColor" fontSize="12">Na：4 個，O：2 個</text>
+    <text x="252" y="108" textAnchor="middle" fill="#16a34a" fontSize="12">Na：4 個，O：2 個</text>
+  </svg>
+  <caption>圖為原子數計數示意，Na₂O 為離子化合物。</caption>
+</card>
+
+**B vs D：** B 雖然左右原子數相等，但氧化鎂的化學式寫錯；反應式不能只檢查原子數。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  先確認物質的化學式，再檢查左右原子數。平衡時**只能調整係數，不能任意修改下標。**
+</box>
+
+註：D 依國中題目所列的氧化鈉生成反應判斷；實際上鈉在氧氣中反應的產物也會受到反應條件影響。
+
+---
+
+## 第 13 題｜石油、天然氣與汽油
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**完整原題：** 下列敘述何者正確？
+
+- (A)「95 無鉛汽油」的震爆程度比「98 無鉛汽油」小
+- (B) 汽車全面使用無鉛汽油後，其燃燒產物不會造成空氣污染
+- (C) 石油是含多種碳氫化合物的混合物
+- (D) 液化石油氣的主要成分為甲烷，通常利用加大壓力將其壓縮成液體，裝在鋼筒中運送至各用戶
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={2}>
+      <AsyncImage query="Taiwan residential kitchen natural gas pipeline stove" aspectRatio="5:3"/>
+      **天然氣**
+      <title size="lg">CH₄</title>
+      <caption>主要成分：甲烷</caption>
+      通常以管線供應。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={2}>
+      <AsyncImage query="Taiwan residential LPG liquefied petroleum gas cylinder" aspectRatio="5:3"/>
+      **液化石油氣**
+      <title size="lg">C₃H₈、C₄H₁₀</title>
+      <caption>主要成分：丙烷、丁烷</caption>
+      通常裝在瓦斯鋼瓶內。
+    </card>
+  </grid-item>
+</grid>
+
+- (A) ❌ 辛烷值越高，抗震爆能力越好，因此 98 的抗震爆能力較強。
+- (B) ❌ 無鉛汽油可減少鉛污染，仍可能產生其他空氣污染物。
+- (C) ✅ 原油含有多種碳氫化合物，屬於混合物，可透過分餾加以分離。
+- (D) ❌ 加壓液化、鋼瓶儲存的描述正確，但主要成分不是甲烷。
+
+**D vs C：** D 是前半句錯、後半句對的混合型陷阱。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  管線天然氣主要是甲烷；桶裝液化石油氣主要是丙烷、丁烷。
+</box>
+
+---
+
+## 第 15 題｜日常生活中的化學
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**完整原題：** 將所學的化學常識應用於日常生活中，下列何者正確？
+
+- (A) 回鍋油加入酸性溶液後，加熱一段時間即可製得肥皂
+- (B) 保利綸很占空間，回收後可加乙醇將它溶解
+- (C) 海水中含有很多離子，如鈉離子、鎂離子，今欲用海水洗頭，則洗髮精的清潔效果會比肥皂好
+- (D) 食醋中加入丙酮可產生具有水果香味的酯類
+
+### 核心觀念：硬水對清潔效果的影響
+
+<card gap={2}>
+  <grid columns={2}>
+    <grid-item>
+      <box gap={2}>
+        <AsyncImage query="soap scum curd precipitate soap solution hard water laboratory test tube" aspectRatio="4:3"/>
+        **肥皂＋含鈣鎂離子的水**
+
+        容易形成不溶於水的皂垢。
+
+        <badge color="warning">清潔效果下降</badge>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box gap={2}>
+        <AsyncImage query="white shampoo suds lather on hair close up" aspectRatio="4:3"/>
+        **一般合成清潔劑**
+
+        較不容易因鈣、鎂離子形成皂垢而失效。
+
+        <badge color="success">較適合硬水</badge>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+| 選項 | 判斷 | 正確觀念 |
+|---|---|---|
+| A | ❌ | 製造肥皂須以油脂與鹼進行皂化反應。 |
+| B | ❌ | 保麗龍（發泡聚苯乙烯）不易溶於乙醇，丙酮才是常見可使其溶解的溶劑之一。 |
+| C | ✅ | 肥皂會與海水中的鎂、鈣離子形成皂垢，一般合成清潔劑較不受此影響。 |
+| D | ❌ | 國中所學的酯化反應是酸與醇反應；丙酮是酮類，不是醇類。 |
+
+**B vs C：** 錯誤選項將乙醇與丙酮的用途混淆。
+
+<card gap={1}>
+  **易混淆的有機化合物**
+
+  | 名稱 | 化學式 | 類別 |
+  |---|---|---|
+  | 乙醇 | C₂H₅OH | 醇類 |
+  | 丙酮 | CH₃COCH₃ | 酮類 |
+  | 醋酸 | CH₃COOH | 羧酸類 |
+
+  <divider/>
+  <text color="success" weight="medium">5 秒判斷</text>
+  問肥皂遇到海水或硬水，立即想到**鈣鎂離子與皂垢**。
+</card>
+
+---
+
+## 第 18 題｜正負離子的結合
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 D</badge>
+</row>
+
+**完整原題：** 右表為粒子甲、乙、丙、丁的電子數、質子數、中子數，請問甲粒子可與哪些粒子結合？
+
+| 粒子 | 甲 | 乙 | 丙 | 丁 |
+|---|---:|---:|---:|---:|
+| 電子數 | 10 | 10 | 10 | 10 |
+| 質子數 | 8 | 9 | 11 | 12 |
+| 中子數 | 8 | 10 | 12 | 12 |
+
+(A) 乙　(B) 丙　(C) 丁　(D) 丙丁
+
+### 第一步：先計算各粒子的電性
+
+\[
+\text{電荷數}=\text{質子數}-\text{電子數}
+\]
+
+<card gap={3}>
+  <grid columns={4} gap={1}>
+    {#each [{n:"甲",e:"O²⁻",q:"−2",pos:false},{n:"乙",e:"F⁻",q:"−1",pos:false},{n:"丙",e:"Na⁺",q:"+1",pos:true},{n:"丁",e:"Mg²⁺",q:"+2",pos:true}] as p}
+      <grid-item>
+        <box align="center" padding={2} gap={1} radius="md" background="surface-secondary">
+          **{p.n}**
+          <svg viewBox="0 0 64 64" width="55px">
+            <circle cx="32" cy="32" r="29" fill={p.pos?"#fee2e2":"#dbeafe"} stroke={p.pos?"#dc2626":"#2563eb"} strokeWidth="2"/>
+            <text x="32" y="40" textAnchor="middle" fill={p.pos?"#dc2626":"#2563eb"} fontSize="23" fontWeight="bold">{p.q}</text>
+          </svg>
+          <text weight="medium">{p.e}</text>
+        </box>
+      </grid-item>
+    {/each}
+  </grid>
+  <caption>甲、乙帶負電；丙、丁帶正電。</caption>
+</card>
+
+### 第二步：正、負離子總電荷相抵
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <card gap={1}>
+      **甲與丙結合**
+      <svg viewBox="0 0 150 61" width="100%">
+        <circle cx="25" cy="30" r="22" fill="#fee2e2" stroke="#dc2626"/><text x="25" y="35" textAnchor="middle" fill="#dc2626" fontSize="13">Na⁺</text>
+        <circle cx="75" cy="30" r="25" fill="#dbeafe" stroke="#2563eb"/><text x="75" y="35" textAnchor="middle" fill="#2563eb" fontSize="15">O²⁻</text>
+        <circle cx="125" cy="30" r="22" fill="#fee2e2" stroke="#dc2626"/><text x="125" y="35" textAnchor="middle" fill="#dc2626" fontSize="13">Na⁺</text>
+      </svg>
+      <math value="+1-2+1=0"/>
+      形成 Na₂O。
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      **甲與丁結合**
+      <svg viewBox="0 0 150 61" width="100%">
+        <circle cx="48" cy="30" r="25" fill="#dbeafe" stroke="#2563eb"/><text x="48" y="35" textAnchor="middle" fill="#2563eb" fontSize="15">O²⁻</text>
+        <circle cx="102" cy="30" r="25" fill="#fee2e2" stroke="#dc2626"/><text x="102" y="35" textAnchor="middle" fill="#dc2626" fontSize="14">Mg²⁺</text>
+      </svg>
+      <math value="-2+2=0"/>
+      形成 MgO。
+    </card>
+  </grid-item>
+</grid>
+
+- (A) ❌ 甲、乙皆為負離子，不互相形成此類離子化合物。
+- (B) ❌ 丙可以結合，但不只有丙。
+- (C) ❌ 丁確實可以結合，但不只有丁。
+- (D) ✅ 丙與丁各自都可以跟甲形成電中性的化合物。
+
+**C vs D：** 不必要求一個負離子只能與一個正離子結合；電荷不等量時，可以調整離子數量比例。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  先算「質子數－電子數」，再找異性電荷，最後配成總電荷為零。
+</box>
+
+---
+
+## 第 20 題｜肥皂分子的構造
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**完整原題：** 右圖表示肥皂分子的構造，下列敘述何者錯誤？
+
+<card>
+  <svg viewBox="0 0 330 124" width="100%">
+    <circle cx="54" cy="66" r="43" fill="#dbeafe" stroke="#3b82f6" strokeWidth="2"/>
+    <rect x="94" y="49" width="229" height="34" rx="17" fill="#fef0ca" stroke="#d4a13b" strokeWidth="2"/>
+    <text x="54" y="61" fontSize="13" fill="#2563eb" textAnchor="middle">Na⁺</text>
+    <text x="54" y="80" fontSize="13" fill="#2563eb" textAnchor="middle">COO⁻</text>
+    <text x="209" y="70" textAnchor="middle" fontSize="12" fill="#81570b">CH₂—CH₂ ⋯ CH₂—CH₃</text>
+    <text x="54" y="15" fontSize="13" textAnchor="middle" fill="#2563eb" fontWeight="bold">左：親水端</text>
+    <text x="210" y="36" fontSize="13" textAnchor="middle" fill="#a16207" fontWeight="bold">右：親油端</text>
+  </svg>
+  <caption>依原圖結構簡化標記：左端為親水端，右端為長碳氫鏈。</caption>
+</card>
+
+- (A) 肥皂的水溶液呈弱鹼性
+- (B) 油汙應被肥皂分子的右端吸附
+- (C) 肥皂是石油化學產品
+- (D) 肥皂去汙原理和洗衣粉完全相同
+
+### 肥皂如何去除油汙？
+
+<card>
+  <svg viewBox="0 0 320 191" width="100%">
+    <rect x="4" y="4" width="312" height="183" rx="12" fill="#eff6ff"/>
+    <circle cx="137" cy="96" r="44" fill="#e9b34e" stroke="#bd8620"/>
+    <text x="137" y="101" fill="#744b0c" fontSize="14" textAnchor="middle">油汙</text>
+    {#each Array.from({length:12},(_,i)=>i*30) as a}
+      <g transform={`rotate(${a} 137 96)`}>
+        <path d="M 137 58 L 133 50 L 141 43 L 137 35" fill="none" stroke="#b78222" strokeWidth="2.6" strokeLinecap="round"/>
+        <circle cx="137" cy="25" r="8" fill="#5595e3" stroke="#2563eb"/>
+      </g>
+    {/each}
+    <path d="M 210 38 H 255" stroke="#2563eb" strokeWidth="1.5"/>
+    <text x="258" y="41" fontSize="11" fill="#2563eb">親水端</text>
+    <path d="M 198 67 H 255" stroke="#b78222" strokeWidth="1.5"/>
+    <text x="258" y="70" fontSize="11" fill="#966312">親油端</text>
+    <text x="273" y="159" fontSize="12" fill="#2563eb" textAnchor="middle">水</text>
+  </svg>
+  <text textAlign="center" weight="medium">親油端朝內包住油汙，親水端朝外接觸水。</text>
+</card>
+
+**四選項辨析**
+
+- (A) ✅ 肥皂水通常呈鹼性。
+- (B) ✅ 右端是長碳氫鏈，具有親油性。
+- (C) ❌ 依國中教材分類，傳統肥皂由油脂和鹼進行皂化反應製成；由石油原料製成的合成清潔劑則是另一類。
+- (D) ✅ 依本題考查的基本去汙原理，肥皂及合成清潔劑均具有親水端和親油端，可包覆油汙，再以水洗去。
+
+**D vs C：** 製造原料不同，但基本去除油汙的原理相似。要注意本題的「完全相同」指基本界面活性去汙原理，不表示所有洗衣粉成分或去汙機制都與肥皂完全一致。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  油脂＋鹼→肥皂；親油端抓油，親水端接觸水。
+</box>
+
+---
+
+## 本批最值得記住的三組觀念
+
+<card gap={2}>
+  <row align="center">
+    <icon name="atom" size="xl" color="info"/>
+    <box flex={1}>
+      **原子數不等於分子數**（第 5、7、11 題）
+
+      分清粒子的組成、數量及化學反應前後的變化。
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="flask-conical" size="xl" color="success"/>
+    <box flex={1}>
+      **有機化合物與清潔劑**（第 13、15、20 題）
+
+      記住物質的成分、用途及去汙原理。
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="zap" size="xl" color="warning"/>
+    <box flex={1}>
+      **離子電荷平衡**（第 18 題）
+
+      異性電荷可結合，正負總電荷須相抵。
+    </box>
+  </row>
+</card>
+
+## 教材查證
+
+| 題號 | 教材原頁文字依據 |
+|---|---|
+| 5 | 八上自然 p.203、八下 p.26 |
+| 7 | 八上自然 p.45 |
+| 11 | 八下自然 p.20 |
+| 13 | 八下自然 p.150 |
+| 15、20 | 八下自然 p.159～160 |
+| 18 | 八下自然 p.71～72 |
+
+第 15 題的硬水清潔效果及部分溶劑性質未取得直接對應原頁，採獨立解題。第 20 題已取得教材支持 D 所述的基本去汙原理。
+
+**PM-01：** 7 題完整解析及答案核對完成，已保存並回讀驗證。不追加練習、不重啟錯誤率追蹤。
+
+[user]
+[附件]
+26@錯題D → C27@錯題C → D28@錯題D → A29@錯題D → B30@錯題D → A
+
+[assistant]
+# 理化錯題訂正｜第 3 批，共 5 題
+
+| 題號 | 原選 → 正解 | 核心觀念 |
+|---|---|---|
+| 26 | D → **C** | 氣體體積與粒子數 |
+| 27 | C → **D** | 莫耳數與燃燒反應 |
+| 28 | D → **A** | 總原子數比較 |
+| 29 | D → **B** | 氣體溶解、反應與壓力變化 |
+| 30 | D → **A** | pH、莫耳濃度及酸鹼中和 |
+
+## 第 26 題｜氧氣與臭氧的比例
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**完整原題：** 在 25℃、氣壓同為 1 atm 的甲、乙兩容器，其體積比為 1：2。若甲、乙兩容器內的氣體分別為氧氣（O₂）和臭氧（O₃），則下列關於此兩容器內氧氣與臭氧性質的比例，何者正確？
+
+- (A) 氣體質量比，氧氣：臭氧＝1：2
+- (B) 氣體密度比，氧氣：臭氧＝1：2
+- (C) 氣體原子數比，氧氣：臭氧＝1：3
+- (D) 氣體分子數比，氧氣：臭氧＝2：3
+
+### 核心觀念圖解
+
+<card gap={2}>
+  <svg viewBox="0 0 320 170" width="100%">
+    <g fill="currentColor" fontSize="13" textAnchor="middle"><text x="53" y="17">甲：O₂</text><text x="213" y="17">乙：O₃</text></g>
+    <rect x="9" y="27" width="90" height="90" rx="5" fill="#eff6ff" stroke="#7ba7dd"/>
+    <rect x="123" y="27" width="180" height="90" rx="5" fill="#eff6ff" stroke="#7ba7dd"/>
+    {#each [42,66] as x}
+      <circle cx={x} cy="72" r="12" fill="#ed7773" stroke="#c65353"/>
+    {/each}
+    {#each [164,251] as x}
+      {#each [-21,0,21] as dx}
+        <circle cx={x+dx} cy="72" r="10.5" fill="#ed7773" stroke="#c65353"/>
+      {/each}
+    {/each}
+    <g fill="currentColor" textAnchor="middle" fontSize="12">
+      <text x="53" y="134">1 個分子</text><text x="213" y="134">2 個分子</text>
+      <text x="53" y="151" fill="#16a34a">2 個原子</text><text x="213" y="151" fill="#16a34a">6 個原子</text>
+    </g>
+  </svg>
+  <caption>同溫、同壓的氣體粒子比例示意。</caption>
+</card>
+
+同溫同壓下，氣體的分子數比等於體積比。
+
+| 比較項目 | 氧氣 O₂ | 臭氧 O₃ | 比例 |
+|---|---:|---:|---|
+| 體積 | 1 | 2 | 1：2 |
+| 分子數（比例） | 1 | 2 | 1：2 |
+| 原子數（比例） | 1×2＝2 | 2×3＝6 | **1：3** |
+| 質量（比例） | 1×32＝32 | 2×48＝96 | 1：3 |
+| 密度（比例） | 32÷1＝32 | 96÷2＝48 | 2：3 |
+
+**四選項辨析**
+
+- (A) ❌ 質量比為 1：3。
+- (B) ❌ 密度比為 2：3。
+- (C) ✅ 原子數比為 1：3。
+- (D) ❌ 分子數比等於體積比，為 1：2。
+
+**D vs C：** 分子量比 2：3 不能當成分子數比。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  同溫同壓：體積比＝分子數比；分子數再乘每個分子的原子數，才是原子數比。
+</box>
+
+---
+
+## 第 27 題｜燃燒產生二氧化碳
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 D</badge>
+</row>
+
+**完整原題：** 當人緊張時，身體會分泌腎上腺素促使心跳加快、血壓升高。已知腎上腺素的化學式為 C₉H₁₃NO₃，則完全燃燒 0.5 莫耳的腎上腺素可以產生多少克的二氧化碳？（原子量：H＝1、C＝12、N＝14、O＝16）
+
+(A) 48　(B) 96　(C) 132　(D) 198
+
+### 解題步驟
+
+<card gap={2}>
+  <box align="center" background="surface" radius="md" padding={3}>
+    <math block value="\\mathrm{C_{9}H_{13}NO_3}"/>
+    1 個腎上腺素分子含有 9 個碳原子
+  </box>
+  <row justify="center"><icon name="arrow-down"/></row>
+  <svg viewBox="0 0 320 48" width="100%">
+    {#each Array.from({length:9},(_,i)=>i) as i}
+      <circle cx={20+i*35} cy="23" r="13" fill="#64748b"/>
+      <text x={20+i*35} y="28" fontSize="12" fill="white" textAnchor="middle">C</text>
+    {/each}
+  </svg>
+  <row justify="center"><icon name="arrow-down"/></row>
+  <box align="center" background="surface" radius="md" padding={3}>
+    <math block value="0.5\\times9=4.5\\text{ mol}"/>
+    完全燃燒生成 4.5 莫耳 CO₂
+  </box>
+  <row justify="center"><icon name="arrow-down"/></row>
+  <box align="center" background="#dcfce7" theme="light" radius="md" padding={3}>
+    <math block value="4.5\\times44=198\\text{ g}"/>
+    <title color="#166534">答案 D</title>
+  </box>
+</card>
+
+二氧化碳的分子量：
+
+\[
+12+16\times2=44
+\]
+
+**四選項辨析**
+
+- (A) ❌ 48 克不符合碳原子守恆。
+- (B) ❌ 96 克不符合計算結果。
+- (C) ❌ 132 克相當於 3 莫耳 CO₂，但本題生成 4.5 莫耳。
+- (D) ✅ 4.5×44＝198 克。
+
+**C vs D：** 關鍵是化學式中有 9 個碳原子，而每個二氧化碳分子只含 1 個碳原子。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  完全燃燒求 CO₂ 質量：物質莫耳數 × 碳原子數 × 44。
+</box>
+
+---
+
+## 第 28 題｜比較總原子數
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**完整原題：** 下列各物質中，何者所含有的總原子數目最多？（原子量：H＝1、C＝12、O＝16、S＝32）
+
+- (A) 0.2 莫耳的氧氣
+- (B) 6×10²² 個水分子
+- (C) 0.1 莫耳的二氧化碳
+- (D) 4.9 克的硫酸（H₂SO₄）
+
+這題不能直接比較題目提供的莫耳數、分子數與克數，必須先換成同一種單位。
+
+### 四選項計算
+
+<card gap={3}>
+  <row align="center">
+    <svg width="86px" viewBox="0 0 86 55">
+      <circle cx="26" cy="28" r="17" fill="#ed7773"/><circle cx="60" cy="28" r="17" fill="#ed7773"/>
+      <g fill="white" textAnchor="middle" fontSize="13"><text x="26" y="33">O</text><text x="60" y="33">O</text></g>
+    </svg>
+    <box flex={1} gap={1}>
+      **(A) O₂**
+      <math value="0.2\\times2=0.4"/>
+      <caption>0.4 莫耳原子</caption>
+    </box>
+    <badge color="success">最多</badge>
+  </row>
+  <divider/>
+  <row align="center">
+    <svg width="86px" viewBox="0 0 86 55">
+      <circle cx="43" cy="19" r="17" fill="#ed7773"/>
+      <circle cx="24" cy="39" r="11" fill="#e2e8f0" stroke="#94a3b8"/>
+      <circle cx="62" cy="39" r="11" fill="#e2e8f0" stroke="#94a3b8"/>
+      <text x="43" y="24" textAnchor="middle" fontSize="13" fill="white">O</text>
+      <g fill="#475569" textAnchor="middle" fontSize="10"><text x="24" y="43">H</text><text x="62" y="43">H</text></g>
+    </svg>
+    <box flex={1} gap={1}>
+      **(B) H₂O**
+      <math value="\\frac{6\\times10^{22}}{6\\times10^{23}}\\times3=0.3"/>
+      <caption>約 0.3 莫耳原子</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <svg width="86px" viewBox="0 0 86 55">
+      <circle cx="16" cy="28" r="13" fill="#ed7773"/><circle cx="43" cy="28" r="13" fill="#64748b"/><circle cx="70" cy="28" r="13" fill="#ed7773"/>
+      <g fill="white" fontSize="11" textAnchor="middle"><text x="16" y="32">O</text><text x="43" y="32">C</text><text x="70" y="32">O</text></g>
+    </svg>
+    <box flex={1} gap={1}>
+      **(C) CO₂**
+      <math value="0.1\\times3=0.3"/>
+      <caption>0.3 莫耳原子</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <box width="86px" align="center">
+      <math value="\\mathrm{H_2SO_4}"/>
+      <caption>共 7 個原子</caption>
+    </box>
+    <box flex={1} gap={1}>
+      **(D) H₂SO₄**
+      <math value="2+32+16\\times4=98"/>
+      <math value="\\frac{4.9}{98}\\times7=0.35"/>
+      <caption>0.35 莫耳原子</caption>
+    </box>
+  </row>
+</card>
+
+<card gap={2}>
+  **總原子數比較（以原子的莫耳數表示）**
+  {#each [{n:"A",v:0.4},{n:"B",v:0.3},{n:"C",v:0.3},{n:"D",v:0.35}] as a}
+    <row align="center">
+      <text weight="medium" width="25px">{a.n}</text>
+      <box flex={1}>
+        <box height={20} radius="sm" background={a.n==="A"?"#22a06b":"#94a3b8"} width={`${a.v/0.4*100}%`}/>
+      </box>
+      <text weight="medium" tabularNums={true} color={a.n==="A"?"success":"default"} width="44px">{a.v.toFixed(2)}</text>
+    </row>
+  {/each}
+</card>
+
+**D vs A：** 硫酸每個分子含 7 個原子，雖然看起來比較多，卻只有 0.05 莫耳硫酸，因此總原子數仍比 A 少。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  比較總原子數，全部先換算為「分子莫耳數 × 每個分子的原子數」。
+</box>
+
+---
+
+## 第 29 題｜氣體壓力與水銀移動方向
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 B</badge>
+</row>
+
+**完整原題：** 如右圖之實驗裝置，甲錐形瓶內充滿氣體 X，乙錐形瓶內充滿空氣，兩錐形瓶的連接管中充入一滴水銀。實驗時，以針筒注入某液體 Y 於甲錐形瓶後，將針筒取出。若實驗過程均為密閉狀態，在 20℃ 下，發現連接管中的水銀明顯向左移動，則下列哪一個組合不可能發生？
+
+| 選項 | 氣體 X | 液體 Y |
+|---|---|---|
+| A | 氨 | 水 |
+| B | 氧氣 | 水 |
+| C | 氯化氫 | 氫氧化鈉水溶液 |
+| D | 二氧化碳 | 氫氧化鈣水溶液 |
+
+<card gap={2}>
+  <svg viewBox="0 0 320 220" width="100%">
+    <path d="M 75 82 V 42 H 245 V 82" fill="none" stroke="#64748b" strokeWidth="8" strokeLinejoin="round"/>
+    <path d="M 75 82 V 42 H 245 V 82" fill="none" stroke="#e2e8f0" strokeWidth="4" strokeLinejoin="round"/>
+    <path d="M75 87 L75 119 L39 186 Q35 198 49 200 H101 Q115 198 111 186 L75 119" fill="#e0f2fe" stroke="#64748b" strokeWidth="1.5"/>
+    <path d="M245 87 L245 119 L209 186 Q205 198 219 200 H271 Q285 198 281 186 L245 119" fill="#f1f5f9" stroke="#64748b" strokeWidth="1.5"/>
+    <rect x="65" y="82" width="20" height="9" rx="2" fill="#9ca3af"/>
+    <rect x="235" y="82" width="20" height="9" rx="2" fill="#9ca3af"/>
+    <rect x="142" y="37" width="23" height="10" rx="5" fill="#6b7280"/>
+    <text x="154" y="18" fontSize="12" fill="currentColor" textAnchor="middle">水銀</text>
+    <path d="M 185 59 H 103 L 113 53 M 103 59 L 113 65" stroke="#dc2626" strokeWidth="2.5" fill="none"/>
+    <text x="150" y="80" fill="#dc2626" fontSize="12" textAnchor="middle">向左移動</text>
+    {#each [[67,151],[90,170],[58,179]] as p}<circle cx={p[0]} cy={p[1]} r="3.5" fill="#3b82f6"/>{/each}
+    {#each [[232,145],[250,142],[238,162],[265,169],[223,181],[251,187],[266,188]] as p}<circle cx={p[0]} cy={p[1]} r="3.5" fill="#64748b"/>{/each}
+    <path d="M40 189 L110 189" stroke="#3b82f6" strokeWidth="2"/>
+    <text x="75" y="135" fontSize="12" fill="#2563eb" textAnchor="middle">氣體減少</text>
+    <text x="75" y="215" fontSize="12" textAnchor="middle" fill="currentColor">甲：壓力較低</text>
+    <text x="245" y="215" fontSize="12" textAnchor="middle" fill="currentColor">乙：壓力較高</text>
+  </svg>
+  <caption>依原圖重建的壓力作用示意圖，非實際粒子數。</caption>
+</card>
+
+### 第一步：判斷壓力
+
+水銀向左移動，代表右邊的乙瓶壓力較大，將水銀推向左邊壓力較小的甲瓶。
+
+### 第二步：找出不能明顯降低甲瓶氣壓的組合
+
+| 選項 | 氣體發生的變化 | 能否明顯降低氣壓 |
+|---|---|---|
+| A | 氨極易溶於水 | ✅ 能 |
+| B | 氧氣在水中的溶解度較小 | ❌ 一般不會明顯降低 |
+| C | 氯化氫與氫氧化鈉反應 | ✅ 能 |
+| D | 二氧化碳與氫氧化鈣反應 | ✅ 能 |
+
+其中 D 的反應式：
+
+\[
+\mathrm{CO_2+Ca(OH)_2\rightarrow CaCO_3+H_2O}
+\]
+
+**D vs B：** 二氧化碳會與石灰水反應，消耗氣態二氧化碳，所以能使甲瓶氣壓下降。氧氣則僅能少量溶於水。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  水銀被較大氣壓推向較小氣壓的一側；找到不會使氣體明顯減少的組合。
+</box>
+
+註：氧氣並非完全不溶於水，本題應依一般實驗條件及「明顯移動」的線索選 B。
+
+---
+
+## 第 30 題｜pH 與酸鹼中和
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A（國中簡化模型）</badge>
+</row>
+
+**完整原題：** 樂天做完濃硫酸的脫水性實驗後，他將剩下來的硫酸配製成 100 mL、pH 值為 2 的硫酸水溶液。若他想用鹼性物質將硫酸水溶液中和，則應該選用下列何種物質才能達到目的？
+
+- (A) 0.001 莫耳的氫氧化鈉
+- (B) 0.002 莫耳的氫氧化鈉
+- (C) 0.001 莫耳的氫氧化鈣
+- (D) 0.002 莫耳的氫氧化鈣
+
+### 第一步：pH 換算氫離子濃度
+
+<card>
+  <svg viewBox="0 0 320 102" width="100%">
+    {#each Array.from({length:15},(_,i)=>i) as i}
+      <rect x={10+i*20} y="30" width="20" height="22" fill={["#b91c1c","#dc2626","#ef4444","#f97316","#f59e0b","#eab308","#a3b536","#36a467","#27a78c","#18a8a8","#0ea5e9","#3b82f6","#6366f1","#8b5cf6","#7e22ce"][i]}/>
+      <text x={20+i*20} y="67" textAnchor="middle" fill="currentColor" fontSize="10">{i}</text>
+    {/each}
+    <path d="M60 8 L60 27 L55 20 M60 27 L65 20" stroke="#dc2626" strokeWidth="2.5" fill="none"/>
+    <text x="60" y="7" textAnchor="middle" fill="#dc2626" fontSize="11" fontWeight="bold">pH 2</text>
+    <g fontSize="12" textAnchor="middle"><text x="69" y="90" fill="#dc2626">酸性</text><text x="160" y="90" fill="#16a34a">中性</text><text x="248" y="90" fill="#2563eb">鹼性</text></g>
+  </svg>
+  <math block value="\\mathrm{pH}=2\\Rightarrow[\\mathrm{H^+}]=10^{-2}=0.01\\text{ M}"/>
+</card>
+
+### 第二步：計算氫離子的莫耳數
+
+100 mL＝0.1 L
+
+\[
+0.01\times0.1=0.001\text{ mol}
+\]
+
+### 第三步：比較各選項提供的氫氧根離子量
+
+中和的基本反應為：
+
+\[
+\mathrm{H^++OH^-\rightarrow H_2O}
+\]
+
+依國中題目簡化模型，需要 0.001 莫耳 OH⁻。
+
+<card gap={2}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box align="center" background="surface" radius="md" padding={2}>
+        **NaOH**
+
+        <math value="\\mathrm{NaOH\\rightarrow Na^++OH^-}"/>
+        <badge color="info">1 個 OH⁻</badge>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" background="surface" radius="md" padding={2}>
+        **Ca(OH)₂**
+
+        <math value="\\mathrm{Ca(OH)_2\\rightarrow Ca^{2+}+2OH^-}"/>
+        <badge color="warning">2 個 OH⁻</badge>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  **各選項提供的 OH⁻ 莫耳數**
+  {#each [{n:"A",v:0.001},{n:"B",v:0.002},{n:"C",v:0.002},{n:"D",v:0.004}] as a}
+    <row align="center">
+      <text width="25px" weight="medium">{a.n}</text>
+      <box flex={1}>
+        <box height={19} background={a.n==="A"?"#22a06b":"#94a3b8"} radius="sm" width={`${a.v/0.004*100}%`}/>
+      </box>
+      <text width="75px" tabularNums={true} color={a.n==="A"?"success":"default"}>{a.v.toFixed(3)} mol</text>
+    </row>
+  {/each}
+</card>
+
+- (A) ✅ 0.001×1＝0.001 莫耳 OH⁻。
+- (B) ❌ 0.002×1＝0.002 莫耳 OH⁻。
+- (C) ❌ 0.001×2＝0.002 莫耳 OH⁻。
+- (D) ❌ 0.002×2＝0.004 莫耳 OH⁻。
+
+**D vs A：** 氫氧化鈣每一化學式單位含有 2 個氫氧根，因此不能只比較鹼的莫耳數。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  pH 換成 H⁺ 濃度 → 乘溶液體積（公升）→ 配對 OH⁻ 莫耳數。
+</box>
+
+**科學上的補充：** 本題答案 A 採用國中簡化的酸鹼中和模型。實際硫酸的第二階段解離須考慮化學平衡，不能單憑初始游離氫離子量精確代表全部可中和的酸量。
+
+---
+
+## 本批重點公式整理
+
+| 題目問什麼？ | 解題入口 |
+|---|---|
+| 同溫同壓氣體分子數 | 體積比＝分子數比 |
+| 總原子數 | 分子數×每個分子的原子數 |
+| 物質的莫耳數 | 質量÷分子量 |
+| 完全燃燒的 CO₂ 質量 | 燃料莫耳數×每分子碳原子數×44 |
+| 水銀移動方向 | 高壓推向低壓 |
+| 酸鹼中和 | H⁺ 與 OH⁻ 的莫耳數相等（簡化模型） |
+
+**本批最優先掌握的是「題目要求的物理量」與「計算單位」。** 第 26、27、28 題尤其需要分清質量、分子數、原子數及莫耳數。
+
+## 教材查證與結案
+
+已取得八上自然 p.203、八下自然 p.26～27、p.79、p.81～84、p.87 的相關教材原頁文字。第 26 題的同溫同壓定律及第 29 題的氧氣溶解度採獨立解題，未取得直接對應教材原頁。
+
+<badge color="success">PM-01 完成</badge> 5 題均已解析，與既有紀錄為相同原題，已補充教材證據並驗證保存，不重複計算失分、不增加補救題。
+
+[user]
+[附件]
+[附件]
+[附件]
+[附件]
+[附件]
+5@錯題A → B6@錯題A → B7@錯題C → D8@錯題B → A14@錯題B → C16@錯題D → A19@錯題B → A22@錯題B → C
+
+[assistant]
+# 理化錯題訂正｜第 4 批，共 8 題
+
+| 題號 | 原選 → 正解 | 核心觀念 |
+|---|---|---|
+| 5 | A → **B** | 熱輻射與顏色 |
+| 6 | A → **B** | 熱對流 |
+| 7 | C → **D** | 三種熱傳播方式 |
+| 8 | B → **A** | 熱膨脹與測量誤差 |
+| 14 | B → **C** | 比熱與吸熱量 |
+| 16 | D → **A** | 固體壓力 |
+| 19 | B → **A** | 連通管與水壓 |
+| 22 | B → **C** | 浮力與液體密度 |
+
+## 第 5 題｜顏色與熱輻射
+
+<row align="center">
+  <badge color="danger">誤選 A</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 B</badge>
+</row>
+
+**完整原題：** 到合歡山賞雪，看到有人堆了一個乾淨的雪人及一個髒的雪人（大小、形狀完全相同）。當太陽照射後雪人開始熔化，若依物理觀點預測雪人的熔化速度，則：
+
+- (A) 乾淨雪人先熔化
+- (B) 髒的雪人先熔化
+- (C) 一樣快
+- (D) 無法預測
+
+<card>
+  <svg viewBox="0 0 320 193" width="100%">
+    <circle cx="160" cy="26" r="19" fill="#f5b942"/>
+    {#each Array.from({length:8},(_,i)=>i*45) as a}<line x1="160" y1="3" x2="160" y2="0" transform={`rotate(${a} 160 26)`} stroke="#e2a321" strokeWidth="2"/>{/each}
+    {#each [[75,false],[245,true]] as p}
+      <path d={`M ${154+(p[0]>160?12:-12)} 46 L ${p[0]} 87`} stroke="#eab308" strokeWidth="2.5"/>
+      <rect x={p[0]-52} y="157" width="104" height="5" rx="2" fill="#c5e0f4"/>
+      <circle cx={p[0]} cy="130" r="34" stroke="#94a3b8" fill={p[1]?"#a3a3a3":"#ffffff"}/>
+      <circle cx={p[0]} cy="83" r="22" stroke="#94a3b8" fill={p[1]?"#a3a3a3":"#ffffff"}/>
+      <circle cx={p[0]-7} cy="80" r="2" fill="#374151"/><circle cx={p[0]+7} cy="80" r="2" fill="#374151"/>
+      <path d={`M ${p[0]} 84 l9 3 l-9 3 Z`} fill="#f97316"/>
+      {#if p[1]}{#each [[-9,68],[8,96],[-12,116],[13,140],[-16,148],[5,124]] as d}<circle cx={p[0]+d[0]} cy={d[1]} r="4" fill="#62584d"/>{/each}{/if}
+      <text x={p[0]} y="181" fontSize="12" textAnchor="middle" fill="currentColor">{p[1]?"深色：吸收較多":"白色：反射較多"}</text>
+    {/each}
+  </svg>
+</card>
+
+- (A) ❌ 白色雪面反射較多陽光，吸收的太陽能較少。
+- (B) ✅ 髒雪表面通常較暗，吸收較多太陽輻射，在題目其他條件相同的情況下較容易熔化。
+- (C) ❌ 兩者吸收太陽輻射的能力不同。
+- (D) ❌ 依題目設定的表面顏色差異，可以預測。
+
+**A vs B：** 不是越乾淨越容易熔化，而是要比較誰吸收的太陽輻射能量較多。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  深色表面通常吸收較多熱輻射，淺色表面反射較多。
+</box>
+
+---
+
+## 第 6 題｜稀飯為什麼容易燒焦？
+
+<row align="center">
+  <badge color="danger">誤選 A</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 B</badge>
+</row>
+
+**完整原題：** 煮稀飯時容易燒焦，熱的稀飯比水不容易冷卻，主要是因為稀飯的哪一種熱傳播特性比較差的緣故？
+
+(A) 傳導　(B) 對流　(C) 輻射　(D) 傳導與輻射
+
+<card>
+  <svg viewBox="0 0 320 157" width="100%">
+    <g fontSize="13" textAnchor="middle" fill="currentColor"><text x="80" y="17">水</text><text x="240" y="17">稀飯</text></g>
+    {#each [[12,false],[172,true]] as p}
+      <path d={`M${p[0]} 32 L${p[0]+8} 122 Q ${p[0]+68} 139 ${p[0]+128} 122 L${p[0]+136} 32`} fill={p[1]?"#f8e8cf":"#dbeafe"} stroke="#64748b" strokeWidth="2"/>
+      {#if !p[1]}
+        <path d="M74 110 C38 105 38 63 67 45 L61 55 M67 45 L55 45" fill="none" stroke="#dc6052" strokeWidth="2.5"/>
+        <path d="M89 45 C122 65 122 105 89 110 L101 112 M89 110 L97 100" fill="none" stroke="#3b82f6" strokeWidth="2.5"/>
+      {:else}
+        {#each [0,1,2,3,4,5,6,7,8,9,10,11] as i}
+          <ellipse cx={195+(i%4)*29} cy={48+Math.floor(i/4)*29} rx="6" ry="3" fill="#e8c591"/>
+        {/each}
+        <path d="M237 108 V83 M237 83 l-5 7 M237 83 l5 7" fill="none" stroke="#dc6052" strokeWidth="1.5" strokeDasharray="4 3"/>
+      {/if}
+      <path d={`M${p[0]+54} 139 Q${p[0]+68} 122 ${p[0]+83} 139`} fill="#f97316" stroke="#eab308"/>
+    {/each}
+    <text x="80" y="155" textAnchor="middle" fontSize="12" fill="#16a34a">容易流動、對流佳</text>
+    <text x="240" y="155" textAnchor="middle" fontSize="12" fill="#b45309">較黏稠、對流差</text>
+  </svg>
+</card>
+
+- (A) ❌ 傳導也會發生，但不是本題比較的主要因素。
+- (B) ✅ 稀飯較黏稠、不易流動，因此熱對流較差，底部容易累積熱量而燒焦。
+- (C) ❌ 輻射不是本題的主要差異。
+- (D) ❌ 這個選項漏掉最重要的對流作用。
+
+**A vs B：** 液體在內部流動，把熱從一處帶到另一處，屬於對流。
+
+<box background="surface" radius="lg" padding={3}>
+  <text color="success" weight="medium">5 秒判斷</text>
+  看到液體「黏稠、不易流動」，優先想到熱對流受到阻礙。
+</box>
+
+---
+
+## 第 7 題｜三種熱傳播方式
+
+<row align="center">
+  <badge color="danger">誤選 C</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 D</badge>
+</row>
+
+**完整原題：** 以下有關熱傳播的敘述，何者錯誤？
+
+- (A) 冷氣機常安裝於較高處，是運用熱對流原理
+- (B) 撐傘遮日，主要是防止熱輻射
+- (C) 點燃的蚊香置於磁磚地板上容易熄滅，是熱傳導所造成
+- (D) 保溫瓶中的真空夾層，主要是為了防止熱輻射而設計的
+
+<card>
+  <svg viewBox="0 0 320 185" width="100%">
+    <path d="M58 10 H142 V24 H152 V164 Q152 177 140 177 H60 Q48 177 48 164 V24 H58 Z" fill="#94a3b8" stroke="#64748b" strokeWidth="2"/>
+    <rect x="56" y="33" width="88" height="135" rx="16" fill="#f1f5f9" stroke="#64748b"/>
+    <rect x="70" y="36" width="60" height="118" rx="15" fill="#dbeafe" stroke="#64748b" strokeWidth="3"/>
+    <rect x="75" y="70" width="50" height="79" rx="11" fill="#f0ad58"/>
+    <path d="M137 93 H170 L181 77 H189" fill="none" stroke="#2563eb" strokeWidth="1.6"/>
+    <text x="193" y="70" fontSize="12" fill="#2563eb">真空夾層</text><text x="193" y="87" fontSize="11" fill="currentColor">減少傳導、對流</text>
+    <path d="M129 124 H170 L182 134 H189" fill="none" stroke="#d97706" strokeWidth="1.6"/>
+    <text x="193" y="130" fontSize="12" fill="#b45309">反光鍍銀層</text><text x="193" y="147" fontSize="11" fill="currentColor">減少熱輻射</text>
+    <text x="100" y="112" fontSize="12" textAnchor="middle" fill="#7c3d0a">熱水</text>
+  </svg>
+</card>
+
+| 選項 | 判斷 | 理由 |
+|---|---|---|
+| A | ✅ | 冷空氣下沉，暖空氣上升，形成對流。 |
+| B | ✅ | 傘遮擋太陽輻射。 |
+| C | ✅ | 磁磚與蚊香接觸，將熱傳導出去。 |
+| D | ❌ | 真空夾層主要減少傳導與對流，熱輻射可以穿過真空。 |
+
+**C vs D：** 真空並不能直接阻止熱輻射，這就是太陽的能量能穿越太空傳到地球的原因。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  真空層防傳導、對流；反光層減少輻射。
+</box>
+
+---
+
+## 第 8 題｜直尺熱膨脹造成的誤差
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**完整原題：** 柯南取一冬天校準的直尺，在夏天時測量一原子筆長度為 12.5 cm，則該原子筆實際的長度應為下列何者？
+
+- (A) 大於 12.5 cm
+- (B) 小於 12.5 cm
+- (C) 等於 12.5 cm
+- (D) 無法預測
+
+<card gap={2}>
+  <svg viewBox="0 0 320 186" width="100%">
+    <text x="15" y="17" fontSize="13" fill="currentColor">冬天校準時</text>
+    <rect x="25" y="29" width="250" height="36" rx="3" fill="#fde2a3" stroke="#ca993d"/>
+    {#each [0,1,2,3,4,5] as i}
+      <line x1={35+i*44} y1="29" x2={35+i*44} y2="45" stroke="#795929"/>
+      <text x={35+i*44} y="59" textAnchor="middle" fontSize="10" fill="#795929">{i}</text>
+    {/each}
+    <text x="15" y="98" fontSize="13" fill="currentColor">夏天受熱膨脹後</text>
+    <rect x="25" y="110" width="280" height="36" rx="3" fill="#fde2a3" stroke="#ca993d"/>
+    {#each [0,1,2,3,4,5] as i}
+      <line x1={35+i*50} y1="110" x2={35+i*50} y2="126" stroke="#795929"/>
+      <text x={35+i*50} y="140" textAnchor="middle" fontSize="10" fill="#795929">{i}</text>
+    {/each}
+    <line x1="35" y1="155" x2="85" y2="155" stroke="#dc2626" strokeWidth="2"/>
+    <path d="M35 155 l6 -4 m-6 4 l6 4 M85 155 l-6 -4 m6 4 l-6 4" stroke="#dc2626" fill="none"/>
+    <text x="164" y="176" fontSize="12" fill="#dc2626" textAnchor="middle">每一格實際變長了</text>
+  </svg>
+  <caption>為凸顯原理，圖中刻度膨脹比例放大呈現。</caption>
+</card>
+
+- (A) ✅ 直尺受熱膨脹，每一格的實際長度變大，讀值 12.5 cm 相當於更長的實際距離。
+- (B) ❌ 把直尺刻度變長所造成的讀值誤差方向弄反。
+- (C) ❌ 直尺已膨脹，不能認為刻度維持原長度。
+- (D) ❌ 雖然無法算出確切長度，但依一般材料熱膨脹可判斷大小關係。
+
+**B vs A：** 是拿較長的「1 公分刻度」去測量原子筆，所以量到的數字會偏小。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  直尺膨脹 → 刻度變長 → 讀值偏小 → 實際長度較大。
+</box>
+
+---
+
+## 第 14 題｜比熱與吸熱量
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**完整原題：** 文文分別取 200 公克水及乾砂，用右圖的裝置加熱，記錄如下表，下列敘述何者錯誤？
+
+| 加熱時間（分） | 0 | 2 | 4 | 6 | 8 |
+|---|---:|---:|---:|---:|---:|
+| 水（200 公克） | 25℃ | 27℃ | 29℃ | 31℃ | 33℃ |
+| 乾砂（200 公克） | 25℃ | 35℃ | 45℃ | 55℃ | 65℃ |
+
+- (A) 加熱相同時間時，乾砂的溫度上升較多
+- (B) 水的比熱大於乾砂
+- (C) 加熱相同時間時，乾砂吸熱較多
+- (D) 若同為 80℃ 的水和乾砂，置於空氣中，以乾砂先降溫至室溫
+
+<card>
+  **加熱時間與溫度的關係**
+  <Chart content={{"chartType":"line","xKey":"t","xAxisLabel":"加熱時間（分鐘）","series":[{"dataKey":"sand","label":"乾砂","axisLabel":"溫度（℃）","valueSuffix":"℃"},{"dataKey":"water","label":"水","valueSuffix":"℃"}],"data":[{"t":"0","sand":25,"water":25},{"t":"2","sand":35,"water":27},{"t":"4","sand":45,"water":29},{"t":"6","sand":55,"water":31},{"t":"8","sand":65,"water":33}]}}/>
+  <grid columns={2}>
+    <grid-item>
+      <box background="surface" radius="md" padding={3} align="center">
+        <caption>乾砂升溫</caption>
+        <title size="2xl">40℃</title>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="surface" radius="md" padding={3} align="center">
+        <caption>水升溫</caption>
+        <title size="2xl">8℃</title>
+      </box>
+    </grid-item>
+  </grid>
+  <text textAlign="center" color="success" weight="medium">升溫不同，不代表吸熱量不同。</text>
+</card>
+
+### 核心公式
+
+\[
+H=m\times s\times\Delta T
+\]
+
+- H：吸收的熱量
+- m：質量
+- s：比熱
+- ΔT：溫度變化
+
+依題目假設使用相同熱源加熱相同時間，兩者吸收熱量相同。
+
+質量都為 200 公克，因此：
+
+\[
+s_{\text{水}}\times8=s_{\text{乾砂}}\times40
+\]
+
+\[
+s_{\text{水}}:s_{\text{乾砂}}=5:1
+\]
+
+**四選項辨析**
+
+- (A) ✅ 由表格可見，乾砂升溫較多。
+- (B) ✅ 水升溫較少，代表水的比熱較大。
+- (C) ❌ 相同熱量下，乾砂因為比熱較小而升溫較多，不是因為吸熱較多。
+- (D) ✅ 依國中簡化模型，若其他散熱條件相近，乾砂比熱較小，因此降溫較快。
+
+**B vs C：** 這題最容易混淆的是「溫度升高較多」與「吸熱較多」這兩件事。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  同質量、同熱量，比熱越小，溫度變化越大。
+</box>
+
+註：實際實驗中熱量損失、蒸發及散熱條件亦會影響結果，本題依相同加熱與相近散熱條件的教材模型判斷。
+
+---
+
+## 第 16 題｜接觸面積與壓力
+
+<row align="center">
+  <badge color="danger">誤選 D</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**完整原題：** 甲、乙兩磚塊均為 1000 公克重，長度、寬度、高度分別為 20、10、5 公分，如右圖放置，求甲磚塊施於桌面上的壓力為乙磚塊的幾倍？
+
+(A) 1/4 倍　(B) 1 倍　(C) 2 倍　(D) 4 倍
+
+<card>
+  <svg viewBox="0 0 320 172" width="100%">
+    <polygon points="18,96 110,96 147,71 55,71" fill="#bb937a" stroke="#755740"/>
+    <polygon points="18,96 110,96 110,120 18,120" fill="#aa775a" stroke="#755740"/>
+    <polygon points="110,96 147,71 147,95 110,120" fill="#82583e" stroke="#755740"/>
+    <line x1="18" y1="129" x2="110" y2="129" stroke="#64748b"/>
+    <text x="64" y="144" fontSize="11" textAnchor="middle" fill="currentColor">20 cm</text>
+    <text x="124" y="69" fontSize="11" fill="currentColor">10 cm</text>
+    <polygon points="213,38 265,38 290,19 238,19" fill="#bb937a" stroke="#755740"/>
+    <polygon points="213,38 265,38 265,120 213,120" fill="#aa775a" stroke="#755740"/>
+    <polygon points="265,38 290,19 290,101 265,120" fill="#82583e" stroke="#755740"/>
+    <text x="198" y="79" fontSize="11" fill="currentColor" textAnchor="end">20 cm</text>
+    <text x="239" y="135" fontSize="11" fill="currentColor" textAnchor="middle">10 cm</text>
+    <text x="289" y="113" fontSize="11" fill="currentColor">5 cm</text>
+    <text x="78" y="166" fontSize="12" textAnchor="middle" fill="currentColor">甲：底面 200 cm²</text>
+    <text x="252" y="166" fontSize="12" textAnchor="middle" fill="currentColor">乙：底面 50 cm²</text>
+  </svg>
+</card>
+
+### 第一步：算接觸面積
+
+甲平放：
+
+\[
+20\times10=200\text{ cm}^2
+\]
+
+乙直立：
+
+\[
+10\times5=50\text{ cm}^2
+\]
+
+### 第二步：使用壓力公式
+
+\[
+P=\frac{F}{A}
+\]
+
+| 磚塊 | 甲 | 乙 |
+|---|---:|---:|
+| 作用力 | 1000 gw | 1000 gw |
+| 接觸面積 | 200 cm² | 50 cm² |
+| 壓力 | 5 gw/cm² | 20 gw/cm² |
+
+\[
+\frac{P_{\text{甲}}}{P_{\text{乙}}}
+=\frac{5}{20}=\frac14
+\]
+
+- (A) ✅ 正確，甲是乙的 1/4 倍。
+- (B) ❌ 雖然重量相同，但接觸面積不同。
+- (C) ❌ 不符合面積與壓力的反比關係。
+- (D) ❌ 4 倍是乙的壓力相對於甲的倍數，方向顛倒了。
+
+**D vs A：** 兩者是倒數。本題問的是甲的壓力為乙的幾倍，而不是反過來。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  同重量：底面積越大，壓力越小。甲平放面積較大，答案一定小於 1。
+</box>
+
+---
+
+## 第 19 題｜水壺與水壓
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 A</badge>
+</row>
+
+**完整原題：** 三個半徑相同的圓柱水壺，如右圖，若每個水壺均盛最大盛水量時，則三個水壺的壺底所受水壓力的大小，下列何者正確？
+
+- (A) 甲＝乙＞丙
+- (B) 甲＝乙＝丙
+- (C) 甲＞乙＞丙
+- (D) 甲＜乙＜丙
+
+### 關鍵：找出壺嘴的高度
+
+<card>
+  <svg viewBox="0 0 330 168" width="100%">
+    {#each [{x:21,n:"甲",y:41},{x:131,n:"乙",y:41},{x:241,n:"丙",y:83}] as a}
+      <path d={`M${a.x} ${a.y} L${a.x+12} ${a.y+22} L${a.x+32} ${a.y+26}`} fill="none" stroke="#64748b" strokeWidth="12" strokeLinejoin="round"/>
+      <path d={`M${a.x} ${a.y} L${a.x+12} ${a.y+22} L${a.x+32} ${a.y+26}`} fill="none" stroke="#9bd0f8" strokeWidth="8" strokeLinejoin="round"/>
+      <path d={`M${a.x+29} 23 H${a.x+90} V127 Q${a.x+90} 135 ${a.x+82} 135 H${a.x+37} Q${a.x+29} 135 ${a.x+29} 127 Z`} fill="none" stroke="#64748b" strokeWidth="1.5"/>
+      <rect x={a.x+30} y={a.y} width="59" height={134-a.y} fill="#9bd0f8" opacity="0.9"/>
+      <line x1={a.x+4} y1={a.y} x2={a.x+96} y2={a.y} stroke="#2563eb" strokeDasharray="4 3"/>
+      <text x={a.x+60} y={a.y+22} textAnchor="middle" fontSize="15" fill="#1e3a8a">{a.n}</text>
+    {/each}
+    <line x1="19" y1="41" x2="228" y2="41" stroke="#dc2626" strokeDasharray="3 3"/>
+    <text x="125" y="13" textAnchor="middle" fontSize="12" fill="#dc2626">甲、乙最大水位相等</text>
+    <text x="165" y="158" textAnchor="middle" fontSize="12" fill="currentColor">丙壺嘴較低，水位也較低。</text>
+  </svg>
+  <caption>按照原題的壺嘴相對高度重建水位示意。</caption>
+</card>
+
+水壺與壺嘴相通，屬於連通管裝置。水面會維持在同一高度。
+
+水加得太多，便會先從壺嘴流出，因此最大水位由壺嘴出口高度限制。
+
+\[
+P=\rho gh
+\]
+
+三個水壺裝的都是水，所以水的密度相同，只需要比較水深。
+
+- (A) ✅ 甲、乙的壺嘴等高，最大水深相同；丙較低。
+- (B) ❌ 壺身高度相同，不代表可以盛到同一水位。
+- (C) ❌ 甲與乙的最大水深相等，不是甲比較大。
+- (D) ❌ 丙的最大水深最小，水壓不是最大。
+
+**B vs A：** 不能看壺身的高度，必須看壺嘴所限制的最高水位。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  水壺盛滿先看壺嘴；液體壓力再看水深。
+</box>
+
+---
+
+## 第 22 題｜物體沉浮與液體密度
+
+<row align="center">
+  <badge color="danger">誤選 B</badge>
+  <icon name="arrow-right"/>
+  <badge color="success">正解 C</badge>
+</row>
+
+**完整原題：** 右圖為同一物體在三種不同液體中沉、浮之情形，則此三種液體的密度大小關係為何？
+
+- (A) 乙＝丙＞甲
+- (B) 甲＞乙＞丙
+- (C) 丙＞乙＞甲
+- (D) 甲＞乙＝丙
+
+<card gap={3}>
+  <svg viewBox="0 0 320 162" width="100%">
+    {#each [{x:10,n:"甲",y:92},{x:116,n:"乙",y:45},{x:222,n:"丙",y:37}] as a}
+      <text x={a.x+43} y="17" textAnchor="middle" fontSize="14" fill="currentColor">{a.n}</text>
+      <path d={`M${a.x} 28 V114 Q${a.x} 122 ${a.x+8} 122 H${a.x+78} Q${a.x+86} 122 ${a.x+86} 114 V28`} stroke="#64748b" strokeWidth="2" fill="none"/>
+      <rect x={a.x+1} y="56" width="84" height="65" rx="4" fill="#b9def8"/>
+      <rect x={a.x+26} y={a.y} width="34" height="29" fill="#c4a983" stroke="#826747"/>
+      <line x1={a.x} y1="56" x2={a.x+86} y2="56" stroke="#2563eb" strokeWidth="1.5" strokeDasharray="4 3"/>
+    {/each}
+    <g fontSize="11" textAnchor="middle" fill="currentColor">
+      <text x="53" y="141">沉底</text><text x="159" y="141">浮出較少</text><text x="265" y="141">浮出較多</text>
+      <text x="53" y="157" fill="#dc2626">密度最小</text><text x="159" y="157">密度居中</text><text x="265" y="157" fill="#16a34a">密度最大</text>
+    </g>
+  </svg>
+  <caption>依原圖相對沉浮狀態繪製，未假設確切浸入比例。</caption>
+  <title textAlign="center" color="success" size="xl">丙 ＞ 乙 ＞ 甲</title>
+</card>
+
+### 第一步：比較沉體與浮體
+
+- 甲：物體沉底，液體密度小於物體密度。
+- 乙、丙：物體漂浮，液體密度大於物體密度。
+
+所以甲的液體密度最小。
+
+### 第二步：比較乙與丙
+
+同一物體在乙與丙中漂浮時，兩者浮力均等於物重。
+
+\[
+B=\rho_{\text{液體}}gV_{\text{排開}}
+\]
+
+浮力相同時，排開的液體體積越小，代表液體密度越大。
+
+丙浮出液面的部分較多，浸入體積較小，因此丙的液體密度較大。
+
+**四選項辨析**
+
+- (A) ❌ 乙與丙的浸入比例不同，液體密度也不同。
+- (B) ❌ 甲已沉底，液體密度應是最小的。
+- (C) ✅ 丙浮得最高，乙其次，甲沉底。
+- (D) ❌ 甲並非密度最大的液體，乙丙也不等密度。
+
+**B vs C：** 浮得越高，是液體密度越大，而不是液體密度越小。
+
+<box background="surface" padding={3} radius="lg">
+  <text color="success" weight="medium">5 秒判斷</text>
+  同一物體：漂浮時露出越多，液體密度越大；沉底的液體密度最小。
+</box>
+
+## 本批錯題重點整理
+
+| 題號 | 正解 | 必須掌握的判斷觀念 |
+|---|---|---|
+| 5 | B | 深色物體較容易吸收熱輻射 |
+| 6 | B | 液體流動性差，熱對流效果差 |
+| 7 | D | 真空阻隔傳導、對流，不能阻隔輻射 |
+| 8 | A | 尺受熱膨脹，測量讀值偏小 |
+| 14 | C | 升溫較多不代表吸熱較多 |
+| 16 | A | 受力相同，壓力與接觸面積成反比 |
+| 19 | A | 水壓取決於液面至壺底的深度 |
+| 22 | C | 同一漂浮物體露出越多，液體密度越大 |
+
+## PM-01 成果驗收
+
+- 原題及答案核對：8／8 題。
+- 教材觀念查證：8／8 題，非正式考卷標答查證。
+- 第14題依國中教材的相同加熱及近似散熱條件判斷。
+- 已比對既有索引，8 題均為相同原題紀錄，不重複計入失分。
+- 已更新[錯題題目索引.csv](https://chatgpt.com/library?file_id=libfile_ec2add38c98c8191ae6da1c74cf58a8f&account_id=personal)，並完成保存及回讀驗證。
+
+本批以解決原有錯題為主，不增加額外練習或恢復錯誤率追蹤。

@@ -1,0 +1,714 @@
+[user]
+[附件]
+[附件]
+[附件]
+[附件]
+[附件]
+[附件]
+[附件]
+[附件]
+[附件]
+3@錯題D → A7@錯題A → D15@錯題D → B23@錯題C → D26@錯題C → A27@錯題C → A33@錯題B → D34@錯題C → B35@錯題B → A38@錯題D → C42@錯題A → B43@錯題D → C
+
+[assistant]
+# 英文錯題訂正｜共 12 題
+
+<row wrap="wrap" gap={1}>
+  <badge color="success">PM-00 V1.0 已載入</badge>
+  <badge color="success">PM-01 V1.0 已載入</badge>
+  <badge color="info">@錯題 融合模式 v2.1</badge>
+</row>
+
+本次以學校原題為主，著重英文閱讀理解、四選一排除技巧及誤選與正解的關鍵差異。
+
+## 一、單字與文法
+
+### 第 3 題｜D → A
+
+**原題**
+
+I'll give you each a piece of paper. There are a lot of ______ on it. Join them, and you'll get a picture of a lovely cat. Paint the cat with any color you like.
+
+**中譯：** 我會給你們每人一張紙。上面有很多＿＿。把它們連起來，就會得到一幅可愛的貓咪圖畫。你可以用任何喜歡的顏色替貓咪上色。
+
+| 選項 | 意思與判斷 |
+|---|---|
+| 🟢 A. dots | 圓點，連點可以形成圖案 |
+| B. sentences | 句子 |
+| C. subjects | 主題、科目 |
+| 🔴 D. items | 物品、項目，意思過於籠統 |
+
+<card gap={2}>
+  <svg viewBox="0 0 320 140" width="100%">
+    {#each [[51,29],[93,52],[123,52],[165,29],[171,83],[153,112],[108,125],[62,112],[44,83]] as p,i}
+    <circle cx={p[0]} cy={p[1]} r="3" fill="#64748b"/>
+    {/each}
+    <path d="M51 29 L93 52 L123 52 L165 29 L171 83 L153 112 L108 125 L62 112 L44 83 Z" stroke="#0d9488" strokeWidth="2" strokeDasharray="4 5" fill="#0d9488" fillOpacity=".07"/>
+    <circle cx="84" cy="79" r="4" fill="currentColor"/><circle cx="134" cy="79" r="4" fill="currentColor"/>
+    <path d="M103 93 L113 93 L108 99 Z M108 99 Q98 111 91 102 M108 99 Q118 111 125 102" stroke="currentColor" fill="none" strokeWidth="2"/>
+    <text x="240" y="55" fontSize="15" fontWeight="bold" textAnchor="middle" fill="#0d9488">Join the dots</text>
+    <text x="240" y="77" fontSize="13" textAnchor="middle" fill="currentColor">把圓點連起來</text>
+    <text x="240" y="98" fontSize="13" textAnchor="middle" fill="currentColor">形成圖案</text>
+  </svg>
+</card>
+
+**二選一決勝：** items 泛指各種物品，但 dots 才符合「把點連起來形成圖畫」的情境。
+
+**5 秒判斷：** Join them + picture → dots。
+
+---
+
+### 第 7 題｜A → D
+
+**原題**
+
+James is an honest person; that is to say, telling lies is ______ to his nature.
+
+**中譯：** James 是個誠實的人；換句話說，說謊不符合他的天性。
+
+| 選項 | 意思與判斷 |
+|---|---|
+| 🔴 A. possible | 可能的，不符合此處語意 |
+| B. important | 重要的 |
+| C. exciting | 令人興奮的 |
+| 🟢 D. foreign | 陌生的、不符合某人本性的 |
+
+<card gap={2}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="#E4F4E8" radius="lg" padding={3} theme="light" align="center">
+        <icon name="check-circle" color="success" size="3xl"/>
+        **honest**
+        誠實
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="#FCE8E6" radius="lg" padding={3} theme="light" align="center">
+        <icon name="x-circle" color="danger" size="3xl"/>
+        **telling lies**
+        說謊
+      </box>
+    </grid-item>
+  </grid>
+  <text textAlign="center" weight="medium">be foreign to one's nature</text>
+  <text textAlign="center" color="secondary" size="sm">與某人的天性不相符</text>
+</card>
+
+**二選一決勝：** foreign 不只表示「外國的」，也可以表示「陌生的、與……格格不入的」。
+
+**5 秒判斷：** honest 與 telling lies 語意相反 → foreign。
+
+---
+
+### 第 15 題｜D → B
+
+**原題**
+
+Right after Elsa ______ in New York tomorrow, she will visit the museum and take some photos for her newspaper.
+
+**中譯：** Elsa 明天一抵達紐約，就會參觀博物館，並為她的報社拍攝一些照片。
+
+| 選項 | 判斷 |
+|---|---|
+| A. arrived | 過去式 |
+| 🟢 B. arrives | 現在簡單式 |
+| C. is arriving | 現在進行式，不符合此處時間從屬子句的用法 |
+| 🔴 D. will arrive | 未來式，此處不適用 |
+
+<card gap={2}>
+  <box background="surface-secondary" radius="md" padding={3}>
+    <caption>時間副詞子句</caption>
+    Right after Elsa **arrives** in New York tomorrow,
+    <badge color="success">現在簡單式代替未來</badge>
+  </box>
+  <row justify="center">
+    <icon name="arrow-down" color="secondary" size="lg"/>
+  </row>
+  <box background="surface" border radius="md" padding={3}>
+    <caption>主要子句</caption>
+    she **will visit** the museum.
+    <badge color="info">未來式</badge>
+  </box>
+</card>
+
+**二選一決勝：** 雖然 tomorrow 表示未來，但 after 引導的時間副詞子句要使用現在簡單式表示未來。
+
+同類連接詞：when、before、after、as soon as、until。
+
+**5 秒判斷：** after + 未來時間 → 現在簡單式。
+
+---
+
+## 二、閱讀測驗
+
+### 第 23 題｜C → D
+
+**邀請函逐句中譯**
+
+| 原文重點 | 中文 |
+|---|---|
+| YOU ARE INVITED! | 誠摯邀請您！ |
+| HOYA is holding an end-of-the-year party. | HOYA 公司將舉辦年終派對。 |
+| We will celebrate our achievements in the past year. | 我們將慶祝過去一年的成就。 |
+| One of the greatest is we have set up a new office in Taiwan. | 其中最大的成就之一是我們在臺灣設立了新辦公室。 |
+| Thanking the people who have been working hard in HOYA for at least 15 years. | 感謝在 HOYA 辛勤工作至少 15 年的員工。 |
+| And welcoming Julia Wang as our new secretary. | 並歡迎 Julia Wang 擔任新秘書。 |
+| We look forward to your joining. | 我們期待您的參加。 |
+| RSVP by sending an e-mail to Heidy Chang no later than December sixth to reserve your seat. | 請最遲在 12 月 6 日寄信給 Heidy Chang，回覆是否參加，以預留座位。 |
+| Go to hoya.com/end-of-yearparty if you need to know more about the party. | 若想知道更多派對資訊，請前往指定網站。 |
+
+派對日期：12 月 16 日，上午 11:30 至下午 2:30。
+
+**原題：** Which could be an RSVP e-mail from a HOYA worker?
+
+下列哪一封可能是 HOYA 員工回覆是否出席的電子郵件？
+
+| 選項 | 內容及判斷 |
+|---|---|
+| A | Sandy 塞車，會遲到半小時，請幫忙留座位。這是在活動當天通知遲到，不是事前回覆。 |
+| B | 願意協助 Heidy 準備派對，期待參觀她的新公寓。這是私人派對。 |
+| 🔴 C | 很高興在 HOYA 工作了 25 年，雖然偶爾疲倦，但很樂意成為大家庭的一員。沒有回覆是否參加。 |
+| 🟢 D | John、Mindy 和我都會參加，希望安排在同一桌。符合 RSVP 的目的。 |
+
+<card gap={2}>
+  **RSVP 的真正用途**
+  <row align="center">
+    <box background="surface-secondary" radius="md" padding={3} flex={1} align="center">
+      <icon name="mail" size="xl"/>
+      收到邀請
+    </box>
+    <icon name="arrow-right" color="secondary"/>
+    <box background="surface-secondary" radius="md" padding={3} flex={1} align="center">
+      <icon name="calendar-check" size="xl" color="success"/>
+      確認出席
+    </box>
+    <icon name="arrow-right" color="secondary"/>
+    <box background="surface-secondary" radius="md" padding={3} flex={1} align="center">
+      <icon name="armchair" size="xl"/>
+      預留座位
+    </box>
+  </row>
+  <text color="success" weight="medium">John, Mindy, and I are going. ← 決定性證據</text>
+</card>
+
+**二選一決勝：** C 的寄件人確實可能是公司員工，但他沒有說要參加派對。D 明確表示三人都會出席。
+
+**5 秒判斷：** RSVP → 找是否參加，而不是感謝公司的內容。
+
+---
+
+### 第 26、27 題｜共用文章
+
+**WOOF! 寵物友善咖啡店**
+
+<row align="start">
+  <AsyncImage query="cozy dog friendly cafe people sitting with dogs freely walking indoor coffee shop" aspectRatio="4:3" maxWidth="132px"/>
+  <box flex={1}>
+    WOOF! 是一家讓客人與狗狗都能享用餐點的咖啡店，並提供免費領養服務。
+    <caption>情境輔助圖，非試卷原圖。</caption>
+  </box>
+</row>
+
+**文章逐句中譯**
+
+| 原文 | 中文 |
+|---|---|
+| When Larry White was 25 years old, he opened WOOF!, the first dog friendly coffee shop in Nathan City. | Larry White 25 歲時開設了 Nathan 市第一家狗狗友善咖啡店 WOOF!。 |
+| Both people and their pets can enjoy light meals and good drinks there. | 人和寵物都可以在那裡享用簡餐及美味飲品。 |
+| Larry also works with other animal lovers to save dogs from the streets. | Larry 也和其他動物愛好者合作，救援街頭流浪狗。 |
+| He sends the dogs to schools and then puts some of them in his coffee shop. | 他送狗狗去學校受訓，再讓其中一些到咖啡店裡。 |
+| These animal “waiters” are even more popular than the real ones. | 這些動物「服務生」甚至比真正的服務生更受歡迎。 |
+| They do nothing but eat and walk around as they wish. | 牠們只管吃東西，隨意走動。 |
+| Larry plans to build a new dog playground and a cat coffee shop next year. | Larry 計畫明年建造新的狗狗遊樂場及貓咪咖啡店。 |
+| “I love cats, too,” Larry said, “but dogs and cats can't live together, you know. I have to build another shop!” | Larry 說：「我也喜歡貓，但你知道，狗和貓不能一起生活。我得再開一家店！」 |
+| If you are ready to welcome a pet in your life, you can also come to WOOF! and get one for free. | 如果你準備好迎接寵物，也可以到 WOOF! 免費領養一隻。 |
+| You can even get one year of free cookies for your new friend. | 你甚至可以獲得一年份的新寵物免費餅乾。 |
+| I'm already thinking about getting a dog for my 6-year-old kid! | 我已經在考慮替我六歲的孩子領養一隻狗了！ |
+
+#### 第 26 題｜C → A
+
+**原題：** According to Marty Singer, what does WOOF! look like?
+
+根據 Marty Singer，WOOF! 看起來是什麼樣子？
+
+| 原圖選項 | 判斷 |
+|---|---|
+| 🟢 A | 客人與狗狗在咖啡店中，狗狗可以自由活動。 |
+| B | 狗狗被關在籠子裡，不符合自由走動。 |
+| 🔴 C | 客人與貓咪在咖啡店中，但貓咪咖啡店是明年的計畫。 |
+| D | 狗狗遊樂場，也是明年的計畫。 |
+
+**二選一決勝：** 看清楚動物種類及時間。WOOF! 現在是狗狗咖啡店，不是貓咪咖啡店。
+
+**5 秒判斷：** dog friendly + walk around as they wish → 選 A 原圖。
+
+#### 第 27 題｜C → A
+
+**原題：** What do we know about Larry?
+
+我們可以得知 Larry 的什麼資訊？
+
+| 選項 | 中譯與判斷 |
+|---|---|
+| 🟢 A. His business is growing bigger next year. | 明年他的事業將擴大。符合新店與遊樂場計畫。 |
+| B. The food in Larry's shop is only for people, not for their pets. | 餐點只提供給人，不給寵物。與 both people and their pets 矛盾。 |
+| 🔴 C. There will be “cat waiters” in his coffee shop WOOF! next year. | 明年 WOOF! 會有貓咪服務生。原文是另開一家店。 |
+| D. If someone wants to keep a dog, he or she can buy one from Larry. | 可以向 Larry 購買狗狗。原文是免費領養。 |
+
+<card gap={2}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box border radius="md" padding={3} align="center">
+        <icon name="dog" size="3xl"/>
+        **現在**
+        WOOF! 狗狗咖啡店
+      </box>
+    </grid-item>
+    <grid-item>
+      <box border radius="md" padding={3} align="center">
+        <icon name="cat" size="3xl"/>
+        **明年計畫**
+        另一家貓咪咖啡店
+      </box>
+    </grid-item>
+  </grid>
+  <box background="surface-secondary" radius="md" padding={2} align="center">
+    <icon name="trending-up" color="success" size="lg"/>
+    新店＋遊樂場＝事業擴大
+  </box>
+</card>
+
+**二選一決勝：** another shop 是「另一家店」，不是原來的 WOOF!。
+
+**5 秒判斷：** new playground + another shop → business growing bigger。
+
+---
+
+### 第 33 題｜B → D
+
+**對話逐句中譯**
+
+| 人物與原文 | 中文 |
+|---|---|
+| Fiona: Hey, Alice! You're still up? It's almost twelve o'clock. | 嘿，Alice！你還沒睡？快十二點了。 |
+| Alice: I know, but I have to hand in the math homework by this Friday. That means I am so far behind in my work. | 我知道，但我必須在這個星期五之前交數學作業。這表示我的進度落後很多。 |
+| Fiona: If you stay up all night, you may fall asleep during class. | 如果你熬夜，可能會在上課時睡著。 |
+| Alice: I'm not tired. The coffee helps me stay awake. | 我不累。咖啡能讓我保持清醒。 |
+| Fiona: That's because of caffeine. But what you are doing isn't healthy, you know. | 那是咖啡因的作用。但你這樣做並不健康。 |
+| You haven't been able to sleep well for the past few days. | 你過去幾天一直睡不好。 |
+| Alice: You worry too much. Caffeine has some good effects on health. It can help us to stay away from disease and keep in shape. | 你太擔心了。咖啡因對健康有一些好處。它可以幫助我們遠離疾病並維持體態。 |
+| Fiona: I'm not sure about that. | 我對此不太確定。 |
+| Yesterday I was in a hurry in the morning, so I only drank some coffee for breakfast. | 昨天早上我很匆忙，所以早餐只喝了一些咖啡。 |
+| I got really sick after I drank up all the coffee. | 我喝完咖啡後感到很不舒服。 |
+| Alice: That's the problem. You didn't eat anything before drinking the coffee. | 問題就在這裡。你喝咖啡之前沒有吃任何東西。 |
+| Caffeine on an empty stomach will make you feel like throwing up. | 空腹攝取咖啡因會讓你想吐。 |
+| Fiona: True. Anyway, I'm going to bed. | 沒錯。不管怎樣，我要去睡覺了。 |
+| My body deals with caffeine worse than yours. But you still need to get enough sleep. | 我的身體處理咖啡因的能力比你的差。但你仍然需要充足睡眠。 |
+| Alice: I'll go to bed after I finish my homework. | 我寫完作業才會去睡覺。 |
+
+以上為試卷中人物的對話內容，並非健康建議。
+
+**原題：** What can we know from Fiona and Alice's talk?
+
+從兩人的談話中可以知道什麼？
+
+| 選項 | 判斷 |
+|---|---|
+| A. Fiona drinks coffee to stay awake every morning. | 原文沒有說 Fiona 每天早上都喝咖啡。 |
+| 🔴 B. Alice decided to listen to Fiona in the end. | Alice 最後決定聽從 Fiona，但原文中她仍然要先完成作業。 |
+| C. Fiona felt sick yesterday because she ate something bad. | Fiona 不舒服不是因為吃了不好的食物。 |
+| 🟢 D. Alice and Fiona have different ideas about caffeine. | 兩人對咖啡因有不同的看法。 |
+
+<card gap={2}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="#E8F0FE" theme="light" radius="md" padding={3}>
+        **Alice**
+        
+        咖啡能幫助她保持清醒。
+        <caption>正面看待咖啡因</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="#FFF0E0" theme="light" radius="md" padding={3}>
+        **Fiona**
+        
+        擔心咖啡因與熬夜帶來不適。
+        <caption>對咖啡因持保留態度</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <text textAlign="center" weight="medium">different ideas＝不同看法</text>
+</card>
+
+**二選一決勝：** Alice 說會去睡覺，但她堅持寫完作業之後才睡，不能據此推論她接受了 Fiona 的勸告。
+
+**5 秒判斷：** 找兩人對同一件事的立場 → D。
+
+---
+
+### 第 34、35 題｜共用文章
+
+**Teenagers' Corner — 青少年園地**
+
+暑假即將來臨，你有什麼暑假計畫呢？
+
+<card gap={3}>
+  <row align="start">
+    <AsyncImage query="teenage girl practicing swimming in a pool" aspectRatio="1:1" maxWidth="80px"/>
+    <box flex={1}>
+      **Sherry Lai**
+
+      計畫九月參加橫渡天鵝湖活動，暑假每週練習游泳三次，表哥 Ted 也答應每週六下午訓練她。
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="teenage boy assembling educational robot in robotics workshop" aspectRatio="1:1" maxWidth="80px"/>
+    <box flex={1}>
+      **Bob Lee**
+
+      想學機器人設計，計畫參加夏令營，並利用暑假到速食店打工。
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="teenage boy helping parents on a vegetable farm" aspectRatio="1:1" maxWidth="80px"/>
+    <box flex={1}>
+      **Mark Wu**
+
+      農家暑假需要人手，不參加夏令營，而是幫助父母。
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="teenage girl studying English on laptop at home" aspectRatio="1:1" maxWidth="80px"/>
+    <box flex={1}>
+      **Betty Lin**
+
+      英文不好，但沒有錢上英文課，因此老師建議她透過 Cool English 網站自學。
+    </box>
+  </row>
+  <caption>四人情境輔助圖，非原試卷人物。</caption>
+</card>
+
+**逐句中譯**
+
+<box gap={1}>
+  **Sherry Lai**
+
+  - Several days ago, I happened to visit the website “Swimming Across Swan Lake.” — 幾天前，我偶然瀏覽了「橫渡天鵝湖」網站。
+  - I'd like to join the swim across the beautiful lake this September. — 我想參加今年九月橫渡這座美麗湖泊的活動。
+  - Before that, I will have to practice three times a week during summer vacation. — 在那之前，我暑假必須每週練習三次。
+  - My cousin Ted also promised to train me to swim every Saturday afternoon from now on. — 表哥 Ted 也答應從現在起，每星期六下午訓練我游泳。
+  - I can't wait for summer vacation to come! — 我迫不及待希望暑假到來！
+  <divider/>
+  **Bob Lee**
+
+  - I love robots, so I set my mind on learning robot design this summer vacation. — 我很喜歡機器人，所以決心今年暑假學習機器人設計。
+  - I am going to join a summer camp where I can learn it. — 我要參加可以學習這項技能的夏令營。
+  - To join the camp, I will have to work part-time at a fast food restaurant during summer vacation. — 為了參加夏令營，我暑假必須到速食店打工。
+  - I will be very busy, but I am happy about my plan. — 我會非常忙碌，但我對自己的計畫感到高興。
+  <divider/>
+  **Mark Wu**
+
+  - I come from a farm family. — 我來自農家。
+  - My family needs an extra hand during summer vacation, so I am not going to join any summer camp. — 我家暑假需要額外人手，所以不會參加任何夏令營。
+  - My summer vacation might not be as exciting as my classmates', but I am happy to help my parents when I can. — 我的暑假可能不像同學的那樣精彩，但我很高興能在可以的時候幫助父母。
+  <divider/>
+  **Betty Lin**
+
+  - My English is poor, but I do not have the money to go to an English class during summer vacation. — 我的英文不好，但沒有錢在暑假上英文課。
+  - My English teacher knew this and told me to learn by myself from the website “Cool English.” — 英文老師知道這個情況後，告訴我可以利用 Cool English 網站自學。
+  - I think this is a great idea! — 我覺得這是個很棒的主意！
+</box>
+
+#### 第 34 題｜C → B
+
+**原題：** What can we learn from the reading?
+
+從文章中我們可以得知什麼？
+
+| 選項 | 中譯及判斷 |
+|---|---|
+| A | Bob 整個暑假都會在夏令營。錯，他還要打工。 |
+| 🟢 B | Sherry 暑假將花很多時間在水中。正確，她必須經常練習游泳。 |
+| 🔴 C | Mark 暑假太忙，無法幫助父母。錯，他忙碌的原因正是要幫助父母。 |
+| D | Betty 七、八月將在英文老師協助下學習英文。文章只說老師推薦網站，接下來由她自學。 |
+
+**二選一決勝**
+
+<row align="stretch">
+  <box flex={1} border radius="md" padding={3}>
+    <badge color="danger">C 語意相反</badge>
+    too busy to help his parents
+    
+    太忙而無法幫父母
+  </box>
+  <box flex={1} border radius="md" padding={3}>
+    <badge color="success">B 符合原文</badge>
+    practice three times a week
+    
+    每週練習游泳三次
+  </box>
+</row>
+
+特別注意 `too ... to ...` 表示「太……以致無法……」。
+
+**5 秒判斷：** 對照人物與實際行動，避免把「忙著幫忙」讀成「太忙而不能幫忙」。
+
+#### 第 35 題｜B → A
+
+**原題：** What does set one's mind on mean?
+
+| 選項 | 意思 |
+|---|---|
+| 🟢 A. To want something very badly. | 非常想要某件事 |
+| 🔴 B. To give up something easily. | 輕易放棄某件事 |
+| C. To be bored with. | 對……感到厭倦 |
+| D. To be good at. | 擅長…… |
+
+<card gap={2}>
+  **set one's mind on + 名詞／V-ing**
+  
+  下定決心做某件事
+  <row align="center">
+    <box flex={1} align="center" background="surface-secondary" radius="md" padding={2}>
+      <icon name="target" color="success" size="xl"/>
+      設定目標
+    </box>
+    <icon name="arrow-right"/>
+    <box flex={1} align="center" background="surface-secondary" radius="md" padding={2}>
+      <icon name="bot" size="xl"/>
+      學機器人設計
+    </box>
+    <icon name="arrow-right"/>
+    <box flex={1} align="center" background="surface-secondary" radius="md" padding={2}>
+      <icon name="briefcase" size="xl"/>
+      打工付出努力
+    </box>
+  </row>
+</card>
+
+**二選一決勝：** Bob 為了參加夏令營，甚至願意去打工，證明他已下定決心，而非輕易放棄。
+
+**5 秒判斷：** love robots ＋ 願意打工實現目標 → A。
+
+---
+
+### 第 38 題｜D → C
+
+**文章逐句中譯**
+
+| 原文 | 中文 |
+|---|---|
+| The latest study of happiness shows that the levels of happiness for most people change with their ages. | 最新的快樂研究顯示，多數人的快樂程度會隨著年齡改變。 |
+| In the study, people were asked how happy they are with their life. | 研究中，人們被詢問自己對生活感到多麼快樂。 |
+| The graph is a smile-shaped curve. | 圖表呈現微笑形曲線。 |
+| That means happiness is U-shaped: It drops in middle age and rises later in life. | 也就是快樂呈 U 型：中年時下降，之後再上升。 |
+| Many people start off being happy when they are young, but become less happy when they grow older. | 很多人年輕時很快樂，但隨年齡增長而變得較不快樂。 |
+| The unhappiest time in their life is in their 40s. | 人生最不快樂的時期是在四十多歲。 |
+| After that, most people's levels of happiness climb. | 在那之後，多數人的快樂程度逐漸上升。 |
+| Then by the time they are in their 60s, they will never have been happier in their life. | 到六十多歲時，他們將比過往任何時候都更加快樂。 |
+| It was said that the level of happiness in middle-aged life drops because this is the time when they have the most responsibilities in their life—taking care of a family, paying bills, and dealing with problems at workplace. | 據說中年快樂程度下降，是因為此時承擔最多人生責任，例如照顧家庭、支付帳單、處理職場問題。 |
+| It is also the time when some middle-aged people experience the death of their loved ones. | 這也是一些中年人經歷親人離世的時期。 |
+| However, happiness levels rebound by about age 60, possibly because these people have gone through hard times and become wiser to deal with different problems in life. | 然而，大約六十歲時，快樂程度會回升，可能是因為他們經歷過困難，變得更有智慧來處理生活中的不同問題。 |
+| Therefore, the 65-year-old and 25-year-old may have the same level of happiness. | 因此，65 歲與 25 歲的人可能具有相同的快樂程度。 |
+| But interestingly, the 65-year-old wouldn't want to live the life of a 25-year-old. | 但有趣的是，65 歲的人並不想過25歲時的生活。 |
+
+<card gap={2}>
+  <title size="md">文章描述的 U 型快樂曲線</title>
+  <svg viewBox="0 0 320 170" width="100%">
+    <line x1="35" y1="15" x2="35" y2="132" stroke="currentColor" opacity=".45"/>
+    <line x1="35" y1="132" x2="308" y2="132" stroke="currentColor" opacity=".45"/>
+    <path d="M58 31 Q152 169 200 98 Q249 50 280 21" fill="none" stroke="#0d9488" strokeWidth="3.5"/>
+    <circle cx="58" cy="31" r="5" fill="#0d9488"/>
+    <circle cx="155" cy="107" r="5" fill="#e11d48"/>
+    <circle cx="280" cy="21" r="5" fill="#0d9488"/>
+    <text x="58" y="151" fontSize="11" textAnchor="middle" fill="currentColor">年輕</text>
+    <text x="155" y="151" fontSize="11" textAnchor="middle" fill="currentColor">40多歲</text>
+    <text x="280" y="151" fontSize="11" textAnchor="middle" fill="currentColor">60多歲</text>
+    <text x="48" y="14" fontSize="10" fill="currentColor">快樂程度</text>
+    <text x="155" y="93" fontSize="11" textAnchor="middle" fill="#e11d48">責任較多</text>
+    <text x="260" y="12" fontSize="10" textAnchor="end" fill="#0d9488">生活智慧增加</text>
+  </svg>
+  <caption>依文章敘述繪製的定性示意圖，非實際研究數值。</caption>
+</card>
+
+**原題：** What do we know from the reading?
+
+| 選項 | 中譯及判斷 |
+|---|---|
+| A | 人們在六十多歲時才學會面對責任。原文沒有說此時才開始學習。 |
+| B | 青少年比較快樂，是因為不容易感到壓力。原文未提供這個原因。 |
+| 🟢 C | 老年人的人生經驗改變了他們看待事物的方式。符合經歷困難後變得更有智慧。 |
+| 🔴 D | 中年人在職場的壓力比在家中的壓力大。文章沒有比較兩者的大小。 |
+
+**二選一決勝：**
+
+- D：原文確實提到職場和家庭責任，但是沒有說哪個壓力更大。
+- C：`have gone through hard times and become wiser` 正好支持選項的推論。
+
+**5 秒判斷：** 選項出現 higher than 等比較級時，回文章確認是否真的有比較。
+
+---
+
+## 三、克漏字測驗
+
+### 第 42、43 題｜共用文章：Green Living Camp
+
+**綠色生活夏令營**
+
+| 原文 | 中文 |
+|---|---|
+| Betty and I joined Green Living Camp, a seven-day camp for junior high school students, in Taitung in July. | 七月，Betty 和我參加了在臺東舉辦、為期七天的國中生綠色生活夏令營。 |
+| When I saw the poster of the camp at school in May, I thought it was almost impossible, but it sounds interesting to live like that. | 五月在學校看到營隊海報時，我覺得這樣生活幾乎不可能，但聽起來很有趣。 |
+| Betty thought so, too. So we joined it together. | Betty 也這麼認為，所以我們一起參加。 |
+| In the camp, we lived a simple life without a TV or a computer. | 在營隊裡，我們過著沒有電視和電腦的簡單生活。 |
+| We had to cook, work, play, and sleep without electricity during the seven days. | 七天中，我們必須在沒有電力的情況下煮飯、工作、玩樂和睡覺。 |
+| To cook meals, we had to make a fire with wood. | 為了煮飯，我們必須用木頭生火。 |
+| That was a new experience to me. | 那對我而言是全新的經驗。 |
+| I never thought of the way how people lived fifty or a hundred years ago. | 我從未想過五十年或一百年前的人們如何生活。 |
+| During the day, we sat at the beach to feel the cool wind, not staying in an air-conditioned room. | 白天，我們坐在海灘感受涼風，而不是待在冷氣房裡。 |
+| In the evening, we sat by the candle light, not in front of the TV in the living room. | 晚上，我們坐在燭光旁，而不是坐在客廳的電視前。 |
+| In this way, we felt the wind was comfortable, the night with candle light was full of happiness, and people at the camp were lovely. | 就這樣，我們覺得微風舒適、燭光照亮的夜晚充滿快樂，營隊裡的人也很可愛。 |
+| Every night, we talked a lot about ourselves, our family, our dreams, or our problems. | 每晚，我們談論許多自己的事情、家庭、夢想或遇到的問題。 |
+| During the seven days, I did a lot, I talked a lot, and I learned a lot because I didn't waste time watching TV or playing video games. | 七天內，我做了很多事、聊了很多，也學了很多，因為我沒有浪費時間看電視或玩電玩。 |
+| After the camp, I found that modern technology could save our working time, but some of them, like TV or video games, can waste a lot of our time. | 營隊結束後，我發現現代科技可以節省工作時間，但其中一些科技，例如電視和電玩，可能浪費我們許多時間。 |
+
+文章已填回第 40～43 題的適當選項，方便連貫閱讀；本次只訂正第 42、43 題。
+
+#### 第 42 題｜A → B
+
+**原題**
+
+In the evening, ______, not in front of the TV in the living room.
+
+| 選項 | 中譯及判斷 |
+|---|---|
+| 🔴 A. we went to bed early | 我們早早睡覺。後文說每晚聊了許多事，且無法和「坐在電視前」形成自然對照。 |
+| 🟢 B. we sat by the candle light | 我們坐在燭光旁。完全符合後文。 |
+| C. we had to take a shower quickly | 我們必須快速洗澡。上下文沒有提到。 |
+| D. we could only watch a movie on TV | 我們只能看電視電影。與營隊沒有電力的設定矛盾。 |
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <AsyncImage query="teenagers sitting together talking by candlelight summer camp evening warm candle glow" aspectRatio="4:3"/>
+    <text color="success" weight="medium">sat by the candle light</text>
+    坐在燭光旁
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="family sitting on sofa watching television in living room at night" aspectRatio="4:3"/>
+    <text color="danger" weight="medium">not in front of the TV</text>
+    而非坐在電視前
+  </grid-item>
+</grid>
+
+**二選一決勝：** A 雖然可能是無電生活的一部分，但後文直接寫到 `the night with candle light`，因此 B 有明確的文字證據。
+
+**5 秒判斷：** 克漏字先向後找出重複的關鍵詞 → candle light。
+
+#### 第 43 題｜D → C
+
+**原題**
+
+After the camp, I found that modern technology ______, but some of them, like TV or video games, can waste a lot of our time.
+
+| 選項 | 中譯及判斷 |
+|---|---|
+| A. did not change the way we live | 沒有改變我們的生活方式。與文章前後生活方式的對照不符。 |
+| B. never made our life more convenient | 從未讓生活更便利。never 過於絕對，不合文意。 |
+| 🟢 C. could save our working time | 可以節省工作時間。與後面的浪費時間形成轉折。 |
+| 🔴 D. made our life busier and more dangerous | 讓生活更加忙碌、危險。後文沒有危險的相關證據，也不符合此處轉折。 |
+
+<card gap={3}>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="#E4F4E8" theme="light" radius="md" padding={3} align="center">
+        <icon name="clock" color="success" size="3xl"/>
+        **save time**
+        節省時間
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="#FCE8E6" theme="light" radius="md" padding={3} align="center">
+        <icon name="gamepad-2" color="danger" size="3xl"/>
+        **waste time**
+        浪費時間
+      </box>
+    </grid-item>
+  </grid>
+  <text textAlign="center" weight="medium">save our working time　BUT　waste our time</text>
+  <caption textAlign="center">but 前後語意形成對比。</caption>
+</card>
+
+**二選一決勝：** but 後面已說科技可能浪費時間，前面應該說科技的優點，才能形成合理轉折。
+
+**5 秒判斷：** 看見 but，先判斷空格前後的正反語意。
+
+---
+
+## 四、本批最值得掌握的解題技巧
+
+<card gap={3}>
+  <title size="md">12 道錯題的題型分布</title>
+  {#each [{n:"閱讀理解",v:6,c:"#2563eb",q:"23、26、27、33、34、38"},{n:"單字與片語",v:3,c:"#0d9488",q:"3、7、35"},{n:"克漏字",v:2,c:"#d97706",q:"42、43"},{n:"文法",v:1,c:"#8b5cf6",q:"15"}] as item}
+    <box gap={1}>
+      <row justify="between">
+        **{item.n}**
+        <text tabularNums>{item.v} 題</text>
+      </row>
+      <box height={10} radius="full" background="surface-tertiary">
+        <box height={10} radius="full" background={item.c} width={`${item.v/12*100}%`}/>
+      </box>
+      <caption>第 {item.q} 題</caption>
+    </box>
+  {/each}
+</card>
+
+本批優先改善的不是增加英文題量，而是**閱讀題的原文證據定位能力**。
+
+當四個選項排除到剩下兩個時，只要多做一次確認：
+
+<card gap={2}>
+  <box align="center" background="surface-secondary" padding={3} radius="lg">
+    <title size="lg">原文真的有這麼說嗎？</title>
+  </box>
+  <list marker="number" gap={2}>
+    <list-item>**人物**：是誰做的？</list-item>
+    <list-item>**時間**：現在還是未來？</list-item>
+    <list-item>**語意**：是否把原文意思讀反？</list-item>
+    <list-item>**證據**：文章是否真的支持這項推論？</list-item>
+  </list>
+</card>
+
+例如第 27 題的 *another shop*、第 34 題的 *too busy to help*、第 38 題的 *higher than*，都可能成為最後二選一的決勝點。
+
+這些是依誤選選項辨識出的可能陷阱，並非已確認孩子當時的實際思考過程。
+
+## PM-01｜本批成果摘要
+
+<row>
+  <box flex={1}>
+    <caption>完成解析</caption>
+    <title size="2xl" color="success" tabularNums>12/12</title>
+  </box>
+  <box flex={1}>
+    <caption>答案一致</caption>
+    <title size="2xl" color="success" tabularNums>12/12</title>
+  </box>
+  <box flex={1}>
+    <caption>新增練習</caption>
+    <title size="2xl" tabularNums>0 題</title>
+  </box>
+</row>
+
+- **答案查核：** 家長提供的正解與原卷獨立解題全部一致。
+- **原題保存：** 九張原卷照片已建立對應連結；部分較長選項以中文解析呈現，英文原文保留於原卷。
+- **教材查證：** 時間副詞子句未搜尋到相符教材頁碼，不虛列來源。
+- **索引保存：** 353 → 365 筆，新增 12 筆，已重新讀取並驗證保存內容。
+- **學習成效：** 尚未取得訂正後的獨立作答證據，不判定掌握程度。
+
+<badge color="success">PM-01 索引回寫完成</badge> [錯題題目索引.csv](https://chatgpt.com/library?file_id=libfile_ec2add38c98c8191ae6da1c74cf58a8f&account_id=personal)
+
+維持您最新決定：專注解決學校原有錯題，不額外出題，也不重新啟動錯誤率成效追蹤。

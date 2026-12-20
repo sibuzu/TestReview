@@ -1,0 +1,102 @@
+{
+  "sourceId": "src-more-103",
+  "subject": "Physics-Chemistry",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-21",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-21",
+  "verification": "原卷逐題核對",
+  "verificationNote": "對照使用者上傳的原卷照片，日期採臺灣時間的首次提問。",
+  "status": "todo",
+  "starred": false,
+  "notes": "",
+  "diagram": "",
+  "contentStatus": "完整原題",
+  "passage": "",
+  "tables": [
+    {
+      "caption": "原卷物質性質表",
+      "headers": [
+        "物質",
+        "導電性",
+        "熔點",
+        "沸點",
+        "性質"
+      ],
+      "rows": [
+        [
+          "甲",
+          "固態、液態都能導電",
+          "97 °C",
+          "889 °C",
+          "燃燒後氧化物在水中呈鹼性"
+        ],
+        [
+          "乙",
+          "不導電",
+          "113 °C",
+          "444 °C",
+          "燃燒後氧化物在水中呈酸性"
+        ],
+        [
+          "丙",
+          "不導電",
+          "−35 °C",
+          "80 °C",
+          "燃燒後生成二氧化碳和水"
+        ]
+      ]
+    }
+  ],
+  "questionFigures": [],
+  "explanationFigures": [],
+  "id": "q-1581",
+  "title": "理化第12題｜從熔點與導電性找金屬",
+  "originalQuestionNumber": "12",
+  "question": "已知甲、乙、丙三物質實驗的結果如下表，則在常溫下為固體金屬元素的是哪一物質？\n\n(A) 甲\n(B) 乙\n(C) 丙\n(D) 乙丙",
+  "answer": "(A) 甲",
+  "explanation": "以約 25 °C 為常溫。25 °C 低於甲、乙的熔點 97 °C、113 °C，兩者為固體。對丙而言，25 °C 介於熔點 −35 °C 與沸點 80 °C 之間，故丙為液體。再比較導電性，甲在固態、液態皆能導電，乙不導電。綜合原表，符合「固體金屬元素」的是甲。甲燃燒後的氧化物在水中呈鹼性，也與本題判斷相符。",
+  "trap": "先找常溫下的物態，再從固體中用導電性與其他性質判斷是金屬。",
+  "tags": [
+    "從熔點與導電性找金屬"
+  ],
+  "images": [
+    "assets/originals/gpt103-q-1581-original.jpg"
+  ],
+  "sourceLabel": "原卷第12題",
+  "studentAnswer": "原作答 (C)，原卷訂正 (A)。",
+  "correctOption": "A",
+  "teachingComic": {
+    "title": "理化第12題｜從熔點與導電性找金屬",
+    "art": "assets/comics/q-1581-art-843c5771f0.svg",
+    "panels": [
+      {
+        "heading": "用常溫比各熔點",
+        "text": "以 25 °C 比較，甲及乙尚未熔化。",
+        "alt": "數線標出常溫 25 °C 和甲、乙的熔點 97 °C、113 °C。",
+        "image": "assets/comics/q-1581-art-843c5771f0.svg"
+      },
+      {
+        "heading": "確認丙的物態",
+        "text": "丙的熔點小於 25 °C，沸點又大於 25 °C，因此丙為液體。",
+        "alt": "數線分別標出丙的熔點、25 °C 與沸點，常溫落在液態區間。",
+        "image": "assets/comics/q-1581-panel-2-art-1eceb7c22b.svg"
+      },
+      {
+        "heading": "比較固體的導電性",
+        "text": "甲在固態可導電，乙在固態不導電。用導電與否縮小範圍。",
+        "alt": "兩個簡化導電試驗電路，甲燈亮、乙燈不亮。",
+        "image": "assets/comics/q-1581-panel-3-art-f248c33cc0.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(A) 甲",
+      "points": [
+        "甲同時符合常溫固體、可導電的條件，選 A。"
+      ],
+      "image": "assets/comics/q-1581-panel-4-art-0f4083a453.svg",
+      "alt": "三種物質的物態與導電性篩選圖，只有甲同時通過兩項。"
+    }
+  }
+}

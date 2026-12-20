@@ -1,0 +1,78 @@
+{
+  "id": "q-1598",
+  "sourceId": "src-more-103",
+  "subject": "Physics-Chemistry",
+  "title": "理化第30題｜pH 與硫酸中和的近似",
+  "originalQuestionNumber": "30",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-21",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-21",
+  "question": "樂天做完濃硫酸的脫水性質實驗後，他將剩下來的硫酸配製成100 mL、pH值為2的硫酸水溶液。若他想用鹼性物質將硫酸水溶液中和，則應該選用下列何種物質才能達到目的？\n\n(A) 0.001莫耳的氫氧化鈉\n(B) 0.002莫耳的氫氧化鈉\n(C) 0.001莫耳的氫氧化鈣\n(D) 0.002莫耳的氫氧化鈣",
+  "answer": "(A) 0.001莫耳的氫氧化鈉",
+  "explanation": "依原卷預期的基礎算法，pH＝2 可把當下的 H⁺ 濃度近似為 10⁻² mol/L，100 mL＝0.100 L，乘得 0.001 mol。NaOH 每莫耳提供 1 mol OH⁻，故按這個模型選 A。B 提供 0.002 mol OH⁻，C、D 依每莫耳 Ca(OH)₂ 提供 2 mol OH⁻ 計，分別提供 0.002、0.004 mol OH⁻。\n\n進一步區分：硫酸可分兩步解離，加入鹼時 HSO₄⁻ 也能再提供 H⁺。一開始由 pH 估算的自由 H⁺ 數量，與完整中和所需的 OH⁻ 並不相同。A 是原卷的課堂近似，實際完全中和沒有精確對應的選項。",
+  "trap": "",
+  "verification": "原卷逐題核對",
+  "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+  "status": "todo",
+  "starred": false,
+  "notes": "",
+  "diagram": "",
+  "tags": [
+    "酸鹼中和",
+    "pH",
+    "莫耳濃度"
+  ],
+  "images": [
+    "assets/originals/gpt103-q-1598-original.jpg"
+  ],
+  "sourceLabel": "原卷第30題",
+  "studentAnswer": "原作答 (D)，原卷訂正 (A)。",
+  "contentStatus": "完整原題",
+  "passage": "",
+  "tables": [],
+  "questionFigures": [],
+  "explanationFigures": [],
+  "correctOption": "A",
+  "teachingComic": {
+    "title": "理化第30題｜pH 與硫酸中和的近似",
+    "art": "assets/comics/q-1598-art-fc2d93fb71.svg",
+    "panels": [
+      {
+        "heading": "pH 對應當下的酸性",
+        "text": "在課堂近似下，pH 2 對應自由 H⁺ 約 10⁻² mol/L。",
+        "alt": "pH 刻度在 2 加記號。",
+        "image": "assets/comics/q-1598-art-fc2d93fb71.svg"
+      },
+      {
+        "heading": "濃度乘原溶液體積",
+        "text": "100 mL＝0.100 L，估計當下自由 H⁺ 為 0.001 mol。",
+        "alt": "帶有 100 mL 刻度的容器及濃度乘體積。",
+        "image": "assets/comics/q-1598-panel-2-art-5aeb0e2329.svg"
+      },
+      {
+        "heading": "兩種鹼分開算",
+        "text": "1 mol NaOH 提供 1 mol OH⁻，1 mol Ca(OH)₂ 理想上提供 2 mol OH⁻。",
+        "alt": "一組 NaOH 對應一顆 OH⁻，一組 Ca(OH)₂ 對應兩顆 OH⁻。",
+        "image": "assets/comics/q-1598-panel-3-art-596b98e435.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(A) 0.001莫耳的氫氧化鈉",
+      "points": [
+        "若計真正的完全中和，也要考慮 HSO₄⁻ 可再釋出 H⁺。"
+      ],
+      "image": "assets/comics/q-1598-panel-4-art-661a1c3a1d.svg",
+      "alt": "左為初始自由 H⁺，右為 HSO₄⁻ 補出 H⁺。"
+    },
+    "protectedWords": [
+      "NaOH",
+      "Ca(OH)₂",
+      "OH⁻",
+      "HSO₄⁻",
+      "0.001 mol",
+      "0.100 L"
+    ]
+  }
+}

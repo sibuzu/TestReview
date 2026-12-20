@@ -1,0 +1,74 @@
+{
+  "sourceId": "src-more-103",
+  "subject": "Physics-Chemistry",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-21",
+  "dateLabel": "首次對話日期",
+  "addedAt": "2026-12-21",
+  "verification": "原卷逐題核對",
+  "verificationNote": "題幹與圖（一）已對照原卷。B 是原卷訂正，銅棒是否保有足夠負電須額外假設。",
+  "status": "todo",
+  "starred": false,
+  "notes": "",
+  "diagram": "",
+  "contentStatus": "完整原題",
+  "passage": "文寧想知道 A、B、C、D 四個塑膠球是否帶電？且電性如何？故取一用毛皮摩擦過的塑膠尺（帶負電）去實驗，結果記錄如下圖，試回答第 24～26 題：",
+  "tables": [],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt103-q-1585-shared-static.jpg",
+      "alt": "原卷圖（一）至（五），依序為負電塑膠尺與 C、A 與 B、B 與 C、C 與 D、A 與 D 的懸吊位置。",
+      "caption": "原卷第 24～26 題共用靜電實驗圖。"
+    }
+  ],
+  "explanationFigures": [],
+  "answer": "原卷預期 (B) 被排斥（銅棒須保有足夠負電）",
+  "id": "q-1586",
+  "title": "理化第26題｜銅棒排斥 C 球的條件",
+  "originalQuestionNumber": "26",
+  "question": "若文寧改取毛皮摩擦銅棒後，以銅棒靠近塑膠球 C，如圖（一），則塑膠球 C 會有什麼現象？\n\n(A) 被吸引\n(B) 被排斥\n(C) 無靜電力作用\n(D) 先吸引後排斥",
+  "explanation": "依圖（一），C 被帶負電的塑膠尺排斥，教材的簡化靜電模型由此判定 C 帶負電。原卷訂正為 B，須假設銅棒摩擦後得到且保有足夠的負電荷，使同號排斥占優勢。原題未交代銅棒摩擦後的電性與握持、絕緣等條件。若棒帶正電會吸引；即使棒整體中性，靠近 C 時導體內的電荷也會重新分布，可產生吸引。導體不等於不帶電或無靜電作用，題目也只說靠近，沒有給出先吸引再排斥的過程。",
+  "trap": "先由負電尺排斥 C 判定球的電性，再看更換後的棒是否真的帶負電。",
+  "tags": [
+    "銅棒排斥 C 球的條件"
+  ],
+  "images": [
+    "assets/originals/gpt103-q-1586-original.jpg"
+  ],
+  "sourceLabel": "原卷第26題",
+  "studentAnswer": "原作答 (C)，原卷訂正 (B)。",
+  "correctOption": "B",
+  "teachingComic": {
+    "title": "理化第26題｜銅棒排斥 C 球的條件",
+    "art": "assets/comics/gpt103-q-1586-panel-1.svg",
+    "panels": [
+      {
+        "heading": "先判 C 球的電性",
+        "text": "圖（一）使用負電塑膠尺，觀察到 C 被排斥，依教材模型判 C 也帶負電。",
+        "alt": "負電塑膠尺與負電球 C 的兩個方向箭頭分別向外。",
+        "image": "assets/comics/gpt103-q-1586-panel-1.svg"
+      },
+      {
+        "heading": "把卷答的假設寫清楚",
+        "text": "若換成的銅棒帶負電且能保有足夠電荷，簡化模型中 C 被排斥。",
+        "alt": "負電球與保有負電的銅棒分離，示意原卷答案 B 的條件。",
+        "image": "assets/comics/gpt103-q-1586-panel-2.svg"
+      },
+      {
+        "heading": "看中性導體的另一種情況",
+        "text": "中性銅棒的電子可重新分布，靠近負電球的一端呈相對正電，仍可吸引。",
+        "alt": "負電球在左，銅棒近端為相對正電、遠端為相對負電，兩物相吸。",
+        "image": "assets/comics/gpt103-q-1586-panel-3.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "原卷預期 (B) 被排斥",
+      "points": [
+        "原卷選 B。若無法確認銅棒能保有足量負電，僅憑題幹無法唯一決定現象。"
+      ],
+      "image": "assets/comics/gpt103-q-1586-panel-4.svg",
+      "alt": "分列可留負電的銅棒與中性銅棒，前者在教材模型可排斥，後者可感應吸引。"
+    }
+  }
+}

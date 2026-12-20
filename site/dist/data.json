@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-10-27.b1a31213d686",
+  "revision": "2026-10-27.fa4ee5f4a4d7",
   "subjects": [
     {
       "id": "Chinese",
@@ -3521,6 +3521,32 @@
       "images": [],
       "content": "",
       "note": "已取回 7／7 張原卷，收入 10 題及 40 張新圖解，已完成桌機、手機、題目頁與單題頁驗版。6 題的訂正已列入監看確認。"
+    },
+    {
+      "id": "src-more-103",
+      "url": "https://chatgpt.com/share/6b280586-f5a8-83ee-a58c-0dfe4b645319",
+      "title": "錯題訂正",
+      "platform": "ChatGPT",
+      "date": "2026-12-21",
+      "addedAt": "2026-12-21",
+      "status": "pending",
+      "transcript": "sources/src-more-103.txt",
+      "images": [],
+      "content": "",
+      "note": "15／15 張原卷，收入 28 個原問與 112 張新圖解，已完成正式桌機、手機與單題頁驗版。5 題的差異已列監看確認。"
+    },
+    {
+      "id": "src-more-104",
+      "url": "https://chatgpt.com/share/6b285f4b-daa8-83ee-9d17-a55bd6e06275",
+      "title": "英文錯題訂正",
+      "platform": "ChatGPT",
+      "date": "2026-12-21",
+      "addedAt": "2026-12-21",
+      "status": "pending",
+      "transcript": "sources/src-more-104.txt",
+      "images": [],
+      "content": "",
+      "note": "9／9 張原卷，收入 12 個原問與 48 張新圖解，已完成正式桌機、手機與單題頁驗版。4 題的差異已列監看確認。"
     },
     {
       "id": "src-more-099",
@@ -154934,7 +154960,3362 @@
           "alt": "歷史關係示意圖。箭頭由中國指向北韓，標示 1950 年中國出兵支援北韓。"
         }
       }
+    },
+    {
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照使用者上傳的原卷照片，日期採臺灣時間的首次提問。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "id": "q-1579",
+      "title": "理化第5題｜原子結構與化學性質",
+      "originalQuestionNumber": "5",
+      "question": "有關原子結構的敘述，下列何者正確？\n\n(A) 電荷的最小單位是原子\n(B) 原子核內的質子數必等於中子數，才能保持電中性\n(C) 質子質量為電子質量的 1840 倍，故原子的質量約等於原子核中質子質量之和\n(D) 氯原子和氧原子的化學性質不同，是取決於質子數不同",
+      "answer": "(D) 氯原子和氧原子的化學性質不同，是取決於質子數不同",
+      "explanation": "電子和質子各帶大小相等、正負相反的電荷，A 的「原子」不是電荷單位。中性原子的質子數等於電子數，中子本身不帶電，B 錯。質子和中子的質量都遠大於電子，所以原子質量主要來自質子與中子，C 把中子漏掉。D 可理解為質子數決定元素，也決定中性原子的電子數。氧與氯的電子排列不同，最外層電子尤其會影響化學性質。",
+      "trap": "原子序看質子，電中性比對質子和電子，估原子質量要同時計入質子和中子。",
+      "tags": [
+        "原子結構與化學性質"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1579-original.jpg"
+      ],
+      "sourceLabel": "原卷第5題",
+      "studentAnswer": "原作答 (C)，原卷訂正 (D)。",
+      "correctOption": "D",
+      "teachingComic": {
+        "title": "理化第5題｜原子結構與化學性質",
+        "art": "assets/comics/q-1579-art-2cd5b774b8.svg",
+        "panels": [
+          {
+            "heading": "分辨三種粒子",
+            "text": "質子帶正電，中子不帶電，電子帶負電。",
+            "alt": "原子剖面示意，核內為質子及中子，電子在核外。",
+            "image": "assets/comics/q-1579-art-2cd5b774b8.svg"
+          },
+          {
+            "heading": "看電中性怎麼形成",
+            "text": "中性原子的正、負電量抵銷。中子數不必等於質子數。",
+            "alt": "以氦-3 的兩個質子、兩個電子及一個中子示意電中性。",
+            "image": "assets/comics/q-1579-panel-2-art-9f6514e443.svg"
+          },
+          {
+            "heading": "看原子的質量來自哪裡",
+            "text": "質子、中子同樣有明顯質量。估原子質量時，通常省略的是電子質量。",
+            "alt": "質子與中子的相對質量柱接近一，電子極小。",
+            "image": "assets/comics/q-1579-panel-3-art-1f05453a4c.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 氯原子和氧原子的化學性質不同，是取決於質子數不同",
+          "points": [
+            "不同質子數的中性原子具有不同電子數。氯與氧的電子排列不同，會影響化學反應。"
+          ],
+          "image": "assets/comics/q-1579-panel-4-art-9ef48354cc.svg",
+          "alt": "氧與氯的簡化電子層分布比較。氧 2、6，氯 2、8、7。"
+        }
+      }
+    },
+    {
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照使用者上傳的原卷照片，日期採臺灣時間的首次提問。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "id": "q-1580",
+      "title": "理化第8題｜點火和放熱反應",
+      "originalQuestionNumber": "8",
+      "question": "下列有關反應與能量的敘述，何者錯誤？\n\n(A) 氫氧化鈉溶液與稀硫酸混合後，溶液的溫度升高，故為放熱的化學反應\n(B) 用吹風機將沾了粉紅色氯化亞鈷溶液的濾紙吹乾，則濾紙上的顏色逐漸變成藍色，此為吸熱的化學變化\n(C) 木材燃燒之前必須點火，故木材燃燒是一種吸熱的化學變化\n(D) 電解水時須通入電能，所以是吸熱反應",
+      "answer": "(C) 木材燃燒之前必須點火，故木材燃燒是一種吸熱的化學變化",
+      "explanation": "C 最明確錯誤。點火提供反應開始所需的能量，木材燃燒時整體釋放熱量。A 依題意是中和放熱。B 在本題中以氯化亞鈷受熱失水、濾紙由粉紅轉藍判為吸熱。D 的水分解在標準條件下反應焓為正，但「要通電」本身只能說明有電能輸入，不能用來判斷實際裝置是否從外界吸熱。原卷題意預期選 C，D 的因果措辭須分開理解。",
+      "trap": "反應開始要能量和整體放熱可以同時成立。電能輸入也不能直接當作熱量輸入。",
+      "tags": [
+        "點火和放熱反應"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1580-original.jpg"
+      ],
+      "sourceLabel": "原卷第8題",
+      "studentAnswer": "原作答 (B)，原卷訂正 (C)。",
+      "correctOption": "C",
+      "teachingComic": {
+        "title": "理化第8題｜點火和放熱反應",
+        "art": "assets/comics/q-1580-art-62cb641ec3.svg",
+        "panels": [
+          {
+            "heading": "抓住題目的關鍵詞",
+            "text": "木材點火時需要先給能量，才能開始燃燒。",
+            "alt": "木材燃燒的能量示意曲線，先經過較高的活化能，再降到較低的終點。",
+            "image": "assets/comics/q-1580-art-62cb641ec3.svg"
+          },
+          {
+            "heading": "看反應整體的熱量方向",
+            "text": "氫氧化鈉與硫酸中和，題目觀察到溫度升高，表示有熱量釋出。",
+            "alt": "混合溶液旁的溫度計上升，圖上箭頭由容器向外。",
+            "image": "assets/comics/q-1580-panel-2-art-82e20cd57a.svg"
+          },
+          {
+            "heading": "分辨另兩個現象",
+            "text": "氯化亞鈷濾紙吹乾由粉紅轉藍。電解水需要電能，熱量交換須另判斷。",
+            "alt": "上排為粉紅濾紙到藍色濾紙，下排圖示電解水所需的電能輸入。",
+            "image": "assets/comics/q-1580-panel-3-art-ba8e386f93.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 木材燃燒之前必須點火，故木材燃燒是一種吸熱的化學變化",
+          "points": [
+            "C 把點火誤當成整體吸熱；木材燃燒是放熱反應。"
+          ],
+          "image": "assets/comics/q-1580-panel-4-art-2f73e3b281.svg",
+          "alt": "木材燃燒時有熱量從火焰向外釋出。"
+        }
+      }
+    },
+    {
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照使用者上傳的原卷照片，日期採臺灣時間的首次提問。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [
+        {
+          "caption": "原卷物質性質表",
+          "headers": [
+            "物質",
+            "導電性",
+            "熔點",
+            "沸點",
+            "性質"
+          ],
+          "rows": [
+            [
+              "甲",
+              "固態、液態都能導電",
+              "97 °C",
+              "889 °C",
+              "燃燒後氧化物在水中呈鹼性"
+            ],
+            [
+              "乙",
+              "不導電",
+              "113 °C",
+              "444 °C",
+              "燃燒後氧化物在水中呈酸性"
+            ],
+            [
+              "丙",
+              "不導電",
+              "−35 °C",
+              "80 °C",
+              "燃燒後生成二氧化碳和水"
+            ]
+          ]
+        }
+      ],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "id": "q-1581",
+      "title": "理化第12題｜從熔點與導電性找金屬",
+      "originalQuestionNumber": "12",
+      "question": "已知甲、乙、丙三物質實驗的結果如下表，則在常溫下為固體金屬元素的是哪一物質？\n\n(A) 甲\n(B) 乙\n(C) 丙\n(D) 乙丙",
+      "answer": "(A) 甲",
+      "explanation": "以約 25 °C 為常溫。25 °C 低於甲、乙的熔點 97 °C、113 °C，兩者為固體。對丙而言，25 °C 介於熔點 −35 °C 與沸點 80 °C 之間，故丙為液體。再比較導電性，甲在固態、液態皆能導電，乙不導電。綜合原表，符合「固體金屬元素」的是甲。甲燃燒後的氧化物在水中呈鹼性，也與本題判斷相符。",
+      "trap": "先找常溫下的物態，再從固體中用導電性與其他性質判斷是金屬。",
+      "tags": [
+        "從熔點與導電性找金屬"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1581-original.jpg"
+      ],
+      "sourceLabel": "原卷第12題",
+      "studentAnswer": "原作答 (C)，原卷訂正 (A)。",
+      "correctOption": "A",
+      "teachingComic": {
+        "title": "理化第12題｜從熔點與導電性找金屬",
+        "art": "assets/comics/q-1581-art-843c5771f0.svg",
+        "panels": [
+          {
+            "heading": "用常溫比各熔點",
+            "text": "以 25 °C 比較，甲及乙尚未熔化。",
+            "alt": "數線標出常溫 25 °C 和甲、乙的熔點 97 °C、113 °C。",
+            "image": "assets/comics/q-1581-art-843c5771f0.svg"
+          },
+          {
+            "heading": "確認丙的物態",
+            "text": "丙的熔點小於 25 °C，沸點又大於 25 °C，因此丙為液體。",
+            "alt": "數線分別標出丙的熔點、25 °C 與沸點，常溫落在液態區間。",
+            "image": "assets/comics/q-1581-panel-2-art-1eceb7c22b.svg"
+          },
+          {
+            "heading": "比較固體的導電性",
+            "text": "甲在固態可導電，乙在固態不導電。用導電與否縮小範圍。",
+            "alt": "兩個簡化導電試驗電路，甲燈亮、乙燈不亮。",
+            "image": "assets/comics/q-1581-panel-3-art-f248c33cc0.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 甲",
+          "points": [
+            "甲同時符合常溫固體、可導電的條件，選 A。"
+          ],
+          "image": "assets/comics/q-1581-panel-4-art-0f4083a453.svg",
+          "alt": "三種物質的物態與導電性篩選圖，只有甲同時通過兩項。"
+        }
+      }
+    },
+    {
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照使用者上傳的原卷照片，日期採臺灣時間的首次提問。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [
+        {
+          "caption": "原卷原子數量表",
+          "headers": [
+            "原子",
+            "質子數",
+            "中子數",
+            "質量數"
+          ],
+          "rows": [
+            [
+              "甲",
+              "23",
+              "30",
+              "53"
+            ],
+            [
+              "乙",
+              "27",
+              "28",
+              "55"
+            ],
+            [
+              "丙",
+              "25",
+              "28",
+              "53"
+            ],
+            [
+              "丁",
+              "25",
+              "29",
+              "54"
+            ]
+          ]
+        }
+      ],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "id": "q-1582",
+      "title": "理化第14題｜以質子數判斷同一元素",
+      "originalQuestionNumber": "14",
+      "question": "若有甲、乙、丙、丁四種原子，其質子數、中子數、質量數如右表所示，哪一組原子屬於同一種元素？\n\n(A) 甲、丙\n(B) 乙、丙\n(C) 甲、丁\n(D) 丙、丁",
+      "answer": "(D) 丙、丁",
+      "explanation": "元素種類由質子數（原子序）決定。甲有 23 個、乙有 27 個、丙與丁都各有 25 個質子，所以選 D。丙與丁的中子數分別為 28 和 29，屬於同一元素的不同同位素。甲和丙的質量數雖同為 53，質子數不同。乙和丙雖有同樣多的中子，質子數也不同。",
+      "trap": "同質量數只表示「質子＋中子」一樣多。題目問同元素，就單獨看質子數。",
+      "tags": [
+        "以質子數判斷同一元素"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1582-original.jpg"
+      ],
+      "sourceLabel": "原卷第14題",
+      "studentAnswer": "原作答 (A)，原卷訂正 (D)。",
+      "correctOption": "D",
+      "teachingComic": {
+        "title": "理化第14題｜以質子數判斷同一元素",
+        "art": "assets/comics/q-1582-art-b120347377.svg",
+        "panels": [
+          {
+            "heading": "找決定元素的欄位",
+            "text": "甲、乙、丙、丁的元素種類看質子數。",
+            "alt": "四支比例柱列出甲 23、乙 27、丙 25、丁 25 個質子。",
+            "image": "assets/comics/q-1582-art-b120347377.svg"
+          },
+          {
+            "heading": "排除質量數相同的干擾",
+            "text": "甲和丙的質量數都是 53，組成卻分別為 23＋30 及 25＋28。",
+            "alt": "兩條堆疊柱的總長相同，顯示甲與丙的質子所占部分不同。",
+            "image": "assets/comics/q-1582-panel-2-art-c9271c4d1c.svg"
+          },
+          {
+            "heading": "辨認同位素",
+            "text": "丙和丁的質子數都是 25；中子數是 28、29。",
+            "alt": "兩個原子核的內部分為相同的 25 個質子與不同數量的中子。",
+            "image": "assets/comics/q-1582-panel-3-art-6ce781400b.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 丙、丁",
+          "points": [
+            "同一元素的同位素有相同的質子數，可有不同的中子數與質量數。"
+          ],
+          "image": "assets/comics/q-1582-panel-4-art-e8f36dee5a.svg",
+          "alt": "比較丙和丁，兩者質子數一致，質量數 53 和 54 分開列。"
+        }
+      }
+    },
+    {
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照使用者上傳的原卷照片，日期採臺灣時間的首次提問。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "contentStatus": "完整原題",
+      "passage": "右圖為某原子的原子模型，△、○、●代表構成原子的三種基本粒子，試回答第 21～23 題：",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt103-q-1583-shared-atom.jpg",
+          "alt": "原卷原子模型，兩圈外圍分布四個空心三角形。中心原子核由空心圓和實心圓組成。",
+          "caption": "原卷共用原子模型（第 21～23 題）。"
+        }
+      ],
+      "explanationFigures": [],
+      "id": "q-1583",
+      "title": "理化題組｜原子模型（第21、23題）",
+      "originalQuestionNumber": "21、23",
+      "question": "【第21題】\n如以 A 表示該原子的元素符號，關於該原子組成，下列符號何者正確？\n\n(A) ⁵₄A\n(B) ⁴₉A\n(C) ⁹₄A\n(D) ⁵₉A\n\n【第23題】\n決定一個原子的化學性質的粒子為何？\n\n(A) △\n(B) ○\n(C) ●\n(D) △＋○",
+      "answer": "第21題：(C) ⁹₄A\n第23題：(A) △",
+      "explanation": "第21題：圖上的 4 個 △ 都在原子核外，表示 4 個電子。題目說的是原子，中性時質子數等於電子數，因此 4 個空心圓是質子，另外 5 個實心圓是中子。質子數 4 是原子序，寫左下角。質量數為 4＋5＝9，寫左上角，選 C。\n\n第23題：△ 在原子核外，因此代表電子。電子的排列，尤其最外層電子，直接影響原子如何形成化學鍵或參與化學反應，所以選 A。核內的 ○ 是質子，● 是中子。質子數決定元素身分，也影響中性原子電子數；作答時仍要找直接參與一般反應的電子。D 把核內質子和核外電子一併當成直接參與反應的粒子。",
+      "trap": "質量數包括質子和中子；左下原子序只寫質子數。\n把「元素身分」和「直接參與一般化學反應」分開。質子數決定元素，最外層電子直接影響反應。",
+      "tags": [
+        "原子符號的質量數與原子序"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1583-original.jpg",
+        "assets/originals/gpt103-q-1584-original.jpg"
+      ],
+      "sourceLabel": "原卷第21、23題",
+      "studentAnswer": "第21題：原作答 (B)，原卷訂正 (C)。\n第23題：原作答 (B)，原卷訂正 (A)。",
+      "correctOption": "",
+      "groupQuestions": [
+        {
+          "sourceId": "src-more-103",
+          "subject": "Physics-Chemistry",
+          "chapter": "綜合",
+          "volume": "綜合",
+          "date": "2026-12-21",
+          "dateLabel": "首次對話日期",
+          "addedAt": "2026-12-21",
+          "verification": "原卷逐題核對",
+          "verificationNote": "對照使用者上傳的原卷照片，日期採臺灣時間的首次提問。",
+          "status": "todo",
+          "starred": false,
+          "notes": "",
+          "diagram": "",
+          "contentStatus": "完整原題",
+          "passage": "右圖為某原子的原子模型，△、○、●代表構成原子的三種基本粒子，試回答第 21～23 題：",
+          "tables": [],
+          "questionFigures": [
+            {
+              "src": "assets/originals/gpt103-q-1583-shared-atom.jpg",
+              "alt": "原卷原子模型，兩圈外圍分布四個空心三角形。中心原子核由空心圓和實心圓組成。",
+              "caption": "原卷共用原子模型（第 21～23 題）。"
+            }
+          ],
+          "explanationFigures": [],
+          "id": "q-1583",
+          "title": "理化第21題｜原子符號的質量數與原子序",
+          "originalQuestionNumber": "21",
+          "question": "如以 A 表示該原子的元素符號，關於該原子組成，下列符號何者正確？\n\n(A) ⁵₄A\n(B) ⁴₉A\n(C) ⁹₄A\n(D) ⁵₉A",
+          "answer": "(C) ⁹₄A",
+          "explanation": "圖上的 4 個 △ 都在原子核外，表示 4 個電子。題目說的是原子，中性時質子數等於電子數，因此 4 個空心圓是質子，另外 5 個實心圓是中子。質子數 4 是原子序，寫左下角。質量數為 4＋5＝9，寫左上角，選 C。",
+          "trap": "質量數包括質子和中子；左下原子序只寫質子數。",
+          "tags": [
+            "原子符號的質量數與原子序"
+          ],
+          "images": [
+            "assets/originals/gpt103-q-1583-original.jpg"
+          ],
+          "sourceLabel": "原卷第21題",
+          "studentAnswer": "原作答 (B)，原卷訂正 (C)。",
+          "correctOption": "C",
+          "teachingComic": {
+            "title": "理化第21題｜原子符號的質量數與原子序",
+            "art": "assets/comics/q-1583-art-afd02b7883.svg",
+            "panels": [
+              {
+                "heading": "數出核外的電子",
+                "text": "外面兩圈共有 4 個 △，表示 4 個電子。",
+                "alt": "原子示意圖突出原卷中核外的四個三角形。",
+                "image": "assets/comics/q-1583-art-afd02b7883.svg"
+              },
+              {
+                "heading": "由電中性推出質子數",
+                "text": "中性原子有 4 個電子，便有 4 個質子。核內 4 個 ○ 是質子。",
+                "alt": "四個電子和四個質子的符號分列，正負電量相抵。",
+                "image": "assets/comics/q-1583-panel-2-art-0e61096637.svg"
+              },
+              {
+                "heading": "合計原子核的粒子",
+                "text": "4 個質子與 5 個中子相加，得到質量數 9。",
+                "alt": "核內四個空心圓、五個實心圓合計九個粒子。",
+                "image": "assets/comics/q-1583-panel-3-art-2d2594a31e.svg"
+              }
+            ],
+            "fourth": {
+              "answer": "(C) ⁹₄A",
+              "points": [
+                "元素符號左上填 9，左下填 4。"
+              ],
+              "image": "assets/comics/q-1583-panel-4-art-afca9a8ece.svg",
+              "alt": "標註原子符號 ⁹₄A，9 寫在左上、4 寫在左下。"
+            }
+          }
+        },
+        {
+          "sourceId": "src-more-103",
+          "subject": "Physics-Chemistry",
+          "chapter": "綜合",
+          "volume": "綜合",
+          "date": "2026-12-21",
+          "dateLabel": "首次對話日期",
+          "addedAt": "2026-12-21",
+          "verification": "原卷逐題核對",
+          "verificationNote": "對照使用者上傳的原卷照片，日期採臺灣時間的首次提問。",
+          "status": "todo",
+          "starred": false,
+          "notes": "",
+          "diagram": "",
+          "contentStatus": "完整原題",
+          "passage": "右圖為某原子的原子模型，△、○、●代表構成原子的三種基本粒子，試回答第 21～23 題：",
+          "tables": [],
+          "questionFigures": [
+            {
+              "src": "assets/originals/gpt103-q-1583-shared-atom.jpg",
+              "alt": "原卷原子模型，兩圈外圍分布四個空心三角形。中心原子核由空心圓和實心圓組成。",
+              "caption": "原卷共用原子模型（第 21～23 題）。"
+            }
+          ],
+          "explanationFigures": [],
+          "id": "q-1584",
+          "title": "理化第23題｜化學性質與核外電子",
+          "originalQuestionNumber": "23",
+          "question": "決定一個原子的化學性質的粒子為何？\n\n(A) △\n(B) ○\n(C) ●\n(D) △＋○",
+          "answer": "(A) △",
+          "explanation": "△ 在原子核外，因此代表電子。電子的排列，尤其最外層電子，直接影響原子如何形成化學鍵或參與化學反應，所以選 A。核內的 ○ 是質子，● 是中子。質子數決定元素身分，也影響中性原子電子數；作答時仍要找直接參與一般反應的電子。D 把核內質子和核外電子一併當成直接參與反應的粒子。",
+          "trap": "把「元素身分」和「直接參與一般化學反應」分開。質子數決定元素，最外層電子直接影響反應。",
+          "tags": [
+            "化學性質與核外電子"
+          ],
+          "images": [
+            "assets/originals/gpt103-q-1584-original.jpg"
+          ],
+          "sourceLabel": "原卷第23題",
+          "studentAnswer": "原作答 (B)，原卷訂正 (A)。",
+          "correctOption": "A",
+          "teachingComic": {
+            "title": "理化第23題｜化學性質與核外電子",
+            "art": "assets/comics/q-1584-art-20f7d414c6.svg",
+            "panels": [
+              {
+                "heading": "先認出符號",
+                "text": "△ 位在原子核外，代表電子。",
+                "alt": "放大原子核外的一個三角形，說明它代表電子。",
+                "image": "assets/comics/q-1584-art-20f7d414c6.svg"
+              },
+              {
+                "heading": "看看最外層",
+                "text": "核外電子分層排列，反應時尤其要看最外層的電子。",
+                "alt": "圖上圈出外圈的兩個三角形，內圈較淡。",
+                "image": "assets/comics/q-1584-panel-2-art-1403ca88be.svg"
+              },
+              {
+                "heading": "用一般反應理解",
+                "text": "原子可以轉移或共用電子來形成化學鍵，原子核通常維持原有組成。",
+                "alt": "兩個原子以核外電子共用表示化學鍵，中心的原子核各自保留。",
+                "image": "assets/comics/q-1584-panel-3-art-fa3dbbba88.svg"
+              }
+            ],
+            "fourth": {
+              "answer": "(A) △",
+              "points": [
+                "題目問直接影響化學性質的粒子，因此選原子核外的電子 △。"
+              ],
+              "image": "assets/comics/q-1584-panel-4-art-ddc0129f74.svg",
+              "alt": "元素身分由質子數決定，化學反應由核外電子排列直接影響。"
+            }
+          }
+        }
+      ],
+      "groupMetadata": {
+        "groupId": "group-q-1583-q-1584",
+        "kind": "original_paper",
+        "retainId": "q-1583",
+        "printedRange": "原子模型（第21、23題）",
+        "representativeSubjectReason": "兩個原問共用同一份原卷材料。",
+        "originalQuestionIds": [
+          "q-1583",
+          "q-1584"
+        ],
+        "displayOrder": [
+          "q-1583",
+          "q-1584"
+        ],
+        "aliasesProposed": [
+          "q-1584"
+        ],
+        "commonFigureEquivalentSources": []
+      }
+    },
+    {
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照使用者上傳的原卷照片，日期採臺灣時間的首次提問。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "contentStatus": "完整原題",
+      "passage": "文寧想知道 A、B、C、D 四個塑膠球是否帶電？且電性如何？故取一用毛皮摩擦過的塑膠尺（帶負電）去實驗，結果記錄如下圖，試回答第 24～26 題：",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt103-q-1585-shared-static.jpg",
+          "alt": "原卷圖（一）至（五），依序為負電塑膠尺與 C、A 與 B、B 與 C、C 與 D、A 與 D 的懸吊位置。",
+          "caption": "原卷第 24～26 題共用靜電實驗圖。"
+        }
+      ],
+      "explanationFigures": [],
+      "id": "q-1585",
+      "title": "理化題組｜塑膠球靜電實驗（第24、26題）",
+      "originalQuestionNumber": "24、26",
+      "question": "【第24題】\n塑膠尺帶負電的原因為何？\n\n(A) 毛皮上的一部分電子轉移到塑膠尺上\n(B) 毛皮上的一部分質子轉移到塑膠尺上\n(C) 塑膠尺上的一部分電子轉移到毛皮上\n(D) 塑膠尺上的一部分質子轉移到毛皮上\n\n【第26題】\n若文寧改取毛皮摩擦銅棒後，以銅棒靠近塑膠球 C，如圖（一），則塑膠球 C 會有什麼現象？\n\n(A) 被吸引\n(B) 被排斥\n(C) 無靜電力作用\n(D) 先吸引後排斥",
+      "answer": "第24題：(A) 毛皮上的一部分電子轉移到塑膠尺上\n第26題：原卷預期 (B) 被排斥（銅棒須保有足夠負電）",
+      "explanation": "第24題：題組已指出塑膠尺摩擦後帶負電。在國中模型中，這表示尺上電子增加，負電量多於正電量。電子從毛皮移到尺，所以選 A。B 與 D 都寫成質子轉移。C 把電子移動方向寫反，若尺原先中性且失去電子，會帶正電。\n\n第26題：依圖（一），C 被帶負電的塑膠尺排斥，教材的簡化靜電模型由此判定 C 帶負電。原卷訂正為 B，須假設銅棒摩擦後得到且保有足夠的負電荷，使同號排斥占優勢。原題未交代銅棒摩擦後的電性與握持、絕緣等條件。若棒帶正電會吸引；即使棒整體中性，靠近 C 時導體內的電荷也會重新分布，可產生吸引。導體不等於不帶電或無靜電作用，題目也只說靠近，沒有給出先吸引再排斥的過程。",
+      "trap": "看到尺帶負電，先問它得到什麼，再從選項找出移動方向與粒子。\n先由負電尺排斥 C 判定球的電性，再看更換後的棒是否真的帶負電。",
+      "tags": [
+        "摩擦起電的電子移動方向"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1585-original.jpg",
+        "assets/originals/gpt103-q-1586-original.jpg"
+      ],
+      "sourceLabel": "原卷第24、26題",
+      "studentAnswer": "第24題：原作答 (C)，原卷訂正 (A)。\n第26題：原作答 (C)，原卷訂正 (B)。",
+      "correctOption": "",
+      "groupQuestions": [
+        {
+          "sourceId": "src-more-103",
+          "subject": "Physics-Chemistry",
+          "chapter": "綜合",
+          "volume": "綜合",
+          "date": "2026-12-21",
+          "dateLabel": "首次對話日期",
+          "addedAt": "2026-12-21",
+          "verification": "原卷逐題核對",
+          "verificationNote": "對照使用者上傳的原卷照片，日期採臺灣時間的首次提問。",
+          "status": "todo",
+          "starred": false,
+          "notes": "",
+          "diagram": "",
+          "contentStatus": "完整原題",
+          "passage": "文寧想知道 A、B、C、D 四個塑膠球是否帶電？且電性如何？故取一用毛皮摩擦過的塑膠尺（帶負電）去實驗，結果記錄如下圖，試回答第 24～26 題：",
+          "tables": [],
+          "questionFigures": [
+            {
+              "src": "assets/originals/gpt103-q-1585-shared-static.jpg",
+              "alt": "原卷圖（一）至（五），依序為負電塑膠尺與 C、A 與 B、B 與 C、C 與 D、A 與 D 的懸吊位置。",
+              "caption": "原卷第 24～26 題共用靜電實驗圖。"
+            }
+          ],
+          "explanationFigures": [],
+          "id": "q-1585",
+          "title": "理化第24題｜摩擦起電的電子移動方向",
+          "originalQuestionNumber": "24",
+          "question": "塑膠尺帶負電的原因為何？\n\n(A) 毛皮上的一部分電子轉移到塑膠尺上\n(B) 毛皮上的一部分質子轉移到塑膠尺上\n(C) 塑膠尺上的一部分電子轉移到毛皮上\n(D) 塑膠尺上的一部分質子轉移到毛皮上",
+          "answer": "(A) 毛皮上的一部分電子轉移到塑膠尺上",
+          "explanation": "題組已指出塑膠尺摩擦後帶負電。在國中模型中，這表示尺上電子增加，負電量多於正電量。電子從毛皮移到尺，所以選 A。B 與 D 都寫成質子轉移。C 把電子移動方向寫反，若尺原先中性且失去電子，會帶正電。",
+          "trap": "看到尺帶負電，先問它得到什麼，再從選項找出移動方向與粒子。",
+          "tags": [
+            "摩擦起電的電子移動方向"
+          ],
+          "images": [
+            "assets/originals/gpt103-q-1585-original.jpg"
+          ],
+          "sourceLabel": "原卷第24題",
+          "studentAnswer": "原作答 (C)，原卷訂正 (A)。",
+          "correctOption": "A",
+          "teachingComic": {
+            "title": "理化第24題｜摩擦起電的電子移動方向",
+            "art": "assets/comics/q-1585-art-71dab0b80a.svg",
+            "panels": [
+              {
+                "heading": "從題組找已知條件",
+                "text": "題目說塑膠尺和毛皮摩擦之後，尺帶負電。",
+                "alt": "毛皮與塑膠尺接觸後，獨立秀出帶負電的尺。",
+                "image": "assets/comics/q-1585-art-71dab0b80a.svg"
+              },
+              {
+                "heading": "辨別移動的粒子",
+                "text": "一般摩擦起電時，國中模型用電子轉移來說明。",
+                "alt": "電子離開核外，質子仍畫在原子核內。",
+                "image": "assets/comics/q-1585-panel-2-art-ef63ccca3a.svg"
+              },
+              {
+                "heading": "把電子移動方向畫出來",
+                "text": "塑膠尺要帶負電，電子需由毛皮向塑膠尺移動。",
+                "alt": "三個電子圖示沿箭頭從毛皮移向塑膠尺，數量僅為示意。",
+                "image": "assets/comics/q-1585-panel-3-art-e737c1f1f3.svg"
+              }
+            ],
+            "fourth": {
+              "answer": "(A) 毛皮上的一部分電子轉移到塑膠尺上",
+              "points": [
+                "毛皮失去一些電子，塑膠尺得到一些電子，因此選 A。"
+              ],
+              "image": "assets/comics/q-1585-panel-4-art-5f13fca160.svg",
+              "alt": "並列摩擦後的毛皮和塑膠尺，分別標出正電與負電。"
+            }
+          }
+        },
+        {
+          "sourceId": "src-more-103",
+          "subject": "Physics-Chemistry",
+          "chapter": "綜合",
+          "volume": "綜合",
+          "date": "2026-12-21",
+          "dateLabel": "首次對話日期",
+          "addedAt": "2026-12-21",
+          "verification": "原卷逐題核對",
+          "verificationNote": "題幹與圖（一）已對照原卷。B 是原卷訂正，銅棒是否保有足夠負電須額外假設。",
+          "status": "todo",
+          "starred": false,
+          "notes": "",
+          "diagram": "",
+          "contentStatus": "完整原題",
+          "passage": "文寧想知道 A、B、C、D 四個塑膠球是否帶電？且電性如何？故取一用毛皮摩擦過的塑膠尺（帶負電）去實驗，結果記錄如下圖，試回答第 24～26 題：",
+          "tables": [],
+          "questionFigures": [
+            {
+              "src": "assets/originals/gpt103-q-1585-shared-static.jpg",
+              "alt": "原卷圖（一）至（五），依序為負電塑膠尺與 C、A 與 B、B 與 C、C 與 D、A 與 D 的懸吊位置。",
+              "caption": "原卷第 24～26 題共用靜電實驗圖。"
+            }
+          ],
+          "explanationFigures": [],
+          "answer": "原卷預期 (B) 被排斥（銅棒須保有足夠負電）",
+          "id": "q-1586",
+          "title": "理化第26題｜銅棒排斥 C 球的條件",
+          "originalQuestionNumber": "26",
+          "question": "若文寧改取毛皮摩擦銅棒後，以銅棒靠近塑膠球 C，如圖（一），則塑膠球 C 會有什麼現象？\n\n(A) 被吸引\n(B) 被排斥\n(C) 無靜電力作用\n(D) 先吸引後排斥",
+          "explanation": "依圖（一），C 被帶負電的塑膠尺排斥，教材的簡化靜電模型由此判定 C 帶負電。原卷訂正為 B，須假設銅棒摩擦後得到且保有足夠的負電荷，使同號排斥占優勢。原題未交代銅棒摩擦後的電性與握持、絕緣等條件。若棒帶正電會吸引；即使棒整體中性，靠近 C 時導體內的電荷也會重新分布，可產生吸引。導體不等於不帶電或無靜電作用，題目也只說靠近，沒有給出先吸引再排斥的過程。",
+          "trap": "先由負電尺排斥 C 判定球的電性，再看更換後的棒是否真的帶負電。",
+          "tags": [
+            "銅棒排斥 C 球的條件"
+          ],
+          "images": [
+            "assets/originals/gpt103-q-1586-original.jpg"
+          ],
+          "sourceLabel": "原卷第26題",
+          "studentAnswer": "原作答 (C)，原卷訂正 (B)。",
+          "correctOption": "B",
+          "teachingComic": {
+            "title": "理化第26題｜銅棒排斥 C 球的條件",
+            "art": "assets/comics/q-1586-art-636fdddaf6.svg",
+            "panels": [
+              {
+                "heading": "先判 C 球的電性",
+                "text": "圖（一）使用負電塑膠尺，觀察到 C 被排斥，依教材模型判 C 也帶負電。",
+                "alt": "負電塑膠尺與負電球 C 的兩個方向箭頭分別向外。",
+                "image": "assets/comics/q-1586-art-636fdddaf6.svg"
+              },
+              {
+                "heading": "把卷答的假設寫清楚",
+                "text": "若換成的銅棒帶負電且能保有足夠電荷，簡化模型中 C 被排斥。",
+                "alt": "負電球與保有負電的銅棒分離，示意原卷答案 B 的條件。",
+                "image": "assets/comics/q-1586-panel-2-art-8604d2aa65.svg"
+              },
+              {
+                "heading": "看中性導體的另一種情況",
+                "text": "中性銅棒的電子可重新分布，靠近負電球的一端呈相對正電，仍可吸引。",
+                "alt": "負電球在左，銅棒近端為相對正電、遠端為相對負電，兩物相吸。",
+                "image": "assets/comics/q-1586-panel-3-art-1747e9064a.svg"
+              }
+            ],
+            "fourth": {
+              "answer": "原卷預期 (B) 被排斥",
+              "points": [
+                "原卷選 B。若無法確認銅棒能保有足量負電，僅憑題幹無法唯一決定現象。"
+              ],
+              "image": "assets/comics/q-1586-panel-4-art-35dfcf8fe9.svg",
+              "alt": "分列可留負電的銅棒與中性銅棒，前者在教材模型可排斥，後者可感應吸引。"
+            }
+          }
+        }
+      ],
+      "groupMetadata": {
+        "groupId": "group-q-1585-q-1586",
+        "kind": "original_paper",
+        "retainId": "q-1585",
+        "printedRange": "塑膠球靜電實驗（第24、26題）",
+        "representativeSubjectReason": "兩個原問共用同一份原卷材料。",
+        "originalQuestionIds": [
+          "q-1585",
+          "q-1586"
+        ],
+        "displayOrder": [
+          "q-1585",
+          "q-1586"
+        ],
+        "aliasesProposed": [
+          "q-1586"
+        ],
+        "commonFigureEquivalentSources": []
+      }
+    },
+    {
+      "id": "q-1587",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第5題｜同質量的氧氣與臭氧",
+      "originalQuestionNumber": "5",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "關於氧氣（O₂）和臭氧（O₃）的比較，下列敘述何者正確？\n\n(A) O₂和O₃為同素異形體，化學性質相同\n(B) 1克的O₂所含的原子數和1克的O₃所含的原子數相等\n(C) 1克的O₂所含的分子數和1克的O₃所含的分子數相等\n(D) O₂比O₃更容易吸收紫外線",
+      "answer": "(B) 1克的O₂所含的原子數和1克的O₃所含的原子數相等",
+      "explanation": "氧氣與臭氧都只由氧原子組成，每個氧原子的質量相同，因此相同質量含相同數量的氧原子，選 B。取 6 個氧原子作比例示意，可分成 3 個 O₂ 或 2 個 O₃，所以同質量的分子數 O₂ 較多，C 不對。A 的同素異形體判斷正確，但結構不同、化學性質也不同。D 未限定波長。氧氣與臭氧各有吸收的波段，臭氧是吸收大部分 UV-B 的主要成分。",
+      "trap": "",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "同素異形體",
+        "質量與粒子數"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1587-original.jpg"
+      ],
+      "sourceLabel": "原卷第5題",
+      "studentAnswer": "原作答 (C)，原卷訂正 (B)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "teachingComic": {
+        "title": "理化第5題｜同質量的氧氣與臭氧",
+        "art": "assets/comics/q-1587-art-a640a066e1.svg",
+        "panels": [
+          {
+            "heading": "看分子組成",
+            "text": "O₂ 由 2 個氧原子組成，O₃ 由 3 個氧原子組成。",
+            "alt": "一組雙原子分子及一組折角三原子分子。",
+            "image": "assets/comics/q-1587-art-a640a066e1.svg"
+          },
+          {
+            "heading": "固定總質量",
+            "text": "兩瓶各 1 克，都只含氧原子。相同質量相當於同樣多的氧原子。",
+            "alt": "兩秤盤各有六顆相同氧原子。",
+            "image": "assets/comics/q-1587-panel-2-art-bd6734a89b.svg"
+          },
+          {
+            "heading": "分子數另算",
+            "text": "取 6 個原子做比例：每 2 個分一組有 3 組，每 3 個分一組有 2 組。",
+            "alt": "左 3 組雙原子分子，右 2 組三原子分子。",
+            "image": "assets/comics/q-1587-panel-3-art-8edd6e17b6.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 1克的O₂所含的原子數和1克的O₃所含的原子數相等",
+          "points": [
+            "同質量的 O₂、O₃ 原子數相等，分子數的比為 3：2。"
+          ],
+          "image": "assets/comics/q-1587-panel-4-art-3fedda4718.svg",
+          "alt": "三個 O₂ 和兩個 O₃ 都對應到六顆氧原子。"
+        },
+        "protectedWords": [
+          "O₂",
+          "O₃",
+          "1克",
+          "3：2"
+        ]
+      }
+    },
+    {
+      "id": "q-1588",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第7題｜浴室水氣凝結",
+      "originalQuestionNumber": "7",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "冬天洗熱水澡時，浴室內煙霧瀰漫，鏡子常變得模糊，關於這個現象，下列敘述何者錯誤？\n\n(A) 浴室內煙霧瀰漫是因為水蒸氣凝結成水\n(B) 水分子的質量不變\n(C) 水分子內的原子重新排列\n(D) 水分子間的距離變小",
+      "answer": "(C) 水分子內的原子重新排列",
+      "explanation": "熱水產生水蒸氣，遇到較冷的空氣或鏡面，部分凝結成液態小水滴。小水滴散射光會形成可見的霧，鏡面上的水滴則讓鏡子變模糊。凝結是物理變化，水分子的組成與質量維持原樣，液態下分子平均更靠近。A、B、D 符合，所以找「錯誤」要選 C，水分子內的氫、氧原子並未因凝結而重新排列。",
+      "trap": "",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "物理變化",
+        "狀態變化"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1588-original.jpg"
+      ],
+      "sourceLabel": "原卷第7題",
+      "studentAnswer": "原作答 (A)，原卷訂正 (C)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "teachingComic": {
+        "title": "理化第7題｜浴室水氣凝結",
+        "art": "assets/comics/q-1588-art-19a29b22ac.svg",
+        "panels": [
+          {
+            "heading": "水蒸氣遇冷",
+            "text": "空氣中的水蒸氣碰到較冷的空氣或鏡面，會凝結成小水滴。",
+            "alt": "水蒸氣上升後在較冷的鏡面凝結。",
+            "image": "assets/comics/q-1588-art-19a29b22ac.svg"
+          },
+          {
+            "heading": "只改變分子間距",
+            "text": "氣態下水分子很分散，凝結成液態時，分子平均更靠近。",
+            "alt": "四個 H₂O 從疏散分布變成較密分布。",
+            "image": "assets/comics/q-1588-panel-2-art-408bf394b6.svg"
+          },
+          {
+            "heading": "追蹤單一水分子",
+            "text": "前後一個分子仍有 2 個氫原子與 1 個氧原子，分子質量也相同。",
+            "alt": "同一組 H、O、H 標記在兩側各出現一次。",
+            "image": "assets/comics/q-1588-panel-3-art-e2e1aac051.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 水分子內的原子重新排列",
+          "points": [
+            "凝結是物理變化，分子內的原子未重新排列。"
+          ],
+          "image": "assets/comics/q-1588-panel-4-art-b0ef2ca400.svg",
+          "alt": "水滴內排列多組仍完整的 H₂O。"
+        },
+        "protectedWords": [
+          "H₂O",
+          "水分子"
+        ]
+      }
+    },
+    {
+      "id": "q-1589",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第11題｜辨識平衡的化學反應式",
+      "originalQuestionNumber": "11",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "下列化學反應平衡式的寫法，何者正確？\n\n(A) 2H₂O₂＋MnO₂ → 2H₂O＋O₂\n(B) Mg＋O₂ → MgO₂\n(C) CaCO₃＋HCl → CaCl₂＋CO₂＋H₂O\n(D) 4Na＋O₂ → 2Na₂O",
+      "answer": "(D) 4Na＋O₂ → 2Na₂O",
+      "explanation": "D 中左右各有 4 個 Na、2 個 O，且 Na₂O 是氧化鈉的正確化學式。A 的 MnO₂ 用來催化過氧化氫分解，可註記於箭頭，直接放在反應物一側會讓原子數不守恆。B 要先寫對國中常見鎂燃燒的產物 MgO，再配成 2Mg＋O₂ → 2MgO。C 左側 H、Cl 各 1，右側各 2，需把 HCl 的係數改成 2。D 是生成氧化鈉時的平衡式，實際產物會隨反應條件調整。",
+      "trap": "",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "化學反應式",
+        "原子守恆",
+        "催化劑"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1589-original.jpg"
+      ],
+      "sourceLabel": "原卷第11題",
+      "studentAnswer": "原作答 (B)，原卷訂正 (D)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "teachingComic": {
+        "title": "理化第11題｜辨識平衡的化學反應式",
+        "art": "assets/comics/q-1589-art-c4b8c5f941.svg",
+        "panels": [
+          {
+            "heading": "先看正確化學式",
+            "text": "以鎂燃燒為例，氧化鎂寫 MgO。平衡時改係數，不改化學式下標。",
+            "alt": "MgO 化學式旁標出一顆 Mg 與一顆 O。",
+            "image": "assets/comics/q-1589-art-c4b8c5f941.svg"
+          },
+          {
+            "heading": "催化劑寫在箭頭",
+            "text": "MnO₂ 輔助 H₂O₂ 分解，可放在反應箭頭上標註。",
+            "alt": "反應箭頭上標 MnO₂，兩端是反應物和生成物。",
+            "image": "assets/comics/q-1589-panel-2-art-74b25823a2.svg"
+          },
+          {
+            "heading": "清點左右原子",
+            "text": "C 右側共有 2 個 H、2 個 Cl，左側的 HCl 要有係數 2 才能平衡。",
+            "alt": "兩份 HCl 分別各提供一個 H、一個 Cl。",
+            "image": "assets/comics/q-1589-panel-3-art-bd9409bc76.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 4Na＋O₂ → 2Na₂O",
+          "points": [
+            "4Na＋O₂ → 2Na₂O，兩側都數得 Na 4 個、O 2 個。"
+          ],
+          "image": "assets/comics/q-1589-panel-4-art-a79ca2bc93.svg",
+          "alt": "反應箭頭左右分別排列 4 個 Na、2 個 O，右端組成兩組 Na₂O。"
+        },
+        "protectedWords": [
+          "MgO",
+          "Na₂O",
+          "HCl",
+          "MnO₂",
+          "H₂O₂",
+          "4Na",
+          "O₂"
+        ]
+      }
+    },
+    {
+      "id": "q-1590",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第13題｜石油、汽油與液化石油氣",
+      "originalQuestionNumber": "13",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "下列敘述何者正確？\n\n(A) 「95無鉛汽油」的震爆程度比「98無鉛汽油」小\n(B) 汽車全面使用無鉛汽油後，其燃燒產物不會造成空氣汙染\n(C) 石油是含多種碳氫化合物的混合物\n(D) 液化石油氣的主要成分為甲烷，通常利用加大壓力將其壓縮成液體，裝在鋼筒中運送至各用戶",
+      "answer": "(C) 石油是含多種碳氫化合物的混合物",
+      "explanation": "原油含多種碳氫化合物，組成因油源而異，選 C。A 的辛烷值 98 表示比 95 更抗震爆，並未支持題目的大小順序。B 的無鉛只表示不添加含鉛抗震劑，汽車仍可能排出一氧化碳、氮氧化物等汙染物。D 中液化石油氣可在加壓下液化，但主要成分通常為丙烷、丁烷，甲烷則是天然氣的主要成分。",
+      "trap": "",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "混合物",
+        "辛烷值",
+        "石油"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1590-original.jpg"
+      ],
+      "sourceLabel": "原卷第13題",
+      "studentAnswer": "原作答 (D)，原卷訂正 (C)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "teachingComic": {
+        "title": "理化第13題｜石油、汽油與液化石油氣",
+        "art": "assets/comics/q-1590-art-c5dc7cfce0.svg",
+        "panels": [
+          {
+            "heading": "看原油組成",
+            "text": "原油可含多種結構、大小不同的碳氫化合物。",
+            "alt": "同一油滴容納多種不同長度的碳鏈。",
+            "image": "assets/comics/q-1590-art-c5dc7cfce0.svg"
+          },
+          {
+            "heading": "辛烷值看抗震爆",
+            "text": "98 的抗震爆能力比 95 高。用「抗震爆」確認比較方向。",
+            "alt": "指標上 95 與 98 依抗震爆能力由低到高排列。",
+            "image": "assets/comics/q-1590-panel-2-art-5338bbfe19.svg"
+          },
+          {
+            "heading": "區分常見燃料",
+            "text": "液化石油氣主要是丙烷、丁烷。天然氣主要是甲烷。",
+            "alt": "鋼筒列 C₃H₈、C₄H₁₀，天然氣管線列 CH₄。",
+            "image": "assets/comics/q-1590-panel-3-art-2bcce09d06.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 石油是含多種碳氫化合物的混合物",
+          "points": [
+            "同一份石油含不只一種碳氫化合物，成分比例也可變動。"
+          ],
+          "image": "assets/comics/q-1590-panel-4-art-58397cbffd.svg",
+          "alt": "原油分成多個不同的餾分，每個仍可含多種分子。"
+        },
+        "protectedWords": [
+          "C₃H₈",
+          "C₄H₁₀",
+          "CH₄"
+        ]
+      }
+    },
+    {
+      "id": "q-1593",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第20題｜肥皂如何包住油汙",
+      "originalQuestionNumber": "20",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "右圖表示肥皂分子的構造，下列敘述何者錯誤？\n\n(A) 肥皂的水溶液呈弱鹼性\n(B) 油汙應被肥皂分子的右端吸附\n(C) 肥皂是石油化學產品\n(D) 肥皂去汙原理和洗衣粉完全相同",
+      "answer": "(C) 肥皂是石油化學產品",
+      "explanation": "依原卷預期選 C。一般肥皂由油脂和鹼皂化製得，主要成分為脂肪酸鈉鹽或鉀鹽，通常不歸為石油化學產品。A 脂肪酸鹽的水溶液一般呈弱鹼性。B 原圖左端羧酸根親水，右端碳氫鏈親油，右端會與油汙接觸。\n\nD 若指常見界面活性劑以親水端、親油端分散油汙的基本方式，肥皂與常見洗衣粉確實相似。不過「完全相同」按字面太強，兩者可有不同配方、硬水表現與其他去汙機制。完整選項照錄，答案保留原卷的 C。",
+      "trap": "",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "肥皂",
+        "界面活性劑",
+        "混合物"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1593-original.jpg"
+      ],
+      "sourceLabel": "原卷第20題",
+      "studentAnswer": "原作答 (D)，原卷訂正 (C)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt103-q-1593-figure.jpg",
+          "alt": "原卷右圖，畫出肥皂的羧酸根端和長碳氫鏈。",
+          "caption": "原卷肥皂分子構造圖"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "teachingComic": {
+        "title": "理化第20題｜肥皂如何包住油汙",
+        "art": "assets/comics/q-1593-art-9b5258cb6c.svg",
+        "panels": [
+          {
+            "heading": "找親水與親油端",
+            "text": "圖左是親水的羧酸根端，圖右是親油的碳氫鏈。",
+            "alt": "頭部標 COO⁻，鋸齒碳鏈延伸向右。",
+            "image": "assets/comics/q-1593-art-9b5258cb6c.svg"
+          },
+          {
+            "heading": "讓親油鏈伸向油汙",
+            "text": "肥皂接觸油汙時，右側親油鏈靠近油，親水端朝外接觸水。",
+            "alt": "油滴周圍肥皂的頭朝外、尾朝內。",
+            "image": "assets/comics/q-1593-panel-2-art-52df6daebf.svg"
+          },
+          {
+            "heading": "基本方式類似",
+            "text": "肥皂和常見洗衣粉可用界面活性劑分散油汙。不同配方仍會影響硬水等條件下的效果。",
+            "alt": "兩種帶親水端的分子都可讓油粒分散於水。",
+            "image": "assets/comics/q-1593-panel-3-art-d331ae121b.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 肥皂是石油化學產品",
+          "points": [
+            "一般肥皂由油脂皂化取得，依題意選 C。"
+          ],
+          "image": "assets/comics/q-1593-panel-4-art-5be5a8152c.svg",
+          "alt": "油脂和鹼經皂化形成脂肪酸鹽的示意。"
+        },
+        "protectedWords": [
+          "COO⁻",
+          "羧酸根"
+        ]
+      }
+    },
+    {
+      "id": "q-1594",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第26題｜同溫同壓不同體積的氣體",
+      "originalQuestionNumber": "26",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "在25°C、氣壓同為1 atm的甲、乙兩容器，其體積比為1：2。若甲、乙兩容器內的氣體分別為氧氣（O₂）和臭氧（O₃），則下列關於此兩容器內氧氣與臭氧性質的比例，何者正確？\n\n(A) 氣體質量比，氧氣：臭氧＝1：2\n(B) 氣體密度比，氧氣：臭氧＝1：2\n(C) 氣體原子數比，氧氣：臭氧＝1：3\n(D) 氣體分子數比，氧氣：臭氧＝2：3",
+      "answer": "(C) 氣體原子數比，氧氣：臭氧＝1：3",
+      "explanation": "同溫、同壓下，依理想氣體近似，氣體分子數與體積成正比。取甲、乙各 1、2 個分子作比例示意，兩瓶原子數分別為 1×2、2×3，得 2：6＝1：3，選 C。D 把每分子的原子數 2：3 當成分子數比，實際分子數比是 1：2。A 質量比為 1×32：2×48＝1：3。B 密度比是質量各除以容器體積，為 32：48＝2：3。",
+      "trap": "",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "亞佛加厥定律",
+        "莫耳",
+        "粒子數"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1594-original.jpg"
+      ],
+      "sourceLabel": "原卷第26題",
+      "studentAnswer": "原作答 (D)，原卷訂正 (C)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "teachingComic": {
+        "title": "理化第26題｜同溫同壓不同體積的氣體",
+        "art": "assets/comics/q-1594-art-2b5cf9010f.svg",
+        "panels": [
+          {
+            "heading": "先看條件",
+            "text": "兩瓶同溫、同壓，乙的體積是甲的兩倍。",
+            "alt": "以寬度比 1：2 示意兩容器的體積。",
+            "image": "assets/comics/q-1594-art-2b5cf9010f.svg"
+          },
+          {
+            "heading": "體積先換分子數",
+            "text": "取甲 1 個 O₂、乙 2 個 O₃ 作為分子數比的示意。",
+            "alt": "甲容器一組雙原子分子，乙容器兩組三原子分子。",
+            "image": "assets/comics/q-1594-panel-2-art-dcdba6036c.svg"
+          },
+          {
+            "heading": "逐個拆出氧原子",
+            "text": "甲有 1×2 個、乙有 2×3 個氧原子。",
+            "alt": "兩個容器分子拆開位置後，分別逐顆數氧原子。",
+            "image": "assets/comics/q-1594-panel-3-art-e03d76c40a.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 氣體原子數比，氧氣：臭氧＝1：3",
+          "points": [
+            "2：6＝1：3。體積比在這裡是分子數比，原子數還要乘每個分子的原子數。"
+          ],
+          "image": "assets/comics/q-1594-panel-4-art-cba78a37d9.svg",
+          "alt": "兩個氧原子點對六個點，化簡為一對三。"
+        },
+        "protectedWords": [
+          "O₂",
+          "O₃",
+          "1：3"
+        ]
+      }
+    },
+    {
+      "id": "q-1595",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第27題｜由碳原子數求燃燒生成物",
+      "originalQuestionNumber": "27",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "當人緊張時，身體會分泌腎上腺素促使心跳加快、血壓升高。已知腎上腺素的化學式為C₉H₁₃NO₃，則完全燃燒0.5莫耳的腎上腺素可以產生多少克的二氧化碳？（原子量：H＝1，C＝12，N＝14，O＝16）\n\n(A) 48\n(B) 96\n(C) 132\n(D) 198",
+      "answer": "(D) 198",
+      "explanation": "完全燃燒時，分子中的碳都轉成二氧化碳。C₉H₁₃NO₃ 每個分子含 9 個 C，而每個 CO₂ 只含 1 個 C。故 0.5 mol 腎上腺素含 0.5×9＝4.5 mol 碳原子，生成 4.5 mol CO₂。CO₂ 的莫耳質量為 12＋2×16＝44 g/mol，生成物質量 4.5×44＝198 g，選 D。其餘選項與碳守恆計得的質量不同。",
+      "trap": "",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "莫耳",
+        "燃燒",
+        "質量"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1595-original.jpg"
+      ],
+      "sourceLabel": "原卷第27題",
+      "studentAnswer": "原作答 (C)，原卷訂正 (D)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "teachingComic": {
+        "title": "理化第27題｜由碳原子數求燃燒生成物",
+        "art": "assets/comics/q-1595-art-f68b509f4a.svg",
+        "panels": [
+          {
+            "heading": "在化學式找 C₉",
+            "text": "每個腎上腺素分子含 9 個碳原子。",
+            "alt": "以九顆黑點表示分子中九個碳原子。",
+            "image": "assets/comics/q-1595-art-f68b509f4a.svg"
+          },
+          {
+            "heading": "追蹤碳的去向",
+            "text": "完全燃燒時，1 個碳原子對應 1 個 CO₂。",
+            "alt": "一個 C 對應一組 O–C–O。",
+            "image": "assets/comics/q-1595-panel-2-art-360ca3afd7.svg"
+          },
+          {
+            "heading": "換算生成物莫耳數",
+            "text": "0.5 mol 腎上腺素共有 4.5 mol 碳原子，因此生成 4.5 mol CO₂。",
+            "alt": "半莫耳分子經 9 倍碳原子數換算為 4.5 mol 二氧化碳。",
+            "image": "assets/comics/q-1595-panel-3-art-aa5f2c299c.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 198",
+          "points": [
+            "CO₂ 每莫耳 44 克，4.5×44＝198 克。"
+          ],
+          "image": "assets/comics/q-1595-panel-4-art-64bf5ca1e5.svg",
+          "alt": "二氧化碳球棍圖與 4.5 mol 到 198 g 的換算圖。"
+        },
+        "protectedWords": [
+          "C₉H₁₃NO₃",
+          "CO₂",
+          "0.5 mol",
+          "4.5 mol",
+          "44 g/mol"
+        ]
+      }
+    },
+    {
+      "id": "q-1596",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第28題｜比較四種樣品的總原子數",
+      "originalQuestionNumber": "28",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "下列各物質中，何者所含有的總原子數目最多？（原子量：H＝1，C＝12，O＝16，S＝32）\n\n(A) 0.2莫耳的氧氣\n(B) 6×10²²個水分子\n(C) 0.1莫耳的二氧化碳\n(D) 4.9克的硫酸（H₂SO₄）",
+      "answer": "(A) 0.2莫耳的氧氣",
+      "explanation": "將四組都換算成原子的莫耳數再比較。A 的 O₂ 每個分子有 2 個原子，為 0.2×2＝0.4 mol 原子。B 的 6×10²² 個 H₂O 按 1 mol 約 6×10²³ 個分子換算，約為 0.1 mol 分子，再乘 3，約 0.3 mol 原子。C 的 CO₂ 為 0.1×3＝0.3 mol 原子。D 的 H₂SO₄ 莫耳質量是 98 g/mol，4.9 克是 0.05 mol 分子，每個含 7 個原子，得 0.35 mol 原子。因此 A 最大。",
+      "trap": "",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "原子數",
+        "莫耳質量",
+        "單位換算"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1596-original.jpg"
+      ],
+      "sourceLabel": "原卷第28題",
+      "studentAnswer": "原作答 (D)，原卷訂正 (A)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "teachingComic": {
+        "title": "理化第28題｜比較四種樣品的總原子數",
+        "art": "assets/comics/q-1596-art-386ca660da.svg",
+        "panels": [
+          {
+            "heading": "統一比較單位",
+            "text": "有的選項用克，有的用個數或莫耳。先換成分子莫耳數。",
+            "alt": "以三條路徑擷取質量、粒子數、莫耳數並轉成分子莫耳。",
+            "image": "assets/comics/q-1596-art-386ca660da.svg"
+          },
+          {
+            "heading": "每個分子含幾顆",
+            "text": "O₂ 有 2 個、H₂O 與 CO₂ 各 3 個，H₂SO₄ 有 7 個原子。",
+            "alt": "以小球顯示四式的原子數 2、3、3、7。",
+            "image": "assets/comics/q-1596-panel-2-art-96df507da8.svg"
+          },
+          {
+            "heading": "分子莫耳乘每個的顆數",
+            "text": "例如 D 先算 4.9÷98＝0.05，再乘 7 得 0.35 mol 原子。",
+            "alt": "以硫酸公式和 4.9 克到 0.35 mol 原子顯示連續兩個換算。",
+            "image": "assets/comics/q-1596-panel-3-art-d2af048337.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 0.2莫耳的氧氣",
+          "points": [
+            "A 0.4 mol 最大，B、C 約 0.3 mol，D 0.35 mol。"
+          ],
+          "image": "assets/comics/q-1596-panel-4-art-14d9e31953.svg",
+          "alt": "四條標為 A、B、C、D 的長條，A 最長。"
+        },
+        "protectedWords": [
+          "O₂",
+          "H₂O",
+          "CO₂",
+          "H₂SO₄",
+          "0.35 mol"
+        ]
+      }
+    },
+    {
+      "id": "q-1597",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第29題｜從水銀移動判斷氣壓",
+      "originalQuestionNumber": "29",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "如右圖之實驗裝置，甲錐形瓶內充滿氣體X，乙錐形瓶內充滿空氣，兩錐形瓶的連接管中充入一滴水銀。實驗時，以針筒注入某液體Y於甲錐形瓶後，將針筒取出。若實驗過程均為密閉狀態，在20°C下，發現連接管中的水銀明顯向左移動，則下列哪一個組合不可能發生？",
+      "answer": "(B) 氧氣／水",
+      "explanation": "右側氣壓較高時，水銀向左移動，表示這個過程中甲的氣壓比乙低。依題目的定性比較，A 的氨易溶於水，C 的氯化氫被鹼性溶液吸收與中和，D 的二氧化碳與石灰水反應，都可使甲中氣體粒子明顯減少。B 的氧氣在水中溶解量相對少，也沒有明顯反應，在題目預想的可比條件下難以造成水銀明顯左移，因此選 B。氧氣仍能少量溶於水，氣壓變化大小也會受液量、氣相體積等條件影響。",
+      "trap": "",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "氣體溶解",
+        "中和",
+        "氣壓"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1597-original.jpg"
+      ],
+      "sourceLabel": "原卷第29題",
+      "studentAnswer": "原作答 (D)，原卷訂正 (B)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [
+        {
+          "caption": "原卷選項表",
+          "headers": [
+            "選項",
+            "氣體X",
+            "液體Y"
+          ],
+          "rows": [
+            [
+              "(A)",
+              "氨",
+              "水"
+            ],
+            [
+              "(B)",
+              "氧氣",
+              "水"
+            ],
+            [
+              "(C)",
+              "氯化氫",
+              "氫氧化鈉水溶液"
+            ],
+            [
+              "(D)",
+              "二氧化碳",
+              "氫氧化鈣水溶液"
+            ]
+          ]
+        }
+      ],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt103-q-1597-figure.jpg",
+          "alt": "原卷裝置圖，左甲瓶經水銀滴相連到右乙瓶，針筒朝甲瓶。",
+          "caption": "原卷甲、乙兩瓶的連接裝置圖"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "teachingComic": {
+        "title": "理化第29題｜從水銀移動判斷氣壓",
+        "art": "assets/comics/q-1597-art-e7029fab6e.svg",
+        "panels": [
+          {
+            "heading": "看出兩瓶和方向",
+            "text": "甲在左，乙在右。連接管中的水銀滴明顯往甲移動。",
+            "alt": "原題裝置的幾何示意，甲左乙右，水銀向左。",
+            "image": "assets/comics/q-1597-art-e7029fab6e.svg"
+          },
+          {
+            "heading": "氣壓差推動水銀",
+            "text": "氣壓較高的一側推向較低的一側，左移表示當時乙的壓力比甲高。",
+            "alt": "連接管中的液滴受到右側較大的力。",
+            "image": "assets/comics/q-1597-panel-2-art-ace749fa56.svg"
+          },
+          {
+            "heading": "找出甲的氣體去向",
+            "text": "氨易溶於水，氯化氫或二氧化碳可被對應鹼液吸收。氣相粒子因此減少。",
+            "alt": "左瓶氣相粒子進入液體，箭頭由氣相指向液相。",
+            "image": "assets/comics/q-1597-panel-3-art-c4868c822d.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 氧氣／水",
+          "points": [
+            "氧氣可以少量溶於水。就四個選項而言，B 最難造成題述的明顯左移。"
+          ],
+          "image": "assets/comics/q-1597-panel-4-art-0f34435ba4.svg",
+          "alt": "水與氧氣僅少量轉入水相的粒子圖。"
+        },
+        "protectedWords": [
+          "水銀滴",
+          "氯化氫",
+          "二氧化碳"
+        ]
+      }
+    },
+    {
+      "id": "q-1598",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第30題｜pH 與硫酸中和的近似",
+      "originalQuestionNumber": "30",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "樂天做完濃硫酸的脫水性質實驗後，他將剩下來的硫酸配製成100 mL、pH值為2的硫酸水溶液。若他想用鹼性物質將硫酸水溶液中和，則應該選用下列何種物質才能達到目的？\n\n(A) 0.001莫耳的氫氧化鈉\n(B) 0.002莫耳的氫氧化鈉\n(C) 0.001莫耳的氫氧化鈣\n(D) 0.002莫耳的氫氧化鈣",
+      "answer": "(A) 0.001莫耳的氫氧化鈉",
+      "explanation": "依原卷預期的基礎算法，pH＝2 可把當下的 H⁺ 濃度近似為 10⁻² mol/L，100 mL＝0.100 L，乘得 0.001 mol。NaOH 每莫耳提供 1 mol OH⁻，故按這個模型選 A。B 提供 0.002 mol OH⁻，C、D 依每莫耳 Ca(OH)₂ 提供 2 mol OH⁻ 計，分別提供 0.002、0.004 mol OH⁻。\n\n進一步區分：硫酸可分兩步解離，加入鹼時 HSO₄⁻ 也能再提供 H⁺。一開始由 pH 估算的自由 H⁺ 數量，與完整中和所需的 OH⁻ 並不相同。A 是原卷的課堂近似，實際完全中和沒有精確對應的選項。",
+      "trap": "",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷、選項及必要圖表。日期取臺灣時間的首次對話日期。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "酸鹼中和",
+        "pH",
+        "莫耳濃度"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1598-original.jpg"
+      ],
+      "sourceLabel": "原卷第30題",
+      "studentAnswer": "原作答 (D)，原卷訂正 (A)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "teachingComic": {
+        "title": "理化第30題｜pH 與硫酸中和的近似",
+        "art": "assets/comics/q-1598-art-fc2d93fb71.svg",
+        "panels": [
+          {
+            "heading": "pH 對應當下的酸性",
+            "text": "在課堂近似下，pH 2 對應自由 H⁺ 約 10⁻² mol/L。",
+            "alt": "pH 刻度在 2 加記號。",
+            "image": "assets/comics/q-1598-art-fc2d93fb71.svg"
+          },
+          {
+            "heading": "濃度乘原溶液體積",
+            "text": "100 mL＝0.100 L，估計當下自由 H⁺ 為 0.001 mol。",
+            "alt": "帶有 100 mL 刻度的容器及濃度乘體積。",
+            "image": "assets/comics/q-1598-panel-2-art-5aeb0e2329.svg"
+          },
+          {
+            "heading": "兩種鹼分開算",
+            "text": "1 mol NaOH 提供 1 mol OH⁻，1 mol Ca(OH)₂ 理想上提供 2 mol OH⁻。",
+            "alt": "一組 NaOH 對應一顆 OH⁻，一組 Ca(OH)₂ 對應兩顆 OH⁻。",
+            "image": "assets/comics/q-1598-panel-3-art-596b98e435.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 0.001莫耳的氫氧化鈉",
+          "points": [
+            "若計真正的完全中和，也要考慮 HSO₄⁻ 可再釋出 H⁺。"
+          ],
+          "image": "assets/comics/q-1598-panel-4-art-661a1c3a1d.svg",
+          "alt": "左為初始自由 H⁺，右為 HSO₄⁻ 補出 H⁺。"
+        },
+        "protectedWords": [
+          "NaOH",
+          "Ca(OH)₂",
+          "OH⁻",
+          "HSO₄⁻",
+          "0.001 mol",
+          "0.100 L"
+        ]
+      }
+    },
+    {
+      "id": "q-1599",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第5題｜髒雪人吸收較多陽光",
+      "originalQuestionNumber": "5",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "到合歡山賞雪，看到有人堆了一個乾淨的雪人及一個髒的雪人（大小、形狀完全相同）。當太陽照射後雪人開始熔化，若依物理觀點預測雪人的熔化速度，則：\n\n(A) 乾淨雪人先熔化\n(B) 髒的雪人先熔化\n(C) 一樣快\n(D) 無法預測",
+      "answer": "(B) 髒的雪人先熔化",
+      "correctOption": "B",
+      "explanation": "本題假設兩個雪人所受日照與周遭條件相近，且髒污使雪表面變暗。白雪通常會反射較多陽光，暗色髒污使反射減少，吸收較多輻射能，較快融化，故選 B。若髒污呈淺色或覆蓋成很厚的隔熱層，不能只看「髒」字判定熔化速度。",
+      "trap": "比較表面吸收的輻射能，並留意兩個雪人接受的日照是否相同。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷題幹、選項及所需圖表。日期取臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "髒雪人吸收較多陽光"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1599-original.jpg"
+      ],
+      "sourceLabel": "原卷第5題",
+      "studentAnswer": "原作答 (A)，訂正 (B)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "理化第5題｜髒雪人吸收較多陽光",
+        "art": "assets/comics/q-1599-art-47668f525e.svg",
+        "panels": [
+          {
+            "heading": "日照下的比較",
+            "text": "原題控制兩個雪人的大小與形狀。",
+            "alt": "原題控制兩個雪人的大小與形狀。",
+            "image": "assets/comics/q-1599-art-47668f525e.svg"
+          },
+          {
+            "heading": "白色表面反射較多",
+            "text": "白雪反射較多入射光，吸收到的能量通常較少。",
+            "alt": "白雪反射較多入射光，吸收到的能量通常較少。",
+            "image": "assets/comics/q-1599-panel-2-art-363b35c680.svg"
+          },
+          {
+            "heading": "暗色表面吸收較多",
+            "text": "薄的深色髒污讓表面吸收較多陽光。",
+            "alt": "薄的深色髒污讓表面吸收較多陽光。",
+            "image": "assets/comics/q-1599-panel-3-art-2cc159cc56.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 髒的雪人先熔化",
+          "points": [
+            "條件相近時，深色髒污雪人吸收較多輻射，較快融化。"
+          ],
+          "image": "assets/comics/q-1599-panel-4-art-727844490b.svg",
+          "alt": "條件相近時，深色髒污雪人吸收較多輻射，較快融化。"
+        }
+      }
+    },
+    {
+      "id": "q-1600",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第6題｜稀飯流動性與熱對流",
+      "originalQuestionNumber": "6",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "煮稀飯時容易燒焦，熱的稀飯比水不容易冷卻，主要是因為稀飯的哪一種熱傳播特性比較差的緣故\n\n(A) 傳導\n(B) 對流\n(C) 輻射\n(D) 傳導與輻射",
+      "answer": "(B) 對流",
+      "correctOption": "B",
+      "explanation": "液體靠流動把熱從鍋底帶走，稱為對流。稀飯較黏稠，流動不如水順暢，鍋底熱量不易靠液體循環迅速移走，容易局部焦底。離火後，內部熱也較難由循環傳到表面散失，故選 B。此處比較重點是液體內部的流動。",
+      "trap": "辨認熱是靠液體整體流動運送，還是只從相鄰部分傳遞。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷題幹、選項及所需圖表。日期取臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "稀飯流動性與熱對流"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1600-original.jpg"
+      ],
+      "sourceLabel": "原卷第6題",
+      "studentAnswer": "原作答 (A)，訂正 (B)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "理化第6題｜稀飯流動性與熱對流",
+        "art": "assets/comics/q-1600-art-901132cb19.svg",
+        "panels": [
+          {
+            "heading": "先找鍋底熱源",
+            "text": "由下方加熱時，底層先變熱。",
+            "alt": "由下方加熱時，底層先變熱。",
+            "image": "assets/comics/q-1600-art-901132cb19.svg"
+          },
+          {
+            "heading": "水能形成循環",
+            "text": "熱水上升，較冷的水下降補位。",
+            "alt": "熱水上升，較冷的水下降補位。",
+            "image": "assets/comics/q-1600-panel-2-art-a690c8a92a.svg"
+          },
+          {
+            "heading": "稀飯流動較慢",
+            "text": "較黏稠使整體循環較弱，底層熱較難搬走。",
+            "alt": "較黏稠使整體循環較弱，底層熱較難搬走。",
+            "image": "assets/comics/q-1600-panel-3-art-455e900bef.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 對流",
+          "points": [
+            "水與稀飯都能傳熱。原題指向稀飯循環比水弱。"
+          ],
+          "image": "assets/comics/q-1600-panel-4-art-2bd2d9d0f5.svg",
+          "alt": "水與稀飯都能傳熱。原題指向稀飯循環比水弱。"
+        }
+      }
+    },
+    {
+      "id": "q-1601",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第7題｜保溫瓶的真空夾層",
+      "originalQuestionNumber": "7",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "以下有關熱傳播的敘述，何者錯誤？\n\n(A) 冷氣機常安裝於較高處，是運用熱對流原理\n(B) 撐傘遮日，主要是防止熱輻射\n(C) 點燃的蚊香置於磁磚地板上容易熄滅，是熱傳導所造成\n(D) 保溫瓶中的真空夾層，主要是為了防止熱輻射而設計的",
+      "answer": "(D) 保溫瓶中的真空夾層，主要是為了防止熱輻射而設計的",
+      "correctOption": "D",
+      "explanation": "真空中沒有可循環的空氣，缺少夾層內用來傳導與對流的介質，可減少這兩種熱傳。熱輻射仍可穿過真空，保溫瓶通常另靠反光表面降低輻射。D 混淆兩種設計的功能。A 冷空氣下降形成循環。B 傘減少直射輻射。C 接觸磁磚會使熱量經接觸面傳走，在題意所指情況下較容易熄滅。",
+      "trap": "真空可以阻礙靠物質傳遞熱量，但無法擋住熱輻射。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷題幹、選項及所需圖表。日期取臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "保溫瓶的真空夾層"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1601-original.jpg"
+      ],
+      "sourceLabel": "原卷第7題",
+      "studentAnswer": "原作答 (C)，訂正 (D)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "理化第7題｜保溫瓶的真空夾層",
+        "art": "assets/comics/q-1601-art-1ecc3b9c28.svg",
+        "panels": [
+          {
+            "heading": "空氣可以對流",
+            "text": "冷氣使空氣降溫。冷空氣較易下降，帶動循環。",
+            "alt": "冷氣使空氣降溫。冷空氣較易下降，帶動循環。",
+            "image": "assets/comics/q-1601-art-1ecc3b9c28.svg"
+          },
+          {
+            "heading": "陽傘減少直射輻射",
+            "text": "直射光攜帶熱輻射。遮陽傘能減少射到身上的能量。",
+            "alt": "直射光攜帶熱輻射。遮陽傘能減少射到身上的能量。",
+            "image": "assets/comics/q-1601-panel-2-art-ff9b764645.svg"
+          },
+          {
+            "heading": "真空如何保溫",
+            "text": "兩壁之間抽成真空，可減少夾層內的傳導與對流。",
+            "alt": "兩壁之間抽成真空，可減少夾層內的傳導與對流。",
+            "image": "assets/comics/q-1601-panel-3-art-ae1ae3981b.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 保溫瓶中的真空夾層，主要是為了防止熱輻射而設計的",
+          "points": [
+            "熱輻射可跨越真空，反光表面才用來降低輻射散熱。"
+          ],
+          "image": "assets/comics/q-1601-panel-4-art-dd2c40493d.svg",
+          "alt": "熱輻射可跨越真空，反光表面才用來降低輻射散熱。"
+        }
+      }
+    },
+    {
+      "id": "q-1602",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第8題｜直尺受熱膨脹後的讀數",
+      "originalQuestionNumber": "8",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "柯南取一冬天校準的直尺，在夏天時測量一原子筆長度為 12.5 cm，則該原子筆實際的長度應為下列何者？\n\n(A) 大於 12.5 cm\n(B) 小於 12.5 cm\n(C) 等於 12.5 cm\n(D) 無法預測",
+      "answer": "(A) 大於 12.5 cm",
+      "correctOption": "A",
+      "explanation": "以一般具有正熱膨脹的直尺來看，夏天尺身膨脹，同一格刻度代表的實際長度更大。讀到 12.5 格，實際是在用變長的刻度計長，所以當時筆長大於 12.5 cm。題目問夏天當時的筆長，無須推算筆從冬天到夏天本身變長多少。",
+      "trap": "讀到的格數與每格的真實長度是兩件事。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷題幹、選項及所需圖表。日期取臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "直尺受熱膨脹後的讀數"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1602-original.jpg"
+      ],
+      "sourceLabel": "原卷第8題",
+      "studentAnswer": "原作答 (B)，訂正 (A)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "理化第8題｜直尺受熱膨脹後的讀數",
+        "art": "assets/comics/q-1602-art-e14286c987.svg",
+        "panels": [
+          {
+            "heading": "冬天校準標準長度",
+            "text": "每一公分的刻度在冬天校準。",
+            "alt": "每一公分的刻度在冬天校準。",
+            "image": "assets/comics/q-1602-art-e14286c987.svg"
+          },
+          {
+            "heading": "夏天格距變長",
+            "text": "尺的每一格因受熱而變長。圖中放大差異方便比較。",
+            "alt": "尺的每一格因受熱而變長。圖中放大差異方便比較。",
+            "image": "assets/comics/q-1602-panel-2-art-66f4105aba.svg"
+          },
+          {
+            "heading": "讀值取決於格數",
+            "text": "12.5 cm 是以夏天這把尺讀出的格數。",
+            "alt": "12.5 cm 是以夏天這把尺讀出的格數。",
+            "image": "assets/comics/q-1602-panel-3-art-edb1253033.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 大於 12.5 cm",
+          "points": [
+            "相同 12.5 格，乘上已變長的格距，筆的實際長度超過 12.5 cm。"
+          ],
+          "image": "assets/comics/q-1602-panel-4-art-407b06c868.svg",
+          "alt": "相同 12.5 格，乘上已變長的格距，筆的實際長度超過 12.5 cm。"
+        }
+      }
+    },
+    {
+      "id": "q-1603",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第14題｜等質量的水與乾砂受熱",
+      "originalQuestionNumber": "14",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "文文分別取 200 公克水及乾砂，用右圖的裝置加熱，記錄如下表，下列敘述何者錯誤？\n\n(A) 加熱相同時間時，乾砂的溫度上升較多\n(B) 水的比熱大於乾砂\n(C) 加熱相同時間時，乾砂吸熱較多\n(D) 若同為 80°C 的水和乾砂，置於空氣中，以乾砂先降溫至室溫",
+      "answer": "(C) 加熱相同時間時，乾砂吸熱較多",
+      "correctOption": "C",
+      "explanation": "加熱 8 分鐘時，水由 25°C 升到 33°C（升 8°C），乾砂由 25°C 升到 65°C（升 40°C）。依本題採用的相同加熱功率、等質量與忽略不同熱損的理想化比較，同時間輸入熱量相同。乾砂升溫較多，代表比熱較小，不能從升溫較多推出吸熱較多，所以 C 錯誤。D 依教材假設兩者向環境散熱條件相近，比熱較小的乾砂會較快降溫。實際降溫還受容器、表面與散熱條件影響。",
+      "trap": "比較熱量時要同時看質量、溫度變化和比熱。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷題幹、選項及所需圖表。日期取臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "等質量的水與乾砂受熱"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1603-original.jpg",
+        "assets/originals/gpt103-q-1603-table-and-options.jpg"
+      ],
+      "sourceLabel": "原卷第14題",
+      "studentAnswer": "原作答 (B)，訂正 (C)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [
+        {
+          "caption": "原卷加熱紀錄（溫度 °C）",
+          "headers": [
+            "物質／加熱時間（分）",
+            "0",
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "rows": [
+            [
+              "水（200 公克）",
+              "25",
+              "27.0",
+              "29.0",
+              "31.0",
+              "33.0"
+            ],
+            [
+              "乾砂（200 公克）",
+              "25",
+              "35.0",
+              "45.0",
+              "55.0",
+              "65.0"
+            ]
+          ]
+        }
+      ],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt103-q-1603-apparatus.jpg",
+          "alt": "原卷加熱裝置，含溫度計、玻璃棒、容器與酒精燈。",
+          "caption": "原卷加熱裝置"
+        }
+      ],
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "理化第14題｜等質量的水與乾砂受熱",
+        "art": "assets/comics/q-1603-art-f3972435d2.svg",
+        "panels": [
+          {
+            "heading": "先確認相同條件",
+            "text": "水與乾砂各 200 公克，從 25°C 開始加熱。",
+            "alt": "水與乾砂各 200 公克，從 25°C 開始加熱。",
+            "image": "assets/comics/q-1603-art-f3972435d2.svg"
+          },
+          {
+            "heading": "讀出升溫差",
+            "text": "加熱 8 分鐘，水升 8°C，乾砂升 40°C。",
+            "alt": "加熱 8 分鐘，水升 8°C，乾砂升 40°C。",
+            "image": "assets/comics/q-1603-panel-2-art-a5c889f189.svg"
+          },
+          {
+            "heading": "輸入熱量相同",
+            "text": "用相同功率加熱同樣久時，題目的理想比較給出相同熱量。",
+            "alt": "用相同功率加熱同樣久時，題目的理想比較給出相同熱量。",
+            "image": "assets/comics/q-1603-panel-3-art-c397f927f1.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 加熱相同時間時，乾砂吸熱較多",
+          "points": [
+            "同質量而且吸熱量相同，升溫越多表示比熱越小。"
+          ],
+          "image": "assets/comics/q-1603-panel-4-art-33833d966d.svg",
+          "alt": "同質量而且吸熱量相同，升溫越多表示比熱越小。"
+        }
+      }
+    },
+    {
+      "id": "q-1604",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第16題｜底面積與壓力比",
+      "originalQuestionNumber": "16",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "甲、乙兩磚塊均為 1000 公克重，長度、寬度、高度分別為 20、10、5 公分，如右圖放置，求甲磚塊施於桌面上的壓力為乙磚塊的幾倍？\n\n(A) 1/4 倍\n(B) 1 倍\n(C) 2 倍\n(D) 4 倍",
+      "answer": "(A) 1/4 倍",
+      "correctOption": "A",
+      "explanation": "兩塊磚的重量一樣，靜置於水平面時對桌面的垂直作用力也相同。原卷所問「壓力」按國中題意指單位面積承受的力，即壓強。甲用 20×10＝200 平方公分的面接觸桌面，乙用 10×5＝50 平方公分的面接觸桌面。p＝F/A，所以 p甲／p乙＝50／200＝1／4。",
+      "trap": "兩個物體總作用力相同，底面積較大的壓強反而較小。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷題幹、選項及所需圖表。日期取臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "底面積與壓力比"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1604-original.jpg"
+      ],
+      "sourceLabel": "原卷第16題",
+      "studentAnswer": "原作答 (D)，訂正 (A)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt103-q-1604-position.jpg",
+          "alt": "原卷的磚塊放置圖，左甲平放，右乙直立。",
+          "caption": "原卷磚塊放置圖"
+        }
+      ],
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "理化第16題｜底面積與壓力比",
+        "art": "assets/comics/q-1604-art-5fee371dbb.svg",
+        "panels": [
+          {
+            "heading": "先辨認磚放哪一面",
+            "text": "甲平放，乙直立，桌面接觸的面不同。",
+            "alt": "甲平放，乙直立，桌面接觸的面不同。",
+            "image": "assets/comics/q-1604-art-5fee371dbb.svg"
+          },
+          {
+            "heading": "作用力相同",
+            "text": "磚塊均重 1000 公克重，對桌面的垂直總力相同。",
+            "alt": "磚塊均重 1000 公克重，對桌面的垂直總力相同。",
+            "image": "assets/comics/q-1604-panel-2-art-e769a74559.svg"
+          },
+          {
+            "heading": "算出兩塊底面積",
+            "text": "甲接觸面為 200 cm²，乙接觸面為 50 cm²。",
+            "alt": "甲接觸面為 200 cm²，乙接觸面為 50 cm²。",
+            "image": "assets/comics/q-1604-panel-3-art-e187038100.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 1/4 倍",
+          "points": [
+            "甲底面積是乙的 4 倍，壓強是乙的 1/4。"
+          ],
+          "image": "assets/comics/q-1604-panel-4-art-f3d1c31db7.svg",
+          "alt": "甲底面積是乙的 4 倍，壓強是乙的 1/4。"
+        }
+      }
+    },
+    {
+      "id": "q-1605",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第19題｜壺嘴高度與壺底水壓",
+      "originalQuestionNumber": "19",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "三個半徑相同的圓柱水壺，如右圖，若每個水壺均盛最大盛水量時，則三個水壺的壺底所受水壓力的大小，下列何者正確？\n\n(A) 甲＝乙＞丙\n(B) 甲＝乙＝丙\n(C) 甲＞乙＞丙\n(D) 甲＜乙＜丙",
+      "answer": "(A) 甲＝乙＞丙",
+      "correctOption": "A",
+      "explanation": "水壺與壺嘴相通，靜止時兩處水面位於同一水平。再加水時，水會先從壺嘴開口溢出，最大水位由開口高度限制。圖中甲、乙開口一樣高，丙較低，因此甲、乙的壺底水深相同且大於丙。水的密度相同，由 p＝ρgh 得甲＝乙＞丙。三壺半徑相同，底面積一樣，若比較總作用力 pA 也得到相同排序。",
+      "trap": "比較能維持的最高水位，壺嘴彎曲的形狀不直接決定壓力。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷題幹、選項及所需圖表。日期取臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "壺嘴高度與壺底水壓"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1605-original.jpg"
+      ],
+      "sourceLabel": "原卷第19題",
+      "studentAnswer": "原作答 (B)，訂正 (A)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt103-q-1605-kettles.jpg",
+          "alt": "甲乙兩壺的壺嘴端點約在同一高度，丙壺嘴較低。",
+          "caption": "原卷三個水壺"
+        }
+      ],
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "理化第19題｜壺嘴高度與壺底水壓",
+        "art": "assets/comics/q-1605-art-55db5373c7.svg",
+        "panels": [
+          {
+            "heading": "看相通的壺身與壺嘴",
+            "text": "水面在連通的壺身和壺嘴中取同一高度。",
+            "alt": "水面在連通的壺身和壺嘴中取同一高度。",
+            "image": "assets/comics/q-1605-art-55db5373c7.svg"
+          },
+          {
+            "heading": "最高水位看開口",
+            "text": "水加得太多時先從較低位置的開口流出。",
+            "alt": "水加得太多時先從較低位置的開口流出。",
+            "image": "assets/comics/q-1605-panel-2-art-ca5bb27d4f.svg"
+          },
+          {
+            "heading": "比較三個水深",
+            "text": "原圖大致顯示甲與乙的壺嘴開口一樣高，丙較低。",
+            "alt": "原圖大致顯示甲與乙的壺嘴開口一樣高，丙較低。",
+            "image": "assets/comics/q-1605-panel-3-art-fba70592db.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 甲＝乙＞丙",
+          "points": [
+            "甲與乙水深一樣，丙較淺，故壺底水壓甲＝乙＞丙。"
+          ],
+          "image": "assets/comics/q-1605-panel-4-art-3e3fd41d50.svg",
+          "alt": "甲與乙水深一樣，丙較淺，故壺底水壓甲＝乙＞丙。"
+        }
+      }
+    },
+    {
+      "id": "q-1606",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第22題｜從沉浮判斷三種液體密度",
+      "originalQuestionNumber": "22",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "右圖為同一物體在三種不同液體中沉、浮之情形，則此三種液體的密度大小關係為何？\n\n(A) 乙＝丙＞甲\n(B) 甲＞乙＞丙\n(C) 丙＞乙＞甲\n(D) 甲＞乙＝丙",
+      "answer": "(C) 丙＞乙＞甲",
+      "correctOption": "C",
+      "explanation": "甲中的物體沉到底，表示甲液體的密度小於物體。乙、丙中的物體浮在表面，浮力均須等於同一個物體的重量。從原圖可見丙中露出液面的比例較大，排液體積較小。要用較小排液體積提供相同浮力，丙密度須較大，因此丙＞乙＞甲。",
+      "trap": "在不同液體中，比較同一個浮體的浸入比例。浮得比較高的那杯液體密度較大。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對原卷題幹、選項及所需圖表。日期取臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "從沉浮判斷三種液體密度"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1606-original.jpg"
+      ],
+      "sourceLabel": "原卷第22題",
+      "studentAnswer": "原作答 (B)，訂正 (C)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt103-q-1606-floating.jpg",
+          "alt": "同一方塊在甲容器沉底，在乙丙漂浮，丙露出液面較多。",
+          "caption": "原卷沉浮示意圖"
+        }
+      ],
+      "explanationFigures": [],
+      "teachingComic": {
+        "title": "理化第22題｜從沉浮判斷三種液體密度",
+        "art": "assets/comics/q-1606-art-8f5ad67a7a.svg",
+        "panels": [
+          {
+            "heading": "甲液中沉底",
+            "text": "物體沉底，甲液密度小於物體密度。",
+            "alt": "物體沉底，甲液密度小於物體密度。",
+            "image": "assets/comics/q-1606-art-8f5ad67a7a.svg"
+          },
+          {
+            "heading": "乙與丙都漂浮",
+            "text": "兩杯中的物體一樣重。靜止漂浮時，受到的浮力一樣。",
+            "alt": "兩杯中的物體一樣重。靜止漂浮時，受到的浮力一樣。",
+            "image": "assets/comics/q-1606-panel-2-art-51ba8a9ec2.svg"
+          },
+          {
+            "heading": "比一比浸入的部分",
+            "text": "丙中浸入較少，表示用較少的排液就有足夠浮力。",
+            "alt": "丙中浸入較少，表示用較少的排液就有足夠浮力。",
+            "image": "assets/comics/q-1606-panel-3-art-e4f83a3f4e.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 丙＞乙＞甲",
+          "points": [
+            "甲最小，丙比乙大。整理得到丙＞乙＞甲。"
+          ],
+          "image": "assets/comics/q-1606-panel-4-art-e5f83d4b3d.svg",
+          "alt": "甲最小，丙比乙大。整理得到丙＞乙＞甲。"
+        }
+      }
+    },
+    {
+      "id": "q-1607",
+      "sourceId": "src-more-104",
+      "subject": "English",
+      "title": "英文第3題｜從連點動作判斷 dots",
+      "originalQuestionNumber": "3",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "I'll give you each a piece of paper. There are a lot of ______ on it. Join them, and you'll get a picture of a lovely cat. Paint the cat with any color you like.\n\n(A) dots\n\n(B) sentences\n\n(C) subjects\n\n(D) items",
+      "answer": "(A) dots",
+      "explanation": "Join them 的 them 指紙上的複數事物。把一個個點連起來就會形成貓的輪廓，再把貓塗上顏色，因此選 dots（圓點）。sentences 是句子，subjects 是主題或科目。items 可以泛指項目或物品，沒有表達可在紙上連成輪廓的點。",
+      "trap": "先找空格事物被拿來做什麼。後文的 join 與 picture 比單看 a lot of 更能限定選項。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "從連點動作判斷 dots"
+      ],
+      "images": [
+        "assets/originals/gpt104-q-1607-original.jpg"
+      ],
+      "sourceLabel": "原卷第3題",
+      "studentAnswer": "原作答 (D)，使用者提供訂正 (A)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "teachingComic": {
+        "title": "英文第3題｜從連點動作判斷 dots",
+        "art": "assets/comics/q-1607-art-35ba96b0e6.svg",
+        "panels": [
+          {
+            "heading": "紙上有什麼",
+            "text": "them 指空格中的複數事物。先找紙上可以接在一起的東西。",
+            "alt": "on the paper；many dots",
+            "image": "assets/comics/q-1607-art-35ba96b0e6.svg"
+          },
+          {
+            "heading": "連點如何成圖",
+            "text": "Join 意思是連接。依序連起一個個點，就能畫出輪廓。",
+            "alt": "dots；join them",
+            "image": "assets/comics/q-1607-panel-2-art-4c0f47a45a.svg"
+          },
+          {
+            "heading": "圖畫已可上色",
+            "text": "Paint the cat 說的是在形成貓的輪廓之後再上色。",
+            "alt": "picture；paint；cat",
+            "image": "assets/comics/q-1607-panel-3-art-41eb682a75.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) dots",
+          "points": [
+            "紙上的小點可以連成圖案，因此選 dots。items 的範圍過於寬泛。"
+          ],
+          "image": "assets/comics/q-1607-panel-4-art-a78dbfc41f.svg",
+          "alt": "圓點；連成輪廓；得到貓圖"
+        }
+      }
+    },
+    {
+      "id": "q-1608",
+      "sourceId": "src-more-104",
+      "subject": "English",
+      "title": "英文第7題｜foreign to his nature",
+      "originalQuestionNumber": "7",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "James is an honest person; that is to say, telling lies is ______ to his nature.\n\n(A) possible\n\n(B) important\n\n(C) exciting\n\n(D) foreign",
+      "answer": "(D) foreign",
+      "explanation": "that is to say（也就是說）引出對 honest 的改述。誠實的 James 不習慣說謊，telling lies is foreign to his nature 表示「說謊與他的天性格格不入」。possible（可能的）、important（重要的）和 exciting（令人興奮的）都無法用後半句說明 James 的誠實。",
+      "trap": "foreign 在 foreign to ... 之中可表達「與……格格不入」，依本句語境解讀。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "foreign to his nature"
+      ],
+      "images": [
+        "assets/originals/gpt104-q-1608-original.jpg"
+      ],
+      "sourceLabel": "原卷第7題",
+      "studentAnswer": "原作答 (A)，使用者提供訂正 (D)。",
+      "contentStatus": "完整原題",
+      "passage": "【原卷字詞】nature　天性",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "teachingComic": {
+        "title": "英文第7題｜foreign to his nature",
+        "art": "assets/comics/q-1608-art-cc2c99ab59.svg",
+        "panels": [
+          {
+            "heading": "人品是第一個線索",
+            "text": "honest 先告訴我們 James 的個性是誠實。",
+            "alt": "James；honest",
+            "image": "assets/comics/q-1608-art-cc2c99ab59.svg"
+          },
+          {
+            "heading": "讀改述的方向",
+            "text": "that is to say 將同一意思換個方式表達。後半句應符合前句。",
+            "alt": "honest；換句話說",
+            "image": "assets/comics/q-1608-panel-2-art-0125f67a5c.svg"
+          },
+          {
+            "heading": "說謊放不進這個特質",
+            "text": "telling lies 與 James 的誠實個性格格不入。",
+            "alt": "他的天性；說謊格格不入",
+            "image": "assets/comics/q-1608-panel-3-art-6442fced9c.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) foreign",
+          "points": [
+            "be foreign to his nature 表示「與他的天性不符」，可以改述 James is honest。"
+          ],
+          "image": "assets/comics/q-1608-panel-4-art-dbb964dc88.svg",
+          "alt": "honest person；telling lies；foreign to his nature"
+        }
+      }
+    },
+    {
+      "id": "q-1609",
+      "sourceId": "src-more-104",
+      "subject": "English",
+      "title": "英文第15題｜right after 引導未來時間子句",
+      "originalQuestionNumber": "15",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "Right after Elsa ______ in New York tomorrow, she will visit the museum and take some photos for her newspaper.\n\n(A) arrived\n\n(B) arrives\n\n(C) is arriving\n\n(D) will arrive",
+      "answer": "(B) arrives",
+      "explanation": "tomorrow 標出兩個動作都在明天。Right after 引導時間副詞子句，交代抵達的先後關係。此處用現在簡單式表示將來，主詞 Elsa 是第三人稱單數，因此用 arrives。主句的 will visit 和並列的 take 才交代她接下來的計畫。arrived 是過去式，is arriving 是進行式，本題用一個完整的抵達事件作為時間點。will arrive 在這個時間副詞子句中不合本題用法。",
+      "trap": "tomorrow 只是時間線索。先分辨 after 子句和主句各自的作用，再決定動詞形式。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "right after 引導未來時間子句"
+      ],
+      "images": [
+        "assets/originals/gpt104-q-1609-original.jpg"
+      ],
+      "sourceLabel": "原卷第15題",
+      "studentAnswer": "原作答 (D)，使用者提供訂正 (B)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "teachingComic": {
+        "title": "英文第15題｜right after 引導未來時間子句",
+        "art": "assets/comics/q-1609-art-da8c3e2276.svg",
+        "panels": [
+          {
+            "heading": "兩件事都在明天",
+            "text": "tomorrow 表示將來，先到紐約，再參觀和拍照。",
+            "alt": "tomorrow；抵達；參觀",
+            "image": "assets/comics/q-1609-art-da8c3e2276.svg"
+          },
+          {
+            "heading": "分開時間子句與主句",
+            "text": "Right after 帶出抵達時間，後面主句說明下一個動作。",
+            "alt": "時間子句；主要子句",
+            "image": "assets/comics/q-1609-panel-2-art-5c001f8c40.svg"
+          },
+          {
+            "heading": "主詞 Elsa 要用 arrives",
+            "text": "時間子句以現在簡單式表示將來，Elsa 是第三人稱單數。",
+            "alt": "Elsa；arrives",
+            "image": "assets/comics/q-1609-panel-3-art-cd1a13639c.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) arrives",
+          "points": [
+            "Right after Elsa arrives ...，she will visit ...。時間子句與主句有各自的動詞形式。"
+          ],
+          "image": "assets/comics/q-1609-panel-4-art-3eb5ee9a34.svg",
+          "alt": "tomorrow；arrives；will visit / take"
+        }
+      }
+    },
+    {
+      "id": "q-1610",
+      "sourceId": "src-more-104",
+      "subject": "English",
+      "title": "英文第23題｜從 RSVP 找出席回覆",
+      "originalQuestionNumber": "23",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "Which could be an RSVP e-mail from a HOYA worker?\n\n(A) Hello, this is Sandy. I will be late for the party by half an hour because I am caught in the traffic now. Be sure to save a seat for me. Many thanks! Love you.\n\n(B) Heidy, I heard that you are going to hold a party this Saturday afternoon. I am more than happy to help you prepare for it. Jack will also come with me. Can't wait to see your new apartment!\n\n(C) It's my pleasure to have been working in HOYA for twenty-five years. Though feeling tired sometimes, I'm glad to be part of this wonderful family.\n\n(D) Morning, Heidy. How's everything? Dealing with the e-mails doesn't drive you crazy, does it? John, Mindy, and I are going. It would be better if you put us at the same table. Thank you!",
+      "answer": "(D) 寄給 Heidy，回覆 John、Mindy 和自己都會出席。",
+      "explanation": "邀請函要求最遲於 12 月 6 日寄信給 Heidy Chang，以預留 12 月 16 日活動的座位。D 說 John、Mindy 和寄件者都會出席，也提出同桌需求，符合活動前回覆出席的用途。A 說現在塞車、將遲到，時間點是赴會途中。B 說要參觀 Heidy 的新公寓，和邀請函的活動地點不同。C 雖提到任職 25 年，沒有回覆是否出席。",
+      "trap": "先分辨「派對是哪一場」和「這封信有沒有回答出席」。員工身分只符合題意的一部分。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "從 RSVP 找出席回覆"
+      ],
+      "images": [
+        "assets/originals/gpt104-q-1610-material.jpg",
+        "assets/originals/gpt104-q-1610-original.jpg"
+      ],
+      "sourceLabel": "原卷第23題",
+      "studentAnswer": "原作答 (C)，使用者提供訂正 (D)。",
+      "contentStatus": "完整原題",
+      "passage": "YOU ARE INVITED!\n\nHOYA is holding an end-of-the-year party.\nWe will celebrate our achievements in the past year—\none of the greatest is we have set up a new office in Taiwan,\nthanking the people who have been working hard in HOYA\nfor at least 15 years,\nand welcoming Julia Wang as our new secretary.\n～We look forward to your joining.～\n\n＊Date: Saturday, December 16, 2023\n＊Time: 11:30 a.m.～2:30 p.m.\n＊Place: Pikes Nova Center (108 Hartfield St., New York 11217)\nRSVP by sending an e-mail to Heidy Chang no later than December sixth to reserve your seat.\nGo to hoya.com/end-of-yearparty if you need to know more about the party.\n\n【原卷字詞】achievement　成就　look forward to　期盼　reserve　保留",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "teachingComic": {
+        "title": "英文第23題｜從 RSVP 找出席回覆",
+        "art": "assets/comics/q-1610-art-34cf7ad9bb.svg",
+        "panels": [
+          {
+            "heading": "讀邀請函的兩個日期",
+            "text": "12 月 6 日是回覆期限，12 月 16 日是派對日期。",
+            "alt": "12 月 6 日；12 月 16 日",
+            "image": "assets/comics/q-1610-art-34cf7ad9bb.svg"
+          },
+          {
+            "heading": "回信要提供出席資訊",
+            "text": "寄信給 Heidy，說清楚是否出席，讓她能保留座位。",
+            "alt": "回覆；Heidy；留座",
+            "image": "assets/comics/q-1610-panel-2-art-dc997ab6ee.svg"
+          },
+          {
+            "heading": "排除只談工作年資的信",
+            "text": "在 HOYA 任職 25 年表示來信者可能是員工。還要找到願意出席的句子。",
+            "alt": "在公司任職；確認出席",
+            "image": "assets/comics/q-1610-panel-3-art-2c75d260cc.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 寄給 Heidy，回覆 John、Mindy 和自己都會出席。",
+          "points": [
+            "John, Mindy, and I are going. 這一句明確回覆三人都會出席。"
+          ],
+          "image": "assets/comics/q-1610-panel-4-art-8c70d06835.svg",
+          "alt": "寄給 Heidy；三人出席；請安排同桌"
+        }
+      }
+    },
+    {
+      "id": "q-1611",
+      "sourceId": "src-more-104",
+      "subject": "English",
+      "title": "英文題組｜WOOF! 寵物咖啡店（第26、27題）",
+      "originalQuestionNumber": "26、27",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "【第26題】\nAccording to Marty Singer, what does WOOF! look like?\n\n【第27題】\nWhat do we know about Larry?\n\n(A) His business is growing bigger next year.\n\n(B) The food in Larry's shop is only for people, not for their pets.\n\n(C) There will be “cat waiters” in his coffee shop WOOF! next year.\n\n(D) If someone wants to keep a dog, he or she can buy one from Larry.",
+      "answer": "第26題：(A) 人與狗一起待在店中的選項原圖。\n第27題：(A) His business is growing bigger next year.",
+      "explanation": "第26題：文章開頭說 WOOF! 是 dog friendly coffee shop，客人和寵物都能在那裡享用餐飲，一些狗會在店裡自由走動。A 圖是人和狗一起待在店中。B 圖狗被關在分隔的籠子裡，和 walk around as they wish 不符。C 圖是在店裡的貓，D 圖是狗的遊樂場，兩者都是明年的計畫。\n\n第27題：Larry plans to build a new dog playground and a cat coffee shop next year。文章說他計畫新增狗遊樂場並另開一家店，A 是最有根據的推論。B 的 only 與 both people and their pets 矛盾。C 把另開的貓咖啡店當成現有的 WOOF!。D 的 buy 表示購買，文章明寫 get one for free。",
+      "trap": "題目問現在的店長什麼樣子。看到 next year，要把後面的新店和遊樂場放到另一個時間點。\n對照時態和店名。next year 說明擴張計畫，another shop 則說明新增的是另一間店。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "看圖找出目前的 WOOF! 店面"
+      ],
+      "images": [
+        "assets/originals/gpt104-q-1611-material.jpg",
+        "assets/originals/gpt104-q-1611-original.jpg",
+        "assets/originals/gpt104-q-1612-original.jpg"
+      ],
+      "sourceLabel": "原卷第26、27題",
+      "studentAnswer": "第26題：原作答 (C)，使用者提供訂正 (A)。\n第27題：原作答 (C)，使用者提供訂正 (A)。",
+      "contentStatus": "完整原題",
+      "passage": "When Larry White was 25 years old, he opened WOOF!, the first dog friendly coffee shop in Nathan City. Both people and their pets can enjoy light meals and good drinks there. Larry also works with other animal lovers to save dogs from the streets. He sends the dogs to schools and then puts some of them in his coffee shop. These animal “waiters” are even more popular than the real ones. They do nothing but eat and walk around as they wish.\n\nLarry plans to build a new dog playground and a cat coffee shop next year. “I love cats, too,” Larry said, “but dogs and cats can't live together, you know. I have to build another shop!”\n\nIf you are ready to welcome a pet in your life, you can also come to WOOF! and get one for free. You can even get one year of free cookies for your new friend. I'm already thinking about getting a dog for my 6-year-old kid!\n\n—Marty Singer, Nathan News",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "",
+      "groupQuestions": [
+        {
+          "id": "q-1611",
+          "sourceId": "src-more-104",
+          "subject": "English",
+          "title": "英文第26題｜看圖找出目前的 WOOF! 店面",
+          "originalQuestionNumber": "26",
+          "chapter": "綜合",
+          "volume": "綜合",
+          "date": "2026-12-21",
+          "dateLabel": "首次對話日期",
+          "addedAt": "2026-12-21",
+          "question": "According to Marty Singer, what does WOOF! look like?",
+          "answer": "(A) 人與狗一起待在店中的選項原圖。",
+          "explanation": "文章開頭說 WOOF! 是 dog friendly coffee shop，客人和寵物都能在那裡享用餐飲，一些狗會在店裡自由走動。A 圖是人和狗一起待在店中。B 圖狗被關在分隔的籠子裡，和 walk around as they wish 不符。C 圖是在店裡的貓，D 圖是狗的遊樂場，兩者都是明年的計畫。",
+          "trap": "題目問現在的店長什麼樣子。看到 next year，要把後面的新店和遊樂場放到另一個時間點。",
+          "verification": "原卷逐題核對",
+          "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+          "status": "todo",
+          "starred": false,
+          "notes": "",
+          "diagram": "",
+          "tags": [
+            "看圖找出目前的 WOOF! 店面"
+          ],
+          "images": [
+            "assets/originals/gpt104-q-1611-material.jpg",
+            "assets/originals/gpt104-q-1611-original.jpg"
+          ],
+          "sourceLabel": "原卷第26題",
+          "studentAnswer": "原作答 (C)，使用者提供訂正 (A)。",
+          "contentStatus": "完整原題",
+          "passage": "When Larry White was 25 years old, he opened WOOF!, the first dog friendly coffee shop in Nathan City. Both people and their pets can enjoy light meals and good drinks there. Larry also works with other animal lovers to save dogs from the streets. He sends the dogs to schools and then puts some of them in his coffee shop. These animal “waiters” are even more popular than the real ones. They do nothing but eat and walk around as they wish.\n\nLarry plans to build a new dog playground and a cat coffee shop next year. “I love cats, too,” Larry said, “but dogs and cats can't live together, you know. I have to build another shop!”\n\nIf you are ready to welcome a pet in your life, you can also come to WOOF! and get one for free. You can even get one year of free cookies for your new friend. I'm already thinking about getting a dog for my 6-year-old kid!\n\n—Marty Singer, Nathan News",
+          "tables": [],
+          "questionFigures": [
+            {
+              "src": "assets/originals/gpt104-q-1611-choices.jpg",
+              "alt": "四個選項原圖。A：坐在店內的人和幾隻狗。B：幾隻狗各在分隔的籠子裡。C：坐在桌旁的人與一隻貓。D：有幾隻狗和滑梯的遊樂場。",
+              "caption": "第 26 題原卷選項 (A)～(D)"
+            }
+          ],
+          "explanationFigures": [],
+          "correctOption": "A",
+          "teachingComic": {
+            "title": "英文第26題｜看圖找出目前的 WOOF! 店面",
+            "art": "assets/comics/q-1611-art-841b28256d.svg",
+            "panels": [
+              {
+                "heading": "先找到現在的店",
+                "text": "文章先介紹 WOOF! 是狗狗友善咖啡店。",
+                "alt": "WOOF!；dog friendly",
+                "image": "assets/comics/q-1611-art-841b28256d.svg"
+              },
+              {
+                "heading": "看狗在店裡怎麼活動",
+                "text": "walk around as they wish 表示牠們在店裡自由走動。",
+                "alt": "籠子裡；能自由走動",
+                "image": "assets/comics/q-1611-panel-2-art-d641b08801.svg"
+              },
+              {
+                "heading": "明年有另一批計畫",
+                "text": "貓咖啡店和狗遊樂場都是 next year 的計畫。",
+                "alt": "明年；貓咖啡店；狗遊樂場",
+                "image": "assets/comics/q-1611-panel-3-art-f4e10dd4f2.svg"
+              }
+            ],
+            "fourth": {
+              "answer": "(A) 人與狗一起待在店中的選項原圖。",
+              "points": [
+                "目前的 WOOF! 有客人和在店內走動的狗。比對原卷圖選 A。"
+              ],
+              "image": "assets/comics/q-1611-panel-4-art-3580135479.svg",
+              "alt": "客人；狗；現有店面"
+            }
+          }
+        },
+        {
+          "id": "q-1612",
+          "sourceId": "src-more-104",
+          "subject": "English",
+          "title": "英文第27題｜辨認 Larry 的明年計畫",
+          "originalQuestionNumber": "27",
+          "chapter": "綜合",
+          "volume": "綜合",
+          "date": "2026-12-21",
+          "dateLabel": "首次對話日期",
+          "addedAt": "2026-12-21",
+          "question": "What do we know about Larry?\n\n(A) His business is growing bigger next year.\n\n(B) The food in Larry's shop is only for people, not for their pets.\n\n(C) There will be “cat waiters” in his coffee shop WOOF! next year.\n\n(D) If someone wants to keep a dog, he or she can buy one from Larry.",
+          "answer": "(A) His business is growing bigger next year.",
+          "explanation": "Larry plans to build a new dog playground and a cat coffee shop next year。文章說他計畫新增狗遊樂場並另開一家店，A 是最有根據的推論。B 的 only 與 both people and their pets 矛盾。C 把另開的貓咖啡店當成現有的 WOOF!。D 的 buy 表示購買，文章明寫 get one for free。",
+          "trap": "對照時態和店名。next year 說明擴張計畫，another shop 則說明新增的是另一間店。",
+          "verification": "原卷逐題核對",
+          "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+          "status": "todo",
+          "starred": false,
+          "notes": "",
+          "diagram": "",
+          "tags": [
+            "辨認 Larry 的明年計畫"
+          ],
+          "images": [
+            "assets/originals/gpt104-q-1611-material.jpg",
+            "assets/originals/gpt104-q-1612-original.jpg"
+          ],
+          "sourceLabel": "原卷第27題",
+          "studentAnswer": "原作答 (C)，使用者提供訂正 (A)。",
+          "contentStatus": "完整原題",
+          "passage": "When Larry White was 25 years old, he opened WOOF!, the first dog friendly coffee shop in Nathan City. Both people and their pets can enjoy light meals and good drinks there. Larry also works with other animal lovers to save dogs from the streets. He sends the dogs to schools and then puts some of them in his coffee shop. These animal “waiters” are even more popular than the real ones. They do nothing but eat and walk around as they wish.\n\nLarry plans to build a new dog playground and a cat coffee shop next year. “I love cats, too,” Larry said, “but dogs and cats can't live together, you know. I have to build another shop!”\n\nIf you are ready to welcome a pet in your life, you can also come to WOOF! and get one for free. You can even get one year of free cookies for your new friend. I'm already thinking about getting a dog for my 6-year-old kid!\n\n—Marty Singer, Nathan News",
+          "tables": [],
+          "questionFigures": [],
+          "explanationFigures": [],
+          "correctOption": "A",
+          "teachingComic": {
+            "title": "英文第27題｜辨認 Larry 的明年計畫",
+            "art": "assets/comics/q-1612-art-c4a2c74622.svg",
+            "panels": [
+              {
+                "heading": "先找 Larry 的計畫",
+                "text": "plans 與 next year 一起指向 Larry 想在明年做到的事。",
+                "alt": "Larry；next year",
+                "image": "assets/comics/q-1612-art-c4a2c74622.svg"
+              },
+              {
+                "heading": "擴張分成兩部分",
+                "text": "同一句並列新狗遊樂場和貓咖啡店兩個計畫。",
+                "alt": "明年兩個計畫；狗遊樂場；貓咖啡店",
+                "image": "assets/comics/q-1612-panel-2-art-ffe16a2457.svg"
+              },
+              {
+                "heading": "另一間店是關鍵",
+                "text": "another shop 指貓咖啡店會是另一家店。WOOF! 是文中的現有狗店。",
+                "alt": "現有 WOOF!；另一間店",
+                "image": "assets/comics/q-1612-panel-3-art-c37f882008.svg"
+              }
+            ],
+            "fourth": {
+              "answer": "(A) His business is growing bigger next year.",
+              "points": [
+                "增加新設施與新店，支持事業計畫擴大的選項 A。"
+              ],
+              "image": "assets/comics/q-1612-panel-4-art-9e510919f5.svg",
+              "alt": "現有店面；新增設施；另開新店"
+            }
+          }
+        }
+      ],
+      "groupMetadata": {
+        "groupId": "group-q-1611-q-1612",
+        "kind": "original_paper",
+        "retainId": "q-1611",
+        "printedRange": "WOOF! 寵物咖啡店（第26、27題）",
+        "representativeSubjectReason": "兩個原問共用同一份原卷材料。",
+        "originalQuestionIds": [
+          "q-1611",
+          "q-1612"
+        ],
+        "displayOrder": [
+          "q-1611",
+          "q-1612"
+        ],
+        "aliasesProposed": [
+          "q-1612"
+        ],
+        "commonFigureEquivalentSources": []
+      }
+    },
+    {
+      "id": "q-1613",
+      "sourceId": "src-more-104",
+      "subject": "English",
+      "title": "英文第33題｜從談話辨認不同立場",
+      "originalQuestionNumber": "33",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "What can we know from Fiona and Alice's talk?\n\n(A) Fiona drinks coffee to stay awake every morning.\n\n(B) Alice decided to listen to Fiona in the end.\n\n(C) Fiona felt sick yesterday because she ate something bad.\n\n(D) Alice and Fiona have different ideas about caffeine.",
+      "answer": "(D) Alice and Fiona have different ideas about caffeine.",
+      "explanation": "Alice 認為咖啡有助於保持清醒，並在對話中提出她認為的好處。Fiona 回應 I’m not sure about that.，還提到自己昨天早餐只喝咖啡之後不舒服。D 概括了她們的不同看法。A 把 Fiona 昨天的經驗推成每天的習慣。B 的證據不足，Alice 最後仍表示先完成作業再睡。C 和對話中的「沒有先吃東西」不符。題目只問兩人說了什麼，文中的健康主張是人物對白。",
+      "trap": "人物說之後要睡覺，不足以推論她接受對方的整體勸告。注意 after I finish my homework 的條件。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "從談話辨認不同立場"
+      ],
+      "images": [
+        "assets/originals/gpt104-q-1613-material.jpg",
+        "assets/originals/gpt104-q-1613-original.jpg"
+      ],
+      "sourceLabel": "原卷第33題",
+      "studentAnswer": "原作答 (B)，使用者提供訂正 (D)。",
+      "contentStatus": "完整原題",
+      "passage": "Fiona: Hey, Alice! You're still up? It's almost twelve o'clock.\nAlice: I know, but I have to hand in the math homework by this Friday. That means I am so far behind in my work.\nFiona: If you stay up all night, you may fall asleep during class.\nAlice: I'm not tired. The coffee helps me stay awake.\nFiona: That's because of caffeine. But what you are doing isn't healthy, you know. You haven't been able to sleep well for the past few days.\nAlice: You worry too much. Caffeine has some good effects on health. It can help us to stay away from disease and keep in shape.\nFiona: I'm not sure about that. Yesterday I was in a hurry in the morning, so I only drank some coffee for breakfast. I got really sick after I drank up all the coffee.\nAlice: That's the problem. You didn't eat anything before drinking the coffee. Caffeine on an empty stomach will make you feel like throwing up.\nFiona: True. Anyway, I'm going to bed. My body deals with caffeine worse than yours. But you still need to get enough sleep.\nAlice: I'll go to bed after I finish my homework.\n\n【原卷字詞】awake　醒著的　caffeine　咖啡因　effect　效果　disease　疾病　empty　空的　throw up　嘔吐",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "teachingComic": {
+        "title": "英文第33題｜從談話辨認不同立場",
+        "art": "assets/comics/q-1613-art-9fb5c5921f.svg",
+        "panels": [
+          {
+            "heading": "找交談的共同主題",
+            "text": "兩人都談到咖啡，但對它帶來的影響看法不同。",
+            "alt": "caffeine；兩人的看法",
+            "image": "assets/comics/q-1613-art-9fb5c5921f.svg"
+          },
+          {
+            "heading": "讀 Alice 的立場",
+            "text": "她覺得咖啡讓自己清醒，還說出她認為的好處。",
+            "alt": "Alice；保持清醒",
+            "image": "assets/comics/q-1613-panel-2-art-9f6757e0d7.svg"
+          },
+          {
+            "heading": "讀 Fiona 的反應",
+            "text": "Fiona 說她不太確定，並提起昨天只喝咖啡後不舒服的經驗。",
+            "alt": "不太確定；個人經驗",
+            "image": "assets/comics/q-1613-panel-3-art-610c4527bb.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) Alice and Fiona have different ideas about caffeine.",
+          "points": [
+            "比較對話中的立場，D 最有證據。Alice 說寫完作業才睡，尚不能據此選 B。"
+          ],
+          "image": "assets/comics/q-1613-panel-4-art-89e3bb5db7.svg",
+          "alt": "咖啡因；Alice 看法；Fiona 保留"
+        }
+      }
+    },
+    {
+      "id": "q-1614",
+      "sourceId": "src-more-104",
+      "subject": "English",
+      "title": "英文題組｜暑假計畫（第34、35題）",
+      "originalQuestionNumber": "34、35",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "【第34題】\nWhat can we learn from the reading?\n\n(A) Bob Lee is going to spend all his summer vacation at a camp.\n\n(B) Sherry Lai is going to spend a lot of time in the water this summer.\n\n(C) Mark Wu is too busy to help his parents during summer vacation.\n\n(D) Betty Lin is going to learn English with the help of her English teacher this July and August.\n\n【第35題】\nWhat does set one's mind on mean?\n\n(A) To want something very badly.\n\n(B) To give up something easily.\n\n(C) To be bored with.\n\n(D) To be good at.",
+      "answer": "第34題：(B) Sherry Lai is going to spend a lot of time in the water this summer.\n第35題：(A) To want something very badly.",
+      "explanation": "第34題：Sherry 說暑假要每週練習游泳三次，Ted 也答應從現在開始每週六下午訓練她，所以可推知她暑假會花不少時間在水中。A 把 Bob 的夏令營說成整個暑假，但他也打算兼職。C 的 too busy to help 表示忙到不能幫忙，Mark 預計協助父母。D 中的老師推薦網站，可是 Betty 要自行使用網站學習，文章沒有說老師七、八月會繼續指導。\n\n第35題：Bob 說 I set my mind on learning robot design。接著說要參加夏令營，還願意為了參加而兼職。set one's mind on 表示下定決心去做或取得某事，A 的「非常想要」在四個選項中最接近，但沒有完全表達已下定決心。B 放棄、C 厭倦、D 擅長，和 Bob 的計畫不符。從 learning 可知這是他想學的技能，文章沒有說他已經擅長。",
+      "trap": "把選項的人物與行動逐一配對，留意 all、too ... to ... 和具體的月份。\n先看片語後面的目標，再看人物為實現目標做了什麼。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "從暑假計畫找出證據"
+      ],
+      "images": [
+        "assets/originals/gpt104-q-1614-material.jpg",
+        "assets/originals/gpt104-q-1614-original.jpg",
+        "assets/originals/gpt104-q-1615-original.jpg"
+      ],
+      "sourceLabel": "原卷第34、35題",
+      "studentAnswer": "第34題：原作答 (C)，使用者提供訂正 (B)。\n第35題：原作答 (B)，使用者提供訂正 (A)。",
+      "contentStatus": "完整原題",
+      "passage": "Teenagers' Corner\nSummer vacation is coming soon. What is your plan for the vacation? Talk about it.\n\nSherry Lai\nSeveral days ago, I happened to visit the website “Swimming Across Swan Lake.” I'd like to join the swim across the beautiful lake this September. Before that, I will have to practice three times a week during summer vacation. My cousin Ted also promised to train me to swim every Saturday afternoon from now on. I can't wait for summer vacation to come!\n\nBob Lee\nI love robots, so I set my mind on learning robot design this summer vacation. I am going to join a summer camp where I can learn it. To join the camp, I will have to work part-time at a fast food restaurant during summer vacation. I will be very busy, but I am happy about my plan.\n\nMark Wu\nI come from a farm family. My family needs an extra hand during summer vacation, so I am not going to join any summer camp. My summer vacation might not be as exciting as my classmates', but I am happy to help my parents when I can.\n\nBetty Lin\nMy English is poor, but I do not have the money to go to an English class during summer vacation. My English teacher knew this and told me to learn by myself from the website “Cool English” (https://www.coolenglish.edu.tw). I think this is a great idea!\n\n【原卷字詞】website　網站　promise　答應　train　訓練　design　設計　part-time　兼職　extra　額外的",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "",
+      "groupQuestions": [
+        {
+          "id": "q-1614",
+          "sourceId": "src-more-104",
+          "subject": "English",
+          "title": "英文第34題｜從暑假計畫找出證據",
+          "originalQuestionNumber": "34",
+          "chapter": "綜合",
+          "volume": "綜合",
+          "date": "2026-12-21",
+          "dateLabel": "首次對話日期",
+          "addedAt": "2026-12-21",
+          "question": "What can we learn from the reading?\n\n(A) Bob Lee is going to spend all his summer vacation at a camp.\n\n(B) Sherry Lai is going to spend a lot of time in the water this summer.\n\n(C) Mark Wu is too busy to help his parents during summer vacation.\n\n(D) Betty Lin is going to learn English with the help of her English teacher this July and August.",
+          "answer": "(B) Sherry Lai is going to spend a lot of time in the water this summer.",
+          "explanation": "Sherry 說暑假要每週練習游泳三次，Ted 也答應從現在開始每週六下午訓練她，所以可推知她暑假會花不少時間在水中。A 把 Bob 的夏令營說成整個暑假，但他也打算兼職。C 的 too busy to help 表示忙到不能幫忙，Mark 預計協助父母。D 中的老師推薦網站，可是 Betty 要自行使用網站學習，文章沒有說老師七、八月會繼續指導。",
+          "trap": "把選項的人物與行動逐一配對，留意 all、too ... to ... 和具體的月份。",
+          "verification": "原卷逐題核對",
+          "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+          "status": "todo",
+          "starred": false,
+          "notes": "",
+          "diagram": "",
+          "tags": [
+            "從暑假計畫找出證據"
+          ],
+          "images": [
+            "assets/originals/gpt104-q-1614-material.jpg",
+            "assets/originals/gpt104-q-1614-original.jpg"
+          ],
+          "sourceLabel": "原卷第34題",
+          "studentAnswer": "原作答 (C)，使用者提供訂正 (B)。",
+          "contentStatus": "完整原題",
+          "passage": "Teenagers' Corner\nSummer vacation is coming soon. What is your plan for the vacation? Talk about it.\n\nSherry Lai\nSeveral days ago, I happened to visit the website “Swimming Across Swan Lake.” I'd like to join the swim across the beautiful lake this September. Before that, I will have to practice three times a week during summer vacation. My cousin Ted also promised to train me to swim every Saturday afternoon from now on. I can't wait for summer vacation to come!\n\nBob Lee\nI love robots, so I set my mind on learning robot design this summer vacation. I am going to join a summer camp where I can learn it. To join the camp, I will have to work part-time at a fast food restaurant during summer vacation. I will be very busy, but I am happy about my plan.\n\nMark Wu\nI come from a farm family. My family needs an extra hand during summer vacation, so I am not going to join any summer camp. My summer vacation might not be as exciting as my classmates', but I am happy to help my parents when I can.\n\nBetty Lin\nMy English is poor, but I do not have the money to go to an English class during summer vacation. My English teacher knew this and told me to learn by myself from the website “Cool English” (https://www.coolenglish.edu.tw). I think this is a great idea!\n\n【原卷字詞】website　網站　promise　答應　train　訓練　design　設計　part-time　兼職　extra　額外的",
+          "tables": [],
+          "questionFigures": [],
+          "explanationFigures": [],
+          "correctOption": "B",
+          "teachingComic": {
+            "title": "英文第34題｜從暑假計畫找出證據",
+            "art": "assets/comics/q-1614-art-5797802c19.svg",
+            "panels": [
+              {
+                "heading": "找 Sherry 的目標",
+                "text": "Sherry 想九月參加橫渡天鵝湖的活動。",
+                "alt": "橫渡湖泊；九月",
+                "image": "assets/comics/q-1614-art-5797802c19.svg"
+              },
+              {
+                "heading": "找到暑假的練習次數",
+                "text": "為了九月橫渡，她計畫暑假每週練習三次。",
+                "alt": "每週三次；游泳練習",
+                "image": "assets/comics/q-1614-panel-2-art-e339e3e077.svg"
+              },
+              {
+                "heading": "Mark 忙的是幫家裡",
+                "text": "Mark 的家裡缺人手，所以他不去夏令營，並且願意幫父母。",
+                "alt": "家裡缺人；幫父母",
+                "image": "assets/comics/q-1614-panel-3-art-9cbe171813.svg"
+              }
+            ],
+            "fourth": {
+              "answer": "(B) Sherry Lai is going to spend a lot of time in the water this summer.",
+              "points": [
+                "Sherry 在暑假反覆練習游泳，B 是有文章支持的推論。"
+              ],
+              "image": "assets/comics/q-1614-panel-4-art-71988f5538.svg",
+              "alt": "九月有目標；暑假每週三次；花時間游泳"
+            }
+          }
+        },
+        {
+          "id": "q-1615",
+          "sourceId": "src-more-104",
+          "subject": "English",
+          "title": "英文第35題｜set one's mind on 的語境",
+          "originalQuestionNumber": "35",
+          "chapter": "綜合",
+          "volume": "綜合",
+          "date": "2026-12-21",
+          "dateLabel": "首次對話日期",
+          "addedAt": "2026-12-21",
+          "question": "What does set one's mind on mean?\n\n(A) To want something very badly.\n\n(B) To give up something easily.\n\n(C) To be bored with.\n\n(D) To be good at.",
+          "answer": "(A) To want something very badly.",
+          "explanation": "Bob 說 I set my mind on learning robot design。接著說要參加夏令營，還願意為了參加而兼職。set one's mind on 表示下定決心去做或取得某事，A 的「非常想要」在四個選項中最接近，但沒有完全表達已下定決心。B 放棄、C 厭倦、D 擅長，和 Bob 的計畫不符。從 learning 可知這是他想學的技能，文章沒有說他已經擅長。",
+          "trap": "先看片語後面的目標，再看人物為實現目標做了什麼。",
+          "verification": "原卷逐題核對",
+          "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+          "status": "todo",
+          "starred": false,
+          "notes": "",
+          "diagram": "",
+          "tags": [
+            "set one's mind on 的語境"
+          ],
+          "images": [
+            "assets/originals/gpt104-q-1614-material.jpg",
+            "assets/originals/gpt104-q-1615-original.jpg"
+          ],
+          "sourceLabel": "原卷第35題",
+          "studentAnswer": "原作答 (B)，使用者提供訂正 (A)。",
+          "contentStatus": "完整原題",
+          "passage": "Teenagers' Corner\nSummer vacation is coming soon. What is your plan for the vacation? Talk about it.\n\nSherry Lai\nSeveral days ago, I happened to visit the website “Swimming Across Swan Lake.” I'd like to join the swim across the beautiful lake this September. Before that, I will have to practice three times a week during summer vacation. My cousin Ted also promised to train me to swim every Saturday afternoon from now on. I can't wait for summer vacation to come!\n\nBob Lee\nI love robots, so I set my mind on learning robot design this summer vacation. I am going to join a summer camp where I can learn it. To join the camp, I will have to work part-time at a fast food restaurant during summer vacation. I will be very busy, but I am happy about my plan.\n\nMark Wu\nI come from a farm family. My family needs an extra hand during summer vacation, so I am not going to join any summer camp. My summer vacation might not be as exciting as my classmates', but I am happy to help my parents when I can.\n\nBetty Lin\nMy English is poor, but I do not have the money to go to an English class during summer vacation. My English teacher knew this and told me to learn by myself from the website “Cool English” (https://www.coolenglish.edu.tw). I think this is a great idea!\n\n【原卷字詞】website　網站　promise　答應　train　訓練　design　設計　part-time　兼職　extra　額外的",
+          "tables": [],
+          "questionFigures": [],
+          "explanationFigures": [],
+          "correctOption": "A",
+          "teachingComic": {
+            "title": "英文第35題｜set one's mind on 的語境",
+            "art": "assets/comics/q-1615-art-b948aabe39.svg",
+            "panels": [
+              {
+                "heading": "找 on 後面的目標",
+                "text": "set my mind on 後是 learning robot design，指出 Bob 決心達成什麼。",
+                "alt": "目標；機器人設計",
+                "image": "assets/comics/q-1615-art-b948aabe39.svg"
+              },
+              {
+                "heading": "決心會帶出行動",
+                "text": "他想參加能學設計的營隊，因此也準備兼職。",
+                "alt": "兼職；參加營隊；學設計",
+                "image": "assets/comics/q-1615-panel-2-art-3c07cce72a.svg"
+              },
+              {
+                "heading": "正在學與已經擅長有差別",
+                "text": "D 的 be good at 是已具備能力，Bob 當下正在規劃怎麼學。",
+                "alt": "計畫學習；已有本領",
+                "image": "assets/comics/q-1615-panel-3-art-90da63d446.svg"
+              }
+            ],
+            "fourth": {
+              "answer": "(A) To want something very badly.",
+              "points": [
+                "A 最接近 Bob 強烈想達到目標的態度。原片語更著重決心。"
+              ],
+              "image": "assets/comics/q-1615-panel-4-art-1aef2fec43.svg",
+              "alt": "喜歡機器人；決心學設計；為學習做準備"
+            }
+          }
+        }
+      ],
+      "groupMetadata": {
+        "groupId": "group-q-1614-q-1615",
+        "kind": "original_paper",
+        "retainId": "q-1614",
+        "printedRange": "暑假計畫（第34、35題）",
+        "representativeSubjectReason": "兩個原問共用同一份原卷材料。",
+        "originalQuestionIds": [
+          "q-1614",
+          "q-1615"
+        ],
+        "displayOrder": [
+          "q-1614",
+          "q-1615"
+        ],
+        "aliasesProposed": [
+          "q-1615"
+        ],
+        "commonFigureEquivalentSources": []
+      }
+    },
+    {
+      "id": "q-1616",
+      "sourceId": "src-more-104",
+      "subject": "English",
+      "title": "英文第38題｜從經歷與智慧推論快樂回升",
+      "originalQuestionNumber": "38",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "What do we know from the reading?\n\n(A) People learn to face their responsibilities in their 60s.\n\n(B) Teenagers live a happier life because they do not get stressed easily.\n\n(C) The old people's life experiences change the way they look at things.\n\n(D) The stress level is higher at work than at home for the middle-aged.",
+      "answer": "(C) The old people's life experiences change the way they look at things.",
+      "explanation": "末段說六十歲左右的快樂程度可能回升，理由是有些人歷經困難，變得更懂得處理生活問題。C 的「人生經驗改變看事情的方式」最接近這項解釋。A 把面對責任的時間寫成六十多歲，無文句支持。B 的「不容易感到壓力」是選項新增的原因。D 把家庭和職場並列的責任讀成壓力大小比較，文章沒有做這項比較。以上依本文理解，文中的趨勢及可能原因是閱讀材料的說法。",
+      "trap": "看到 higher ... than ... 就確認原文是否真的有比較。單純提到兩類責任不代表其中一類更重。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "從經歷與智慧推論快樂回升"
+      ],
+      "images": [
+        "assets/originals/gpt104-q-1616-material.jpg",
+        "assets/originals/gpt104-q-1616-original.jpg"
+      ],
+      "sourceLabel": "原卷第38題",
+      "studentAnswer": "原作答 (D)，使用者提供訂正 (C)。",
+      "contentStatus": "完整原題",
+      "passage": "The latest study of happiness shows that the levels of happiness for most people change with their ages. In the study, people were asked how happy they are with their life. The graph is a smile-shaped curve. That means happiness is U-shaped: It drops in middle age and rises later in life. Many people start off being happy when they are young, but become less happy when they grow older. The unhappiest time in their life is in their 40s. After that, most people's levels of happiness climb. Then by the time they are in their 60s, they will never have been happier in their life.\n\nIt was said that the level of happiness in middle-aged life drops because this is the time when they have the most responsibilities in their life—taking care of a family, paying bills, and dealing with problems at workplace. It is also the time when some middle-aged people experience the death of their loved ones.\n\nHowever, happiness levels rebound by about age 60, possibly because these people have gone through hard times and become wiser to deal with different problems in life. Therefore, the 65-year-old and 25-year-old may have the same level of happiness. But interestingly, the 65-year-old wouldn't want to live the life of a 25-year-old.\n\n【原卷字詞】happiness　快樂　level　程度　graph　圖表　curve　曲線　responsibility　責任　rebound　回彈　therefore　因此　stressed　有壓力的",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "teachingComic": {
+        "title": "英文第38題｜從經歷與智慧推論快樂回升",
+        "art": "assets/comics/q-1616-art-502ce3e716.svg",
+        "panels": [
+          {
+            "heading": "先定位相關段落",
+            "text": "前段描述文章的 U 型趨勢，末段才提出較晚年齡回升的可能原因。",
+            "alt": "快樂 vs. 年齡；末段找原因",
+            "image": "assets/comics/q-1616-art-502ce3e716.svg"
+          },
+          {
+            "heading": "找出經歷與改變",
+            "text": "have gone through hard times 指經歷過困難，之後變得更有智慧。",
+            "alt": "經歷困難；變得更有智慧",
+            "image": "assets/comics/q-1616-panel-2-art-8918704bfc.svg"
+          },
+          {
+            "heading": "中年責任並列",
+            "text": "文章同時提到家庭與職場，沒有比較兩者的壓力。",
+            "alt": "家庭責任；職場問題",
+            "image": "assets/comics/q-1616-panel-3-art-52f6fdcf20.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) The old people's life experiences change the way they look at things.",
+          "points": [
+            "末段用人生經驗解釋變得更懂得處理問題，支持 C。"
+          ],
+          "image": "assets/comics/q-1616-panel-4-art-f115d2ebce.svg",
+          "alt": "經歷生活難題；更懂得處理；文章說可能回升"
+        }
+      }
+    },
+    {
+      "id": "q-1617",
+      "sourceId": "src-more-104",
+      "subject": "English",
+      "title": "英文題組｜Green Living Camp（第42、43題）",
+      "originalQuestionNumber": "42、43",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "【第42題】\nIn the evening, ___42___, not in front of the TV in the living room.\n\n(A) we went to bed early\n\n(B) we sat by the candle light\n\n(C) we had to take a shower quickly\n\n(D) we could only watch a movie on TV\n\n【第43題】\nAfter the camp, I found that modern technology ___43___, but some of them, like TV or video games, can waste a lot of our time.\n\n(A) did not change the way we live\n\n(B) never made our life more convenient\n\n(C) could save our working time\n\n(D) made our life busier and more dangerous",
+      "answer": "第42題：(B) we sat by the candle light\n第43題：(C) could save our working time",
+      "explanation": "第42題：句中 not in front of the TV 說他們沒有坐在客廳電視前，前面適合寫同一晚坐在哪裡。後文的 the night with candle light 直接指出燭光，B 的「坐在燭光旁」同時符合兩處線索。A、C 說早睡或快速洗澡，文中沒有這項證據。D 說看電視電影，與營隊 without electricity 的設定矛盾。\n\n第43題：but 後面說有些科技應用會讓人花掉許多時間，前面適合接另一種作用。C 的 save our working time（節省工作時間）和後半句 waste a lot of our time（浪費很多時間）形成清楚的轉折。A 和實際生活方式差異不合，B 的 never 過於絕對，D 沒有危險的文意根據，也沒有形成省時、耗時的對照。",
+      "trap": "順著空格往下一句找重現的字詞，再回頭檢查空格與 not in front of ... 能否搭配。\nbut 連接的是此處的兩種不同用時結果。先找後句的 waste time，再選能鮮明對照的 save time。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "由 candle light 回扣前句空格"
+      ],
+      "images": [
+        "assets/originals/gpt104-q-1617-material.jpg",
+        "assets/originals/gpt104-q-1617-original.jpg",
+        "assets/originals/gpt104-q-1618-original.jpg"
+      ],
+      "sourceLabel": "原卷第42、43題",
+      "studentAnswer": "第42題：原作答 (A)，使用者提供訂正 (B)。\n第43題：原作答 (D)，使用者提供訂正 (C)。",
+      "contentStatus": "完整原題",
+      "passage": "Betty and I joined Green Living Camp, a seven-day camp for junior high school students, in Taitung in July. When I saw the poster of the camp at school in May, I thought it was almost impossible, but it sounds interesting to live like that. ___40___ So we joined it together.\n\nIn the camp, ___41___. We had to cook, work, play, and sleep without electricity during the seven days. To cook meals, we had to make a fire with wood. That was a new experience to me. I never thought of the way how people lived fifty or a hundred years ago. During the day, we sat at the beach to feel the cool wind, not staying in an air-conditioned room. In the evening, ___42___, not in front of the TV in the living room. In this way, we felt the wind was comfortable, the night with candle light was full of happiness, and people at the camp were lovely. Every night, we talked a lot about ourselves, our family, our dreams, or our problems. During the seven days, I did a lot, I talked a lot, and I learned a lot because I didn't waste time watching TV or playing video games. After the camp, I found that modern technology ___43___, but some of them, like TV or video games, can waste a lot of our time.\n\n【原卷字詞】poster　海報　electricity　電力　wood　木頭　air-conditioned　有空調的　waste　浪費　technology　科技",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "",
+      "groupQuestions": [
+        {
+          "id": "q-1617",
+          "sourceId": "src-more-104",
+          "subject": "English",
+          "title": "英文第42題｜由 candle light 回扣前句空格",
+          "originalQuestionNumber": "42",
+          "chapter": "綜合",
+          "volume": "綜合",
+          "date": "2026-12-21",
+          "dateLabel": "首次對話日期",
+          "addedAt": "2026-12-21",
+          "question": "In the evening, ___42___, not in front of the TV in the living room.\n\n(A) we went to bed early\n\n(B) we sat by the candle light\n\n(C) we had to take a shower quickly\n\n(D) we could only watch a movie on TV",
+          "answer": "(B) we sat by the candle light",
+          "explanation": "句中 not in front of the TV 說他們沒有坐在客廳電視前，前面適合寫同一晚坐在哪裡。後文的 the night with candle light 直接指出燭光，B 的「坐在燭光旁」同時符合兩處線索。A、C 說早睡或快速洗澡，文中沒有這項證據。D 說看電視電影，與營隊 without electricity 的設定矛盾。",
+          "trap": "順著空格往下一句找重現的字詞，再回頭檢查空格與 not in front of ... 能否搭配。",
+          "verification": "原卷逐題核對",
+          "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+          "status": "todo",
+          "starred": false,
+          "notes": "",
+          "diagram": "",
+          "tags": [
+            "由 candle light 回扣前句空格"
+          ],
+          "images": [
+            "assets/originals/gpt104-q-1617-material.jpg",
+            "assets/originals/gpt104-q-1617-original.jpg"
+          ],
+          "sourceLabel": "原卷第42題",
+          "studentAnswer": "原作答 (A)，使用者提供訂正 (B)。",
+          "contentStatus": "完整原題",
+          "passage": "Betty and I joined Green Living Camp, a seven-day camp for junior high school students, in Taitung in July. When I saw the poster of the camp at school in May, I thought it was almost impossible, but it sounds interesting to live like that. ___40___ So we joined it together.\n\nIn the camp, ___41___. We had to cook, work, play, and sleep without electricity during the seven days. To cook meals, we had to make a fire with wood. That was a new experience to me. I never thought of the way how people lived fifty or a hundred years ago. During the day, we sat at the beach to feel the cool wind, not staying in an air-conditioned room. In the evening, ___42___, not in front of the TV in the living room. In this way, we felt the wind was comfortable, the night with candle light was full of happiness, and people at the camp were lovely. Every night, we talked a lot about ourselves, our family, our dreams, or our problems. During the seven days, I did a lot, I talked a lot, and I learned a lot because I didn't waste time watching TV or playing video games. After the camp, I found that modern technology ___43___, but some of them, like TV or video games, can waste a lot of our time.\n\n【原卷字詞】poster　海報　electricity　電力　wood　木頭　air-conditioned　有空調的　waste　浪費　technology　科技",
+          "tables": [],
+          "questionFigures": [],
+          "explanationFigures": [],
+          "correctOption": "B",
+          "teachingComic": {
+            "title": "英文第42題｜由 candle light 回扣前句空格",
+            "art": "assets/comics/q-1617-art-3b24d11142.svg",
+            "panels": [
+              {
+                "heading": "先抓住環境限制",
+                "text": "七天的營隊生活沒有電力，晚上也沒有坐在電視前。",
+                "alt": "no electricity；遠離電視",
+                "image": "assets/comics/q-1617-art-3b24d11142.svg"
+              },
+              {
+                "heading": "向後找重現的字詞",
+                "text": "下一句寫 the night with candle light。燭光是能直接回扣空格的線索。",
+                "alt": "讀下一句；candle light",
+                "image": "assets/comics/q-1617-panel-2-art-6b1c6326d8.svg"
+              },
+              {
+                "heading": "空格交代坐在哪裡",
+                "text": "後面用 not in front of ... 否定一個位置，前面用 sat by ... 表示另一個位置。",
+                "alt": "燭光旁；電視前",
+                "image": "assets/comics/q-1617-panel-3-art-3c9980c161.svg"
+              }
+            ],
+            "fourth": {
+              "answer": "(B) we sat by the candle light",
+              "points": [
+                "文章寫到晚上的燭光，且前後是位置對照，因此填 we sat by the candle light。"
+              ],
+              "image": "assets/comics/q-1617-panel-4-art-ff9a928574.svg",
+              "alt": "營隊沒有電力；晚上坐在燭光旁；每晚聊很多事"
+            }
+          }
+        },
+        {
+          "id": "q-1618",
+          "sourceId": "src-more-104",
+          "subject": "English",
+          "title": "英文第43題｜讀出 but 前後的用時轉折",
+          "originalQuestionNumber": "43",
+          "chapter": "綜合",
+          "volume": "綜合",
+          "date": "2026-12-21",
+          "dateLabel": "首次對話日期",
+          "addedAt": "2026-12-21",
+          "question": "After the camp, I found that modern technology ___43___, but some of them, like TV or video games, can waste a lot of our time.\n\n(A) did not change the way we live\n\n(B) never made our life more convenient\n\n(C) could save our working time\n\n(D) made our life busier and more dangerous",
+          "answer": "(C) could save our working time",
+          "explanation": "but 後面說有些科技應用會讓人花掉許多時間，前面適合接另一種作用。C 的 save our working time（節省工作時間）和後半句 waste a lot of our time（浪費很多時間）形成清楚的轉折。A 和實際生活方式差異不合，B 的 never 過於絕對，D 沒有危險的文意根據，也沒有形成省時、耗時的對照。",
+          "trap": "but 連接的是此處的兩種不同用時結果。先找後句的 waste time，再選能鮮明對照的 save time。",
+          "verification": "原卷逐題核對",
+          "verificationNote": "對照試卷 112NA08-E、使用者首問及完整選項，日期採臺灣時間首次對話。",
+          "status": "todo",
+          "starred": false,
+          "notes": "",
+          "diagram": "",
+          "tags": [
+            "讀出 but 前後的用時轉折"
+          ],
+          "images": [
+            "assets/originals/gpt104-q-1617-material.jpg",
+            "assets/originals/gpt104-q-1618-original.jpg"
+          ],
+          "sourceLabel": "原卷第43題",
+          "studentAnswer": "原作答 (D)，使用者提供訂正 (C)。",
+          "contentStatus": "完整原題",
+          "passage": "Betty and I joined Green Living Camp, a seven-day camp for junior high school students, in Taitung in July. When I saw the poster of the camp at school in May, I thought it was almost impossible, but it sounds interesting to live like that. ___40___ So we joined it together.\n\nIn the camp, ___41___. We had to cook, work, play, and sleep without electricity during the seven days. To cook meals, we had to make a fire with wood. That was a new experience to me. I never thought of the way how people lived fifty or a hundred years ago. During the day, we sat at the beach to feel the cool wind, not staying in an air-conditioned room. In the evening, ___42___, not in front of the TV in the living room. In this way, we felt the wind was comfortable, the night with candle light was full of happiness, and people at the camp were lovely. Every night, we talked a lot about ourselves, our family, our dreams, or our problems. During the seven days, I did a lot, I talked a lot, and I learned a lot because I didn't waste time watching TV or playing video games. After the camp, I found that modern technology ___43___, but some of them, like TV or video games, can waste a lot of our time.\n\n【原卷字詞】poster　海報　electricity　電力　wood　木頭　air-conditioned　有空調的　waste　浪費　technology　科技",
+          "tables": [],
+          "questionFigures": [],
+          "explanationFigures": [],
+          "correctOption": "C",
+          "teachingComic": {
+            "title": "英文第43題｜讀出 but 前後的用時轉折",
+            "art": "assets/comics/q-1618-art-115b521734.svg",
+            "panels": [
+              {
+                "heading": "找連接詞 but",
+                "text": "but 告訴我們兩句話接下來會談不同面向。",
+                "alt": "前半句；but；後半句",
+                "image": "assets/comics/q-1618-art-115b521734.svg"
+              },
+              {
+                "heading": "讀空格後面的例子",
+                "text": "電視和電玩是後半句舉出的耗時例子。",
+                "alt": "TV；video games",
+                "image": "assets/comics/q-1618-panel-2-art-3498f97e0c.svg"
+              },
+              {
+                "heading": "配成省時與耗時",
+                "text": "前句說科技可以節省工作時間，後句說某些使用方式會耗時。",
+                "alt": "save time；waste time",
+                "image": "assets/comics/q-1618-panel-3-art-0cadcb045d.svg"
+              }
+            ],
+            "fourth": {
+              "answer": "(C) could save our working time",
+              "points": [
+                "抓到 save 和 waste 的對比，就能選 C。"
+              ],
+              "image": "assets/comics/q-1618-panel-4-art-634756550e.svg",
+              "alt": "科技的不同用途；省工作時間；可能耗時間"
+            }
+          }
+        }
+      ],
+      "groupMetadata": {
+        "groupId": "group-q-1617-q-1618",
+        "kind": "original_paper",
+        "retainId": "q-1617",
+        "printedRange": "Green Living Camp（第42、43題）",
+        "representativeSubjectReason": "兩個原問共用同一份原卷材料。",
+        "originalQuestionIds": [
+          "q-1617",
+          "q-1618"
+        ],
+        "displayOrder": [
+          "q-1617",
+          "q-1618"
+        ],
+        "aliasesProposed": [
+          "q-1618"
+        ],
+        "commonFigureEquivalentSources": []
+      }
+    },
+    {
+      "id": "q-1591",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第15題｜海水中的皂垢與清潔效果",
+      "originalQuestionNumber": "15",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "將所學的化學常識應用於日常生活中，下列何者正確？\n\n(A) 回鍋油加入酸性溶液後，加熱一段時間即可製得肥皂\n(B) 保利綸很占空間，回收後可加乙醇將它溶解\n(C) 海水中含有很多離子，如鈉離子、鎂離子，今欲用海水洗頭，則洗髮精的清潔效果會比肥皂好\n(D) 食醋中加入丙酮可產生具有水果香味的酯類，",
+      "answer": "(C) 海水中含有很多離子，如鈉離子、鎂離子，今欲用海水洗頭，則洗髮精的清潔效果會比肥皂好",
+      "explanation": "海水中的鎂、鈣離子會與肥皂裡的脂肪酸根結合，形成難溶的皂垢，降低清潔效果。常見洗髮精使用的合成界面活性劑較不易產生這類皂垢，所以依題意選 C。鈉離子也是海水成分，本題皂垢主要與鈣、鎂離子有關。\n\n(A) 教材中的皂化是油脂與鹼反應，加入酸性溶液不能依題述方法製得肥皂。(B) 原題的「保利綸」指發泡聚苯乙烯，一般不易被乙醇溶解。(D) 教材常見的酸與醇酯化以羧酸和醇為反應物。食醋有醋酸，丙酮屬酮類，直接混合不會依這類反應生成題述的水果香酯。",
+      "trap": "",
+      "verification": "原卷逐題核對",
+      "verificationNote": "以使用者補傳的原卷圖片核對完整題幹與四選項。日期取臺灣時間的首次對話日期。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "硬水",
+        "肥皂",
+        "界面活性劑",
+        "酯化"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1591-original.jpg"
+      ],
+      "sourceLabel": "原卷第15題",
+      "studentAnswer": "原作答 (B)，原卷訂正 (C)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "teachingComic": {
+        "title": "理化第15題｜海水中的皂垢與清潔效果",
+        "art": "assets/comics/q-1591-art-67d8ed3e45.svg",
+        "panels": [
+          {
+            "heading": "辨認海水成分",
+            "text": "題目提到海水含鈉和鎂。海水中也有鈣，鎂、鈣離子會影響肥皂的去汙效果。",
+            "alt": "海水裡的鈉、鎂、鈣離子，其中鎂與鈣是形成皂垢的線索。",
+            "image": "assets/comics/q-1591-art-67d8ed3e45.svg"
+          },
+          {
+            "heading": "肥皂遇到鈣鎂",
+            "text": "肥皂中的脂肪酸根遇到鈣、鎂，易形成難溶的皂垢，降低可用於去油汙的成分。",
+            "alt": "脂肪酸根夾住鎂離子，形成較難溶的脂肪酸鹽沉澱。",
+            "image": "assets/comics/q-1591-panel-2-art-40f20a19e1.svg"
+          },
+          {
+            "heading": "比較常見洗髮精",
+            "text": "常見洗髮精含有合成界面活性劑，較不容易受鈣、鎂離子影響。",
+            "alt": "兩杯相同海水分別加入肥皂和一般洗髮精，肥皂杯出現皂垢。",
+            "image": "assets/comics/q-1591-panel-3-art-d1c3d967e2.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 洗髮精的清潔效果會比肥皂好",
+          "points": [
+            "海水中鎂、鈣形成的皂垢會削弱肥皂去汙。依題目的常見洗髮精比較，選 C。"
+          ],
+          "image": "assets/comics/q-1591-panel-4-art-0ff1c09e06.svg",
+          "alt": "左側皂垢沉積、右側常見洗髮精的親油端包住油粒。"
+        },
+        "protectedWords": [
+          "鈣離子",
+          "鎂離子",
+          "脂肪酸根",
+          "界面活性劑",
+          "難溶皂垢"
+        ]
+      }
+    },
+    {
+      "id": "q-1592",
+      "sourceId": "src-more-103",
+      "subject": "Physics-Chemistry",
+      "title": "理化第18題｜正負離子的結合比例",
+      "originalQuestionNumber": "18",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-21",
+      "dateLabel": "首次對話日期",
+      "addedAt": "2026-12-21",
+      "question": "右表為粒子甲、乙、丙、丁的電子數、質子數、中子數，請問甲粒子可與哪些粒子結合？\n\n(A) 乙\n(B) 丙\n(C) 丁\n(D) 丙丁",
+      "answer": "(D) 丙丁",
+      "explanation": "質子帶正電，電子帶負電，中子不帶電。以基本電荷為單位，用質子數減電子數，得到甲 −2、乙 −1、丙 +1、丁 +2。甲、乙同帶負電，丙與丁則各自能與甲配成總電荷為零的比例。一個甲配兩個丙，−2＋1＋1＝0；一個甲也能配一個丁，−2＋2＝0。若用元素符號，兩種比例分別寫成 Na₂O 和 MgO。因此丙、丁各自都符合，選 D。離子化合物的化學式表示組成中的離子數量比。",
+      "trap": "題目問哪些離子各自可以與甲結合。異號離子的電荷量不同時，可以調整數量，使正負電荷總和為零。",
+      "verification": "原卷逐題核對",
+      "verificationNote": "使用者補上的原卷可讀，已核對題幹、表格與全部選項。臺灣時間首次提問為 2026-12-21。",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "tags": [
+        "離子",
+        "電荷平衡"
+      ],
+      "images": [
+        "assets/originals/gpt103-q-1592-original.jpg"
+      ],
+      "sourceLabel": "原卷第18題",
+      "studentAnswer": "原作答 (C)，原卷訂正 (D)。",
+      "contentStatus": "完整原題",
+      "passage": "",
+      "tables": [
+        {
+          "caption": "原卷粒子資料表",
+          "headers": [
+            "粒子",
+            "甲",
+            "乙",
+            "丙",
+            "丁"
+          ],
+          "rows": [
+            [
+              "電子數",
+              "10",
+              "10",
+              "10",
+              "10"
+            ],
+            [
+              "質子數",
+              "8",
+              "9",
+              "11",
+              "12"
+            ],
+            [
+              "中子數",
+              "8",
+              "10",
+              "12",
+              "12"
+            ]
+          ]
+        }
+      ],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "teachingComic": {
+        "title": "理化第18題｜正負離子的結合比例",
+        "art": "assets/comics/q-1592-art-34fa003f16.svg",
+        "panels": [
+          {
+            "heading": "算出四個粒子的電荷",
+            "text": "質子數減電子數，得到甲 −2、乙 −1、丙 +1、丁 +2。中子不計入電荷。",
+            "alt": "各粒子的質子及電子數比較，標有甲負二、乙負一、丙正一、丁正二。",
+            "image": "assets/comics/q-1592-art-34fa003f16.svg"
+          },
+          {
+            "heading": "為甲找異號的離子",
+            "text": "甲帶負電。正電離子有丙和丁，兩者都可與甲配對。",
+            "alt": "電荷數線以零為界，甲和乙在負側，丙和丁在正側。",
+            "image": "assets/comics/q-1592-panel-2-art-31e372b5ce.svg"
+          },
+          {
+            "heading": "分別配成總電荷為零",
+            "text": "一個甲配兩個丙，或一個甲配一個丁，總電荷都能等於零。",
+            "alt": "兩座平衡秤分別表示一個負二配兩個正一，及一個負二配一個正二。",
+            "image": "assets/comics/q-1592-panel-3-art-e4d9cdb221.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 丙丁",
+          "points": [
+            "甲可分別和丙、丁達到電荷平衡。用元素符號表示，兩種組成比例分別為 Na₂O 與 MgO。"
+          ],
+          "image": "assets/comics/q-1592-panel-4-art-48208f1eb3.svg",
+          "alt": "示意氧化鈉的鈉、氧數量比二比一，以及氧化鎂的鎂、氧數量比一比一。"
+        }
+      }
     }
   ],
-  "dataUpdatedAt": "2026-12-19T17:27:54+00:00"
+  "dataUpdatedAt": "2026-12-20T23:56:57+00:00"
 }

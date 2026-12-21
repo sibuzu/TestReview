@@ -233,7 +233,7 @@ document.addEventListener('keydown',ev=>{
  }
 });
 $('detail').addEventListener('click',ev=>{if(ev.target.closest('#answer-toggle')){const show=$('answer-panel').hidden;$('answer-panel').hidden=!show;$('answer-toggle').setAttribute('aria-expanded',show);const complete=$('answer-toggle').dataset.complete==='true';$('answer-toggle').innerHTML=complete?(show?'收起答案、解說與原圖 <span>−</span>':'先想一想，再查看答案、解說與原圖 <span>＋</span>'):(show?'收起解題筆記 <span>−</span>':'先想一想，再看解題筆記 <span>＋</span>');}});
-$('date-order').onclick=()=>{ordering.byDate();render();};$('shuffle-order').onclick=()=>{ordering.shuffle(data.questions);render();};
+$('date-order').onclick=()=>{ordering.byIdDescending();render();};$('shuffle-order').onclick=()=>{ordering.shuffle(data.questions);render();};
 for(const d of document.querySelectorAll('dialog'))d.addEventListener('click',ev=>{if(ev.target===d){const r=d.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)d.close();}});
 window.addEventListener('hashchange',()=>{if(data)applyRoute();});if('scrollRestoration' in history)history.scrollRestoration='manual';
 async function start(){try{

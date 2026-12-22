@@ -1,0 +1,59 @@
+{
+  "id": "q-1633",
+  "title": "國文第24題｜判讀孩童與貓狗數量的折線圖",
+  "art": "docs/imports/new-gpt-20261222-6b294984/lane-b/assets/qno-24-panel-1.svg",
+  "protectedWords": [
+    "逐年遞增",
+    "相鄰差值",
+    "飼養數量",
+    "跨年比較"
+  ],
+  "panels": [
+    {
+      "heading": "先分辨兩條線",
+      "text": "點線是 15 歲以下孩童（萬人），實線是貓狗（萬隻）。等差要比兩個相鄰資料點的差值，2013–2015 與 2015–2017 分別約減 15.88、9.59 萬人，可排除 A。",
+      "alt": "圓點點線為孩童，菱形實線為貓狗",
+      "image": "docs/imports/new-gpt-20261222-6b294984/lane-b/assets/qno-24-panel-1.svg",
+      "caption": "依公開數列繪製輔助圖。橫軸為年份，縱軸為萬人／萬隻。"
+    },
+    {
+      "heading": "從 232 萬降到 228 萬",
+      "text": "只要找到一次下降，就足以排除 B。從 2013 年到 2015 年，貓狗飼養數由 232 萬隻降到 228 萬隻。",
+      "alt": "2013 年 232 萬隻至 2015 年 228 萬隻，實線向下",
+      "image": "docs/imports/new-gpt-20261222-6b294984/lane-b/assets/qno-24-panel-2.svg",
+      "caption": "數字與原卷實線標註相同。放大線段變動以利判讀。"
+    },
+    {
+      "heading": "C 比的是不同年份",
+      "text": "C 比 2019 年孩童和 2021 年貓狗。按圖的整數精度，兩個數都約為 296 萬，不能說孩童的數量較低。",
+      "alt": "2019 年孩童約 296 萬人與 2021 年貓狗約 296 萬隻",
+      "image": "docs/imports/new-gpt-20261222-6b294984/lane-b/assets/qno-24-panel-3.svg",
+      "caption": "上排為孩童（萬人），下排為貓狗（萬隻）。等號對應取整後的數字。"
+    }
+  ],
+  "fourth": {
+    "answer": "(D) 至 2021 年，貓狗的飼養數量超越 15 歲以下孩童 10 萬以上",
+    "points": [
+      "D 比的是同一年。2021 年推估貓狗約 296 萬隻、孩童約 284 萬人，兩者相差約 12 萬，超過 10 萬。",
+      "第 4 格是公開數列的局部放大示意。題目保留原卷圖表，淡字數列由公開資料交叉核對。"
+    ],
+    "image": "docs/imports/new-gpt-20261222-6b294984/lane-b/assets/qno-24-panel-4.svg",
+    "alt": "2021 年實線貓狗約 296 萬隻、點線孩童約 284 萬人，括號標示差約 12 萬"
+  },
+  "nativeArt": "assets/comics/q-1633-art-b49776092c.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-22T04:22:03.889544+00:00",
+  "validationFile": "docs/comics/q-1633-validation.json"
+}

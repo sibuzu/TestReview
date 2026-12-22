@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+  <style>
+    .ink { stroke:#213753; stroke-width:4; stroke-linecap:round; stroke-linejoin:round; }
+    .fine { stroke-width:2.3; }
+    .round { stroke-linecap:round; stroke-linejoin:round; }
+  </style>
+
+    <defs>
+      <linearGradient id="wash" x2="1" y2="1">
+        <stop stop-color="#f8e6c0"/><stop offset="1" stop-color="#cfede1"/>
+      </linearGradient>
+    </defs>
+    <rect width="320" height="320" fill="url(#wash)"/>
+    <path d="M0 232L320 179v141H0Z" fill="#e2ad7a"/>
+    <path d="M0 252l320-53m-320 78 320-53" stroke="#efd09d" stroke-width="3"/>
+    <g class="ink" transform="rotate(-12 201 181)">
+      <rect x="177" y="135" width="97" height="123" rx="14" fill="#426b77"/>
+      <rect x="180" y="130" width="92" height="118" rx="12" fill="#ebf3e9"/>
+      <rect x="192" y="143" width="67" height="48" rx="7" fill="#7db6b0"/>
+      <path d="M210 168l9 9 20-21" stroke="#255d56" fill="none" stroke-width="5"/>
+      <path d="M199 203h10m11 0h10m11 0h10m-52 15h10m11 0h10m11 0h10" fill="none" class="fine"/>
+    </g>
+    <path d="M0 169l49-44 41-18 23 9-19 63-27 32L0 244Z" fill="#cf7a61" class="ink"/>
+    <path d="M0 190l36-24 36 45-72 52Z" fill="#43657c" class="ink"/>
+    <g class="ink" transform="rotate(-21 106 112)">
+      <rect x="70" y="47" width="69" height="128" rx="11" fill="#253c55"/>
+      <rect x="76" y="56" width="57" height="107" rx="7" fill="#d9eeeb"/>
+      <path d="M95 55h19" class="fine"/>
+      <rect x="84" y="88" width="40" height="27" rx="4" fill="#70a69d" class="fine"/>
+      <path d="M89 96h30m-30 11h10" fill="none" class="fine" stroke="#f7ebcf"/>
+    </g>
+    <path d="M278 119c14-38-8-70-48-77-25-4-43 1-61 10m12-19-14 21 23 6" fill="none" stroke="#2f7165" stroke-width="5" class="round"/>
+    <g stroke="#825a38" stroke-width="3" class="round">
+      <path d="M207 82v12c0 12 29 12 29 0V82m-29 0c0-12 29-12 29 0s-29 12-29 0Z" fill="#e6b463"/>
+      <path d="M235 69v10c0 10 25 10 25 0V69m-25 0c0-10 25-10 25 0s-25 10-25 0Z" fill="#f5ce72"/>
+    </g>
+    <path d="M145 108q8 2 11 11m-6-21q13 3 19 18" stroke="#2f7165" fill="none" stroke-width="3" class="round"/>
+    </svg>

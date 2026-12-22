@@ -1,0 +1,76 @@
+{
+  "sourceId": "src-more-106",
+  "sourceOrder": 106,
+  "questionIdByOriginalNumber": {
+    "5": "q-1629",
+    "10": "q-1630",
+    "12": "q-1631",
+    "23": "q-1632",
+    "24": "q-1633",
+    "26": "q-1634",
+    "29": "q-1635",
+    "31": "q-1636",
+    "36": "q-1637",
+    "42": "q-1638",
+    "45": "q-1639"
+  },
+  "monitorReviews": {
+    "q-1634": {
+      "register": true,
+      "kind": "題目訂正確認",
+      "reason": "分享對話的數位題面與原卷在「驁」的印刷注音、釋義及「縱夫子」之後的祿爵字序有轉錄差異。",
+      "before": "使用者在原 AI 對話貼出的數位題面（訊息65）把注釋寫作「驁：音ㄠˋ，輕微（輕視）」；文中後半句及 C 引用寫作「縱夫子驁爵祿」。原 AI 最後的表格只列 B → C，答案與答表一致。",
+      "after": "依附件07原卷改回「①驁：音ㄠˊ，輕蔑。」；文中後半句及 C 引用為「縱夫子驁祿爵」。前段「士之驁爵祿者」照原卷保留。訂正仍為 B → C。 教育部《重編國語辭典修訂本》記載 ㄠˊ，兼收 ㄠˋ 為又音。此處同時還原原印音義與字序。",
+      "sourceUrl": "https://chatgpt.com/share/6b294984-2558-83ee-a8ab-df15d502cac8",
+      "questionUrlTemplate": "https://monitor-test.sibuzu.com/site/index.html#question/{questionId}",
+      "questionText": "作答材料：\n齊桓公見小臣稷，一日三至弗得見。從者曰：「萬乘之主，見布衣之士，一日三至而不得見，亦可以止矣。」桓公曰：「不然。士之驁①爵祿者，固輕其主；其主驁霸王者，亦輕其士。縱夫子驁祿爵，吾庸敢驁霸王乎？」五往而後得見。天下聞之，皆曰：「桓公猶下布衣之士，而況國君乎？」於是相率而朝，靡有不至。\n——節錄自《呂氏春秋》\n\n①驁：音ㄠˊ，輕蔑。\n\n根據上文內容，下列文句的涵義，何者說明正確？\n\n(A) 一日三至而不得見，亦可以止矣——君王一天去了三次卻未見到小臣，不如留下來等待他出現\n(B) 士之驁爵祿者，固輕其主——那些輕視功名、自命清高的士人，君王是不會把他們看在眼裡的\n(C) 縱夫子驁祿爵，吾庸敢驁霸王乎——縱使士人能看輕功名爵祿，但我如何敢看輕統一的霸業呢\n(D) 桓公猶下布衣之士，而況國君乎——齊桓公能對一介平民禮賢下士，我們一般國君如何能做到",
+      "originalCrop": "docs/imports/new-gpt-20261222-6b294984/lane-b/assets/qno-26-original.jpg",
+      "followUp": "整合者已接手確認卡登錄，待正式題號分配後執行。",
+      "supportingSources": [
+        {
+          "title": "教育部《重編國語辭典修訂本》驁（ㄠˊ）",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=10387&la=0&powerMode=0"
+        },
+        {
+          "title": "教育部《重編國語辭典修訂本》驁（又音 ㄠˋ）",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=10404&q=1&word=%E9%A9%81"
+        }
+      ]
+    }
+  },
+  "monitorPlan": "docs/imports/new-gpt-20261210-90-91/monitor-plan.json",
+  "priorIntegrationHandoff": {
+    "receipt": "docs/imports/new-gpt-20261221-105/qa/final-verification.json",
+    "verifiedRevision": "2026-10-27.8571fbfa1a0d",
+    "unit": [
+      "ActiveState=activating",
+      "SubState=start"
+    ],
+    "priorActivityStatus": "complete",
+    "priorAuthorizationState": "closed"
+  },
+  "changedOriginalAssets": [
+    "assets/originals/6b294984-qno-05-original.jpg",
+    "assets/originals/6b294984-qno-10-original.jpg",
+    "assets/originals/6b294984-qno-12-original.jpg",
+    "assets/originals/gpt-6b294984-qno-31-original.jpg",
+    "assets/originals/gpt-6b294984-qno-36-original.jpg",
+    "assets/originals/gpt-6b294984-qno-36-passage.jpg",
+    "assets/originals/gpt-6b294984-qno-42-original.jpg",
+    "assets/originals/gpt-6b294984-qno-42-passage.jpg",
+    "assets/originals/gpt-6b294984-qno-45-notes.jpg",
+    "assets/originals/gpt-6b294984-qno-45-original.jpg",
+    "assets/originals/gpt-6b294984-qno-45-passage.jpg",
+    "assets/originals/gpt6b294984-qno-23-original.jpg",
+    "assets/originals/gpt6b294984-qno-24-chart.jpg",
+    "assets/originals/gpt6b294984-qno-24-original.jpg",
+    "assets/originals/gpt6b294984-qno-26-original.jpg",
+    "assets/originals/gpt6b294984-qno-29-original.jpg"
+  ],
+  "formalLayoutAdjustments": [
+    {
+      "questionId": "q-1632",
+      "reason": "390 px 正式題目頁與單題版的第四格標示跨行錯誤。結論改為精簡摘要，正式原題與解答仍保留完整 B 選項。"
+    }
+  ]
+}

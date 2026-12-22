@@ -1,0 +1,63 @@
+{
+  "id": "q-1627",
+  "art": "docs/imports/new-gpt-20261221-105/four-panels/art/gpt105-q-1627-panel-1.svg",
+  "title": "理化第47題｜同一顆雞蛋的漂浮與懸浮",
+  "protectedWords": [
+    "漂浮",
+    "懸浮",
+    "B＝ρ液",
+    "排開的鹽水",
+    "表面張力"
+  ],
+  "panels": [
+    {
+      "heading": "先分辨漂浮與懸浮",
+      "text": "同一顆蛋在甲杯有一部分露出水面，在乙杯完全浸沒但未觸底。兩種情況下雞蛋都靜止。",
+      "alt": "左杯的蛋跨過液面，右杯的蛋完全在水下，而且兩顆蛋都不接觸杯底。",
+      "image": "docs/imports/new-gpt-20261221-105/four-panels/art/gpt105-q-1627-panel-1.svg"
+    },
+    {
+      "heading": "用靜止判斷受力",
+      "text": "按課本模型忽略空氣浮力與表面張力。蛋未碰杯壁或杯底，靜止時向上的浮力等於向下的重力。",
+      "alt": "兩顆雞蛋中央分別有一對等長的上下箭頭，標示浮力與蛋重。",
+      "image": "docs/imports/new-gpt-20261221-105/four-panels/art/gpt105-q-1627-panel-2.svg"
+    },
+    {
+      "heading": "把密度和體積一起看",
+      "text": "B＝ρ液 × g × V排。乙排開的體積較大，兩杯浮力仍相等，所以甲杯鹽水的密度較大。",
+      "alt": "甲排開體積較小但鹽水密度較高，乙排開體積較大但鹽水密度較低。",
+      "image": "docs/imports/new-gpt-20261221-105/four-panels/art/gpt105-q-1627-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "(C) 乙杯排開的鹽水體積較大，但雞蛋所受浮力相同。",
+    "points": [
+      "排開的鹽水重量等於浮力。乙排開的體積雖較大，但兩杯排開的鹽水重量都等於蛋重，所以選 C。"
+    ],
+    "alt": "等長的天平兩側以不同體積的鹽水示意相等的排液重量。",
+    "image": "docs/imports/new-gpt-20261221-105/four-panels/art/gpt105-q-1627-panel-4.svg"
+  },
+  "integrationHandoffSha256": "750d06bd0d6a6be414e4514990e0e430721cb55a5011b19482d7d5735f8e379d",
+  "nativeArt": "assets/comics/q-1627-art-54927f1bbd.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "rootReview": {
+    "visualChecked": true,
+    "originalVisualChecked": true,
+    "answerAndExplanationChecked": true,
+    "fourActualIndependentImages": true
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-22T04:12:12.025634+00:00",
+  "validationFile": "docs/comics/q-1627-validation.json"
+}

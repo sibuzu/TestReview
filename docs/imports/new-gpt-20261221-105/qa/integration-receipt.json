@@ -1,0 +1,646 @@
+{
+  "recordedAt": "2026-12-22T04:14:46.454224+00:00",
+  "sourceId": "src-more-105",
+  "taskId": "t_4f5a9df4017d48b8afd4",
+  "integrator": "comic_lane_1",
+  "sourceState": "complete",
+  "scope": "database_and_illustrations",
+  "initialScope": "database_only",
+  "scopeHistory": "docs/imports/new-gpt-20261221-105/database-scope.json",
+  "sourceProgress": "docs/imports/more-gpt-progress.json",
+  "comicsProgress": "docs/comics/progress.json",
+  "pipeline": "docs/comics/pipeline.json",
+  "monitorActivity": "monitor/activity.json",
+  "monitorApi": "http://127.0.0.1:8912/api/status",
+  "dataset": {
+    "revisionBefore": "2026-10-27.6ceaa5ab2614",
+    "revisionAfter": "2026-10-27.436364f8f6fe",
+    "publishedIds": [
+      "q-1619",
+      "q-1620",
+      "q-1621",
+      "q-1622",
+      "q-1623",
+      "q-1624",
+      "q-1625",
+      "q-1626",
+      "q-1627",
+      "q-1628"
+    ],
+    "imagesPublished": 40,
+    "sha256": "5ec1bbafdb07365a4b5d66596b4924fec525dee5759841978f2146e921acbf6c"
+  },
+  "pages": 9,
+  "originalQuestions": 10,
+  "sequentialIntegrationEvents": [
+    1598,
+    1607
+  ],
+  "manifest": {
+    "path": "docs/imports/new-gpt-20261221-105/four-panels/handoff/production.json",
+    "sha256": "750d06bd0d6a6be414e4514990e0e430721cb55a5011b19482d7d5735f8e379d"
+  },
+  "confirmations": {
+    "states": {
+      "correction-q-1627-48ac07114893": {
+        "questionId": "q-1627",
+        "resolvedAt": "2026-12-21T14:05:38.067251+00:00",
+        "snapshotSha256": "0e8ca125ba5144ae2fba697a9beab9985fd3ee6b29bfb4367de2b01c9b69caff"
+      },
+      "correction-q-1628-bcc62d9c7c96": {
+        "questionId": "q-1628",
+        "resolvedAt": "2026-12-21T14:05:40.044893+00:00",
+        "snapshotSha256": "a2d893033b93bf07032f846822a1eb7e3f89ed1ec4903c79714fa5a479115497"
+      },
+      "correction-q-1620-201e1141cdda": {
+        "questionId": "q-1620",
+        "resolvedAt": "2026-12-21T14:30:29.966744+00:00",
+        "snapshotSha256": "3a191b90f11df249ac3617235f07c2e1eecf36c09ccdb0aefb1ddd97908150e2"
+      },
+      "correction-q-1621-d49934c995b2": {
+        "questionId": "q-1621",
+        "resolvedAt": "2026-12-21T14:30:32.159728+00:00",
+        "snapshotSha256": "3c0f3f085043ee5b00ad2f0178f38fc8029ddbdec84571f4bb3ccacd0a41b4be"
+      }
+    },
+    "fileSha256": "369e37043c31b5a8b0b4fa07407fd90406d3457397bad2be16dd61a3aa81509b",
+    "preserved": true
+  },
+  "originalEvidence": {
+    "selectedAttachments": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      9,
+      10,
+      12,
+      14,
+      16
+    ],
+    "archivedAttachments": 15,
+    "sourceAttachmentCount": 16,
+    "unusedMissingAttachments": [
+      1
+    ],
+    "originalsAndAnswerKeyVisuallyChecked": true,
+    "publishedEvidenceHashes": {
+      "assets/originals/gpt105-q-1619-original.jpg": "d37971ab572e0c05fc08781497445f5ca177cdadeaf440bf3e4a88def43e013f",
+      "assets/originals/gpt105-q-1620-original.jpg": "8a45fb63c270f52c81b778c0302ced62606d2ccd9538d4e92660275cd077f280",
+      "assets/originals/gpt105-q-1621-original.jpg": "47e631d6082179f47c560e849d23c6a76feee4c2a68997071d60de42f0573c77",
+      "assets/originals/gpt105-q-1622-original.jpg": "1437ee0124da7dd817ec5484aa7564c81b0dfe07bae12918f5e71ccbc9ad7a89",
+      "assets/originals/gpt105-q-1623-original.jpg": "04a7f9cc1d73ea8a5e0d5a89ac9e95182d7e3b1e0b817b4e1474154309062e92",
+      "assets/originals/gpt105-q-1623-apparatus.jpg": "5ea3fd1001ef2174ffb3aecc8d3c5caa41dcfa396cddb1ca7520fc4e91c94cc3",
+      "assets/originals/gpt105-q-1624-original.jpg": "bfa393f45a354327b20557c0c48aebb01f783dc15d892c380627cda97c4a9827",
+      "assets/originals/gpt105-q-1625-original.jpg": "b9af53b35bc8f7bfd02535992eff56b531197fa679c45ae41ed8471c13a39db7",
+      "assets/originals/gpt105-q-1626-original.jpg": "d9d77ac213f48dabdc896c9845319f2f5d1e95c61ae33464ca30aca76e7cadd4",
+      "assets/originals/gpt105-q-1627-material.jpg": "f5688564fe83bebba57668189efaf83ef50278134810fcd80c9afa54ae55b7c1",
+      "assets/originals/gpt105-q-1627-original.jpg": "df2412a0e08ddd9e558338ac5c8f1d344c5ec6292b42f05e9cc1b64506b64755",
+      "assets/originals/gpt105-q-1627-answer-key.jpg": "111ff2c3fe53093d32694cfc2059472258ae756ddde56dd492433c65b262eed6",
+      "assets/originals/gpt105-q-1627-figure.jpg": "e59093775d6682c71a9eec987fc85023e9349e40a22796060d97fac92d0a9827",
+      "assets/originals/gpt105-q-1628-original.jpg": "cfb3fcd4074a2193585179223bc009888894cb5d5f9d5f88fbdc5da6b89d705b",
+      "assets/originals/gpt105-q-1628-answer-key.jpg": "5add00575ef030d4a6f44d8e41eee52e3c0880c0e0d1952c41b6243b6b183c2c",
+      "assets/originals/gpt105-q-1628-choices.jpg": "c40740f5e9ba356f16dcd5ffe9fc1f5ce6c2bb03029acb02473465b8a56dc1b8"
+    }
+  },
+  "alias": {
+    "id": "q-1628",
+    "parent": "q-1627",
+    "originalOrder": [
+      "q-1627",
+      "q-1628"
+    ],
+    "oldHash": "http://127.0.0.1:8912/site/index.html#question/q-1628",
+    "oldStandalone": "http://127.0.0.1:8912/site/q-1628.html",
+    "parentStandalone": "http://127.0.0.1:8912/site/q-1627.html",
+    "visibleChildHeadingBefore": "理化第48題｜淡化鹽水後浮力先不變再下降",
+    "visibleChildHeadingAfter": "理化第48題｜加入清水後的浮力變化",
+    "originalConditionsOptionsAndAnswerPreserved": true,
+    "correctOption": "D",
+    "imagesPerOriginal": {
+      "q-1627": 4,
+      "q-1628": 4
+    }
+  },
+  "checks": {
+    "browser": {
+      "isolated": 60,
+      "formalBeforeSourceClosure": 60,
+      "finalRevision": 6,
+      "viewportWidths": [
+        1440,
+        1120,
+        390
+      ],
+      "modes": [
+        "app",
+        "standalone"
+      ],
+      "humanVisualReview": true,
+      "screenshotCaptureAdjustedForFixedPageControls": true,
+      "priorFullSourceRevision": "2026-10-27.8571fbfa1a0d",
+      "priorFullSourceCheckCount": 60,
+      "finalRevisionQuestionIds": [
+        "q-1624"
+      ]
+    },
+    "testSuites": [
+      {
+        "command": "npm test --prefix site",
+        "passed": 124
+      },
+      {
+        "command": "python -m unittest monitor.test_new_source_execution monitor.test_comic_pipeline monitor.test_server",
+        "passed": 59
+      },
+      {
+        "command": "python -m unittest discover -s site/scripts -p 'test_*group*.py'",
+        "passed": 16
+      },
+      {
+        "command": "python -m unittest discover -s site/scripts -p 'test_attach_comic.py'",
+        "passed": 5
+      }
+    ],
+    "gitDiffCheck": "passed",
+    "unrelatedQuestionRowsAndSourceRowsUnchanged": true,
+    "globalQueueStillPaused": true
+  },
+  "originals": [
+    {
+      "id": "q-1619",
+      "correctOption": "A",
+      "integrationSequence": 1598,
+      "integrationEventId": "integration-job-08705bdbc30e4488bbf9228f7646dab9",
+      "pipelineValidation": "docs/comics/q-1619-validation.json",
+      "finalRevisionValidation": ".cache/gpt105-four-panels/integrator-final/q-1619-validation.json",
+      "screenshots": {
+        "app-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1619-app-1440.png",
+          "sha256": "71e996eeaa9a3474fcc0983df3e3dcafc3a30325af7fffdd008d2c74321f33d6"
+        },
+        "standalone-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1619-standalone-1440.png",
+          "sha256": "e761a6ef860601cb54418aef8c6213e7c0e23abf316e2e61ce42c6b9943e115e"
+        },
+        "app-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1619-app-1120.png",
+          "sha256": "3d333f029370dc0502a6f15a701aae03c32d385b854ee58fc67336f3312cd395"
+        },
+        "standalone-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1619-standalone-1120.png",
+          "sha256": "c5ceaed27f73eafd50eaf5bda8fdc6f8cb61844e83521566e5eb35c8fd127ff3"
+        },
+        "app-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1619-app-390.png",
+          "sha256": "38fa823b1f9646ff0f02b9328e6f02e0b91cf349394b366db96c4085c90329b4"
+        },
+        "standalone-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1619-standalone-390.png",
+          "sha256": "91d31f3a847acba159ecc111993c9fd299b0c4af44e10cf1b49d77e1763c6bfd"
+        }
+      },
+      "imagePaths": [
+        "assets/comics/q-1619-art-ab79c9b247.webp",
+        "assets/comics/q-1619-panel-2-art-70811c1861.webp",
+        "assets/comics/q-1619-panel-3-art-a08d4862ab.webp",
+        "assets/comics/q-1619-panel-4-art-fb9292fb3f.webp"
+      ]
+    },
+    {
+      "id": "q-1620",
+      "correctOption": "D",
+      "integrationSequence": 1599,
+      "integrationEventId": "integration-job-400d18d1278d4bdb9f3b10eac7446ea5",
+      "pipelineValidation": "docs/comics/q-1620-validation.json",
+      "finalRevisionValidation": ".cache/gpt105-four-panels/integrator-final/q-1620-validation.json",
+      "screenshots": {
+        "app-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1620-app-1440.png",
+          "sha256": "a5bde6bd24838307a90705cec66cc2b8172fc294cafd6eead17ec6f1be5fd4a2"
+        },
+        "standalone-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1620-standalone-1440.png",
+          "sha256": "798e131a60aa2b09131876cb7e00e0c4c59b05f02ab4dd32d935847587807d23"
+        },
+        "app-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1620-app-1120.png",
+          "sha256": "315b71cdb119ccd771aa717d108581f50265f3721e252282bfff194b4eeb95f5"
+        },
+        "standalone-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1620-standalone-1120.png",
+          "sha256": "2c194350b37266c7d06bbb2b60ffcb03b1abc14e02de71a2f9797d3d78c47367"
+        },
+        "app-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1620-app-390.png",
+          "sha256": "f173e89e2d1dd3b02bdfbdcee9aa3da129ffd35c3384da4f458d05693a365c6a"
+        },
+        "standalone-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1620-standalone-390.png",
+          "sha256": "3e93f3a3a19db0405f8fda55db240fbfc2f4869926f0ac246bc33a21b12c1683"
+        }
+      },
+      "imagePaths": [
+        "assets/comics/q-1620-art-9b44eb2ea5.webp",
+        "assets/comics/q-1620-panel-2-art-2f3848f4ee.webp",
+        "assets/comics/q-1620-panel-3-art-71db6c8517.webp",
+        "assets/comics/q-1620-panel-4-art-6db9085c68.webp"
+      ]
+    },
+    {
+      "id": "q-1621",
+      "correctOption": "C",
+      "integrationSequence": 1600,
+      "integrationEventId": "integration-job-b263d1b7562e4b1ebd45b26db38e506e",
+      "pipelineValidation": "docs/comics/q-1621-validation.json",
+      "finalRevisionValidation": ".cache/gpt105-four-panels/integrator-final/q-1621-validation.json",
+      "screenshots": {
+        "app-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1621-app-1440.png",
+          "sha256": "2c5f2a751dc33edca0bc513ebb004cd45cef375a402a1f4edd20e5f19609c088"
+        },
+        "standalone-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1621-standalone-1440.png",
+          "sha256": "1e3d62781e72e531dc60d95db85a759103c077f6b7c771bc2484d251ac62f600"
+        },
+        "app-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1621-app-1120.png",
+          "sha256": "de0b5369e9ab74e210af660582ff22b9eb34ccf71cf214d2d80605662fa7ef54"
+        },
+        "standalone-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1621-standalone-1120.png",
+          "sha256": "dc6c2ae3bfbb49bdffdffab52b38ef1724f3ef3b4ae4ea20f5bea7da69e3d625"
+        },
+        "app-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1621-app-390.png",
+          "sha256": "8393399cf4e8a5bc993a298cda3adaac91ae1cc4c3b2d666627a5245c856cdfa"
+        },
+        "standalone-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1621-standalone-390.png",
+          "sha256": "646e23fec43bcccc9cd9dee36e10bf8e3c049f49d6dedaf916becf65d295f340"
+        }
+      },
+      "imagePaths": [
+        "assets/comics/q-1621-art-4f288e497b.webp",
+        "assets/comics/q-1621-panel-2-art-3b9842f56f.webp",
+        "assets/comics/q-1621-panel-3-art-04b486313c.webp",
+        "assets/comics/q-1621-panel-4-art-c067d5df3d.webp"
+      ]
+    },
+    {
+      "id": "q-1622",
+      "correctOption": "C",
+      "integrationSequence": 1601,
+      "integrationEventId": "integration-job-bda0751d6b2849b5a2479c5ed2d6fe2c",
+      "pipelineValidation": "docs/comics/q-1622-validation.json",
+      "finalRevisionValidation": ".cache/gpt105-four-panels/integrator-final/q-1622-validation.json",
+      "screenshots": {
+        "app-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1622-app-1440.png",
+          "sha256": "218084af41b719122042e41320524339d0c6b957202cff6dcb0c533e36f16f0b"
+        },
+        "standalone-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1622-standalone-1440.png",
+          "sha256": "f23aee5301abb28749f016672ae0abb1ee23e726aef2d9b52f16f6ff0090e943"
+        },
+        "app-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1622-app-1120.png",
+          "sha256": "50868689f17f47fc6f5a95677b6c3ea8bdde40b6248fe8104491810cc0b501e4"
+        },
+        "standalone-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1622-standalone-1120.png",
+          "sha256": "f3ddd94152ce0091ea4a0368d80a783272535eed8bc6120ca24e2ef5bfe52a97"
+        },
+        "app-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1622-app-390.png",
+          "sha256": "4e73c6702d7743a65a430dbaab2fa28a2577e29a0010e3ad94ee47b1bc341d16"
+        },
+        "standalone-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1622-standalone-390.png",
+          "sha256": "30b3d7a2277389a1ad36c5c055adf0c2fe1b8483b4c0bec8d5079bac246ef597"
+        }
+      },
+      "imagePaths": [
+        "assets/comics/q-1622-art-5c3a274b3d.webp",
+        "assets/comics/q-1622-panel-2-art-86baf4d56e.webp",
+        "assets/comics/q-1622-panel-3-art-869d7532ab.webp",
+        "assets/comics/q-1622-panel-4-art-d8e6947659.webp"
+      ]
+    },
+    {
+      "id": "q-1623",
+      "correctOption": "C",
+      "integrationSequence": 1602,
+      "integrationEventId": "integration-job-1a84104fd20441bab83dfba0ead04345",
+      "pipelineValidation": "docs/comics/q-1623-validation.json",
+      "finalRevisionValidation": ".cache/gpt105-four-panels/integrator-final/q-1623-validation.json",
+      "screenshots": {
+        "app-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1623-app-1440.png",
+          "sha256": "d533eb869efd57765367a8fbc11d56aada09cc6ebf4d3b8630478ca1c4b1dd5e"
+        },
+        "standalone-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1623-standalone-1440.png",
+          "sha256": "237680b5a8d61bbdbc86cdc7b337bae6846f3eefb8670939d91ae78a837fb5e2"
+        },
+        "app-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1623-app-1120.png",
+          "sha256": "e9de91b2bd1de28746a710811cf1f25110b74d48c043d957a9e816981f13bfae"
+        },
+        "standalone-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1623-standalone-1120.png",
+          "sha256": "f0bb8f6c7ee4afc698cdbe23c68da44108c24ff8e769885f0f1bd670dd4c30f4"
+        },
+        "app-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1623-app-390.png",
+          "sha256": "55c42a32fe05e9bd4dd331a1df4d7e7fb42f2362c5042082532ab3b79ac8e840"
+        },
+        "standalone-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1623-standalone-390.png",
+          "sha256": "fbb4f656745e314d94647f879184d846a3c957df3b0c94739dea741713df60ea"
+        }
+      },
+      "imagePaths": [
+        "assets/comics/q-1623-art-f35d27e06e.svg",
+        "assets/comics/q-1623-panel-2-art-516525d5ac.svg",
+        "assets/comics/q-1623-panel-3-art-8ef5209c3c.svg",
+        "assets/comics/q-1623-panel-4-art-3afbd3bc17.svg"
+      ]
+    },
+    {
+      "id": "q-1624",
+      "correctOption": "B",
+      "integrationSequence": 1603,
+      "integrationEventId": "integration-job-8743d5c5aa3745a7be595dce016d071c",
+      "pipelineValidation": "docs/comics/q-1624-validation.json",
+      "finalRevisionValidation": ".cache/gpt105-four-panels/q-1624-svg-repair.8gXEGqW9/final-qa/q-1624-validation.json",
+      "screenshots": {
+        "app-1440": {
+          "path": ".cache/gpt105-four-panels/q-1624-svg-repair.8gXEGqW9/final-qa/q-1624-app-1440.png",
+          "sha256": "983451ec5f27b1413702999d16f1de83d9a768c5d9bbfe2951322fc0e131ac99"
+        },
+        "standalone-1440": {
+          "path": ".cache/gpt105-four-panels/q-1624-svg-repair.8gXEGqW9/final-qa/q-1624-standalone-1440.png",
+          "sha256": "7b37b0fbb040f0741b7f20cf7210d348419d4c4bba64199b033812cc2102b632"
+        },
+        "app-1120": {
+          "path": ".cache/gpt105-four-panels/q-1624-svg-repair.8gXEGqW9/final-qa/q-1624-app-1120.png",
+          "sha256": "a48308c0d59acd0c83d48ff86f64bfa36fb0629b1a6124ccac2e12663b6c32ba"
+        },
+        "standalone-1120": {
+          "path": ".cache/gpt105-four-panels/q-1624-svg-repair.8gXEGqW9/final-qa/q-1624-standalone-1120.png",
+          "sha256": "37cc71dce1ca8313375f0ca8f4538b5b61993016dd321d08182e2faa8678ca7b"
+        },
+        "app-390": {
+          "path": ".cache/gpt105-four-panels/q-1624-svg-repair.8gXEGqW9/final-qa/q-1624-app-390.png",
+          "sha256": "e9d9ea32458209d61081a12927023e4492aebdbb76a926bf80c6f7c323ebc98f"
+        },
+        "standalone-390": {
+          "path": ".cache/gpt105-four-panels/q-1624-svg-repair.8gXEGqW9/final-qa/q-1624-standalone-390.png",
+          "sha256": "fa7649ee3c12ef8f0d36310dccef70e31bb1aeb1616d537cdcadfb5350abbbd5"
+        }
+      },
+      "imagePaths": [
+        "assets/comics/q-1624-art-d58cae341b.svg",
+        "assets/comics/q-1624-panel-2-art-1e71786548.svg",
+        "assets/comics/q-1624-panel-3-art-81ce67831e.svg",
+        "assets/comics/q-1624-panel-4-art-76f49a9e57.svg"
+      ],
+      "assetRevision": {
+        "datasetRevision": "2026-10-27.436364f8f6fe",
+        "publishedSHA256": {
+          "assets/comics/q-1624-art-d58cae341b.svg": "d58cae341bb3988cc7ebd7f4132e429441d4d3fc58678571969f2749e715885e",
+          "assets/comics/q-1624-panel-2-art-1e71786548.svg": "1e71786548de34f9d352b1c1efad689f1895b1d0bbed27c33ebacd49af6a0c69",
+          "assets/comics/q-1624-panel-3-art-81ce67831e.svg": "81ce67831e08d456a7658b580eb5fe5135c3bed55afe02b482c9341c0f3359e9",
+          "assets/comics/q-1624-panel-4-art-76f49a9e57.svg": "76f49a9e571d2410594a760e0f48cf1b32e5efa2bd269a75107c4131d34aa855"
+        }
+      }
+    },
+    {
+      "id": "q-1625",
+      "correctOption": "B",
+      "integrationSequence": 1604,
+      "integrationEventId": "integration-job-bcf0890d59fd46188e99b81d2bb1463a",
+      "pipelineValidation": "docs/comics/q-1625-validation.json",
+      "finalRevisionValidation": ".cache/gpt105-four-panels/integrator-final/q-1625-validation.json",
+      "screenshots": {
+        "app-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1625-app-1440.png",
+          "sha256": "13dfccbde5fa41444d66ee34bef2fd0f7507da960df7cf38ff424121a32fb84d"
+        },
+        "standalone-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1625-standalone-1440.png",
+          "sha256": "7e077a96b2bfd52976d0cb1e9894f3e0d44da8c7858653a28d6c504e65d53dab"
+        },
+        "app-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1625-app-1120.png",
+          "sha256": "0b902582166f4ebcbf73a2e09b307bbc16c2189d3d0c8b9a9cf360105d854070"
+        },
+        "standalone-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1625-standalone-1120.png",
+          "sha256": "0d29512230a628a5313326dc412d52862e9935ee8b99876b64da5f5ce50c0f29"
+        },
+        "app-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1625-app-390.png",
+          "sha256": "eb6e0647569f58fc89053b974c62f034667974b31e513e7ed2d71910fc02f982"
+        },
+        "standalone-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1625-standalone-390.png",
+          "sha256": "f3ca77e54e2728064a1f6f539dbab3b9793a0648b3ec5ed39a38540e5a5c49ef"
+        }
+      },
+      "imagePaths": [
+        "assets/comics/q-1625-art-a9025ea50a.svg",
+        "assets/comics/q-1625-panel-2-art-b74d16d686.svg",
+        "assets/comics/q-1625-panel-3-art-e1f2ba2011.svg",
+        "assets/comics/q-1625-panel-4-art-b7de65c34c.svg"
+      ]
+    },
+    {
+      "id": "q-1626",
+      "correctOption": "A",
+      "integrationSequence": 1605,
+      "integrationEventId": "integration-job-0f74cda3c578472b8e509f0eb22d3c6f",
+      "pipelineValidation": "docs/comics/q-1626-validation.json",
+      "finalRevisionValidation": ".cache/gpt105-four-panels/integrator-final/q-1626-validation.json",
+      "screenshots": {
+        "app-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1626-app-1440.png",
+          "sha256": "d2c1fd2b48a6e645217d5d45dc9dfca5c491b0dd0ba61fd8e741e9090672b315"
+        },
+        "standalone-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1626-standalone-1440.png",
+          "sha256": "bd865942857c3588d0da42f36ac29953a809f42b8f3343e6963ce65b8a41e009"
+        },
+        "app-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1626-app-1120.png",
+          "sha256": "4108caa9a41ff80b76d145c22b0f264d0bc2a158c7061222e9e417b09cfd3804"
+        },
+        "standalone-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1626-standalone-1120.png",
+          "sha256": "7f153716800a2c94007ed69f44b2f6ac8be63dca7c26052c3776d68fe90cd14e"
+        },
+        "app-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1626-app-390.png",
+          "sha256": "1cf437cd95ccaea3ba36968b655319e49e5f34bd2bc7603154e221d2e1567bf1"
+        },
+        "standalone-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1626-standalone-390.png",
+          "sha256": "fa71d65dd3d8085f61df299df9d8d26723e23ebeb7d3f0e7b876fa778701e3e1"
+        }
+      },
+      "imagePaths": [
+        "assets/comics/q-1626-art-7230bb13ce.svg",
+        "assets/comics/q-1626-panel-2-art-898d4c071c.svg",
+        "assets/comics/q-1626-panel-3-art-62f6e5eef2.svg",
+        "assets/comics/q-1626-panel-4-art-bfb6a836d8.svg"
+      ]
+    },
+    {
+      "id": "q-1627",
+      "correctOption": "C",
+      "integrationSequence": 1606,
+      "integrationEventId": "integration-job-3dbb1574c99d4251831a361ea5706fa1",
+      "pipelineValidation": "docs/comics/q-1627-validation.json",
+      "finalRevisionValidation": ".cache/gpt105-four-panels/integrator-final/q-1627-validation.json",
+      "screenshots": {
+        "app-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1627-app-1440.png",
+          "sha256": "765f6f359ce9bff0f7fc7f5e082a1583571168a4931d722fac52e3e3799c8ef7"
+        },
+        "standalone-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1627-standalone-1440.png",
+          "sha256": "6f36c904ada90711ecf18065b94f809ffc3c5019b15638271927ad86296af124"
+        },
+        "app-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1627-app-1120.png",
+          "sha256": "63821fd209dd8be416e5148d29af36e61c40ba61851fc98d4309e813cb4eb9f8"
+        },
+        "standalone-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1627-standalone-1120.png",
+          "sha256": "c2245e33fb0b2e3d364832a73eeccf057f061d5fd011fc7a5cef9078adbd237a"
+        },
+        "app-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1627-app-390.png",
+          "sha256": "d35c4b7bb0552f3706dcb57b9894eb3efc24286747d58a3fea8a57d9ce34196f"
+        },
+        "standalone-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1627-standalone-390.png",
+          "sha256": "9908697126ac244150441cc8a54cc8b9178f3807e8af61436636353f223f8f80"
+        }
+      },
+      "imagePaths": [
+        "assets/comics/q-1627-art-54927f1bbd.svg",
+        "assets/comics/q-1627-panel-2-art-9343272831.svg",
+        "assets/comics/q-1627-panel-3-art-3f7b811ad6.svg",
+        "assets/comics/q-1627-panel-4-art-64766ced95.svg"
+      ]
+    },
+    {
+      "id": "q-1628",
+      "correctOption": "D",
+      "integrationSequence": 1607,
+      "integrationEventId": "integration-job-ce89db3c71ac4de7963d50bb49c0ef10",
+      "pipelineValidation": "docs/comics/q-1628-validation.json",
+      "finalRevisionValidation": ".cache/gpt105-four-panels/integrator-final/q-1628-validation.json",
+      "screenshots": {
+        "app-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1628-app-1440.png",
+          "sha256": "a1a9d8538d649f7bc13a2104fdf2038a8e40edafc312a1c839d72d3316afc580"
+        },
+        "standalone-1440": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1628-standalone-1440.png",
+          "sha256": "d5c550ebf669290c3333b519594999bad68dfc3c066b31db7a3e53ca53d00a81"
+        },
+        "app-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1628-app-1120.png",
+          "sha256": "64708c9f75a6dbf5b9ca9e6b668b1cc27b85c206e8a76623c58a33be3fb72aef"
+        },
+        "standalone-1120": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1628-standalone-1120.png",
+          "sha256": "c8ee2d740ba9ab8987c93d4d1df17e5679ac86d390d10e411ce330bad705dc04"
+        },
+        "app-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1628-app-390.png",
+          "sha256": "ef3814fa06c8f08c84a8591b33d2efde397de7ba6da5d78561120c46751e652d"
+        },
+        "standalone-390": {
+          "path": ".cache/gpt105-four-panels/integrator-final/q-1628-standalone-390.png",
+          "sha256": "43ab0522afa379508e69c916a15a483ea27f37777d2dd045697f78f751cf6234"
+        }
+      },
+      "imagePaths": [
+        "assets/comics/q-1628-art-89d679a8d2.svg",
+        "assets/comics/q-1628-panel-2-art-40ac9b55b9.svg",
+        "assets/comics/q-1628-panel-3-art-68ba9987ec.svg",
+        "assets/comics/q-1628-panel-4-art-95cee60ec6.svg"
+      ]
+    }
+  ],
+  "userHandlesGitAndGoal": true,
+  "assetRevisions": [
+    {
+      "id": "q-1624",
+      "reason": "第 1、3 格各移除一個行尾空格。六張新版截圖的 SHA-256 與修訂前逐張相同。",
+      "revisedAt": "2026-12-22T04:23:24.921Z",
+      "originalIntegratedAt": "2026-12-22T04:12:11.228445+00:00",
+      "integrationEventId": "integration-job-8743d5c5aa3745a7be595dce016d071c",
+      "integrationSequence": 1603,
+      "priorReceiptDatasetRevision": "2026-10-27.8571fbfa1a0d",
+      "datasetRevisionBefore": "2026-10-27.cdaef96a5790",
+      "datasetRevisionAfter": "2026-10-27.436364f8f6fe",
+      "scopedComparison": ".cache/gpt105-four-panels/q-1624-svg-repair.8gXEGqW9/live-comparison.json",
+      "source105State": "complete",
+      "source105IllustrationCount": 40,
+      "preservedParallelSource": "src-more-106",
+      "preservedParallelOriginalIds": [
+        "q-1629",
+        "q-1630",
+        "q-1631",
+        "q-1632",
+        "q-1633",
+        "q-1634",
+        "q-1635",
+        "q-1636",
+        "q-1637",
+        "q-1638",
+        "q-1639"
+      ],
+      "globalActivityPreserved": {
+        "title": "GPT 第 106 來源已完成 11 題及四圖驗版",
+        "goalStatus": "active",
+        "sha256": "9590f2f35a0c63475ede160304eb2677ba2c22f58c3d601d19cebf548a88dc00"
+      },
+      "confirmationsFileSha256": "35336fa657c65ac01650ecf4c864abcf29912f7113c60e9577932def20dc52e2",
+      "manifest": {
+        "path": "docs/imports/new-gpt-20261221-105/four-panels/handoff/physical-science.json",
+        "sha256": "918aeeaca2d28f9d155ada7dbf0f4b0ab95fbf8659dce27c635ae3ad6229684e",
+        "specPath": "docs/imports/new-gpt-20261221-105/four-panels/handoff/q-1624.json",
+        "specSha256": "d12cfc0fa5860b70724ff7031ddbfdf12da77769ee202d5e4a0e3f4e10d7b2f9"
+      },
+      "assets": [
+        {
+          "panel": 1,
+          "before": "assets/comics/q-1624-art-ed35181e38.svg",
+          "after": "assets/comics/q-1624-art-d58cae341b.svg",
+          "beforeSha256": "ed35181e38d1eef98ebeb474172ec1fa1e9551c380c01c73fb121bda89fb4fb7",
+          "afterSha256": "d58cae341bb3988cc7ebd7f4132e429441d4d3fc58678571969f2749e715885e",
+          "handoffPath": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1624-panel-1.svg",
+          "archive": ".cache/gpt105-four-panels/q-1624-svg-repair.8gXEGqW9/archived-official/ed35181e38d1eef9/assets/comics/q-1624-art-ed35181e38.svg"
+        },
+        {
+          "panel": 3,
+          "before": "assets/comics/q-1624-panel-3-art-0b79dfc476.svg",
+          "after": "assets/comics/q-1624-panel-3-art-81ce67831e.svg",
+          "beforeSha256": "0b79dfc4765eb2c4bb3468ec9c71cee4ab7846974984e2358333d7ff6956c5dc",
+          "afterSha256": "81ce67831e08d456a7658b580eb5fe5135c3bed55afe02b482c9341c0f3359e9",
+          "handoffPath": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1624-panel-3.svg",
+          "archive": ".cache/gpt105-four-panels/q-1624-svg-repair.8gXEGqW9/archived-official/0b79dfc4765eb2c4/assets/comics/q-1624-panel-3-art-0b79dfc476.svg"
+        }
+      ],
+      "screenshotHashesUnchanged": 6,
+      "latestSiteTestsPassed": 124
+    }
+  ]
+}

@@ -2,7 +2,7 @@
   "id": "q-1628",
   "sourceId": "src-more-105",
   "subject": "Physics-Chemistry",
-  "title": "理化第48題｜淡化鹽水後浮力先不變再下降",
+  "title": "理化第48題｜加入清水後的浮力變化",
   "originalQuestionNumber": "48",
   "chapter": "綜合",
   "volume": "綜合",
@@ -45,5 +45,45 @@
     }
   ],
   "explanationFigures": [],
-  "correctOption": "D"
+  "correctOption": "D",
+  "teachingComic": {
+    "title": "理化第48題｜淡化鹽水後浮力先不變再下降",
+    "art": "assets/comics/q-1628-art-89d679a8d2.svg",
+    "panels": [
+      {
+        "heading": "淡化初期仍漂浮",
+        "text": "在題目近似均勻的模型裡，加入清水後鹽水密度下降。起初蛋仍浮在水面，但有更多部分浸入水中。",
+        "alt": "加水前與淡化後的兩個杯子內，雞蛋尚露出水面。第二個蛋有更多體積浸入水中。",
+        "image": "assets/comics/q-1628-art-89d679a8d2.svg"
+      },
+      {
+        "heading": "浸沒前增加排液量",
+        "text": "只要雞蛋仍漂浮，浮力就近似等於蛋重。液體密度降低時，較大的排液體積可補償其影響。",
+        "alt": "排液體積除以蛋體積的圖，先上升，達到 1 後無法再增。橫軸是時間。",
+        "image": "assets/comics/q-1628-panel-2-art-40ac9b55b9.svg"
+      },
+      {
+        "heading": "完全浸沒後浮力下降",
+        "text": "完全浸沒時，V排 已等於整顆蛋的體積。若附近液體密度繼續下降，浮力會變小。浮力低於蛋重，蛋開始往下移。",
+        "alt": "全浸沒的蛋不接觸底部，向下的重力箭頭比向上的浮力箭頭長。",
+        "image": "assets/comics/q-1628-panel-3-art-68ba9987ec.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(D) 浮力起初不變，之後逐漸下降，仍大於零。",
+      "points": [
+        "先近似維持蛋重，完全浸沒後再逐漸下降，且仍大於零。實作可能有鹽水分層，這個圖只呈現題目的理想趨勢。"
+      ],
+      "image": "assets/comics/q-1628-panel-4-art-95cee60ec6.svg",
+      "alt": "浮力 B 對時間 t。第一段位於蛋重 W 的水平線，之後開始下降，仍留在零上方。"
+    },
+    "protectedWords": [
+      "V排",
+      "V蛋",
+      "表面張力",
+      "完全浸沒",
+      "鹽水分層",
+      "理想趨勢"
+    ]
+  }
 }

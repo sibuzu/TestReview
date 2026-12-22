@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img">
+<title>活性次序先畫出來</title>
+<defs>
+ <marker id="arrow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0l5 2.5L0 5z" fill="#206c70"/></marker>
+ <marker id="air" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0l5 2.5L0 5z" fill="#295ca5"/></marker>
+</defs>
+<style>text{font-family:"Microsoft JhengHei",system-ui,sans-serif;font-weight:650;fill:#244656;text-anchor:middle}.label{font-size:13px}.small{font-size:12px}.heading{font-size:15px}.big{font-size:21px}</style>
+<rect x="1" y="1" width="238" height="238" rx="16" fill="#fbfdfc" stroke="#dae6df" stroke-width="2"/>
+
+ <text x="120" y="32" class="heading">金屬活性由大到小</text>
+ <path d="M37 178V73m0 105h176" stroke="#638887" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+ <rect x="49" y="75" width="30" height="103" rx="5" fill="#6ca9a3"/>
+ <rect x="89" y="99" width="30" height="79" rx="5" fill="#98c1c0"/>
+ <rect x="129" y="125" width="30" height="53" rx="5" fill="#b4c8c7"/>
+ <rect x="169" y="148" width="30" height="30" rx="5" fill="#dbddd2"/>
+ <text x="64" y="201" class="big">Y</text><text x="104" y="201" class="big">X</text><text x="144" y="201" class="big">Z</text><text x="184" y="201" class="big">W</text>
+ <text x="120" y="226" class="small">高度只表示排序</text>
+
+</svg>

@@ -1,0 +1,336 @@
+{
+  "sourceId": "src-more-105",
+  "status": "ready_for_integration",
+  "taskId": "t_4f5a9df4017d48b8afd4",
+  "producerAgent": "comic_lane_3",
+  "questionIds": [
+    "q-1621",
+    "q-1622"
+  ],
+  "originalQuestionCount": 2,
+  "expectedImageCount": 8,
+  "mode": "built-in ImageGen with reviewed prior drafts",
+  "specs": {
+    "q-1621": {
+      "spec": "docs/imports/new-gpt-20261221-105/four-panels/handoff/q-1621.json",
+      "specSha256": "e02cf8569d13b41e1cb6b689026441219db3b32a10f605239efcfdd29ed9754a",
+      "images": [
+        {
+          "path": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1621-panel-1.webp",
+          "sha256": "4f288e497bb27eb0eebe3dfe6667cc1a24d3de1db66255c9ea87d63061aa2abc",
+          "bytes": 244356
+        },
+        {
+          "path": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1621-panel-2.webp",
+          "sha256": "3b9842f56f496da249c653b318f641e64ddbe159ffc19ffa89d55a2f5b36277d",
+          "bytes": 144012
+        },
+        {
+          "path": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1621-panel-3.webp",
+          "sha256": "04b486313ca5b5bcd15bd5674eacf8fb4fd9a2056aea827086a33948ee1680d7",
+          "bytes": 219800
+        },
+        {
+          "path": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1621-panel-4.webp",
+          "sha256": "c067d5df3d5c1e452ad731e7b0fa1c75e9f51c17515bf851684f190e889f5e68",
+          "bytes": 216392
+        }
+      ],
+      "originals": [
+        {
+          "path": "docs/imports/new-gpt-20261221-105/lane-a/gpt105-q-1621-original.jpg",
+          "sha256": "47e631d6082179f47c560e849d23c6a76feee4c2a68997071d60de42f0573c77"
+        }
+      ]
+    },
+    "q-1622": {
+      "spec": "docs/imports/new-gpt-20261221-105/four-panels/handoff/q-1622.json",
+      "specSha256": "06c2726b3b7b508e7197651200178ee9eb3e1b94a197d7988eb15378286c8560",
+      "images": [
+        {
+          "path": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1622-panel-1.webp",
+          "sha256": "5c3a274b3d355af74919730dd00f9f9961e7fc3dbc03888f88da26d0d7f3903c",
+          "bytes": 255280
+        },
+        {
+          "path": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1622-panel-2.webp",
+          "sha256": "86baf4d56e2c3d6363778db091add831777ae3ebd9477b6f38b39134fc2f207e",
+          "bytes": 200324
+        },
+        {
+          "path": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1622-panel-3.webp",
+          "sha256": "869d7532ab008a309a867a3a723a5cac651b728c291d53d53752173f06a54fd4",
+          "bytes": 167388
+        },
+        {
+          "path": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1622-panel-4.webp",
+          "sha256": "d8e6947659321d57e0a579cde78ae3ab99940517a225825ab575b12ae3dcb57c",
+          "bytes": 80202
+        }
+      ],
+      "originals": [
+        {
+          "path": "docs/imports/new-gpt-20261221-105/lane-a/gpt105-q-1622-original.jpg",
+          "sha256": "1437ee0124da7dd817ec5484aa7564c81b0dfe07bae12918f5e71ccbc9ad7a89"
+        }
+      ]
+    }
+  },
+  "isolatedEvidence": {
+    "checkedAt": "2026-12-22T04:05:34.101Z",
+    "results": [
+      {
+        "id": "q-1621",
+        "width": 1440,
+        "cells": [
+          {
+            "x": 193,
+            "y": 64,
+            "width": 521,
+            "height": 247.09375
+          },
+          {
+            "x": 726,
+            "y": 64,
+            "width": 521,
+            "height": 247.09375
+          },
+          {
+            "x": 193,
+            "y": 323.09375,
+            "width": 521,
+            "height": 247.09375
+          },
+          {
+            "x": 726,
+            "y": 323.09375,
+            "width": 521,
+            "height": 247.09375
+          }
+        ],
+        "images": [
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "上圖看得見上眼瞼摺痕。下圖的上眼瞼中央沒有可見摺痕。",
+            "displayWidth": 180
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "親子人物各自呈現單眼皮，用來說明依題設 dd × dd 的結果。",
+            "displayWidth": 180
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "雙親有上眼瞼摺痕，孩子的上眼瞼沒有可見摺痕，示意題設下的反例。",
+            "displayWidth": 180
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "教學插畫。左圖為單眼皮（題設 dd），右圖為雙眼皮（題設 DD 或 Dd）。",
+            "displayWidth": 180
+          }
+        ],
+        "documentOverflow": false,
+        "wrapErrors": 0,
+        "textOverflow": [],
+        "copy": "教學插畫｜上圖有摺痕，下圖無摺痕\n\n依題設分辨表現型和基因型\n\n按題目的單基因模型，有一個顯性 D 就表現為\n雙眼皮。雙眼皮可為 DD 或 Dd，單眼皮為 dd。\n\n教學插畫｜乙的雙親與子代假想例\n\n先檢查甲和乙\n\n甲的父親是 dd，母親若為 Dd，就可能各傳一個\nd 給甲。乙的雙親都是 dd，所以乙必為 dd。\n\n教學插畫｜雙眼皮親代、單眼皮子代假想例\n\n檢驗丙是否一定雙眼皮\n\n若丙的父母同為 Dd，子代可能是 DD、Dd、\nDd 或 dd。兩人若各傳出 d，丙就會是 dd。\n\n④ 生物第14題｜用顯\n隱性模型判讀親代表現\n\n(C) 丙一定是雙眼皮\n\n依題設，丙可能是單眼皮，\n因此 C 的「一定」錯誤。乙雖是 dd，\n另一位親代若提供 D，孩子仍可為 Dd。\n真實眼瞼摺痕涉及多處遺傳差異。\n本題用單基因模型推理。",
+        "screenshot": ".cache/gpt105-four-panels/isolated/q-1621-isolated-1440.png",
+        "screenshotSha256": "1f2729f9fbe6cca8f2ba5afc93e31246dd0d93da15d6b504c41721d8e563eb60",
+        "visuallyInspected": true
+      },
+      {
+        "id": "q-1622",
+        "width": 1440,
+        "cells": [
+          {
+            "x": 193,
+            "y": 64,
+            "width": 521,
+            "height": 247.09375
+          },
+          {
+            "x": 726,
+            "y": 64,
+            "width": 521,
+            "height": 247.09375
+          },
+          {
+            "x": 193,
+            "y": 323.09375,
+            "width": 521,
+            "height": 247.09375
+          },
+          {
+            "x": 726,
+            "y": 323.09375,
+            "width": 521,
+            "height": 247.09375
+          }
+        ],
+        "images": [
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "兩位家長和醫療人員一起討論家族資料。",
+            "displayWidth": 180
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "放大畫面呈現 DNA 雙股螺旋，背景的家人代表親代及子代。",
+            "displayWidth": 180
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "衛教人員旁有一個細胞剖面與抽象病原圖示，示意造成疾病的外來病原。",
+            "displayWidth": 180
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "教學插畫。家庭與 DNA 模型示意基因遺傳，另一側的醫療器材泛指感染議題的臨床情境。",
+            "displayWidth": 180
+          }
+        ],
+        "documentOverflow": false,
+        "wrapErrors": 0,
+        "textOverflow": [],
+        "copy": "教學插畫｜遺傳諮詢情境\n\n讀懂遺傳諮詢的問題\n\n兩人想知道的是子女從親代得到\n基因變異而有疾病風險的情形。\n\n教學插畫｜DNA 雙股螺旋與家族\n\n找出與基因遺傳相關的例子\n\n白化症、先天性紅綠色盲及常見的遺傳型\n血友病，都可涉及從父母傳下的基因變異。\n\n教學插畫｜細胞與病原概念圖\n\n愛滋病的成因是 HIV 感染\n\nHIV 是人類免疫缺乏病毒。愛滋病\n是 HIV 感染進展後的疾病，屬感染所致。\n\n④ 生物第20題｜分辨遺傳性疾病與感染\n\n(C) 愛滋病\n\n這一題比較疾病的成因。即使父母與孩子\n之間發生 HIV 感染，成因仍然是感染。",
+        "screenshot": ".cache/gpt105-four-panels/isolated/q-1622-isolated-1440.png",
+        "screenshotSha256": "0bafe5fdc3ca2d00097daa3a6bb81623d4ce272d2650a663e5edfc342fa06a2a",
+        "visuallyInspected": true
+      },
+      {
+        "id": "q-1621",
+        "width": 390,
+        "cells": [
+          {
+            "x": 24,
+            "y": 64,
+            "width": 342,
+            "height": 180.484375
+          },
+          {
+            "x": 24,
+            "y": 256.484375,
+            "width": 342,
+            "height": 180.484375
+          },
+          {
+            "x": 24,
+            "y": 448.96875,
+            "width": 342,
+            "height": 180.484375
+          },
+          {
+            "x": 24,
+            "y": 641.453125,
+            "width": 342,
+            "height": 276.078125
+          }
+        ],
+        "images": [
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "上圖看得見上眼瞼摺痕。下圖的上眼瞼中央沒有可見摺痕。",
+            "displayWidth": 115.1875
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "親子人物各自呈現單眼皮，用來說明依題設 dd × dd 的結果。",
+            "displayWidth": 115.1875
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "雙親有上眼瞼摺痕，孩子的上眼瞼沒有可見摺痕，示意題設下的反例。",
+            "displayWidth": 115.1875
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "教學插畫。左圖為單眼皮（題設 dd），右圖為雙眼皮（題設 DD 或 Dd）。",
+            "displayWidth": 115.1875
+          }
+        ],
+        "documentOverflow": false,
+        "wrapErrors": 0,
+        "textOverflow": [],
+        "copy": "教學插畫｜上圖有摺痕，下圖無摺痕\n\n依題設分辨表現型和基因型\n\n按題目的單基因模型，\n有一個顯性 D 就表現為\n雙眼皮。雙眼皮可為 DD\n或 Dd，單眼皮為 dd。\n\n教學插畫｜乙的雙親與子代假想例\n\n先檢查甲和乙\n\n甲的父親是 dd，\n母親若為 Dd，就可能各\n傳一個 d 給甲。乙的雙親\n都是 dd，所以乙必為 dd。\n\n教學插畫｜雙眼皮親代、單眼皮子代假想例\n\n檢驗丙是否一定雙眼皮\n\n若丙的父母同為 Dd，\n子代可能是 DD、Dd、\nDd 或 dd。兩人若各\n傳出 d，丙就會是 dd。\n\n④ 生物第14題｜用顯\n隱性模型判讀親代表現\n\n(C) 丙一定是雙眼皮\n\n依題設，丙可能是單眼皮，\n因此 C 的「一定」錯誤。\n乙雖是 dd，另一位親代若\n提供 D，孩子仍可為 Dd。\n真實眼瞼摺痕涉及\n多處遺傳差異。\n本題用單基因模型推理。",
+        "screenshot": ".cache/gpt105-four-panels/isolated/q-1621-isolated-390.png",
+        "screenshotSha256": "80b2a217bb20bfeddba5281b8175d2c94aada5e34696c7e4c57bf1cbb104410e",
+        "visuallyInspected": true
+      },
+      {
+        "id": "q-1622",
+        "width": 390,
+        "cells": [
+          {
+            "x": 24,
+            "y": 64,
+            "width": 342,
+            "height": 174.28125
+          },
+          {
+            "x": 24,
+            "y": 250.28125,
+            "width": 342,
+            "height": 174.28125
+          },
+          {
+            "x": 24,
+            "y": 436.5625,
+            "width": 342,
+            "height": 174.28125
+          },
+          {
+            "x": 24,
+            "y": 622.84375,
+            "width": 342,
+            "height": 202.796875
+          }
+        ],
+        "images": [
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "兩位家長和醫療人員一起討論家族資料。",
+            "displayWidth": 115.1875
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "放大畫面呈現 DNA 雙股螺旋，背景的家人代表親代及子代。",
+            "displayWidth": 115.1875
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "衛教人員旁有一個細胞剖面與抽象病原圖示，示意造成疾病的外來病原。",
+            "displayWidth": 115.1875
+          },
+          {
+            "width": 1254,
+            "height": 1254,
+            "alt": "教學插畫。家庭與 DNA 模型示意基因遺傳，另一側的醫療器材泛指感染議題的臨床情境。",
+            "displayWidth": 115.1875
+          }
+        ],
+        "documentOverflow": false,
+        "wrapErrors": 0,
+        "textOverflow": [],
+        "copy": "教學插畫｜遺傳諮詢情境\n\n讀懂遺傳諮詢的問題\n\n兩人想知道的是子女從親代得到\n基因變異而有疾病風險的情形。\n\n教學插畫｜DNA 雙股螺旋與家族\n\n找出與基因遺傳相關的例子\n\n白化症、先天性紅綠色盲及\n常見的遺傳型血友病，都可\n涉及從父母傳下的基因變異。\n\n教學插畫｜細胞與病原概念圖\n\n愛滋病的成因是 HIV 感染\n\nHIV 是人類免疫缺乏病毒。\n愛滋病是 HIV 感染進展\n後的疾病，屬感染所致。\n\n④ 生物第20題｜分辨\n遺傳性疾病與感染\n\n(C) 愛滋病\n\n這一題比較疾病的成因。\n即使父母與孩子之間\n發生 HIV 感染，\n成因仍然是感染。",
+        "screenshot": ".cache/gpt105-four-panels/isolated/q-1622-isolated-390.png",
+        "screenshotSha256": "fe06472d5a481578e2f98947ac1066a54edfd2ea1f744bbb12f961fb0190966e",
+        "visuallyInspected": true
+      }
+    ]
+  }
+}

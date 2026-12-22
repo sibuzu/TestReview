@@ -1,0 +1,67 @@
+{
+  "id": "q-1621",
+  "title": "生物第14題｜用顯隱性模型判讀親代表現",
+  "art": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1621-panel-1.webp",
+  "panels": [
+    {
+      "heading": "依題設分辨表現型和基因型",
+      "text": "按題目的單基因模型，有一個顯性 D 就表現為雙眼皮。雙眼皮可為 DD 或 Dd，單眼皮為 dd。",
+      "caption": "教學插畫｜上圖有摺痕，下圖無摺痕",
+      "alt": "上圖看得見上眼瞼摺痕。下圖的上眼瞼中央沒有可見摺痕。",
+      "image": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1621-panel-1.webp"
+    },
+    {
+      "heading": "先檢查甲和乙",
+      "text": "甲的父親是 dd，母親若為 Dd，就可能各傳一個 d 給甲。乙的雙親都是 dd，所以乙必為 dd。",
+      "caption": "教學插畫｜乙的雙親與子代假想例",
+      "alt": "親子人物各自呈現單眼皮，用來說明依題設 dd × dd 的結果。",
+      "image": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1621-panel-2.webp"
+    },
+    {
+      "heading": "檢驗丙是否一定雙眼皮",
+      "text": "若丙的父母同為 Dd，子代可能是 DD、Dd、Dd 或 dd。兩人若各傳出 d，丙就會是 dd。",
+      "caption": "教學插畫｜雙眼皮親代、單眼皮子代假想例",
+      "alt": "雙親有上眼瞼摺痕，孩子的上眼瞼沒有可見摺痕，示意題設下的反例。",
+      "image": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1621-panel-3.webp"
+    }
+  ],
+  "fourth": {
+    "answer": "(C) 丙一定是雙眼皮",
+    "points": [
+      "依題設，丙可能是單眼皮，因此 C 的「一定」錯誤。乙雖是 dd，另一位親代若提供 D，孩子仍可為 Dd。",
+      "真實眼瞼摺痕涉及多處遺傳差異。本題用單基因模型推理。"
+    ],
+    "image": "docs/imports/new-gpt-20261221-105/four-panels/handoff/art/gpt105-q-1621-panel-4.webp",
+    "alt": "教學插畫。左圖為單眼皮（題設 dd），右圖為雙眼皮（題設 DD 或 Dd）。"
+  },
+  "protectedWords": [
+    "雙眼皮",
+    "單眼皮",
+    "基因型",
+    "顯性",
+    "眼瞼摺痕"
+  ],
+  "integrationHandoffSha256": "750d06bd0d6a6be414e4514990e0e430721cb55a5011b19482d7d5735f8e379d",
+  "nativeArt": "assets/comics/q-1621-art-4f288e497b.webp",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "rootReview": {
+    "visualChecked": true,
+    "originalVisualChecked": true,
+    "answerAndExplanationChecked": true,
+    "fourActualIndependentImages": true
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-22T04:12:10.379350+00:00",
+  "validationFile": "docs/comics/q-1621-validation.json"
+}

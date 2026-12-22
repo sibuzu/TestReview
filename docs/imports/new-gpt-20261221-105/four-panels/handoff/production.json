@@ -1,0 +1,61 @@
+{
+  "sourceId": "src-more-105",
+  "taskId": "t_4f5a9df4017d48b8afd4",
+  "status": "ready_for_integration",
+  "originals": 10,
+  "pages": 9,
+  "imageCount": 40,
+  "retainedIllustrationDrafts": 35,
+  "newOrRevisedIllustrations": 5,
+  "questionIds": [
+    "q-1619",
+    "q-1620",
+    "q-1621",
+    "q-1622",
+    "q-1623",
+    "q-1624",
+    "q-1625",
+    "q-1626",
+    "q-1627",
+    "q-1628"
+  ],
+  "manifests": [
+    "docs/imports/new-gpt-20261221-105/four-panels/handoff/biology-q-1619.json",
+    "docs/imports/new-gpt-20261221-105/four-panels/handoff/biology-q-1621.json",
+    "docs/imports/new-gpt-20261221-105/four-panels/handoff/physical-science.json"
+  ],
+  "selectedWebPProvenance": [
+    "docs/imports/new-gpt-20261221-105/four-panels/handoff/q-1619-imagegen.json",
+    "docs/imports/new-gpt-20261221-105/four-panels/handoff/q-1620-imagegen.json",
+    "docs/imports/new-gpt-20261221-105/four-panels/handoff/q-1621-imagegen.json",
+    "docs/imports/new-gpt-20261221-105/four-panels/handoff/q-1622-imagegen.json"
+  ],
+  "placeholder": {
+    "path": "docs/imports/new-gpt-20261221-105/four-panels/q-1622-panel-1.webp",
+    "bytes": 0,
+    "included": false
+  },
+  "methodNotes": [
+    "q-1621 棄用原暫存 SVG，四格由內建 ImageGen 各自製作並核對眼瞼摺痕。",
+    "q-1626 第三格重畫為質量與升溫的面積對照圖，比例依原表。",
+    "q-1619、q-1620、q-1622 共十二張來自已保存的內建 ImageGen 原始草稿。既有草稿不涉及原分享對話中的 AI 解說圖。",
+    "另一次試產脊髓切面回傳 moderation_blocked（request aa6df757-6ba3-4876-b4f0-4820f9c2611c）；選用已保存且通過核對的既有教學草稿。"
+  ],
+  "scienceChecks": [
+    {
+      "questionId": "q-1619",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK10809/",
+      "finding": "肌腱受敲使肌梭受牽拉，感覺訊號經脊髓使同肌收縮。"
+    },
+    {
+      "questionId": "q-1620",
+      "url": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/symptoms-causes",
+      "finding": "保留題意與答案 D，部分肝病仍會出現不適。"
+    },
+    {
+      "questionId": "q-1621",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9411802/",
+      "finding": "真實眼瞼摺痕涉及多個遺傳座位；圖文限定題設模型。"
+    }
+  ]
+}

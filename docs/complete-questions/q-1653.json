@@ -1,0 +1,39 @@
+{
+  "teachingComic": {
+    "title": "數學第16題｜由倒數關係夾出 k 的範圍",
+    "art": "assets/comics/q-1653-art-5f0a743ca1.svg",
+    "panels": [
+      {
+        "heading": "互為倒數表示乘積等於 1",
+        "text": "k 已知大於 0，所以 k＋2 為正。為了讓乘積為 1，k−1 也必須為正。",
+        "alt": "用一個面積為 1 的長方形比喻兩個正因數",
+        "image": "assets/comics/q-1653-art-5f0a743ca1.svg"
+      },
+      {
+        "heading": "把連續的乘積畫在坐標上",
+        "text": "乘積 (k＋2)(k−1) 隨 k＞0 增加而上升。k＝1 時乘積是 0，k＝2 時是 4。",
+        "alt": "乘積曲線上標出 1 和 2 對應的兩個值",
+        "image": "assets/comics/q-1653-panel-2-art-b9cbaecf1c.svg"
+      },
+      {
+        "heading": "找乘積等於 1 的位置",
+        "text": "曲線在 1 與 2 之間越過水平線「乘積 1」，交點就是題目要找的 k。",
+        "alt": "標明水平線 y＝1 和乘積曲線的唯一交點",
+        "image": "assets/comics/q-1653-panel-3-art-199abd84e7.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(B) 1 與 2",
+      "points": [
+        "也可改寫為 k−1＝1／(k＋2)。因 k＞1，右側小於 1／3。",
+        "所以 1＜k＜4／3，當然落在 1 與 2 之間。"
+      ],
+      "image": "assets/comics/q-1653-panel-4-art-3a8dcb98a9.svg",
+      "alt": "兩端為空心點的 1 到 2 開區間，內有 k 的位置"
+    },
+    "protectedWords": [
+      "互為倒數",
+      "乘積為 1"
+    ]
+  }
+}

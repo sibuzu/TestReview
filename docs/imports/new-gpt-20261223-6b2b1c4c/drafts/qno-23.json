@@ -1,0 +1,168 @@
+{
+  "subject": "Math",
+  "subjectLabel": "數學",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-22",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-22T23:19:23.110955+08:00",
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依分享對話上傳原卷核對題幹、全部選項與作答材料，正解來自使用者訂正紀錄與逐題核對。日期為臺灣時間的首次對話日期。",
+  "title": "數學第23題｜用根式界線比較三個面積",
+  "sourceLabel": "錯題訂正整理（ok）｜分享上傳原卷原卷第23題",
+  "originalQuestionNumber": 23,
+  "passage": "",
+  "question": "甲、乙兩個正方形的邊長分別為 √8－√5 與 √10－2，長方形丙的長為 √14＋2√3、寬為 √14－2√3，則甲、乙、丙三個圖形的面積大小關係為何？\n\n(A) 丙＞乙＞甲\n(B) 丙＞甲＞乙\n(C) 乙＞甲＞丙\n(D) 乙＞丙＞甲",
+  "tables": [],
+  "questionFigures": [],
+  "images": [
+    "assets/originals/gpt6b2b1c4c-qno-23-original.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261223-6b2b1c4c/drafts/assets/qno-23-original.jpg",
+      "publishAs": "assets/originals/gpt6b2b1c4c-qno-23-original.jpg",
+      "attachment": 7,
+      "cropXYXY": [
+        67,
+        769,
+        1068,
+        1009
+      ]
+    }
+  ],
+  "correctOption": "A",
+  "answer": "(A) 丙＞乙＞甲",
+  "studentAnswer": "原選 (C)，訂正 (A)。原選取自使用者貼出的數位訂正紀錄。",
+  "explanation": "甲的邊長介於 0 與 1，因為 √8＞√5，且 √8＜3、√5＞2，所以 0＜甲的面積＜1。\n乙的邊長 √10－2 大於 1，而乙的面積 (√10－2)²＝14－4√10＜14－12＝2，所以 1＜乙的面積＜2。\n丙的長、寬是 √14＋2√3 與 √14－2√3，兩個最外面的根號只涵蓋 14。以平方差計算丙的面積：(√14＋2√3)(√14－2√3)＝14－12＝2。\n因此丙＞乙＞甲，選 A。B 把兩個正方形次序顛倒。C、D 都把乙排在丙前面。",
+  "explanationFigures": [],
+  "trap": "先看清圖中兩個大根號都只涵蓋 14。丙以平方差直接算出 2，再和兩個正方形的面積比較。",
+  "tags": [
+    "根式",
+    "面積",
+    "平方差"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceUrl": "https://chatgpt.com/share/6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceTitle": "錯題訂正整理（ok）",
+    "bookletImprint": "分享上傳原卷",
+    "questionAttachment": {
+      "index": 7,
+      "fileId": "file_000000002ae48206bbcc76ade460a53e",
+      "messageIndex": 8,
+      "messageId": "9b6cf669-ff00-4a48-89d7-7165cb32107b",
+      "timestamp": "2026-12-22T23:19:23.110955+08:00",
+      "bytes": 361506,
+      "width": 1080,
+      "height": 1440,
+      "archiveSizeMatched": true,
+      "archiveDimensionsMatched": true,
+      "sha256": "a6474ad313cccaa2444f07771e095811325591cfc479dc458b6fe26f13378812",
+      "decoded": true,
+      "path": "docs/imports/new-gpt-20261223-6b2b1c4c/originals/attachment-07.jpg"
+    },
+    "keyEvidence": {
+      "attachment": null,
+      "answer": "A",
+      "method": "使用者同次上傳的錯題訂正與逐題驗算"
+    },
+    "inclusionEvidence": {
+      "result": "使用者同次上傳時提供的錯題清單",
+      "originalQuestionNumber": 23,
+      "uploadSet": "math-a"
+    },
+    "studentAnswerEvidence": {
+      "messageIndex": 8,
+      "transcriptMessage": 9,
+      "role": "user",
+      "quotedCorrection": "C → A"
+    },
+    "groupMembership": "獨立題。",
+    "firstQuestionAt": "2026-12-22T23:19:23.110955+08:00",
+    "uploadSet": "math-a",
+    "cropVerification": "已逐張實際開啟裁圖，題幹、全部選項及作答所需圖表完整。",
+    "radicalBarVerification": "已放大真正上下兩處原卷，兩道最外側根號橫線都在 14 上方止於個位數 4。±2√3 在根號外，原 AI 解答與本題原印相符。"
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "√8": [
+        [
+          "q-1520",
+          "q-1520",
+          "數學第7題｜根式與乘除順序"
+        ],
+        [
+          "q-243",
+          "q-243",
+          "數學第10題｜平行線間的等腰梯形與等腰三角形"
+        ],
+        [
+          "q-227",
+          "q-227",
+          "數學第10題｜鈍角平行四邊形的長對角線"
+        ]
+      ],
+      "√10": [
+        [
+          "q-1203",
+          "q-1203",
+          "數學第7題｜內切圓的切線段與面積比"
+        ],
+        [
+          "q-1052",
+          "q-1052",
+          "數學第24題｜方格路徑與三角不等式"
+        ]
+      ],
+      "甲、乙兩個正方形": []
+    },
+    "comparedExistingVisuals": [
+      {
+        "published": "q-1052",
+        "assessment": "既有題依據方格機器人路徑判斷三角不等式，與比較三圖面積不同。",
+        "visuals": [
+          "site/dist/assets/originals/q-1052-original-39c129e09631.jpg"
+        ]
+      },
+      {
+        "published": "q-1203",
+        "assessment": "既有題用內切圓面積比求線段長，圖與選項不同。",
+        "visuals": [
+          "site/dist/assets/originals/gpt075-q-1203-original-6ee1c6800ade.png"
+        ]
+      },
+      {
+        "published": "q-1520",
+        "assessment": "既有題是純根式計算順序，式子與任務不同。",
+        "visuals": [
+          "site/dist/assets/originals/gpt90-math7-math7-11ca24e9741d.jpg"
+        ]
+      },
+      {
+        "published": "q-227",
+        "assessment": "既有題問鈍角平行四邊形長對角線，有專屬圖形及不同數字。",
+        "visuals": [
+          "site/dist/assets/questions/q-227-source-0fb084f9a0.jpg"
+        ]
+      },
+      {
+        "published": "q-243",
+        "assessment": "既有題問兩平行線間的等腰三角形面積，圖形、條件與選項不同。",
+        "visuals": [
+          "site/dist/assets/questions/q-243-source-f4e9c8f24c.jpg"
+        ]
+      }
+    ],
+    "comparisonMethod": "完整原題的雜湊、相似文本與關鍵詞索引查重。有命中時，逐題比較題幹、選項、圖形或表格，並開啟能取得的候選原卷。"
+  }
+}

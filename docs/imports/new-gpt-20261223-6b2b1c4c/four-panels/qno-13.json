@@ -1,0 +1,39 @@
+{
+  "id": "qno-13",
+  "originalQuestionNumber": 13,
+  "title": "數學第13題｜判別式小於零的整數個數",
+  "art": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-13-panel-1.svg",
+  "protectedWords": [
+    "判別式",
+    "實數解"
+  ],
+  "panels": [
+    {
+      "heading": "把「無解」換成判別式條件",
+      "text": "本題是在實數範圍解二次方程式。開口向上的拋物線整條在 x 軸上方時，沒有實數交點。",
+      "alt": "不同高度的拋物線與水平 x 軸，呈現無交點的條件",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-13-panel-1.svg"
+    },
+    {
+      "heading": "代入三個係數",
+      "text": "由 2x²−ax＋3＝0，得 Δ＝(−a)²−4×2×3＝a²−24。無實數解需要 a²＜24。",
+      "alt": "比較 a² 與 24 的示意天平",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-13-panel-2.svg"
+    },
+    {
+      "heading": "找正負兩側界線",
+      "text": "因為 4²＜24＜5²，√24 介於 4 與 5。符合 −√24＜a＜√24 的整數從 −4 到 4。",
+      "alt": "帶兩端空心點的開區間，標出正負根號 24",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-13-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "(C) 9 個",
+    "points": [
+      "負數 4 個，正數 4 個，還有 0。",
+      "共 9 個整數，選 C。"
+    ],
+    "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-13-panel-4.svg",
+    "alt": "數線逐點標出 −4 到 4 的九個符合整數"
+  }
+}

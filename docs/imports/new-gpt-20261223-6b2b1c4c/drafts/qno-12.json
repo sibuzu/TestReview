@@ -1,0 +1,104 @@
+{
+  "subject": "Math",
+  "subjectLabel": "數學",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-22",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-22T23:19:23.110955+08:00",
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依分享對話上傳原卷核對題幹、全部選項與作答材料，正解來自使用者訂正紀錄與逐題核對。日期為臺灣時間的首次對話日期。",
+  "title": "數學第12題｜分別化簡兩個根式",
+  "sourceLabel": "錯題訂正整理（ok）｜分享上傳原卷原卷第12題",
+  "originalQuestionNumber": 12,
+  "passage": "",
+  "question": "計算 √(41²／20² − 2²) − √(61²／30² − 2²) ＝？\n\n(A) 1／12\n(B) 2／15\n(C) 3／10\n(D) 1／60",
+  "tables": [],
+  "questionFigures": [],
+  "images": [
+    "assets/originals/gpt6b2b1c4c-qno-12-original.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261223-6b2b1c4c/drafts/assets/qno-12-original.jpg",
+      "publishAs": "assets/originals/gpt6b2b1c4c-qno-12-original.jpg",
+      "attachment": 5,
+      "cropXYXY": [
+        65,
+        323,
+        1027,
+        632
+      ]
+    }
+  ],
+  "correctOption": "A",
+  "answer": "(A) 1／12",
+  "studentAnswer": "原選 (B)，訂正 (A)。原選取自使用者貼出的數位訂正紀錄。",
+  "explanation": "先把兩個根號各自化簡。兩項的減法在根號外。\n\n第一項：41²／20² − 2²＝(41² − 40²)／20²＝(41 − 40)(41 ＋ 40)／20²＝81／20²，所以第一個根式＝9／20。\n第二項：61²／30² − 2²＝(61² − 60²)／30²＝(61 − 60)(61 ＋ 60)／30²＝121／30²，所以第二個根式＝11／30。\n相減為 9／20 − 11／30＝(27 − 22)／60＝5／60＝1／12，選 A。\n\n以分母 60 來核對，B、C、D 分別為 8／60、18／60、1／60，都不等於 5／60。",
+  "explanationFigures": [],
+  "trap": "原卷手寫把兩項的差放在同一個根號下。根號的加減不能照乘除的合併方式處理。",
+  "tags": [
+    "根式",
+    "平方差",
+    "分數"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceUrl": "https://chatgpt.com/share/6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceTitle": "錯題訂正整理（ok）",
+    "bookletImprint": "分享上傳原卷",
+    "questionAttachment": {
+      "index": 5,
+      "fileId": "file_0000000024748206a9b331e5ac47ab27",
+      "messageIndex": 8,
+      "messageId": "9b6cf669-ff00-4a48-89d7-7165cb32107b",
+      "timestamp": "2026-12-22T23:19:23.110955+08:00",
+      "bytes": 258639,
+      "width": 1080,
+      "height": 1440,
+      "archiveSizeMatched": true,
+      "archiveDimensionsMatched": true,
+      "sha256": "703ff88feb293c84ecddf9a4ba804ac2fbba087c16f6ea0bba19aae6d6a1109e",
+      "decoded": true,
+      "path": "docs/imports/new-gpt-20261223-6b2b1c4c/originals/attachment-05.jpg"
+    },
+    "keyEvidence": {
+      "attachment": null,
+      "answer": "A",
+      "method": "使用者同次上傳的錯題訂正與逐題驗算"
+    },
+    "inclusionEvidence": {
+      "result": "使用者同次上傳時提供的錯題清單",
+      "originalQuestionNumber": 12,
+      "uploadSet": "math-a"
+    },
+    "studentAnswerEvidence": {
+      "messageIndex": 8,
+      "transcriptMessage": 9,
+      "role": "user",
+      "quotedCorrection": "B → A"
+    },
+    "groupMembership": "獨立題。",
+    "firstQuestionAt": "2026-12-22T23:19:23.110955+08:00",
+    "uploadSet": "math-a",
+    "cropVerification": "已逐張實際開啟裁圖，題幹、全部選項及作答所需圖表完整。"
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "41²": [],
+      "61²": [],
+      "9／20": []
+    },
+    "comparedExistingVisuals": [],
+    "comparisonMethod": "完整原題的雜湊、相似文本與關鍵詞索引查重。有命中時，逐題比較題幹、選項、圖形或表格，並開啟能取得的候選原卷。"
+  }
+}

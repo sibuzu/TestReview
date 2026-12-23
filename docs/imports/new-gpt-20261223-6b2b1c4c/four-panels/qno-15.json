@@ -1,0 +1,39 @@
+{
+  "id": "qno-15",
+  "originalQuestionNumber": 15,
+  "title": "數學第15題｜椅子等差排列的末項",
+  "art": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-15-panel-1.svg",
+  "protectedWords": [
+    "等差數列",
+    "第 5 排"
+  ],
+  "panels": [
+    {
+      "heading": "重排前後椅數不變",
+      "text": "原本 7、9、11、13 張合計 40 張。重排成五排，總數仍是 40。",
+      "alt": "用四列椅子圖呈現原來的 7、9、11、13 張",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-15-panel-1.svg"
+    },
+    {
+      "heading": "五排的平均是 8 張",
+      "text": "40 除以 5 等於 8。五項等差數列的第 3 項正是平均，所以第 3 排有 8 張。",
+      "alt": "五個按位置排的方格，第一排 2、第三排 8",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-15-panel-2.svg"
+    },
+    {
+      "heading": "等距排列有相同差數",
+      "text": "第 1 排到第 3 排增加 6 張。第 3 排到第 5 排同樣隔兩排，也增加 6 張。",
+      "alt": "對稱數線表示從 2 到 8 增加 6，從 8 到末項再增加 6",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-15-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "(C) 14 張",
+    "points": [
+      "第 5 排是 8＋6＝14 張。",
+      "五排是 2、5、8、11、14，驗算恰有 40 張。"
+    ],
+    "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-15-panel-4.svg",
+    "alt": "畫出重排後五排的椅子，右側標上每排張數"
+  }
+}

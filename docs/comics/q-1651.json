@@ -1,0 +1,64 @@
+{
+  "id": "q-1651",
+  "originalQuestionNumber": 12,
+  "title": "數學第12題｜分別化簡兩個根式",
+  "art": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-12-panel-1.svg",
+  "protectedWords": [
+    "平方差",
+    "根號之外"
+  ],
+  "panels": [
+    {
+      "heading": "兩個根號各是獨立的一項",
+      "text": "先把各項的 2² 改寫成同分母形式。減法留在兩個根號之外。",
+      "alt": "兩個直角三角形分別呈現 41、40、9 與 61、60、11",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-12-panel-1.svg"
+    },
+    {
+      "heading": "先算分母是 20 的一項",
+      "text": "41²−40²＝(41−40)(41＋40)＝81。平方根取 9，再除以 20。",
+      "alt": "斜邊 41、底 40、高 9 的直角三角形搭配平方差計算",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-12-panel-2.svg"
+    },
+    {
+      "heading": "再算分母是 30 的一項",
+      "text": "61²−60²＝(61−60)(61＋60)＝121。平方根取 11，再除以 30。",
+      "alt": "斜邊 61、底 60、高 11 的直角三角形搭配平方差計算",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-12-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "(A) 1／12",
+    "points": [
+      "9／20＝27／60，11／30＝22／60。",
+      "兩項相減得 5／60，再約分為 1／12。"
+    ],
+    "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-12-panel-4.svg",
+    "alt": "六十分位數線上標出 27 和 22，相差 5 個單位"
+  },
+  "nativeArt": "assets/comics/q-1651-art-ad5eb14a81.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "rootReview": {
+    "reviewerAgent": "/root/integrate",
+    "visualChecked": true,
+    "checkedAt": "2026-12-23T09:02:22.295460+00:00",
+    "method": "逐題核對原卷裁圖、作答材料及答案依據；比對正式桌機與手機題頁、單題閱讀版的題幹、原圖與四格。",
+    "readingViewsChecked": 4,
+    "formalLayoutViewsChecked": 6,
+    "validationFile": "docs/comics/q-1651-validation.json"
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-23T09:02:23.005091+00:00",
+  "validationFile": "docs/comics/q-1651-validation.json"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "q-1655",
+  "originalQuestionNumber": 24,
+  "title": "數學第24題｜比較年薪資中位數增加幅度",
+  "art": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-24-panel-1.svg",
+  "protectedWords": [
+    "年薪資中位數",
+    "增加幅度"
+  ],
+  "panels": [
+    {
+      "heading": "選對統計欄位",
+      "text": "題目只問年薪資中位數。從 2019 到 2023 依序為 49.8、50.1、50.6、51.8、52.5 萬元。",
+      "alt": "以 49 萬元為圖線基準，畫出五年的中位數柱形",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-24-panel-1.svg"
+    },
+    {
+      "heading": "先算與前一年相差多少",
+      "text": "2022 年 51.8 減去 2021 年 50.6，得到增加 1.2 萬元。",
+      "alt": "兩張數據卡並列 2021 與 2022，中間箭頭標出增加 1.2 萬元",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-24-panel-2.svg"
+    },
+    {
+      "heading": "用同一條公式一一換算",
+      "text": "每一年的增加量都除以它自己的前一年中位數，再乘 100％。",
+      "alt": "分數圖將增加量置於分子，前一年置於分母",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-24-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "(C) 2022 年",
+    "points": [
+      "四個增加幅度約是 0.60％、1.00％、2.37％、1.35％。",
+      "2022 年的 2.37％是四者最大。"
+    ],
+    "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-24-panel-4.svg",
+    "alt": "四條百分比長條，2022 年 2.37％用較長的橘色柱顯示"
+  },
+  "nativeArt": "assets/comics/q-1655-art-a5080e1220.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "rootReview": {
+    "reviewerAgent": "/root/integrate",
+    "visualChecked": true,
+    "checkedAt": "2026-12-23T09:02:22.295460+00:00",
+    "method": "逐題核對原卷裁圖、作答材料及答案依據；比對正式桌機與手機題頁、單題閱讀版的題幹、原圖與四格。",
+    "readingViewsChecked": 4,
+    "formalLayoutViewsChecked": 6,
+    "validationFile": "docs/comics/q-1655-validation.json"
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-23T09:02:23.588816+00:00",
+  "validationFile": "docs/comics/q-1655-validation.json"
+}

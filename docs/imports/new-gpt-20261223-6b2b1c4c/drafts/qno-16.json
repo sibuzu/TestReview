@@ -1,0 +1,104 @@
+{
+  "subject": "Math",
+  "subjectLabel": "數學",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-22",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-22T23:19:23.110955+08:00",
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依分享對話上傳原卷核對題幹、全部選項與作答材料，正解來自使用者訂正紀錄與逐題核對。日期為臺灣時間的首次對話日期。",
+  "title": "數學第16題｜由倒數關係夾出 k 的範圍",
+  "sourceLabel": "錯題訂正整理（ok）｜分享上傳原卷原卷第16題",
+  "originalQuestionNumber": 16,
+  "passage": "",
+  "question": "已知 (k＋2) 與 (k－1) 互為倒數且 k＞0，則 k 之值介於下列哪兩個整數之間？\n\n(A) 0，1\n(B) 1，2\n(C) 2，3\n(D) 3，4",
+  "tables": [],
+  "questionFigures": [],
+  "images": [
+    "assets/originals/gpt6b2b1c4c-qno-16-original.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261223-6b2b1c4c/drafts/assets/qno-16-original.jpg",
+      "publishAs": "assets/originals/gpt6b2b1c4c-qno-16-original.jpg",
+      "attachment": 6,
+      "cropXYXY": [
+        91,
+        774,
+        1067,
+        1006
+      ]
+    }
+  ],
+  "correctOption": "B",
+  "answer": "(B) 1，2",
+  "studentAnswer": "原選 (A)，訂正 (B)。原選取自使用者貼出的數位訂正紀錄。",
+  "explanation": "互為倒數表示 (k＋2)(k－1)＝1。已知 k＞0，所以 k＋2＞2。由兩因數的乘積為正，得到 k－1＞0，因此 k＞1。\n接著把 k－1 寫成 1／(k＋2)。因 k＋2＞3，得到 0＜k－1＜1／3，即 1＜k＜4／3＜2，選 B。\n\n(A) 介於 0、1 時，k－1 為負。乘積無法等於 1。\n(C)、(D) 若 k＞2，則 k－1＞1、k＋2＞4，乘積早已大於 1。",
+  "explanationFigures": [],
+  "trap": "互為倒數的兩數相乘是 1。先用乘積符號判斷 k＞1，再用分數大小找上界。",
+  "tags": [
+    "倒數",
+    "不等式",
+    "估算"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceUrl": "https://chatgpt.com/share/6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceTitle": "錯題訂正整理（ok）",
+    "bookletImprint": "分享上傳原卷",
+    "questionAttachment": {
+      "index": 6,
+      "fileId": "file_00000000e6ac8206a84845888648930e",
+      "messageIndex": 8,
+      "messageId": "9b6cf669-ff00-4a48-89d7-7165cb32107b",
+      "timestamp": "2026-12-22T23:19:23.110955+08:00",
+      "bytes": 294793,
+      "width": 1080,
+      "height": 1440,
+      "archiveSizeMatched": true,
+      "archiveDimensionsMatched": true,
+      "sha256": "2d2bb5e64369d50ee8739220c36b64cf57198b6714242ebdadf6a2d3d02679db",
+      "decoded": true,
+      "path": "docs/imports/new-gpt-20261223-6b2b1c4c/originals/attachment-06.jpg"
+    },
+    "keyEvidence": {
+      "attachment": null,
+      "answer": "B",
+      "method": "使用者同次上傳的錯題訂正與逐題驗算"
+    },
+    "inclusionEvidence": {
+      "result": "使用者同次上傳時提供的錯題清單",
+      "originalQuestionNumber": 16,
+      "uploadSet": "math-a"
+    },
+    "studentAnswerEvidence": {
+      "messageIndex": 8,
+      "transcriptMessage": 9,
+      "role": "user",
+      "quotedCorrection": "A → B"
+    },
+    "groupMembership": "獨立題。",
+    "firstQuestionAt": "2026-12-22T23:19:23.110955+08:00",
+    "uploadSet": "math-a",
+    "cropVerification": "已逐張實際開啟裁圖，題幹、全部選項及作答所需圖表完整。"
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "互為倒數": [],
+      "k＋2": [],
+      "k－1": []
+    },
+    "comparedExistingVisuals": [],
+    "comparisonMethod": "完整原題的雜湊、相似文本與關鍵詞索引查重。有命中時，逐題比較題幹、選項、圖形或表格，並開啟能取得的候選原卷。"
+  }
+}

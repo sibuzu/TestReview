@@ -1,0 +1,123 @@
+{
+  "subject": "Math",
+  "subjectLabel": "數學",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-22",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-22T23:26:25.700810+08:00",
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依分享對話上傳原卷核對題幹、全部選項與作答材料，正解來自使用者訂正紀錄與逐題核對。日期為臺灣時間的首次對話日期。",
+  "title": "數學第13題｜正方形套合圖與根式估算",
+  "sourceLabel": "錯題訂正整理（ok）｜分享上傳原卷原卷第13題",
+  "originalQuestionNumber": 13,
+  "passage": "",
+  "question": "圖（五）為正方形 ABCD 與正方形 EFGH 的疊合情形，其中 E、H 皆在 AD 上。若正方形 ABCD 與正方形 EFGH 的面積分別為 400、200，則 AE＋DH 的值介於下列哪兩個整數之間？\n\n(A) 3、4\n(B) 4、5\n(C) 5、6\n(D) 6、7",
+  "tables": [],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt6b2b1c4c-qno-13-b-figure.jpg",
+      "alt": "圖（五），內外兩個正方形的上邊共線，A、E、H、D 依序排列",
+      "caption": "原卷圖（五）"
+    }
+  ],
+  "images": [
+    "assets/originals/gpt6b2b1c4c-qno-13-b-original.jpg",
+    "assets/originals/gpt6b2b1c4c-qno-13-b-figure.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261223-6b2b1c4c/drafts/assets/qno-13-b-original.jpg",
+      "publishAs": "assets/originals/gpt6b2b1c4c-qno-13-b-original.jpg",
+      "attachment": 9,
+      "cropXYXY": [
+        57,
+        465,
+        1040,
+        799
+      ]
+    },
+    {
+      "role": "originalFigure",
+      "laneFile": "docs/imports/new-gpt-20261223-6b2b1c4c/drafts/assets/qno-13-b-figure.jpg",
+      "publishAs": "assets/originals/gpt6b2b1c4c-qno-13-b-figure.jpg",
+      "attachment": 9,
+      "cropXYXY": [
+        642,
+        477,
+        989,
+        795
+      ]
+    }
+  ],
+  "correctOption": "C",
+  "answer": "(C) 5、6",
+  "studentAnswer": "原選 (D)，訂正 (C)。原選取自使用者貼出的數位訂正紀錄。",
+  "explanation": "在圖（五），A、E、H、D 依序在同一直線上。AD＝AE＋EH＋HD，而 HD 與 DH 的長度相等，所以 AE＋DH＝AD－EH。\n\n由兩個正方形的面積得 AD＝√400＝20，EH＝√200。因為 14²＝196＜200＜225＝15²，得 14＜√200＜15。\n從 20 扣掉 √200，得到 20－15＜AE＋DH＜20－14，也就是 5＜AE＋DH＜6，選 C。A、B 的區間太小，D 太大。",
+  "explanationFigures": [],
+  "trap": "沿同一條邊找缺掉的兩段。扣去一個介於 14 與 15 的值，差的下界要用 20－15。",
+  "tags": [
+    "正方形",
+    "根式",
+    "估算"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceUrl": "https://chatgpt.com/share/6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceTitle": "錯題訂正整理（ok）",
+    "bookletImprint": "分享上傳原卷",
+    "questionAttachment": {
+      "index": 9,
+      "fileId": "file_000000005b948206a09bb8d19c309af5",
+      "messageIndex": 14,
+      "messageId": "8ad63465-a9b7-4ea1-bdd0-11c24048ebf4",
+      "timestamp": "2026-12-22T23:26:25.700810+08:00",
+      "bytes": 330693,
+      "width": 1080,
+      "height": 1440,
+      "archiveSizeMatched": true,
+      "archiveDimensionsMatched": true,
+      "sha256": "8d86830bbb348e2f08c137161c5521015b7b7ba545676546b991f6b8b73d733c",
+      "decoded": true,
+      "path": "docs/imports/new-gpt-20261223-6b2b1c4c/originals/attachment-09.jpg"
+    },
+    "keyEvidence": {
+      "attachment": null,
+      "answer": "C",
+      "method": "使用者同次上傳的錯題訂正與逐題驗算"
+    },
+    "inclusionEvidence": {
+      "result": "使用者同次上傳時提供的錯題清單",
+      "originalQuestionNumber": 13,
+      "uploadSet": "math-b"
+    },
+    "studentAnswerEvidence": {
+      "messageIndex": 14,
+      "transcriptMessage": 15,
+      "role": "user",
+      "quotedCorrection": "D → C"
+    },
+    "groupMembership": "獨立題。",
+    "firstQuestionAt": "2026-12-22T23:26:25.700810+08:00",
+    "uploadSet": "math-b",
+    "cropVerification": "已逐張實際開啟裁圖，題幹、全部選項及作答所需圖表完整。"
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "正方形 EFGH": [],
+      "AE＋DH": [],
+      "400、200": []
+    },
+    "comparedExistingVisuals": [],
+    "comparisonMethod": "完整原題的雜湊、相似文本與關鍵詞索引查重。有命中時，逐題比較題幹、選項、圖形或表格，並開啟能取得的候選原卷。"
+  }
+}

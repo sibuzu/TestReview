@@ -1,0 +1,159 @@
+{
+  "subject": "Math",
+  "subjectLabel": "數學",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-22",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-22T23:19:23.110955+08:00",
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依分享對話上傳原卷核對題幹、全部選項與作答材料，正解來自使用者訂正紀錄與逐題核對。日期為臺灣時間的首次對話日期。",
+  "title": "數學第24題｜比較年薪資中位數增加幅度",
+  "sourceLabel": "錯題訂正整理（ok）｜分享上傳原卷原卷第24題",
+  "originalQuestionNumber": 24,
+  "passage": "※請閱讀下列敘述後，回答 24～25 題：\n\n薪資漲幅比不上物價調漲的速度，佑翰為了了解臺灣每人工作收入的狀況與物價波動的幅度，於是上網查詢近年來全體受僱員工全年薪資的中位數與平均數，以及物價上漲指數，下表為 2019 年～2023 年的統計資料。",
+  "question": "下列選項中，哪一年的年薪資中位數與前一年相比增加幅度最大？\n\n（增加幅度＝(今年－前一年)／前一年 × 100%）\n\n(A) 2020\n(B) 2021\n(C) 2022\n(D) 2023",
+  "tables": [
+    {
+      "caption": "2019 年～2023 年的統計資料",
+      "headers": [
+        "西元",
+        "年薪資中位數（萬元）",
+        "年薪資平均數（萬元）",
+        "物價上漲指數（%）"
+      ],
+      "rows": [
+        [
+          "2019",
+          "49.8",
+          "64.2",
+          "0.55"
+        ],
+        [
+          "2020",
+          "50.1",
+          "65.0",
+          "−0.23"
+        ],
+        [
+          "2021",
+          "50.6",
+          "67.3",
+          "1.96"
+        ],
+        [
+          "2022",
+          "51.8",
+          "69.6",
+          "2.95"
+        ],
+        [
+          "2023",
+          "52.5",
+          "70.1",
+          "2.5"
+        ]
+      ]
+    }
+  ],
+  "questionFigures": [],
+  "images": [
+    "assets/originals/gpt6b2b1c4c-qno-24-original.jpg",
+    "assets/originals/gpt6b2b1c4c-qno-24-passage.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261223-6b2b1c4c/drafts/assets/qno-24-original.jpg",
+      "publishAs": "assets/originals/gpt6b2b1c4c-qno-24-original.jpg",
+      "attachment": 8,
+      "cropXYXY": [
+        40,
+        614,
+        1015,
+        885
+      ]
+    },
+    {
+      "role": "originalSharedPassage",
+      "laneFile": "docs/imports/new-gpt-20261223-6b2b1c4c/drafts/assets/qno-24-passage.jpg",
+      "publishAs": "assets/originals/gpt6b2b1c4c-qno-24-passage.jpg",
+      "attachment": 8,
+      "cropXYXY": [
+        78,
+        200,
+        976,
+        626
+      ]
+    }
+  ],
+  "correctOption": "C",
+  "answer": "(C) 2022",
+  "studentAnswer": "原選 (D)，訂正 (C)。原選取自使用者貼出的數位訂正紀錄。",
+  "explanation": "只讀「年薪資中位數」一欄，並用各年的前一年中位數作基數。\n\n(A) 2020 年：(50.1－49.8)／49.8 × 100% ≈ 0.60%。\n(B) 2021 年：(50.6－50.1)／50.1 × 100% ≈ 1.00%。\n(C) 2022 年：(51.8－50.6)／50.6 × 100% ≈ 2.37%，為四項最大。\n(D) 2023 年：(52.5－51.8)／51.8 × 100% ≈ 1.35%。\n\n2022 年增加 1.2 萬元，分母為 50.6。2023 年只增加 0.7 萬元，分母卻較大，因此增加幅度更小。",
+  "explanationFigures": [],
+  "trap": "題目指定中位數，並要求增加幅度。先選欄，再用前一年當分母，不要直接挑中位數最大的一年。",
+  "tags": [
+    "百分比",
+    "中位數",
+    "表格判讀"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceUrl": "https://chatgpt.com/share/6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceTitle": "錯題訂正整理（ok）",
+    "bookletImprint": "分享上傳原卷",
+    "questionAttachment": {
+      "index": 8,
+      "fileId": "file_00000000a9cc8206b82595d7f6798dfd",
+      "messageIndex": 8,
+      "messageId": "9b6cf669-ff00-4a48-89d7-7165cb32107b",
+      "timestamp": "2026-12-22T23:19:23.110955+08:00",
+      "bytes": 357105,
+      "width": 1080,
+      "height": 1440,
+      "archiveSizeMatched": true,
+      "archiveDimensionsMatched": true,
+      "sha256": "c563d8c4f586974c7a9bc313e1517c4b299b08da4bae4657a93a948b1292e56d",
+      "decoded": true,
+      "path": "docs/imports/new-gpt-20261223-6b2b1c4c/originals/attachment-08.jpg"
+    },
+    "keyEvidence": {
+      "attachment": null,
+      "answer": "C",
+      "method": "使用者同次上傳的錯題訂正與逐題驗算"
+    },
+    "inclusionEvidence": {
+      "result": "使用者同次上傳時提供的錯題清單",
+      "originalQuestionNumber": 24,
+      "uploadSet": "math-a"
+    },
+    "studentAnswerEvidence": {
+      "messageIndex": 8,
+      "transcriptMessage": 9,
+      "role": "user",
+      "quotedCorrection": "D → C"
+    },
+    "groupMembership": "共同閱讀材料已保留；本批僅收使用者列出的錯題。",
+    "firstQuestionAt": "2026-12-22T23:19:23.110955+08:00",
+    "uploadSet": "math-a",
+    "cropVerification": "已逐張實際開啟裁圖，題幹、全部選項及作答所需圖表完整。"
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "年薪資中位數": [],
+      "佑翰": [],
+      "增加幅度": []
+    },
+    "comparedExistingVisuals": [],
+    "comparisonMethod": "完整原題的雜湊、相似文本與關鍵詞索引查重。有命中時，逐題比較題幹、選項、圖形或表格，並開啟能取得的候選原卷。"
+  }
+}

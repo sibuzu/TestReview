@@ -1,0 +1,104 @@
+{
+  "subject": "Math",
+  "subjectLabel": "數學",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-22",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-22T23:26:25.700810+08:00",
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依分享對話上傳原卷核對題幹、全部選項與作答材料，正解來自使用者訂正紀錄與逐題核對。日期為臺灣時間的首次對話日期。",
+  "title": "數學第15題｜椅子等差排列的末項",
+  "sourceLabel": "錯題訂正整理（ok）｜分享上傳原卷原卷第15題",
+  "originalQuestionNumber": 15,
+  "passage": "",
+  "question": "老師請阿康將教室內的 40 張椅子排成若干排，並且規定前排的椅子數量要比後排的數量少，同時前後相鄰兩排椅子的數量差要相同。依此規定，阿康將椅子排成四排，分別為 7 張、9 張、11 張、13 張，但老師覺得排成四排太少，而請阿康將全部椅子重新排成五排。若重排後的第一排有 2 張椅子，則第五排有幾張椅子？\n\n(A) 10\n(B) 12\n(C) 14\n(D) 16",
+  "tables": [],
+  "questionFigures": [],
+  "images": [
+    "assets/originals/gpt6b2b1c4c-qno-15-original.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261223-6b2b1c4c/drafts/assets/qno-15-original.jpg",
+      "publishAs": "assets/originals/gpt6b2b1c4c-qno-15-original.jpg",
+      "attachment": 10,
+      "cropXYXY": [
+        49,
+        586,
+        1048,
+        946
+      ]
+    }
+  ],
+  "correctOption": "C",
+  "answer": "(C) 14",
+  "studentAnswer": "原選 (D)，訂正 (C)。原選取自使用者貼出的數位訂正紀錄。",
+  "explanation": "五排的數量成等差數列，總共仍為 40 張，平均每排 40÷5＝8 張。等差數列的首末平均等於所有項的平均，因此 (2＋第五排張數)÷2＝8，第五排有 14 張，選 C。\n\n也可設公差為 d，五排依序為 2、2＋d、2＋2d、2＋3d、2＋4d。總數 10＋10d＝40，得到 d＝3。驗算 2＋5＋8＋11＋14＝40。A、B、D 若代回新排列的首末平均，總數分別是 30、35、45，都不是 40。",
+  "explanationFigures": [],
+  "trap": "重排後仍要等差，公差須用五排的新條件求出。不要沿用原本四排的公差 2。",
+  "tags": [
+    "等差數列",
+    "平均數",
+    "等差級數"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceUrl": "https://chatgpt.com/share/6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceTitle": "錯題訂正整理（ok）",
+    "bookletImprint": "分享上傳原卷",
+    "questionAttachment": {
+      "index": 10,
+      "fileId": "file_00000000a69c8206bf5678f7ff0f388f",
+      "messageIndex": 14,
+      "messageId": "8ad63465-a9b7-4ea1-bdd0-11c24048ebf4",
+      "timestamp": "2026-12-22T23:26:25.700810+08:00",
+      "bytes": 289445,
+      "width": 1080,
+      "height": 1440,
+      "archiveSizeMatched": true,
+      "archiveDimensionsMatched": true,
+      "sha256": "0bfd22605bed1552525fb476429e1a9417bbc3d7da035c769be9edad818116df",
+      "decoded": true,
+      "path": "docs/imports/new-gpt-20261223-6b2b1c4c/originals/attachment-10.jpg"
+    },
+    "keyEvidence": {
+      "attachment": null,
+      "answer": "C",
+      "method": "使用者同次上傳的錯題訂正與逐題驗算"
+    },
+    "inclusionEvidence": {
+      "result": "使用者同次上傳時提供的錯題清單",
+      "originalQuestionNumber": 15,
+      "uploadSet": "math-b"
+    },
+    "studentAnswerEvidence": {
+      "messageIndex": 14,
+      "transcriptMessage": 15,
+      "role": "user",
+      "quotedCorrection": "D → C"
+    },
+    "groupMembership": "獨立題。",
+    "firstQuestionAt": "2026-12-22T23:26:25.700810+08:00",
+    "uploadSet": "math-b",
+    "cropVerification": "已逐張實際開啟裁圖，題幹、全部選項及作答所需圖表完整。"
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "阿康": [],
+      "排成五排": [],
+      "40 張椅子": []
+    },
+    "comparedExistingVisuals": [],
+    "comparisonMethod": "完整原題的雜湊、相似文本與關鍵詞索引查重。有命中時，逐題比較題幹、選項、圖形或表格，並開啟能取得的候選原卷。"
+  }
+}

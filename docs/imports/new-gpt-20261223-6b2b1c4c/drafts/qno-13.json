@@ -1,0 +1,153 @@
+{
+  "subject": "Math",
+  "subjectLabel": "數學",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-22",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-22T23:19:23.110955+08:00",
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依分享對話上傳原卷核對題幹、全部選項與作答材料，正解來自使用者訂正紀錄與逐題核對。日期為臺灣時間的首次對話日期。",
+  "title": "數學第13題｜判別式小於零的整數個數",
+  "sourceLabel": "錯題訂正整理（ok）｜分享上傳原卷原卷第13題",
+  "originalQuestionNumber": 13,
+  "passage": "",
+  "question": "已知一元二次方程式 2x² − ax ＋ 3＝0 無解，則滿足此條件的整數 a 共有多少個？\n\n(A) 4\n(B) 5\n(C) 9\n(D) 11",
+  "tables": [],
+  "questionFigures": [],
+  "images": [
+    "assets/originals/gpt6b2b1c4c-qno-13-original.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261223-6b2b1c4c/drafts/assets/qno-13-original.jpg",
+      "publishAs": "assets/originals/gpt6b2b1c4c-qno-13-original.jpg",
+      "attachment": 5,
+      "cropXYXY": [
+        56,
+        777,
+        1000,
+        988
+      ]
+    }
+  ],
+  "correctOption": "C",
+  "answer": "(C) 9",
+  "studentAnswer": "原選 (B)，訂正 (C)。原選取自使用者貼出的數位訂正紀錄。",
+  "explanation": "以 x 為未知數，二次項係數是 2、一次項係數是 −a、常數項是 3。沒有實數解，等於判別式 (−a)² − 4 × 2 × 3＝a² − 24 小於 0。\n\n因為 4²＝16＜24＜25＝5²，符合的整數是 −4、−3、−2、−1、0、1、2、3、4，共 9 個，選 C。\nA、B 沒有完整計入正負整數與 0。D 比正確個數多 2，若把 ±5 算入，平方就會等於 25，已超出條件。",
+  "explanationFigures": [],
+  "trap": "判別式用的是一次項係數 −a 的平方。符合不等式的 a 可正、可負，也可為 0。",
+  "tags": [
+    "一元二次方程式",
+    "判別式",
+    "整數"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceUrl": "https://chatgpt.com/share/6b2b1c4c-7c60-83ee-a2c7-38bf6ec02015",
+    "sourceTitle": "錯題訂正整理（ok）",
+    "bookletImprint": "分享上傳原卷",
+    "questionAttachment": {
+      "index": 5,
+      "fileId": "file_0000000024748206a9b331e5ac47ab27",
+      "messageIndex": 8,
+      "messageId": "9b6cf669-ff00-4a48-89d7-7165cb32107b",
+      "timestamp": "2026-12-22T23:19:23.110955+08:00",
+      "bytes": 258639,
+      "width": 1080,
+      "height": 1440,
+      "archiveSizeMatched": true,
+      "archiveDimensionsMatched": true,
+      "sha256": "703ff88feb293c84ecddf9a4ba804ac2fbba087c16f6ea0bba19aae6d6a1109e",
+      "decoded": true,
+      "path": "docs/imports/new-gpt-20261223-6b2b1c4c/originals/attachment-05.jpg"
+    },
+    "keyEvidence": {
+      "attachment": null,
+      "answer": "C",
+      "method": "使用者同次上傳的錯題訂正與逐題驗算"
+    },
+    "inclusionEvidence": {
+      "result": "使用者同次上傳時提供的錯題清單",
+      "originalQuestionNumber": 13,
+      "uploadSet": "math-a"
+    },
+    "studentAnswerEvidence": {
+      "messageIndex": 8,
+      "transcriptMessage": 9,
+      "role": "user",
+      "quotedCorrection": "B → C"
+    },
+    "groupMembership": "獨立題。",
+    "firstQuestionAt": "2026-12-22T23:19:23.110955+08:00",
+    "uploadSet": "math-a",
+    "cropVerification": "已逐張實際開啟裁圖，題幹、全部選項及作答所需圖表完整。"
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [
+        {
+          "id": "q-890",
+          "title": "數學第5題｜二次方程式的實根條件",
+          "published_id": "q-890",
+          "score": 0.6131
+        }
+      ],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "滿足此條件的整數": [],
+      "2x²": [
+        [
+          "q-890",
+          "q-890",
+          "數學第5題｜二次方程式的實根條件"
+        ],
+        [
+          "q-898",
+          "q-898",
+          "數學第2題(2)｜共邊與總長"
+        ],
+        [
+          "q-003",
+          "q-003",
+          "數學第17題｜正方形外的AE"
+        ]
+      ],
+      "判別式": [
+        [
+          "q-890",
+          "q-890",
+          "數學第5題｜二次方程式的實根條件"
+        ]
+      ]
+    },
+    "comparedExistingVisuals": [
+      {
+        "published": "q-003",
+        "assessment": "既有題問正方形外 AE 線段，不是此二次方程；既有舊題沒有原卷裁圖可開。",
+        "visuals": []
+      },
+      {
+        "published": "q-890",
+        "assessment": "既有原卷是 2x²−ax＋5＝0 有解時哪個 a 值不可能。本題常數 3、題目條件無解，問整數 a 個數，題幹條件與選項不同。",
+        "visuals": [
+          "site/dist/assets/originals/q-890-original-a-math-68f6edd3146c.webp"
+        ]
+      },
+      {
+        "published": "q-898",
+        "assessment": "既有原卷為併合兩長方形的多項式及線段長，與判別式題不同。",
+        "visuals": [
+          "site/dist/assets/originals/q-898-original-a-math-ab19c9ed87b2.webp"
+        ]
+      }
+    ],
+    "comparisonMethod": "完整原題的雜湊、相似文本與關鍵詞索引查重。有命中時，逐題比較題幹、選項、圖形或表格，並開啟能取得的候選原卷。"
+  }
+}

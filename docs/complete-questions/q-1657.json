@@ -1,0 +1,39 @@
+{
+  "teachingComic": {
+    "title": "數學第15題｜椅子等差排列的末項",
+    "art": "assets/comics/q-1657-art-abcd82e782.svg",
+    "panels": [
+      {
+        "heading": "重排前後椅數不變",
+        "text": "原本 7、9、11、13 張合計 40 張。重排成五排，總數仍是 40。",
+        "alt": "用四列椅子圖呈現原來的 7、9、11、13 張",
+        "image": "assets/comics/q-1657-art-abcd82e782.svg"
+      },
+      {
+        "heading": "五排的平均是 8 張",
+        "text": "40 除以 5 等於 8。五項等差數列的第 3 項正是平均，所以第 3 排有 8 張。",
+        "alt": "五個按位置排的方格，第一排 2、第三排 8",
+        "image": "assets/comics/q-1657-panel-2-art-9b6aaa3749.svg"
+      },
+      {
+        "heading": "等距排列有相同差數",
+        "text": "第 1 排到第 3 排增加 6 張。第 3 排到第 5 排同樣隔兩排，也增加 6 張。",
+        "alt": "對稱數線表示從 2 到 8 增加 6，從 8 到末項再增加 6",
+        "image": "assets/comics/q-1657-panel-3-art-2a1d3b2aba.svg"
+      }
+    ],
+    "fourth": {
+      "answer": "(C) 14 張",
+      "points": [
+        "第 5 排是 8＋6＝14 張。",
+        "五排是 2、5、8、11、14，驗算恰有 40 張。"
+      ],
+      "image": "assets/comics/q-1657-panel-4-art-0dc060a954.svg",
+      "alt": "畫出重排後五排的椅子，右側標上每排張數"
+    },
+    "protectedWords": [
+      "等差數列",
+      "第 5 排"
+    ]
+  }
+}

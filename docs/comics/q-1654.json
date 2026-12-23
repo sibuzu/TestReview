@@ -1,0 +1,65 @@
+{
+  "id": "q-1654",
+  "originalQuestionNumber": 23,
+  "title": "數學第23題｜用根式界線比較三個面積",
+  "art": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-23-panel-1.svg",
+  "protectedWords": [
+    "平方差",
+    "√14＋2√3",
+    "√14−2√3"
+  ],
+  "panels": [
+    {
+      "heading": "先確認是邊長還是面積",
+      "text": "甲、乙給的是正方形的邊長。把邊長各自平方，便得到兩者面積。",
+      "alt": "並列小與大的兩個正方形，標示兩段根式邊長",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-23-panel-1.svg"
+    },
+    {
+      "heading": "展開後可直接比較",
+      "text": "甲是 13−4√10，乙是 14−4√10。兩者扣掉同一個數，所以乙比甲多 1。",
+      "alt": "兩個面積框的共同根式相同，從甲到乙加 1",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-23-panel-2.svg"
+    },
+    {
+      "heading": "用平方差求丙的面積",
+      "text": "丙長 √14＋2√3，寬 √14−2√3。相乘後中間兩項抵消，得 14−12＝2。",
+      "alt": "長方形上標示 √14＋2√3 和 √14−2√3，分開呈現兩個根號",
+      "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-23-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "(A) 丙＞乙＞甲",
+    "points": [
+      "√10＞3，所以乙面積 14−4√10＜2。丙面積剛好是 2。",
+      "因此丙面積最大，乙第二，甲最小。"
+    ],
+    "image": "docs/imports/new-gpt-20261223-6b2b1c4c/four-panels/art/qno-23-panel-4.svg",
+    "alt": "面積柱依序對應甲約 0.35、乙約 1.35、丙 2"
+  },
+  "nativeArt": "assets/comics/q-1654-art-03f862d762.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "rootReview": {
+    "reviewerAgent": "/root/integrate",
+    "visualChecked": true,
+    "checkedAt": "2026-12-23T09:02:22.295460+00:00",
+    "method": "逐題核對原卷裁圖、作答材料及答案依據；比對正式桌機與手機題頁、單題閱讀版的題幹、原圖與四格。",
+    "readingViewsChecked": 4,
+    "formalLayoutViewsChecked": 6,
+    "validationFile": "docs/comics/q-1654-validation.json"
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-23T09:02:23.442838+00:00",
+  "validationFile": "docs/comics/q-1654-validation.json"
+}

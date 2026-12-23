@@ -1,0 +1,65 @@
+{
+  "id": "q-1641",
+  "originalQuestionNumber": "25",
+  "title": "數學第25題｜逐年減半與累計發病率",
+  "art": "docs/imports/new-gpt-20261223-two-links/6b2a9918/four-panels/art/qno-25-panel-1.svg",
+  "protectedWords": [
+    "發病人數",
+    "累計月數",
+    "累計人數"
+  ],
+  "panels": [
+    {
+      "heading": "先排每年的發病人數",
+      "text": "從 2018 年的 240 人逐年折半，往後各年是 120、60、30、15 人。",
+      "alt": "柱狀圖呈現 2018 到 2022 年的人數每年減半",
+      "image": "docs/imports/new-gpt-20261223-two-links/6b2a9918/four-panels/art/qno-25-panel-1.svg"
+    },
+    {
+      "heading": "累計從 2019 年開始",
+      "text": "累計人數依序為 120、180、210、225。分母用 1000 乘上從 2019 年算起的累計月數。",
+      "alt": "橫向堆疊圖依年加入發病人數，變成由短至長的四根累計柱",
+      "image": "docs/imports/new-gpt-20261223-two-links/6b2a9918/four-panels/art/qno-25-panel-2.svg"
+    },
+    {
+      "heading": "把比例換成人數門檻",
+      "text": "分母每多一年便增加 12000，乘上 1／150 得每年多 80 人的門檻。前兩年分別超過 80、160 人。",
+      "alt": "實線條長代表實際累計人數，直立虛線代表 80、160、240 人的門檻",
+      "image": "docs/imports/new-gpt-20261223-two-links/6b2a9918/four-panels/art/qno-25-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "(C) 2021 年",
+    "points": [
+      "到 2021 年，累計 210 人，低於 36 個月對應的 240 人門檻。",
+      "發病率是 7／1200，首次低於 1／150，選 2021 年。"
+    ],
+    "image": "docs/imports/new-gpt-20261223-two-links/6b2a9918/four-panels/art/qno-25-panel-4.svg",
+    "alt": "逐年下降的發病率曲線，2021 年首次越過 1／150 的虛線門檻"
+  },
+  "nativeArt": "assets/comics/q-1641-art-4ec02b8aca.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "rootReview": {
+    "reviewerAgent": "/root/integrate",
+    "visualChecked": true,
+    "checkedAt": "2026-12-23T01:08:58.982043+00:00",
+    "method": "逐題核對原卷裁圖、共同閱讀及解答表；比對正式桌機與手機題頁、單題閱讀版的題幹、原圖與四格。",
+    "readingViewsChecked": 4,
+    "formalLayoutViewsChecked": 6,
+    "validationFile": "docs/comics/q-1641-validation.json"
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-23T01:08:59.221494+00:00",
+  "validationFile": "docs/comics/q-1641-validation.json"
+}

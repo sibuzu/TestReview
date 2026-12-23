@@ -1,0 +1,112 @@
+{
+  "subject": "Math",
+  "subjectLabel": "數學",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-21",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-21T16:53:06.672263+08:00",
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依分享對話上傳原卷核對題幹、全部選項與作答材料，正解來自同卷答表。日期為臺灣時間的首次對話日期。",
+  "title": "數學第23題｜供停水週期與日期",
+  "sourceLabel": "數B1-B4 112(未)｜112NA08-M原卷第23題",
+  "originalQuestionNumber": "23",
+  "passage": "",
+  "question": "2015 年臺灣久旱不雨，各地水庫蓄水量嚴重不足，甲市政府與乙縣政府為因應旱災，宣布限水措施如下：\n\n甲市政府以停 2 天供 5 天節水，乙縣政府以停 1 天供 3 天節水。\n\n若該年 5 月 3 日起甲、乙兩縣市開始同時停水，則下列哪一天甲、乙兩縣市沒有同時停水？\n\n(A) 2015 年 5 月 31 日\n(B) 2015 年 6 月 29 日\n(C) 2015 年 7 月 6 日\n(D) 2015 年 8 月 23 日",
+  "tables": [],
+  "questionFigures": [],
+  "images": [
+    "assets/originals/gpt6b2a9918-qno-23-original.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261223-two-links/6b2a9918/drafts/assets/qno-23-original.jpg",
+      "publishAs": "assets/originals/gpt6b2a9918-qno-23-original.jpg",
+      "attachment": 9,
+      "cropXYXY": [
+        55,
+        747,
+        1040,
+        1118
+      ]
+    }
+  ],
+  "correctOption": "B",
+  "answer": "(B) 2015 年 6 月 29 日",
+  "studentAnswer": "原選 (A)，訂正 (B)。原選取自使用者貼出的數位訂正紀錄。",
+  "explanation": "把 5 月 3 日記作第 0 天。甲市每 7 天循環，除以 7 的餘數是 0 或 1 就停水。乙縣每 4 天循環，除以 4 的餘數是 0 才停水。\n\n(A) 5 月 31 日相隔 28 天，兩個餘數都是 0，兩地都停水。\n(B) 6 月 29 日相隔 57 天，兩個餘數都是 1。甲市仍停水，乙縣已供水，符合「沒有同時停水」。\n(C) 7 月 6 日相隔 64 天，除以 7 餘 1、除以 4 餘 0，兩地都停水。\n(D) 8 月 23 日相隔 112 天，兩個餘數都是 0，兩地都停水。",
+  "explanationFigures": [],
+  "trap": "甲市連停兩天，餘 1 也停水。只比公倍數會漏掉 7 月 6 日的情況。",
+  "tags": [
+    "週期",
+    "餘數",
+    "日期差"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2a9918-7da0-83ee-897f-3eacbf326373",
+    "sourceUrl": "https://chatgpt.com/share/6b2a9918-7da0-83ee-897f-3eacbf326373",
+    "sourceTitle": "數B1-B4 112(未)",
+    "bookletImprint": "112NA08-M",
+    "questionAttachment": {
+      "index": 9,
+      "fileId": "file_000000001644820696ac3873aed0b985",
+      "messageIndex": 5,
+      "messageId": "55b3d5e4-17ae-428d-a071-d73fc0e07a45",
+      "timestamp": "2026-12-21T16:55:24.440213+08:00",
+      "bytes": 242451,
+      "width": 1080,
+      "height": 1440,
+      "archiveSizeMatched": true,
+      "archiveDimensionsMatched": true,
+      "sha256": "9fdc37ea1233b24c422ea3704409682142814c5913dfbb1cfe874f58a7770bca",
+      "decoded": true,
+      "path": "docs/imports/new-gpt-20261223-two-links/6b2a9918/originals/attachment-09.jpg"
+    },
+    "keyEvidence": {
+      "attachment": {
+        "index": 13,
+        "fileId": "file_000000001b2482068fc5a91c6d40cd5a",
+        "messageIndex": 38,
+        "messageId": "07a86e11-14b6-497f-abe5-e8d3eada898a",
+        "timestamp": "2026-12-21T17:07:27.501332+08:00",
+        "bytes": 258867,
+        "width": 1080,
+        "height": 1440,
+        "archiveSizeMatched": true,
+        "archiveDimensionsMatched": true,
+        "sha256": "a2c85b77bddf90deeea7368521e24ecf4521ddce8236354838c03b5712fcfa28",
+        "decoded": true,
+        "path": "docs/imports/new-gpt-20261223-two-links/6b2a9918/originals/attachment-13.jpg"
+      },
+      "answer": "B"
+    },
+    "inclusionEvidence": {
+      "result": "使用者貼出的首次交卷錯題清單",
+      "originalQuestionNumber": 23
+    },
+    "studentAnswerEvidence": {
+      "messageIndex": 64,
+      "transcriptMessage": 65,
+      "role": "user",
+      "quotedCorrection": "A → B"
+    },
+    "groupMembership": "獨立題。",
+    "firstQuestionAt": "2026-12-21T16:53:06.672263+08:00",
+    "cropVerification": "已實開本題裁圖，題號、題幹、所有選項及共同閱讀材料完整。"
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "停水": []
+    },
+    "comparisonMethod": "題幹雜湊、全文相似度與唯一原卷用語；比對索引的所有已刊登原問與草稿。"
+  }
+}

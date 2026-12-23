@@ -1,0 +1,125 @@
+{
+  "subject": "Math",
+  "subjectLabel": "數學",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-21",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-21T16:53:06.672263+08:00",
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依分享對話上傳原卷核對題幹、全部選項與作答材料，正解來自同卷答表。日期為臺灣時間的首次對話日期。",
+  "title": "數學第25題｜逐年減半與累計發病率",
+  "sourceLabel": "數B1-B4 112(未)｜112NA08-M原卷第25題",
+  "originalQuestionNumber": "25",
+  "passage": "請閱讀下列敘述後，回答第 24～25 題\n\n生物醫學上常以「生物族群發病率」來做為流行病學的相關數據，用於了解不同疾病的相對風險，使我們能夠有效的預防及治療。\n若某種疾病在一個總人數為 P 人的族群中，追蹤月數 t 個月，發病人數有 n 人，則其族群發病率＝發病人數（n）／［總人數（P）× 追蹤月數（t）］。",
+  "question": "衛生單位針對某流行疾病全面進行安全清潔與宣導工作，使社區發病人數逐年減少。已知 C 社區民眾共 1000 人，2018 年的發病人數為 240 人，之後每年發病人數恰為前一年的一半。若從 2019 年開始長期追蹤 4 年，且人口沒有流動，則發病率在哪一年首次降至 1／150 以下？\n\n(A) 2019\n(B) 2020\n(C) 2021\n(D) 2022",
+  "tables": [],
+  "questionFigures": [],
+  "images": [
+    "assets/originals/gpt6b2a9918-qno-25-original.jpg",
+    "assets/originals/gpt6b2a9918-qno-25-passage.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261223-two-links/6b2a9918/drafts/assets/qno-25-original.jpg",
+      "publishAs": "assets/originals/gpt6b2a9918-qno-25-original.jpg",
+      "attachment": 10,
+      "cropXYXY": [
+        65,
+        850,
+        1050,
+        1197
+      ]
+    },
+    {
+      "role": "originalSharedPassage",
+      "laneFile": "docs/imports/new-gpt-20261223-two-links/6b2a9918/drafts/assets/qno-25-passage.jpg",
+      "publishAs": "assets/originals/gpt6b2a9918-qno-25-passage.jpg",
+      "attachment": 10,
+      "cropXYXY": [
+        61,
+        61,
+        1040,
+        291
+      ]
+    }
+  ],
+  "correctOption": "C",
+  "answer": "(C) 2021",
+  "studentAnswer": "原選 (B)，訂正 (C)。原選取自使用者貼出的數位訂正紀錄。",
+  "explanation": "由 2018 年的 240 人逐年折半，2019 至 2022 年各年的發病人數是 120、60、30、15 人。追蹤從 2019 年開始，依題目給的公式比較累計發病人數除以 1000 人和累計月數的乘積。\n\n(A) 2019 年：120 ÷（1000 × 12）＝ 1／100，高於 1／150。\n(B) 2020 年：（120 ＋ 60）÷（1000 × 24）＝ 3／400，仍高於 1／150。\n(C) 2021 年：（120 ＋ 60 ＋ 30）÷（1000 × 36）＝ 7／1200；1／150＝8／1200。這是首次達到門檻。\n(D) 2022 年：225 ÷（1000 × 48）＝ 3／640，也低於門檻，但已不是首次。",
+  "explanationFigures": [],
+  "trap": "追蹤從 2019 年起算。分子累加 2019 年以後的人數，分母的月數也要跟著累加。",
+  "tags": [
+    "數列",
+    "累計",
+    "分數比較"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2a9918-7da0-83ee-897f-3eacbf326373",
+    "sourceUrl": "https://chatgpt.com/share/6b2a9918-7da0-83ee-897f-3eacbf326373",
+    "sourceTitle": "數B1-B4 112(未)",
+    "bookletImprint": "112NA08-M",
+    "questionAttachment": {
+      "index": 10,
+      "fileId": "file_00000000f78081fa88ad58bdaaf76d7e",
+      "messageIndex": 5,
+      "messageId": "55b3d5e4-17ae-428d-a071-d73fc0e07a45",
+      "timestamp": "2026-12-21T16:55:24.440213+08:00",
+      "bytes": 266888,
+      "width": 1080,
+      "height": 1440,
+      "archiveSizeMatched": true,
+      "archiveDimensionsMatched": true,
+      "sha256": "1977fc0db9a6085386dc7b3d2354fd761df0b3bed0bc14c43f89ff0e30760072",
+      "decoded": true,
+      "path": "docs/imports/new-gpt-20261223-two-links/6b2a9918/originals/attachment-10.jpg"
+    },
+    "keyEvidence": {
+      "attachment": {
+        "index": 13,
+        "fileId": "file_000000001b2482068fc5a91c6d40cd5a",
+        "messageIndex": 38,
+        "messageId": "07a86e11-14b6-497f-abe5-e8d3eada898a",
+        "timestamp": "2026-12-21T17:07:27.501332+08:00",
+        "bytes": 258867,
+        "width": 1080,
+        "height": 1440,
+        "archiveSizeMatched": true,
+        "archiveDimensionsMatched": true,
+        "sha256": "a2c85b77bddf90deeea7368521e24ecf4521ddce8236354838c03b5712fcfa28",
+        "decoded": true,
+        "path": "docs/imports/new-gpt-20261223-two-links/6b2a9918/originals/attachment-13.jpg"
+      },
+      "answer": "C"
+    },
+    "inclusionEvidence": {
+      "result": "使用者貼出的首次交卷錯題清單",
+      "originalQuestionNumber": 25
+    },
+    "studentAnswerEvidence": {
+      "messageIndex": 64,
+      "transcriptMessage": 65,
+      "role": "user",
+      "quotedCorrection": "B → C"
+    },
+    "groupMembership": "共同閱讀材料已保留；本批僅收使用者列出的錯題。",
+    "firstQuestionAt": "2026-12-21T16:53:06.672263+08:00",
+    "cropVerification": "已實開本題裁圖，題號、題幹、所有選項及共同閱讀材料完整。"
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "發病率": []
+    },
+    "comparisonMethod": "題幹雜湊、全文相似度與唯一原卷用語；比對索引的所有已刊登原問與草稿。"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "subject": "Biology",
+  "title": "生物第41題｜用家族圖譜判讀白化症遺傳",
+  "originalQuestionNumber": 41,
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-23",
+  "dateLabel": "首次對話日期",
+  "question": "已知白化症為一種隱性體染色體遺傳性疾病，圖（十八）是飛輪家的遺傳圖譜，若□表示正常男性，○表示正常女性，■表示患有白化症的男性，●表示患有白化症的女性，且以 A、a 表示顯性及隱性遺傳因子，則下列相關敘述何者錯誤？\n\n(A) 基因型為 Aa 者至少有 5 人\n(B) 祖父與祖母的基因型一定相同\n(C) 無法確定基因型者至少有 2 人\n(D) 飛輪與初櫻再生下一個正常女兒的機率為 1／4",
+  "passage": "",
+  "answer": "(C) 圖中只有外祖父的基因型未確定。",
+  "correctOption": "C",
+  "studentAnswer": "首次交卷原選 (D)，訂正 (C)，由使用者在分享對話中回報。",
+  "explanation": "依題設，白化症在這個家族以體染色體隱性方式遺傳。圖中塗黑的外祖母與飛輪都是 aa，能傳給子女的這個遺傳因子只有 a。\n\n祖父、祖母外觀正常，但生出 aa 的飛輪，表示雙方各提供一個 a，所以兩人均為 Aa。初櫻從 aa 的外祖母得到 a，初櫻本人外觀正常，因此另一個是 A，初櫻為 Aa。花子與小雷同樣都是從 aa 的飛輪得到 a 的正常子女，兩人也都為 Aa。\n\n合計確定為 Aa 的有祖父、祖母、初櫻、花子、小雷，共 5 人。外祖父本人外觀正常，圖只能確定他曾把 A 傳給初櫻，所以他可能是 AA 或 Aa。圖中僅這一人的基因型未定，故 (C) 錯誤。\n\n飛輪（aa）與初櫻（Aa）的下一胎，有 1／2 機率為外觀正常的 Aa。依本題的簡化遺傳模型，性別與此體染色體基因的遺傳獨立，生下女兒的機率取 1／2，合併為 1／2 × 1／2＝1／4，所以 (D) 正確。",
+  "trap": "外觀正常的人可能帶有一個隱性遺傳因子。先找 aa，再判斷哪些外觀正常的親人必定已得到或傳出 a。",
+  "tags": [
+    "遺傳圖譜",
+    "體染色體隱性遺傳",
+    "基因型",
+    "機率"
+  ],
+  "verification": "原卷核對",
+  "verificationNote": "對照原卷第 11 頁第 41 題及圖（十八）。學生首次作答與訂正由分享對話明示，答案依圖獨立驗算。首次對話日期為 2026-12-23。",
+  "sourceLabel": "110 年自然科模擬試題｜原卷第 41 題",
+  "contentStatus": "完整原題",
+  "images": [
+    "assets/originals/gpt6b2c906e-qno-41-original.jpg"
+  ],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt6b2c906e-qno-41-figure.jpg",
+      "alt": "原卷家族圖譜，外祖母與飛輪以實心符號標示，祖父母、外祖父、初櫻、花子、小雷為空心符號。",
+      "caption": "原卷圖（十八）"
+    }
+  ],
+  "explanationFigures": [],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261224-6b2c906e/drafts/assets/qno-41-original.jpg",
+      "publishAs": "assets/originals/gpt6b2c906e-qno-41-original.jpg",
+      "attachment": 11,
+      "cropXYXY": [
+        42,
+        74,
+        1050,
+        460
+      ]
+    },
+    {
+      "role": "originalFigure",
+      "laneFile": "docs/imports/new-gpt-20261224-6b2c906e/drafts/assets/qno-41-figure.jpg",
+      "publishAs": "assets/originals/gpt6b2c906e-qno-41-figure.jpg",
+      "attachment": 11,
+      "cropXYXY": [
+        733,
+        76,
+        1022,
+        345
+      ]
+    }
+  ],
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "comparisonMethod": "比對白化症、遺傳圖譜、飛輪、初櫻與家族遺傳條件，相關遺傳題另核對題幹與目的。",
+    "relatedDistinctQuestions": [
+      "q-1622"
+    ]
+  },
+  "evidence": {
+    "userQuestionListMessage": 60,
+    "originalAttachment": 11,
+    "originalPage": 11
+  }
+}

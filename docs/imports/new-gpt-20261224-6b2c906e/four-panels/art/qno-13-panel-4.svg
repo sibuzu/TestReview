@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-labelledby="title desc">
+<title id="title">比較丙與乙的不同頻率</title><desc id="desc">敲響 360 Hz 的丙時，只有丙畫出振動線，180 Hz 的乙無題設共鳴。</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#edf9fe"/><stop offset="1" stop-color="#d2eaf4"/></linearGradient>
+ <linearGradient id="steel" x2="1" y2="0"><stop stop-color="#29475c"/><stop offset=".31" stop-color="#91abb7"/><stop offset=".56" stop-color="#e1edf3"/><stop offset="1" stop-color="#3c627a"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2=".23"><stop stop-color="#c4e5ec"/><stop offset=".37" stop-color="#ffffff" stop-opacity=".7"/><stop offset=".7" stop-color="#e1f4fa" stop-opacity=".7"/><stop offset="1" stop-color="#aed7e6"/></linearGradient>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#ffdba7"/><stop offset="1" stop-color="#b67643"/></linearGradient>
+ <radialGradient id="red" cx=".33" cy=".25" r=".76"><stop stop-color="#fbada9"/><stop offset=".62" stop-color="#c74e4a"/><stop offset="1" stop-color="#91393b"/></radialGradient>
+ <radialGradient id="blue" cx=".33" cy=".25" r=".76"><stop stop-color="#99d8ed"/><stop offset=".62" stop-color="#378cba"/><stop offset="1" stop-color="#236681"/></radialGradient>
+ <radialGradient id="white" cx=".33" cy=".25" r=".76"><stop stop-color="#fff"/><stop offset=".65" stop-color="#e7edf1"/><stop offset="1" stop-color="#a6b8c5"/></radialGradient>
+ <radialGradient id="dark" cx=".33" cy=".25" r=".76"><stop stop-color="#637785"/><stop offset=".7" stop-color="#364354"/><stop offset="1" stop-color="#15242d"/></radialGradient>
+ <radialGradient id="gold" cx=".33" cy=".25" r=".76"><stop stop-color="#ffe09c"/><stop offset=".65" stop-color="#efb54f"/><stop offset="1" stop-color="#ad6e30"/></radialGradient>
+ <radialGradient id="glow"><stop stop-color="#fff"/><stop offset=".25" stop-color="#fff7be"/><stop offset=".63" stop-color="#ffd47a" stop-opacity=".6"/><stop offset="1" stop-color="#ffd47a" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#214358" flood-opacity=".19"/></filter>
+ <marker id="arrow" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="7" markerHeight="8" orient="auto"><path d="M1 1L12 6 1 11" fill="none" stroke="context-stroke" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+ <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="#567884" opacity=".15"/></pattern>
+</defs>
+<rect width="600" height="450" rx="24" fill="url(#bg)"/>
+<path d="M0 0H600V330H0Z" fill="url(#dots)"/>
+<path d="M0 375Q155 352 300 374T600 374V450H0Z" fill="#cee5e9" opacity=".62"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#17334a" font-weight="700"><text x="300" y="58" font-size="38" fill="#17334a">敲響丙，乙會共鳴嗎？</text><g transform="translate(151 114) scale(1.04)">
+<ellipse cx="0" cy="220" rx="72" ry="13" fill="#678696" opacity=".24"/>
+<path d="M-62 183L47 180 66 194V210L-45 214-62 203Z" fill="url(#wood)" stroke="#906445" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-62 183L47 180 66 194-45 197Z" fill="#f7d4a6" stroke="#906445" stroke-width="3"/>
+<path d="M-43 204L55 201" stroke="#b87a47" stroke-width="2"/>
+<path d="M0 182V126M-35 48V90Q-35 127 0 128Q35 127 35 90V48" fill="none" stroke="#234c62" stroke-width="19" stroke-linecap="round"/>
+<path d="M0 181V126M-35 48V90Q-35 126 0 127Q35 126 35 90V48" fill="none" stroke="url(#steel)" stroke-width="14" stroke-linecap="round"/>
+<path d="M-38 53V75M32 53V75M-2 143V171" fill="none" stroke="#e7f5ff" stroke-width="3" stroke-linecap="round" opacity=".7"/><path d="M-59 68q-20 23 0 46M59 68q20 23 0 46" stroke="#1f9c96" stroke-width="4" opacity=".82" fill="none" stroke-linecap="round"/>
+</g><g transform="translate(450 114) scale(1.04)">
+<ellipse cx="0" cy="220" rx="72" ry="13" fill="#678696" opacity=".24"/>
+<path d="M-62 183L47 180 66 194V210L-45 214-62 203Z" fill="url(#wood)" stroke="#906445" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-62 183L47 180 66 194-45 197Z" fill="#f7d4a6" stroke="#906445" stroke-width="3"/>
+<path d="M-43 204L55 201" stroke="#b87a47" stroke-width="2"/>
+<path d="M0 182V126M-35 10V90Q-35 127 0 128Q35 127 35 90V10" fill="none" stroke="#234c62" stroke-width="19" stroke-linecap="round"/>
+<path d="M0 181V126M-35 10V90Q-35 126 0 127Q35 126 35 90V10" fill="none" stroke="url(#steel)" stroke-width="14" stroke-linecap="round"/>
+<path d="M-38 15V75M32 15V75M-2 143V171" fill="none" stroke="#e7f5ff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+</g><path d="M223.0 212.0 L224.0 207.9 L225.1 204.0 L226.1 200.3 L227.2 197.2 L228.2 194.5 L229.2 192.6 L230.3 191.4 L231.3 191.0 L232.4 191.4 L233.4 192.6 L234.5 194.5 L235.5 197.2 L236.5 200.3 L237.6 204.0 L238.6 207.9 L239.7 212.0 L240.7 216.1 L241.8 220.0 L242.8 223.7 L243.8 226.8 L244.9 229.5 L245.9 231.4 L247.0 232.6 L248.0 233.0 L249.0 232.6 L250.1 231.4 L251.1 229.5 L252.2 226.8 L253.2 223.7 L254.2 220.0 L255.3 216.1 L256.3 212.0 L257.4 207.9 L258.4 204.0 L259.5 200.3 L260.5 197.2 L261.5 194.5 L262.6 192.6 L263.6 191.4 L264.7 191.0 L265.7 191.4 L266.8 192.6 L267.8 194.5 L268.8 197.2 L269.9 200.3 L270.9 204.0 L272.0 207.9 L273.0 212.0 L274.0 216.1 L275.1 220.0 L276.1 223.7 L277.2 226.8 L278.2 229.5 L279.2 231.4 L280.3 232.6 L281.3 233.0 L282.4 232.6 L283.4 231.4 L284.5 229.5 L285.5 226.8 L286.5 223.7 L287.6 220.0 L288.6 216.1 L289.7 212.0 L290.7 207.9 L291.8 204.0 L292.8 200.3 L293.8 197.2 L294.9 194.5 L295.9 192.6 L297.0 191.4 L298.0 191.0 L299.0 191.4 L300.1 192.6 L301.1 194.5 L302.2 197.2 L303.2 200.3 L304.2 204.0 L305.3 207.9 L306.3 212.0 L307.4 216.1 L308.4 220.0 L309.5 223.7 L310.5 226.8 L311.5 229.5 L312.6 231.4 L313.6 232.6 L314.7 233.0 L315.7 232.6 L316.8 231.4 L317.8 229.5 L318.8 226.8 L319.9 223.7 L320.9 220.0 L322.0 216.1 L323.0 212.0" stroke="#a34d16" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="355" cy="212" r="25" fill="#fff6ed" stroke="#a34d16" stroke-width="3"/><path d="m345 202 20 20m0-20-20 20" stroke="#a34d16" stroke-width="6" stroke-linecap="round"/><rect x="67" y="356" width="168" height="48" rx="24" fill="#a34d16"/><text x="151" y="389" font-size="28" fill="#fff">丙 360 Hz</text><rect x="366" y="356" width="168" height="48" rx="24" fill="#117877"/><text x="450" y="389" font-size="28" fill="#fff">乙 180 Hz</text></g></svg>

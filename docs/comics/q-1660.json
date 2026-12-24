@@ -1,0 +1,66 @@
+{
+  "id": "q-1660",
+  "originalQuestionNumber": 13,
+  "title": "理化第13題｜音叉的音調與共鳴",
+  "art": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-13-panel-1.svg",
+  "protectedWords": [
+    "音叉",
+    "共鳴",
+    "180 Hz",
+    "360 Hz"
+  ],
+  "panels": [
+    {
+      "heading": "先列出三支音叉頻率",
+      "text": "題目有兩支 180 Hz 和一支 360 Hz。甲、乙、丙起初是隨機編號。",
+      "alt": "三支音叉中有兩支標為 180 Hz，另一支標為 360 Hz",
+      "image": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-13-panel-1.svg"
+    },
+    {
+      "heading": "用音調比較頻率",
+      "text": "丙比甲音調高，所以丙必為 360 Hz，甲為 180 Hz。乙分到另一支 180 Hz。",
+      "alt": "等長時間中，360 Hz 的振動週期數是 180 Hz 的兩倍",
+      "image": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-13-panel-2.svg"
+    },
+    {
+      "heading": "找能互相帶動的一對",
+      "text": "甲帶動乙出聲，符合兩支 180 Hz 音叉的共鳴條件。這就是 D 能發生的情形。",
+      "alt": "甲乙兩支同為 180 Hz，聲音帶動乙也振動",
+      "image": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-13-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "（C）丙不會使乙共鳴",
+    "points": [
+      "丙是 360 Hz，乙是 180 Hz，題設共鳴條件不成立。",
+      "若分別敲 180 Hz 與 360 Hz，另一支 180 Hz 可一起發聲。"
+    ],
+    "image": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-13-panel-4.svg",
+    "alt": "敲響 360 Hz 的丙時無法使 180 Hz 的乙產生題設共鳴"
+  },
+  "nativeArt": "assets/comics/q-1660-art-8f71f53238.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "rootReview": {
+    "reviewerAgent": "/root/integrate",
+    "visualChecked": true,
+    "checkedAt": "2026-12-24T03:39:49.566679+00:00",
+    "method": "逐題核對原卷裁圖、作答材料及答案依據；比對正式桌機與手機題頁、單題閱讀版的題幹、原圖與四格。",
+    "readingViewsChecked": 4,
+    "formalLayoutViewsChecked": 6,
+    "validationFile": "docs/comics/q-1660-validation.json"
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-24T03:39:49.702227+00:00",
+  "validationFile": "docs/comics/q-1660-validation.json"
+}

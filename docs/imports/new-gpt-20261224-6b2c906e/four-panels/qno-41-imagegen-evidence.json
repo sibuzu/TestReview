@@ -1,0 +1,34 @@
+{
+  "generator": "ImageGen built-in",
+  "purpose": "先製作獨立人物與教具插畫，然後以原生向量與字型加上依原卷查核的符號和機率。同一張圖內的比對請讀精確標示。",
+  "generatedAssets": [
+    {
+      "panel": 1,
+      "alt": "兩對長輩的示意肖像。遺傳圖譜中，只有外祖母是實心圓形，代表基因型是 aa。",
+      "prompt": "Scientific educational illustration for junior high textbook genetics, square composition. Four calmly posed anonymous East Asian adult family portraits organized as two pairs of older grandparents at the top of the image, viewed like subtle watercolor-realistic, exact count four, pictured to introduce reading a family pedigree. Soft off-white light teal background. Subjects at top center within upper 44 percent only, lower 56 percent completely blank pale ivory for an exact diagram to be typeset later. No text, lines, icons, numbers, disease symptoms, charts, arrows, borders, or labels. Front-facing, humane nonstigmatizing academically polished portraits. Image independent from any copyrighted textbook and not meant to represent any actual individuals.",
+      "labelLayerSVG": "<path d=\"M58 214H127 M233 214H302\" stroke=\"#55727b\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/>\n <rect x=\"37\" y=\"204\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#46274a\" stroke-width=\"3\"/><circle cx=\"138\" cy=\"214\" r=\"11\" fill=\"#46274a\" stroke=\"#46274a\" stroke-width=\"3\"/><rect x=\"212\" y=\"204\" width=\"20\" height=\"20\" fill=\"#fff\" stroke=\"#46274a\" stroke-width=\"3\"/><circle cx=\"313\" cy=\"214\" r=\"11\" fill=\"#fff\" stroke=\"#46274a\" stroke-width=\"3\"/>\n <text x=\"47\" y=\"251\" class=\"small\">外祖父</text><text x=\"138\" y=\"251\" class=\"small\">外祖母</text><text x=\"222\" y=\"251\" class=\"small\">祖父</text><text x=\"313\" y=\"251\" class=\"small\">祖母</text>\n <rect x=\"27\" y=\"277\" width=\"306\" height=\"56\" rx=\"12\" fill=\"#efe2ed\"/><text x=\"180\" y=\"312\" class=\"main\">圖中實心＝aa</text>",
+      "finalLocalPath": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-41-panel-1.webp"
+    },
+    {
+      "panel": 2,
+      "alt": "先從飛輪的 aa 逆推。外觀正常的祖父與祖母各傳一個 a 給飛輪，所以兩人都為 Aa。",
+      "prompt": "Scientific education textbook illustration square. Upper 43% shows tabletop close-up of two hands from anonymous adult researchers arranging two pairs of small smooth colored bead-like disks, the disks are conceptual props for allele inheritance, red-violet and cool muted teal on an eggshell study surface. Fine realistic texture, clean crisp medical textbook touch, soft studio lighting; no letter or mark on any disk. Lower 57 percent uniform off-white field completely blank for our separate diagram. Zero text, labels, numbers, known person, charts, lines, arrows, lab identifiers, borders.",
+      "labelLayerSVG": "<text x=\"91\" y=\"200\" class=\"main\">祖父 Aa</text><text x=\"269\" y=\"200\" class=\"main\">祖母 Aa</text>\n <path d=\"M91 213V239L180 265 M269 213V239L180 265\" stroke=\"#55727b\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/>\n <rect x=\"70\" y=\"218\" width=\"43\" height=\"34\" rx=\"12\" fill=\"#efe2ed\"/><rect x=\"247\" y=\"218\" width=\"43\" height=\"34\" rx=\"12\" fill=\"#efe2ed\"/><text x=\"91\" y=\"242\" class=\"main\">a</text><text x=\"269\" y=\"242\" class=\"main\">a</text>\n <rect x=\"92\" y=\"279\" width=\"176\" height=\"54\" rx=\"12\" fill=\"#e5eeec\"/><text x=\"180\" y=\"313\" class=\"main\">飛輪 aa</text>",
+      "finalLocalPath": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-41-panel-2.webp"
+    },
+    {
+      "panel": 3,
+      "alt": "初櫻 Aa 可以傳出 A 或 a，飛輪 aa 只傳 a，子女的 Aa 和 aa 各占一半。",
+      "prompt": "Square scientific educational image about inheritance from two parents, realistic biology textbook illustration. At the top within upper 42 percent, a close portrait of two anonymous East Asian adults in their 30s, one woman and one man facing forward in neutral jackets with subtly different muted ochre and teal clothing. Calm nonclinical neutral expressions, eye-level. Clean warm eggshell background, lower 58 percent entirely empty off-white for typeset gene outcome diagram. No text, labels, line arrows, diagrams, numbers, or medical traits. Fine textured illustrated realism, not a photo.",
+      "labelLayerSVG": "<text x=\"91\" y=\"208\" class=\"main\">初櫻 Aa</text><text x=\"269\" y=\"208\" class=\"main\">飛輪 aa</text>\n <path d=\"M91 221V237H122V260 M91 237H238V260 M269 221V248H122 M269 248H238\" stroke=\"#55727b\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"/>\n <rect x=\"30\" y=\"262\" width=\"142\" height=\"69\" rx=\"12\" fill=\"#dfeee7\"/><text x=\"101\" y=\"291\" class=\"main\">A＋a → Aa</text><text x=\"101\" y=\"317\" class=\"small\">正常 1／2</text>\n <rect x=\"189\" y=\"262\" width=\"141\" height=\"69\" rx=\"12\" fill=\"#f1e3eb\"/><text x=\"260\" y=\"291\" class=\"main\">a＋a → aa</text><text x=\"260\" y=\"317\" class=\"small\">白化症 1／2</text>",
+      "finalLocalPath": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-41-panel-3.webp"
+    },
+    {
+      "panel": 4,
+      "alt": "依本題模型，表現正常和女兒的機率相乘為四分之一。只有外祖父的基因型無法確定。",
+      "prompt": "Square scientific textbook biology teaching visual. Only up in the upper 44 percent show two anonymous East Asian children next to each other, one girl one boy in neutral plum and teal shirts, friendly composed portrait, high quality semi-realistic classroom textbook render, visible shoulders. Their external appearance is generic, no consequence of genetic status should be implied, illustration is about independent probability only. Lower 56 percent unbroken very pale ivory reserved for our separately typeset figures. No text, numbers, symbols, borders, lines, diagram, or arrows.",
+      "labelLayerSVG": "<rect x=\"22\" y=\"180\" width=\"316\" height=\"62\" rx=\"12\" fill=\"#dfeee7\"/><text x=\"180\" y=\"206\" class=\"main\">正常 1／2 × 女兒 1／2</text><text x=\"180\" y=\"230\" class=\"main\">＝1／4</text>\n <rect x=\"22\" y=\"255\" width=\"316\" height=\"75\" rx=\"12\" fill=\"#efe2ed\"/><text x=\"180\" y=\"284\" class=\"main\">5 人確定為 Aa</text><text x=\"180\" y=\"311\" class=\"main\">只有外祖父未定</text>",
+      "finalLocalPath": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-41-panel-4.webp"
+    }
+  ]
+}

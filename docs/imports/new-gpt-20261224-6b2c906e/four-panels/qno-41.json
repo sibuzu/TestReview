@@ -1,0 +1,41 @@
+{
+  "id": "qno-41",
+  "originalQuestionNumber": 41,
+  "title": "生物第41題｜用家族圖譜判讀白化症遺傳",
+  "art": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-41-panel-1.webp",
+  "protectedWords": [
+    "遺傳圖譜",
+    "外祖父",
+    "初櫻",
+    "白化症"
+  ],
+  "panels": [
+    {
+      "heading": "先讀圖譜的符號",
+      "text": "實心符號代表具有白化症，也就是 aa。肖像是示意，判讀以原卷符號為準。",
+      "image": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-41-panel-1.webp",
+      "alt": "兩對長輩的示意肖像。遺傳圖譜中，只有外祖母是實心圓形，代表基因型是 aa。"
+    },
+    {
+      "heading": "從 aa 反推正常父母",
+      "text": "飛輪有兩個 a，祖父與祖母必須各傳一個 a。兩人外觀正常，因此都是 Aa。",
+      "image": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-41-panel-2.webp",
+      "alt": "先從飛輪的 aa 逆推。外觀正常的祖父與祖母各傳一個 a 給飛輪，所以兩人都為 Aa。"
+    },
+    {
+      "heading": "同時考慮父母傳下的因子",
+      "text": "飛輪只會傳 a，初櫻傳 A 或 a 的機率各為 1／2。子女的 Aa 和 aa 各占一半。",
+      "image": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-41-panel-3.webp",
+      "alt": "初櫻 Aa 可以傳出 A 或 a，飛輪 aa 只傳 a，子女的 Aa 和 aa 各占一半。"
+    }
+  ],
+  "fourth": {
+    "answer": "(C) 只有外祖父的基因型未定",
+    "points": [
+      "確定為 Aa 的至少有五人。外祖父可能為 AA 或 Aa。",
+      "按題設模型，下一胎為正常女兒的機率是 1／2 × 1／2＝1／4。"
+    ],
+    "image": "docs/imports/new-gpt-20261224-6b2c906e/four-panels/art/qno-41-panel-4.webp",
+    "alt": "依本題模型，表現正常和女兒的機率相乘為四分之一。只有外祖父的基因型無法確定。"
+  }
+}

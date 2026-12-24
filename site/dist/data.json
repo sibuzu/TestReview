@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-10-27.dc3d09e686d9",
+  "revision": "2026-10-27.3ff4ccf53a55",
   "subjects": [
     {
       "id": "Chinese",
@@ -3625,6 +3625,19 @@
       "images": [],
       "content": "",
       "note": "2 題、8 張圖解已通過桌機、手機與單題閱讀正式驗版。第二面原卷未取得，7 道可能錯題待補圖核對。另有 1 項訂正待確認。"
+    },
+    {
+      "id": "src-more-111",
+      "url": "https://chatgpt.com/share/6b2c906e-3df8-83ee-a879-9226c10737e6",
+      "title": "110自然(未落實重新解析)",
+      "platform": "ChatGPT",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-24",
+      "status": "pending",
+      "transcript": "sources/src-more-111.txt",
+      "images": [],
+      "content": "",
+      "note": "9 題、36 張圖解已通過桌機、手機與單題閱讀正式驗版。第 50 題及答案表待補原卷，九題逐題獨立驗算。另有 2 項訂正待確認。"
     },
     {
       "id": "src-more-099",
@@ -161974,7 +161987,824 @@
           "溶液總體積"
         ]
       }
+    },
+    {
+      "subject": "Physics-Chemistry",
+      "title": "理化第13題｜音叉的音調與共鳴",
+      "originalQuestionNumber": "13",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "阿谷為了能更了解聲音的特性，決定自己研讀課本內容比較少提到的共鳴現象。他查資料發現：「當兩個頻率相同的發聲體，若其中一個發出聲響，另一個也會自行振動而發出聲響，這種現象稱為共鳴。」富有實驗精神的阿谷，拿了三支音叉來做實驗，其中兩支規格均為 180 Hz 的音叉，另一支規格為 360 Hz 的音叉，隨機編號為甲、乙、丙，阿谷欲進行下列四項實驗，試問哪一項不會發生？\n\n(A) 拿小槌子敲擊任意一支音叉，可能只有一支音叉會發出聲響\n(B) 將三支音叉並排放好，依序敲擊前兩支音叉，可能使三支音叉都發出聲響\n(C) 以相同力道敲擊甲、丙兩支音叉，發現丙音叉的音調比較高，則敲擊丙音叉時，乙音叉應會產生共鳴\n(D) 若敲擊甲音叉時，發現乙音叉也發出聲響，代表甲、乙兩支音叉的頻率相同",
+      "passage": "",
+      "answer": "（C）丙為 360 Hz、乙為 180 Hz，兩支音叉頻率不同，依題設乙不會因丙而共鳴。",
+      "explanation": "音調由聲音頻率決定。同樣敲擊下，丙的音調比甲高，丙必為 360 Hz，甲為 180 Hz。三支中只有一支 360 Hz，剩下的乙也為 180 Hz。題目所述的音叉共鳴要比對頻率相同的一對，所以丙不能使乙產生題目所說的共鳴，C 的情況不會發生。\n\nA 可敲擊唯一一支 360 Hz 音叉，因此只有它發聲。B 可以把 180 Hz 和 360 Hz 各一支排在前兩位，在前一支聲音仍持續時敲擊下一支，剩下的 180 Hz 也會被帶動，三支都可能發聲。D 是依題意由甲帶動乙發聲，推得甲、乙同為 180 Hz。",
+      "trap": "先由音調比較判定丙的頻率，再從兩支 180 Hz 與一支 360 Hz 的數量分配找出同頻的一對。題目問不會發生。",
+      "tags": [
+        "聲音",
+        "音叉",
+        "頻率",
+        "音調",
+        "共鳴"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "逐字核對原卷題幹與選項，原選及訂正字母取自使用者回報的首次交卷錯題清單，日期取首次對話。",
+      "images": [
+        "assets/originals/gpt6b2c906e-qno-13-original.jpg"
+      ],
+      "sourceLabel": "110年自然科模擬試題｜原卷第13題",
+      "studentAnswer": "首次交卷原選 (D)，使用者回報訂正 (C)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "id": "q-1660",
+      "sourceId": "src-more-111",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-24",
+      "teachingComic": {
+        "title": "理化第13題｜音叉的音調與共鳴",
+        "art": "assets/comics/q-1660-art-8f71f53238.svg",
+        "panels": [
+          {
+            "heading": "先列出三支音叉頻率",
+            "text": "題目有兩支 180 Hz 和一支 360 Hz。甲、乙、丙起初是隨機編號。",
+            "alt": "三支音叉中有兩支標為 180 Hz，另一支標為 360 Hz",
+            "image": "assets/comics/q-1660-art-8f71f53238.svg"
+          },
+          {
+            "heading": "用音調比較頻率",
+            "text": "丙比甲音調高，所以丙必為 360 Hz，甲為 180 Hz。乙分到另一支 180 Hz。",
+            "alt": "等長時間中，360 Hz 的振動週期數是 180 Hz 的兩倍",
+            "image": "assets/comics/q-1660-panel-2-art-4a31423d34.svg"
+          },
+          {
+            "heading": "找能互相帶動的一對",
+            "text": "甲帶動乙出聲，符合兩支 180 Hz 音叉的共鳴條件。這就是 D 能發生的情形。",
+            "alt": "甲乙兩支同為 180 Hz，聲音帶動乙也振動",
+            "image": "assets/comics/q-1660-panel-3-art-373622d2c2.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "（C）丙不會使乙共鳴",
+          "points": [
+            "丙是 360 Hz，乙是 180 Hz，題設共鳴條件不成立。",
+            "若分別敲 180 Hz 與 360 Hz，另一支 180 Hz 可一起發聲。"
+          ],
+          "image": "assets/comics/q-1660-panel-4-art-1698e409fc.svg",
+          "alt": "敲響 360 Hz 的丙時無法使 180 Hz 的乙產生題設共鳴"
+        },
+        "protectedWords": [
+          "音叉",
+          "共鳴",
+          "180 Hz",
+          "360 Hz"
+        ]
+      }
+    },
+    {
+      "subject": "Physics-Chemistry",
+      "title": "理化第18題｜化學式能直接提供的資訊",
+      "originalQuestionNumber": "18",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "小李在學習分子和化學式的過程中，做了筆記如下列四個選項，由於粗心竟出現了一項錯誤，請問應為何者？\n\n(A) 化學式除了可以表達物質組成的原子總類，也能表示出其分（原）子量之值\n(B) 通常表示化合物的化學式，金屬元素符號寫在前，非金屬元素符號寫在後\n(C) 相同的原子所組成的不同分子（例如 O₂ 和 O₃），其性質不同\n(D) 分子的概念最早由義大利科學家亞佛加厥提出，為可表示物質特性的最小粒子",
+      "passage": "",
+      "answer": "（A）依原訂正。化學式直接給出組成。分子量須配合原子量計算。「表示出」有廣狹兩種讀法，詳見解說。",
+      "explanation": "化學式的元素符號表示組成元素，下標表示原子數或最簡比例。以 H₂O 為例，讀式可知一個水分子有 2 個氫原子及 1 個氧原子。還要查得 H 的相對原子質量約為 1、O 約為 16，才能算出水的相對分子質量約為 2×1＋16＝18。若 A 的「表示出」是指化學式直接寫出分（原）子量數值，A 就是本題預期的錯誤。若理解為由組成配合原子量表可以推算，這個理解合理。原題留用「原子總類」的印刷文字。\n\nB 以 NaCl 等常見金屬與非金屬形成的化合物為例，書寫時金屬在前。C 的 O₂ 和 O₃ 都只由氧原子組成，一個含 2 個氧原子，一個含 3 個，分子的構成與性質不同。D 依本題教材表述，亞佛加厥提出分子假說，對由分子組成的物質，可用分子作為能表現其化學特性的微粒。依使用者原訂正維持 A，並保留上述讀法的疑義。",
+      "trap": "用同一個例子分清「看得出原子有幾個」和「查原子量再算數值」。本題按前一層字面判讀 A。",
+      "tags": [
+        "化學式",
+        "分子量",
+        "原子量",
+        "亞佛加厥"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "逐字核對原卷題幹與選項，原選及訂正字母取自使用者回報的首次交卷錯題清單，日期取首次對話。",
+      "images": [
+        "assets/originals/gpt6b2c906e-qno-18-original.jpg"
+      ],
+      "sourceLabel": "110年自然科模擬試題｜原卷第18題",
+      "studentAnswer": "首次交卷原選 (D)，使用者回報訂正 (A)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "id": "q-1661",
+      "sourceId": "src-more-111",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-24",
+      "teachingComic": {
+        "title": "理化第18題｜化學式能直接提供的資訊",
+        "art": "assets/comics/q-1661-art-929731db32.svg",
+        "panels": [
+          {
+            "heading": "先從符號與下標讀組成",
+            "text": "H₂O 表示水分子含 2 個氫原子、1 個氧原子。組成可以直接從化學式讀出。",
+            "alt": "水分子由一個氧原子和兩個氫原子組成",
+            "image": "assets/comics/q-1661-art-929731db32.svg"
+          },
+          {
+            "heading": "分子量需要另一份資料",
+            "text": "查得氫的相對原子質量約 1，氧約 16，再依組成算出水的相對分子質量約 18。",
+            "alt": "用天平示意兩份 1 加一份 16 等於 18",
+            "image": "assets/comics/q-1661-panel-2-art-7a966977ed.svg"
+          },
+          {
+            "heading": "同種原子可以組出不同分子",
+            "text": "O₂ 與 O₃ 都只含氧，原子數分別為 2 與 3，性質也不同，符合 C。",
+            "alt": "氧氣分子和臭氧分子分別由二與三顆氧原子組成",
+            "image": "assets/comics/q-1661-panel-3-art-c1a6bbdfa5.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "（A）依原訂正",
+          "points": [
+            "讀 CO₂ 可知有 1 個碳和 2 個氧。查原子量才可算出約 44。",
+            "若把「表示出」理解為可用化學式配合原子量表求出，A 的說法亦有合理讀法。"
+          ],
+          "image": "assets/comics/q-1661-panel-4-art-4f8ce7f503.svg",
+          "alt": "用 CO₂ 示範先讀組成，再查相對原子質量計算"
+        },
+        "protectedWords": [
+          "化學式",
+          "分子量",
+          "原子量",
+          "亞佛加厥"
+        ]
+      }
+    },
+    {
+      "subject": "Biology",
+      "title": "生物第19題｜大洋透光區與淺海區",
+      "originalQuestionNumber": "19",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "圖(八)為海洋生態系的分區示意圖，若甲為大洋區的透光區，乙為淺海區，丙為大洋區的無光區，則下列相關敘述何者正確？\n\n(A) 甲、乙兩區的物種多樣性：甲＜乙\n(B) 乙、丙兩區的底部均稱為大陸棚\n(C) 甲、丙兩區的分界為水深 300 公尺\n(D) 甲區的生產者為浮游藻類及大型水生藻類",
+      "passage": "",
+      "answer": "(A) 甲、乙兩區的物種多樣性：甲＜乙",
+      "explanation": "先照原圖定位：左側大洋上層的甲有足夠陽光供光合作用，下方的丙缺乏足夠的光；右側靠近陸地的乙是淺海區。淺海水較淺，光常可到達部分海底，加上底質、藻叢等形成多樣棲地。按國中教材的典型比較，乙的物種較豐富，故選 (A)。",
+      "trap": "先分近岸與外海，再分外海上下水層。浮游藻類與需要附著的大型底棲藻類要分開看。",
+      "tags": [
+        "海洋生態系",
+        "淺海區",
+        "大洋透光區",
+        "大陸棚"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "核對原卷第5頁第19題，作答與訂正選項採使用者首次交卷所提供的結果，並逐項核對題意。原答案表附件未取得。",
+      "images": [
+        "assets/originals/gpt6b2c906e-qno-19-original.jpg"
+      ],
+      "sourceLabel": "110年自然科模擬試題｜第19題",
+      "studentAnswer": "首次交卷：原選 (D)，訂正 (A)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt6b2c906e-qno-19-figure.jpg",
+          "alt": "原卷圖八。甲在左側大洋上部，丙在甲下方，乙在右側淺海。縱軸標有海面 0 公尺、負 1000 公尺與負 4000 公尺。",
+          "caption": "原卷圖八"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "optionAnalysis": [
+        {
+          "label": "A",
+          "text": "甲、乙兩區的物種多樣性：甲＜乙",
+          "wordClass": "本題答案",
+          "meaning": "",
+          "explanation": "淺海的底質與光照條件可形成較多種棲地，按教材比較選此項。"
+        },
+        {
+          "label": "B",
+          "text": "乙、丙兩區的底部均稱為大陸棚",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "只有近岸淺海的平緩海床稱為大陸棚。"
+        },
+        {
+          "label": "C",
+          "text": "甲、丙兩區的分界為水深 300 公尺",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "教材通常以約 200 公尺簡化表示，圖上也沒有標 300 公尺。"
+        },
+        {
+          "label": "D",
+          "text": "甲區的生產者為浮游藻類及大型水生藻類",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "甲的典型生產者是浮游藻類。大型底棲藻類一般在淺海的可照光海床附著。"
+        }
+      ],
+      "id": "q-1662",
+      "sourceId": "src-more-111",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-24",
+      "teachingComic": {
+        "title": "生物第19題｜大洋透光區與淺海區",
+        "art": "assets/comics/q-1662-art-ad042bd00a.svg",
+        "panels": [
+          {
+            "heading": "先定位三區",
+            "text": "甲在原圖左側大洋的上層，丙在同處較深的水層。乙靠近右側陸地，底部有平緩的大陸棚。",
+            "alt": "剖面把甲放在大洋上層、丙放在其下方、乙放在右側近岸淺海",
+            "image": "assets/comics/q-1662-art-ad042bd00a.svg"
+          },
+          {
+            "heading": "光照會隨水深減弱",
+            "text": "國中課程常以約 200 公尺區分大洋透光區和更深的水層。實際可進行光合作用的深度受水體透光條件影響。",
+            "alt": "縱向標示從海面到約 200 公尺的光照轉變，越深的水層光線越弱",
+            "image": "assets/comics/q-1662-panel-2-art-d50926aa87.svg"
+          },
+          {
+            "heading": "分清浮游與附著藻類",
+            "text": "大洋透光區的典型生產者是浮游藻類。大型底棲藻類多附著於有光可到達的淺海海床。",
+            "alt": "左側放大大洋水中的浮游藻類，右側展示附著在淺海海床的藻叢",
+            "image": "assets/comics/q-1662-panel-3-art-ad886c0fd4.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 甲、乙物種多樣性：甲＜乙",
+          "points": [
+            "淺海光線可到達部分海床，岩礁和藻叢等提供多樣棲地。",
+            "依本題的典型比較，乙的物種較豐富。"
+          ],
+          "image": "assets/comics/q-1662-panel-4-art-3eadf97bdb.svg",
+          "alt": "並列外海水層和近岸岩礁及藻叢，整理本題甲的物種多樣性低於乙"
+        },
+        "protectedWords": [
+          "甲＜乙",
+          "浮游藻類",
+          "大型底棲藻類",
+          "大陸棚",
+          "200 公尺"
+        ]
+      }
+    },
+    {
+      "subject": "Biology",
+      "title": "生物第20題｜黑板樹的水分調節",
+      "originalQuestionNumber": "20",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "冠鵠在校園中看到許多高大的黑板樹，其所結的果實屬於蓇葖果類型，因果實外形細長，所以又有麵條樹之稱。關於黑板樹體內水分調節的敘述，下列何者錯誤？\n\n(A) 樹皮可防止水分散失\n(B) 下雨時，水分可經由葉片氣孔進入體內\n(C) 夜晚時，葉片氣孔會關閉以減少水分散失\n(D) 葉片氣孔的蒸散作用可促使根部吸收土壤中的水分",
+      "passage": "",
+      "answer": "(B) 為錯誤敘述。按本題情境，黑板樹主要由根部吸收土壤水。",
+      "explanation": "按本題的國中課程情境，黑板樹主要由根部吸收土壤中的水，水經木質部輸送到葉片。葉片的氣孔可讓水蒸氣散出，也供氣體交換。因此不能把雨水經葉片氣孔進入體內當成黑板樹平常的吸水途徑，選 (B)。",
+      "trap": "分清植物的吸水部位與散水部位。根吸收土壤水，葉片氣孔散出水蒸氣。",
+      "tags": [
+        "植物蒸散",
+        "氣孔",
+        "木質部",
+        "黑板樹"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "核對原卷第5頁第20題，作答與訂正選項採使用者首次交卷所提供的結果，並逐項核對題意。原答案表附件未取得。",
+      "images": [
+        "assets/originals/gpt6b2c906e-qno-20-original.jpg"
+      ],
+      "sourceLabel": "110年自然科模擬試題｜第20題",
+      "studentAnswer": "首次交卷：原選 (C)，訂正 (B)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "optionAnalysis": [
+        {
+          "label": "A",
+          "text": "樹皮可防止水分散失",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "外層樹皮保護樹幹組織，也能減少水分散失。"
+        },
+        {
+          "label": "B",
+          "text": "下雨時，水分可經由葉片氣孔進入體內",
+          "wordClass": "本題答案",
+          "meaning": "",
+          "explanation": "按本題情境，黑板樹主要由根吸收土壤水。葉片氣孔主要供氣體交換與水蒸氣外散，雨水經氣孔進入不是題目所考的吸水途徑。"
+        },
+        {
+          "label": "C",
+          "text": "夜晚時，葉片氣孔會關閉以減少水分散失",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "一般夜間氣孔較少開啟，蒸散量下降。"
+        },
+        {
+          "label": "D",
+          "text": "葉片氣孔的蒸散作用可促使根部吸收土壤中的水分",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "葉片蒸散會帶動木質部的水向上移動，促進根部吸水。"
+        }
+      ],
+      "id": "q-1663",
+      "sourceId": "src-more-111",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-24",
+      "teachingComic": {
+        "title": "生物第20題｜黑板樹的水分調節",
+        "art": "assets/comics/q-1663-art-f7dbe7232f.webp",
+        "panels": [
+          {
+            "heading": "由麵條狀果實辨認黑板樹",
+            "text": "細長的果實是題目的辨識線索。解題要追蹤的是黑板樹根、莖、葉之間的水分路徑。",
+            "alt": "校園黑板樹及其輪生葉片，枝條垂下細長果實",
+            "image": "assets/comics/q-1663-art-f7dbe7232f.webp"
+          },
+          {
+            "heading": "辨別樹皮和葉片的功能",
+            "text": "樹皮保護樹幹、可減少失水。葉面有雨滴時，黑板樹依本題所考的正常途徑仍主要由根部吸收水。",
+            "alt": "粗糙樹皮及黑板樹葉面，雨水聚成水滴並沿葉緣流下",
+            "image": "assets/comics/q-1663-panel-2-art-dd3a2f13e0.webp"
+          },
+          {
+            "heading": "觀察保衛細胞的開合",
+            "text": "兩個保衛細胞之間形成氣孔。這類植物的氣孔通常在夜間較少開啟，蒸散減少。",
+            "alt": "同一葉片不同狀態的兩個氣孔，左側保衛細胞間有開孔，右側保衛細胞相貼",
+            "image": "assets/comics/q-1663-panel-3-art-e7ab1710d3.webp"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 為錯誤敘述",
+          "points": [
+            "根主要吸收土壤水，木質部由根向葉運水。",
+            "氣孔散出水蒸氣，蒸散可帶動水分向上。"
+          ],
+          "image": "assets/comics/q-1663-panel-4-art-5e4e9aea14.webp",
+          "alt": "黑板樹剖面從土壤中的細根連到幹內導水組織和樹冠，葉片上方有散出水蒸氣的符號"
+        },
+        "protectedWords": [
+          "黑板樹",
+          "蓇葖果",
+          "木質部",
+          "蒸散拉力"
+        ]
+      }
+    },
+    {
+      "subject": "Physics-Chemistry",
+      "title": "理化第27題｜碳酸鈣沉澱與溶液的 pH",
+      "originalQuestionNumber": "27",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "將圖（十二）密閉的錐形瓶裝置倒過來，使內部的氯化鈣水溶液和碳酸鈉水溶液發生反應，再將錐形瓶裝置擺正，試問下列四項敘述，何者符合此實驗的結果？\n\n(A) 反應後會出現白色的氫氧化鈣沉澱\n(B) 反應後的水溶液較原本碳酸鈉水溶液 pH 值小\n(C) 反應後產生氣體，使錐形瓶內的氣體壓力變大許多\n(D) 若在電子天平上操作此實驗，在反應後打開橡皮塞，並將橡皮塞也置於秤盤上，則將會發現反應後的質量變小",
+      "passage": "",
+      "answer": "(B) 反應後的水溶液較原本碳酸鈉水溶液 pH 值小",
+      "explanation": "倒轉密閉錐形瓶後，內管的碳酸鈉水溶液和瓶內的氯化鈣水溶液混合。鈣離子 Ca²⁺ 與碳酸根 CO₃²⁻ 形成白色碳酸鈣沉澱：CaCl₂＋Na₂CO₃ → CaCO₃↓＋2NaCl。因此 (A) 所寫的氫氧化鈣不對。\n\n原碳酸鈉水溶液的碳酸根可與水作用生成 OH⁻，使溶液呈鹼性。混合會稀釋碳酸鈉，部分碳酸根又成為沉澱，使溶液中的碳酸根濃度降低，鹼性減弱，pH 較原碳酸鈉溶液小，故選 (B)。題目未給用量與濃度，無法求出混合後的確切 pH。\n\n此反應沒有生成氣體，(C) 所說的氣壓大幅增加不成立。依題目的理想操作，打開後溶液和沉澱仍在瓶內，橡皮塞也在秤盤上，沒有因反應逸出而少算的物質，故 (D) 不成立。",
+      "trap": "打開瓶塞後，要看有沒有物質離開秤量範圍，才能判斷秤得的質量是否減少。",
+      "tags": [
+        "沉澱反應",
+        "質量守恆",
+        "酸鹼值"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "由使用者原卷照片核對題幹、各選項與作答材料。參照使用者在原對話記錄的原選與訂正，另以化學反應推導核對。目前未取得答案頁。",
+      "images": [
+        "assets/originals/gpt6b2c906e-qno-27-original.jpg"
+      ],
+      "sourceLabel": "110自然(未落實重新解析)｜原卷第27題",
+      "studentAnswer": "原選 (D)，訂正 (B)。依使用者在原對話的首次交卷錯題清單。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt6b2c906e-qno-27-figure.jpg",
+          "alt": "圖（十二）為密閉錐形瓶。氯化鈣水溶液在瓶中，碳酸鈉水溶液在內管。",
+          "caption": "原卷圖（十二）"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "id": "q-1664",
+      "sourceId": "src-more-111",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-24",
+      "teachingComic": {
+        "title": "理化第27題｜碳酸鈣沉澱與溶液的 pH",
+        "art": "assets/comics/q-1664-art-1849e3896f.svg",
+        "panels": [
+          {
+            "heading": "先讀裝置",
+            "text": "瓶內裝氯化鈣水溶液，內管裝碳酸鈉水溶液。瓶塞維持密閉，倒轉後溶液才會混合。",
+            "alt": "密閉錐形瓶與內管分開裝有 CaCl₂ 溶液和 Na₂CO₃ 溶液，瓶外的箭頭表示倒轉。",
+            "image": "assets/comics/q-1664-art-1849e3896f.svg"
+          },
+          {
+            "heading": "辨認白色沉澱",
+            "text": "Ca²⁺ 與 CO₃²⁻ 形成白色碳酸鈣 CaCO₃ 沉澱。這個反應沒有生成氣體。",
+            "alt": "Ca²⁺ 和 CO₃²⁻ 結合後，杯底有白色 CaCO₃ 沉澱。",
+            "image": "assets/comics/q-1664-panel-2-art-f6c661421e.svg"
+          },
+          {
+            "heading": "判斷酸鹼值變化",
+            "text": "碳酸根原可與水作用生成 OH⁻。沉澱與混合稀釋使溶液中的碳酸根濃度下降，pH 比原碳酸鈉水溶液小。",
+            "alt": "比較原碳酸鈉水溶液與反應後水溶液，反應後的 pH 較低，沒有假定數值。",
+            "image": "assets/comics/q-1664-panel-3-art-eaa8aaea6c.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 反應後溶液的 pH 較小",
+          "points": [
+            "混合與沉澱降低了溶液中的碳酸根濃度。",
+            "沒有反應氣體逸出，瓶塞留在秤盤上，質量不因開塞而減少。"
+          ],
+          "image": "assets/comics/q-1664-panel-4-art-6d459cdb2b.svg",
+          "alt": "比較反應前後的兩個秤盤：反應後取下的瓶塞仍在秤盤上，兩側顯示相同質量。"
+        },
+        "protectedWords": [
+          "Ca²⁺",
+          "CO₃²⁻",
+          "CaCO₃",
+          "OH⁻"
+        ]
+      }
+    },
+    {
+      "subject": "Physics-Chemistry",
+      "title": "理化第28題｜鎂在二氧化碳中的氧化還原",
+      "originalQuestionNumber": "28",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "取點燃的鎂帶放入充滿二氧化碳的瓶子中，將其密封後進行瓶內反應的觀察，則下列何者不可能是該實驗會出現的反應？\n\n(A) 因鎂對氧的活性小於碳，使得化學反應無法發生\n(B) 鎂帶會繼續燃燒一陣子，且有黑色物質出現在瓶內\n(C) 鎂帶在瓶中會進行氧化反應而形成氧化鎂\n(D) 反應結束後，會因瓶內的氣壓變小，使得瓶子不好開啟",
+      "passage": "",
+      "answer": "（A）鎂對氧的活性大於碳，點燃後可與二氧化碳反應。A 將這個關係寫反。",
+      "explanation": "在題設條件下，點燃的鎂可從二氧化碳取得氧。反應式為 2Mg(s)＋CO₂(g) → 2MgO(s)＋C(s)。鎂取得氧，生成白色固體氧化鎂，發生氧化。二氧化碳中的碳失去氧，留下黑色固體碳，發生還原。因此 B、C 描述的現象都可能發生，A 的活性關係寫反，選 A。\n\nD 描述一種可能情況。密閉容器內的 CO₂ 被消耗且產物為固體，若比較相同溫度，氣體減少能使瓶內壓力下降，外界壓力可使瓶蓋較難開啟。反應時放熱可能暫時影響壓力，題目在問反應後可能的結果。",
+      "trap": "追蹤氧原子由 CO₂ 轉到 MgO，找出哪一方氧化、哪一方還原。看到黑色產物時對照反應式。",
+      "tags": [
+        "氧化還原",
+        "氧化鎂",
+        "鎂燃燒",
+        "二氧化碳",
+        "氣壓"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "逐字核對原卷題幹與選項，原選及訂正字母取自使用者回報的首次交卷錯題清單，日期取首次對話。",
+      "images": [
+        "assets/originals/gpt6b2c906e-qno-28-original.jpg"
+      ],
+      "sourceLabel": "110年自然科模擬試題｜原卷第28題",
+      "studentAnswer": "首次交卷原選 (B)，使用者回報訂正 (A)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "id": "q-1665",
+      "sourceId": "src-more-111",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-24",
+      "teachingComic": {
+        "title": "理化第28題｜鎂在二氧化碳中的氧化還原",
+        "art": "assets/comics/q-1665-art-1f39ce20f5.svg",
+        "panels": [
+          {
+            "heading": "辨認反應開始時的物質",
+            "text": "題設瓶中有 CO₂，鎂帶已被點燃。鎂能與 CO₂ 發生氧化還原。",
+            "alt": "玻璃瓶內二氧化碳與發亮的鎂帶",
+            "image": "assets/comics/q-1665-art-1f39ce20f5.svg"
+          },
+          {
+            "heading": "沿著氧原子找生成物",
+            "text": "2Mg＋CO₂→2MgO＋C。鎂取得氧而氧化，CO₂ 失去氧而還原。",
+            "alt": "兩個氧原子由二氧化碳分別移到兩個鎂，留下碳",
+            "image": "assets/comics/q-1665-panel-2-art-cb9d0c4592.svg"
+          },
+          {
+            "heading": "用顏色辨認兩種固體",
+            "text": "白色固體是氧化鎂，黑色固體是碳。B 的黑色物質確實可能出現。",
+            "alt": "兩個樣品盤分別示意白色氧化鎂和黑色碳",
+            "image": "assets/comics/q-1665-panel-3-art-7692de3b1c.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "（A）活性關係寫反",
+          "points": [
+            "鎂能從 CO₂ 取得氧，A 說鎂對氧的活性較小，因此錯誤。",
+            "反應後冷卻至同溫，若氣體減少，瓶內氣壓可比外界小。"
+          ],
+          "image": "assets/comics/q-1665-panel-4-art-97eb0e4deb.svg",
+          "alt": "同溫比較反應前後，後者瓶內氣體減少且可能受外壓推抵"
+        },
+        "protectedWords": [
+          "二氧化碳",
+          "氧化鎂",
+          "氧化還原"
+        ]
+      }
+    },
+    {
+      "subject": "Physics-Chemistry",
+      "title": "理化第31題｜碳酸氫鈉與膨鬆劑",
+      "originalQuestionNumber": "31",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "根據上文，判斷下列何者說明錯誤？\n\n(A) 碳酸氫鈉加水後，以石蕊試紙檢測，會發現試紙呈藍色\n(B) 碳酸氫鈉加熱後會生成 CO₂，故膨鬆劑所生成的氣體應是 CO₂\n(C) 碳酸氫鈉加酸後反應會生成 CO₂，故膨鬆劑所生成的氣體應是 CO₂\n(D) 若碳酸氫鈉原料不足，使用碳酸鈉加熱反應，亦可得到相同的效果",
+      "passage": "製作麵包時，將膨鬆劑加入生麵團中，可使麵包蓬鬆軟化，增加麵包的口感。膨鬆劑俗稱臭粉，目前最常見的膨鬆劑其主要成分為碳酸氫鈉，原理是當碳酸氫鈉被加熱或是和酸性物質反應時，會產生氣體並充入麵團中。當生麵團中的麵粉與水充分混合後，內部的澱粉會開始凝膠化，而這些由膨鬆劑產生的氣體即在生麵團中形成氣泡，這也是麵包內部會出現空洞，形成蓬鬆狀態的原因。",
+      "answer": "(D) 若碳酸氫鈉原料不足，使用碳酸鈉加熱反應，亦可得到相同的效果",
+      "explanation": "題目要找錯誤。碳酸氫鈉（NaHCO₃，小蘇打）的水溶液呈弱鹼性，可使紅色石蕊試紙變藍，所以 (A) 正確。\n\n加熱時，碳酸氫鈉可分解成碳酸鈉、水與二氧化碳：2NaHCO₃ → Na₂CO₃＋H₂O＋CO₂↑，因此 (B) 正確。碳酸氫鈉碰到酸也會產生二氧化碳：HCO₃⁻＋H⁺ → H₂O＋CO₂↑，所以原選 (C) 也正確。麵團中的氣泡形成孔隙，帶來蓬鬆的組織。\n\n碳酸鈉（Na₂CO₃）在一般烘焙加熱條件下不會像碳酸氫鈉一樣分解放出 CO₂，因而不能用相同的加熱方式代替它，故選 (D)。碳酸鈉遇酸也能生成二氧化碳，但 (D) 的條件是加熱。\n\n原文的「膨鬆劑俗稱臭粉」照錄。膨鬆劑是用途類別，烘焙俗稱的臭粉通常指銨類膨鬆劑（常見為碳酸氫銨）；這一題的反應仍以題文指定的碳酸氫鈉為準。",
+      "trap": "先圈出物質，再圈出反應條件。碳酸氫鈉遇酸與受熱都可放出 CO₂，這兩個條件不可任意套用到碳酸鈉。",
+      "tags": [
+        "碳酸氫鈉",
+        "碳酸鈉",
+        "熱分解",
+        "二氧化碳"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "由使用者原卷照片核對題幹、各選項與作答材料。參照使用者在原對話記錄的原選與訂正，另以化學反應推導核對。目前未取得答案頁。",
+      "images": [
+        "assets/originals/gpt6b2c906e-qno-31-original.jpg"
+      ],
+      "sourceLabel": "110自然(未落實重新解析)｜原卷第31題",
+      "studentAnswer": "原選 (C)，訂正 (D)。依使用者在原對話的首次交卷錯題清單。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "id": "q-1666",
+      "sourceId": "src-more-111",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-24",
+      "teachingComic": {
+        "title": "理化第31題｜碳酸氫鈉與膨鬆劑",
+        "art": "assets/comics/q-1666-art-43ecad768f.svg",
+        "panels": [
+          {
+            "heading": "找出麵包裡的氣泡",
+            "text": "膨鬆劑生成二氧化碳，氣泡留在麵團內，烘焙後形成看得到的孔隙。",
+            "alt": "麵包剖面中的孔隙，標示它由含二氧化碳的氣泡形成。",
+            "image": "assets/comics/q-1666-art-43ecad768f.svg"
+          },
+          {
+            "heading": "受熱可以產氣",
+            "text": "碳酸氫鈉 NaHCO₃ 加熱分解，生成碳酸鈉 Na₂CO₃、水和二氧化碳 CO₂。",
+            "alt": "加熱碳酸氫鈉放出二氧化碳，剩下碳酸鈉固體。",
+            "image": "assets/comics/q-1666-panel-2-art-07e47419a0.svg"
+          },
+          {
+            "heading": "遇到酸也能產氣",
+            "text": "碳酸氫鈉與酸反應會產生二氧化碳。原選 (C) 說法正確，本題要找的是錯誤敘述。",
+            "alt": "滴入酸液後，裝碳酸氫鈉的容器內升起二氧化碳氣泡。",
+            "image": "assets/comics/q-1666-panel-3-art-fe1b0f11b5.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 碳酸鈉無法靠同樣加熱使麵團膨鬆",
+          "points": [
+            "同樣在一般烘焙溫度下，碳酸鈉不會像碳酸氫鈉一樣分解放出 CO₂。",
+            "比較時要保留選項指定的加熱條件。"
+          ],
+          "image": "assets/comics/q-1666-panel-4-art-d73f8485ab.svg",
+          "alt": "並列加熱碳酸氫鈉與碳酸鈉的容器，只有前者可藉熱分解放出二氧化碳。"
+        },
+        "protectedWords": [
+          "NaHCO₃",
+          "Na₂CO₃",
+          "CO₂"
+        ]
+      }
+    },
+    {
+      "subject": "Biology",
+      "title": "生物第36題｜臺灣爺蟬的分類階層",
+      "originalQuestionNumber": "36",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "臺灣爺蟬（Formotosena seebohmi）又稱臺灣油蟬、黑麗寶島蟬，如圖(十六)所示，在分類上屬於爺蟬屬、蟬科、半翅目、昆蟲綱、節肢動物門的生物，試問下列相關敘述何者正確？\n\n(A) 「臺灣爺蟬」為臺灣使用的學名\n(B) 同為半翅目的生物一定屬於昆蟲綱\n(C) 該學名中只有 seebohmi 與生物間的親緣關係有關\n(D) 昆蟲綱的生物種類一定比節肢動物門的生物種類多",
+      "passage": "",
+      "answer": "(B) 同為半翅目的生物一定屬於昆蟲綱",
+      "explanation": "題幹依序列出爺蟬屬、蟬科、半翅目、昆蟲綱、節肢動物門，順序由小到大。同一個目從屬於同一個綱，因此半翅目生物都在昆蟲綱內，選 (B)。",
+      "trap": "看分類包含關係：先確定誰包含誰，再回答同層歸屬或物種範圍。",
+      "tags": [
+        "分類階層",
+        "雙名法",
+        "臺灣爺蟬",
+        "半翅目"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "核對原卷第9頁第36題，作答與訂正選項採使用者首次交卷所提供的結果，並逐項核對題意。原答案表附件未取得。",
+      "images": [
+        "assets/originals/gpt6b2c906e-qno-36-original.jpg"
+      ],
+      "sourceLabel": "110年自然科模擬試題｜第36題",
+      "studentAnswer": "首次交卷：原選 (D)，訂正 (B)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt6b2c906e-qno-36-figure.jpg",
+          "alt": "原卷圖十六，臺灣爺蟬背面示意，有一對斜向淺色翅帶。",
+          "caption": "原卷圖十六"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "optionAnalysis": [
+        {
+          "label": "A",
+          "text": "「臺灣爺蟬」為臺灣使用的學名",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "「臺灣爺蟬」是中文名稱，學名為 Formotosena seebohmi。"
+        },
+        {
+          "label": "B",
+          "text": "同為半翅目的生物一定屬於昆蟲綱",
+          "wordClass": "本題答案",
+          "meaning": "",
+          "explanation": "半翅目包含在昆蟲綱中。"
+        },
+        {
+          "label": "C",
+          "text": "該學名中只有 seebohmi 與生物間的親緣關係有關",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "屬名 Formotosena 已提供分類及親緣線索，種小名不能單獨代表完整學名。"
+        },
+        {
+          "label": "D",
+          "text": "昆蟲綱的生物種類一定比節肢動物門的生物種類多",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "節肢動物門包含昆蟲綱，也包括蜘蛛等其他節肢動物。"
+        }
+      ],
+      "id": "q-1667",
+      "sourceId": "src-more-111",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-24",
+      "teachingComic": {
+        "title": "生物第36題｜臺灣爺蟬的分類階層",
+        "art": "assets/comics/q-1667-art-5af0ac0bc9.webp",
+        "panels": [
+          {
+            "heading": "在原題找到分類線索",
+            "text": "臺灣爺蟬的分類從爺蟬屬上推到蟬科、半翅目、昆蟲綱及節肢動物門。先看每一層由誰包含。",
+            "alt": "樹皮上的深色蟬，前翅有可辨讀的淺色翅帶",
+            "image": "assets/comics/q-1667-art-5af0ac0bc9.webp"
+          },
+          {
+            "heading": "把半翅目放回昆蟲綱",
+            "text": "蟬和椿象的外形差異很大，但兩者都屬半翅目。半翅目的所有成員都在昆蟲綱裡。",
+            "alt": "比對蟬與綠色椿象，兩種昆蟲都屬半翅目",
+            "image": "assets/comics/q-1667-panel-2-art-4bab03738c.webp"
+          },
+          {
+            "heading": "讀出學名的兩個部分",
+            "text": "Formotosena 是屬名，提供分類和親緣線索。seebohmi 是種小名，與屬名合成完整學名。",
+            "alt": "蟬科標本與其翅脈放大細節，說明同一個體可以用準確的種名和學名辨識",
+            "image": "assets/comics/q-1667-panel-3-art-5910d9ec3c.webp"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 同為半翅目的生物一定屬於昆蟲綱",
+          "points": [
+            "昆蟲綱包含半翅目與鞘翅目等類群。",
+            "節肢動物門包含昆蟲綱，也包括蜘蛛、蟹、蜈蚣等其他類群。"
+          ],
+          "image": "assets/comics/q-1667-panel-4-art-e41557dd5d.webp",
+          "alt": "多種節肢動物的圖鑑式比較，上方為蟬和甲蟲，下方為蜘蛛、蟹和蜈蚣"
+        },
+        "protectedWords": [
+          "Formotosena",
+          "seebohmi",
+          "臺灣爺蟬",
+          "節肢動物門",
+          "昆蟲綱",
+          "半翅目"
+        ]
+      }
+    },
+    {
+      "subject": "Biology",
+      "title": "生物第41題｜用家族圖譜判讀白化症遺傳",
+      "originalQuestionNumber": "41",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "已知白化症為一種隱性體染色體遺傳性疾病，圖（十八）是飛輪家的遺傳圖譜，若□表示正常男性，○表示正常女性，■表示患有白化症的男性，●表示患有白化症的女性，且以 A、a 表示顯性及隱性遺傳因子，則下列相關敘述何者錯誤？\n\n(A) 基因型為 Aa 者至少有 5 人\n(B) 祖父與祖母的基因型一定相同\n(C) 無法確定基因型者至少有 2 人\n(D) 飛輪與初櫻再生下一個正常女兒的機率為 1／4",
+      "passage": "",
+      "answer": "(C) 圖中只有外祖父的基因型未確定。",
+      "explanation": "依題設，白化症在這個家族以體染色體隱性方式遺傳。圖中塗黑的外祖母與飛輪都是 aa，能傳給子女的這個遺傳因子只有 a。\n\n祖父、祖母外觀正常，但生出 aa 的飛輪，表示雙方各提供一個 a，所以兩人均為 Aa。初櫻從 aa 的外祖母得到 a，初櫻本人外觀正常，因此另一個是 A，初櫻為 Aa。花子與小雷同樣都是從 aa 的飛輪得到 a 的正常子女，兩人也都為 Aa。\n\n合計確定為 Aa 的有祖父、祖母、初櫻、花子、小雷，共 5 人。外祖父本人外觀正常，圖只能確定他曾把 A 傳給初櫻，所以他可能是 AA 或 Aa。圖中僅這一人的基因型未定，故 (C) 錯誤。\n\n飛輪（aa）與初櫻（Aa）的下一胎，有 1／2 機率為外觀正常的 Aa。依本題的簡化遺傳模型，性別與此體染色體基因的遺傳獨立，生下女兒的機率取 1／2，合併為 1／2 × 1／2＝1／4，所以 (D) 正確。",
+      "trap": "外觀正常的人可能帶有一個隱性遺傳因子。先找 aa，再判斷哪些外觀正常的親人必定已得到或傳出 a。",
+      "tags": [
+        "遺傳圖譜",
+        "體染色體隱性遺傳",
+        "基因型",
+        "機率"
+      ],
+      "verification": "原卷核對",
+      "verificationNote": "對照原卷第 11 頁第 41 題及圖（十八）。學生首次作答與訂正由分享對話明示，答案依圖獨立驗算。首次對話日期為 2026-12-23。",
+      "images": [
+        "assets/originals/gpt6b2c906e-qno-41-original.jpg"
+      ],
+      "sourceLabel": "110 年自然科模擬試題｜原卷第 41 題",
+      "studentAnswer": "首次交卷原選 (D)，訂正 (C)，由使用者在分享對話中回報。",
+      "contentStatus": "完整原題",
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt6b2c906e-qno-41-figure.jpg",
+          "alt": "原卷家族圖譜，外祖母與飛輪以實心符號標示，祖父母、外祖父、初櫻、花子、小雷為空心符號。",
+          "caption": "原卷圖（十八）"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "id": "q-1668",
+      "sourceId": "src-more-111",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-24",
+      "teachingComic": {
+        "title": "生物第41題｜用家族圖譜判讀白化症遺傳",
+        "art": "assets/comics/q-1668-art-43cb564a19.webp",
+        "panels": [
+          {
+            "heading": "先讀圖譜的符號",
+            "text": "實心符號代表具有白化症，也就是 aa。肖像是示意，判讀以原卷符號為準。",
+            "alt": "兩對長輩的示意肖像。遺傳圖譜中，只有外祖母是實心圓形，代表基因型是 aa。",
+            "image": "assets/comics/q-1668-art-43cb564a19.webp"
+          },
+          {
+            "heading": "從 aa 反推正常父母",
+            "text": "飛輪有兩個 a，祖父與祖母必須各傳一個 a。兩人外觀正常，因此都是 Aa。",
+            "alt": "先從飛輪的 aa 逆推。外觀正常的祖父與祖母各傳一個 a 給飛輪，所以兩人都為 Aa。",
+            "image": "assets/comics/q-1668-panel-2-art-353f4d55f8.webp"
+          },
+          {
+            "heading": "同時考慮父母傳下的因子",
+            "text": "飛輪只會傳 a，初櫻傳 A 或 a 的機率各為 1／2。子女的 Aa 和 aa 各占一半。",
+            "alt": "初櫻 Aa 可以傳出 A 或 a，飛輪 aa 只傳 a，子女的 Aa 和 aa 各占一半。",
+            "image": "assets/comics/q-1668-panel-3-art-63e932874e.webp"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 只有外祖父的基因型未定",
+          "points": [
+            "確定為 Aa 的至少有五人。外祖父可能為 AA 或 Aa。",
+            "按題設模型，下一胎為正常女兒的機率是 1／2 × 1／2＝1／4。"
+          ],
+          "image": "assets/comics/q-1668-panel-4-art-a212e2dc26.webp",
+          "alt": "依本題模型，表現正常和女兒的機率相乘為四分之一。只有外祖父的基因型無法確定。"
+        },
+        "protectedWords": [
+          "遺傳圖譜",
+          "外祖父",
+          "初櫻",
+          "白化症"
+        ]
+      }
     }
   ],
-  "dataUpdatedAt": "2026-12-24T03:15:55+00:00"
+  "dataUpdatedAt": "2026-12-24T03:39:51+00:00"
 }

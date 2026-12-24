@@ -1,0 +1,104 @@
+{
+  "subject": "Physics-Chemistry",
+  "subjectLabel": "理化",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-23",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-23T15:12:23.740097+08:00",
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依使用者後續補傳的第二面原卷，逐字核對題幹、全部選項和原圖；原作答取黑筆標記，訂正取紅筆。日期為同一份原卷的首次對話日期。",
+  "title": "理化第42題｜分散在水中與解離成離子",
+  "sourceLabel": "薛老理化第2冊複習(ok)｜第二面右欄第42題",
+  "originalQuestionNumber": 42,
+  "passage": "",
+  "question": "下圖（一）是將某種酸（分子模型為：⊕○）置於大燒杯中，而圖（二）則是該種酸溶於水中的情形（請注意圖二中箭號所指的變化，其中⊕代表酸根離子、○代表氫離子、●代表水分子），請問該種酸具有下列何種特性？\n\n(A) 易溶於水、且在水中易解離\n(B) 易溶於水、但在水中不易解離\n(C) 不易溶於水、但在水中易解離\n(D) 不易溶於水、且在水中不易解離",
+  "tables": [],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt6b2c8bb5-qno-42-right-figure.jpg",
+      "alt": "圖（一）可見成對的酸分子聚集於杯底。圖（二）多數成對粒子分散在水中，兩個箭頭分別指向分開的酸根離子與氫離子。",
+      "caption": "原卷圖（一）與圖（二）"
+    }
+  ],
+  "images": [
+    "assets/originals/gpt6b2c8bb5-qno-42-right-original.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261224-6b2c8bb5/drafts/assets/qno-42-right-original.jpg",
+      "publishAs": "assets/originals/gpt6b2c8bb5-qno-42-right-original.jpg",
+      "attachment": 2,
+      "supplementImage": 3,
+      "cropXYXY": [
+        29,
+        1291,
+        879,
+        1642
+      ],
+      "sha256": "ac139eb3001f2a9aa33c86e80a024d2c26100153b4790da6dbb0e4e00d84c754"
+    },
+    {
+      "role": "originalFigure",
+      "laneFile": "docs/imports/new-gpt-20261224-6b2c8bb5/drafts/assets/qno-42-right-figure.jpg",
+      "publishAs": "assets/originals/gpt6b2c8bb5-qno-42-right-figure.jpg",
+      "attachment": 2,
+      "supplementImage": 3,
+      "cropXYXY": [
+        81,
+        1406,
+        643,
+        1557
+      ],
+      "sha256": "b210b9e041b4bb503f6cea360e243821c442a57d6ba4b1159691f72fefc29ec4"
+    }
+  ],
+  "correctOption": "B",
+  "answer": "(B) 易溶於水、但在水中不易解離",
+  "studentAnswer": "原選 (A)，訂正 (B)。依第二面右欄第42題的原卷黑筆及紅筆標記。",
+  "explanation": "先看分布。圖（一）的酸分子聚集在杯底，圖（二）的酸粒子分散在水中。依本題的粒子圖，這表示該酸容易溶於水，排除 (C) 和 (D)。\n\n再看組合。原圖用 ⊕○ 表示一個未解離的酸分子，圖（二）兩個箭頭指出少數分開的酸根離子（⊕）和氫離子（○），其餘大多仍畫成一對。由圖示可判斷，這種酸溶於水後只有少部分解離。\n\n原選 (A) 抓到了易溶的線索，但將分散當成了容易解離。綜合兩個線索應選 (B)。⊕ 是本題用來辨認酸根的圖案，不能把圓內的線條當成酸根帶正電。",
+  "explanationFigures": [],
+  "trap": "看粒子是否分散判斷溶解，再看一對記號是否拆開判斷解離。",
+  "tags": [
+    "電解質",
+    "溶解",
+    "解離",
+    "弱酸"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2c8bb5-fae0-83ee-84f0-91e6f443920f",
+    "sourceUrl": "https://chatgpt.com/share/6b2c8bb5-fae0-83ee-84f0-91e6f443920f",
+    "sourceTitle": "薛老理化第2冊複習(ok)",
+    "questionAttachment": {
+      "kind": "user_uploaded_supplement",
+      "sourceAttachment": 2,
+      "supplementImage": 3,
+      "pixelWidth": 960,
+      "pixelHeight": 1706,
+      "sha256": "5d14ef8d5c52738995c5e6c298647db6ce0776a08fa400c94897ee560da84bc0"
+    },
+    "studentAnswerEvidence": {
+      "kind": "original_marks",
+      "black": "A",
+      "red": "B"
+    },
+    "cropVerification": "已開啟原卷與最後的兩張裁圖核對，題號、題幹、各選項與必要原圖均完整可讀。",
+    "references": []
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "candidateId": "qno-42-right",
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "某種酸 分子模型": []
+    },
+    "comparisonMethod": "以完整題幹與各選項執行跨來源索引比對，另查核主題關鍵詞。"
+  }
+}

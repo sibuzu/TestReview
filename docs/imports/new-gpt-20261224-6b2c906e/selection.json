@@ -84,23 +84,27 @@
       "questionAttachment": 11,
       "transcriptMessage": 60,
       "draftKey": "qno-41"
-    }
-  ],
-  "pendingOriginals": [
-    {
-      "attachment": 14,
-      "questionNumber": 50,
-      "reason": "第14頁含共同文章、原圖及題目，已登入下載 HTTP 404。未收入。"
     },
     {
-      "attachment": 16,
-      "role": "answerKey",
-      "reason": "已登入下載 HTTP 404。暫用使用者首次交卷紀錄與逐題獨立驗算。"
+      "number": 50,
+      "draftKey": "qno-50",
+      "correctOption": "C",
+      "questionAttachment": 14,
+      "studentAnswer": "原選 (A)，訂正 (C)。使用者補原卷時再次確認 (C)。",
+      "evidence": "使用者補圖與原始對話"
     }
   ],
+  "pendingOriginals": [],
   "missingOutsideRequestedScope": [
     10,
     12,
     15
-  ]
+  ],
+  "supplementalUserAnswerKey": {
+    "49": "B",
+    "50": "C"
+  },
+  "notSelected": {
+    "49": "使用者已確認 B；首輪十道錯題清單僅有第 50 題。"
+  }
 }

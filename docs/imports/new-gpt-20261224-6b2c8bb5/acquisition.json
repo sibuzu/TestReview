@@ -2,7 +2,7 @@
   "originalUrl": "https://chatgpt.com/share/6b2c8bb5-fae0-83ee-84f0-91e6f443920f?ogimg=plain",
   "url": "https://chatgpt.com/share/6b2c8bb5-fae0-83ee-84f0-91e6f443920f",
   "shareId": "6b2c8bb5-fae0-83ee-84f0-91e6f443920f",
-  "state": "partial_originals",
+  "state": "acquired",
   "checkedAt": "2026-12-24T11:08:47.334855+08:00",
   "worknerdTaskId": "t_7a0cfa61a8f54e0da996",
   "signedIn": true,
@@ -58,6 +58,34 @@
       "decoded": true,
       "path": "docs/source-pages/6b2c8bb5-fae0-83ee-84f0-91e6f443920f-original-01.jpg",
       "localPath": "docs/imports/new-gpt-20261224-6b2c8bb5/originals/attachment-01.jpg"
+    },
+    {
+      "path": "docs/source-pages/6b2c8bb5-fae0-83ee-84f0-91e6f443920f-original-02.png",
+      "bytes": 2200419,
+      "sha256": "580a5ed4cbe9c15372255b15d4a91cc8fd7a237f8aab9a68a46a40f788834f14",
+      "index": 2,
+      "width": 960,
+      "height": 1706,
+      "decoded": true,
+      "origin": "user_upload",
+      "provenance": "user_upload_current_task",
+      "receivedAt": "2026-12-24T05:25:52.233Z",
+      "archiveSizeMatched": false,
+      "archiveDimensionsMatched": false,
+      "visualMatched": true,
+      "notes": "原照片取自本對話補件，尺寸與分享頁封存不同，依題號與題文逐題核對。",
+      "supplementalImages": [
+        {
+          "path": "docs/source-pages/6b2c8bb5-fae0-83ee-84f0-91e6f443920f-original-02-detail-2.png",
+          "bytes": 2311343,
+          "sha256": "d7f78c809d1ed5a856b3019a1a4e1791fc560568c2dfb395914a5b846f270cf1"
+        },
+        {
+          "path": "docs/source-pages/6b2c8bb5-fae0-83ee-84f0-91e6f443920f-original-02-detail-3.png",
+          "bytes": 2115025,
+          "sha256": "5d14ef8d5c52738995c5e6c298647db6ce0776a08fa400c94897ee560da84bc0"
+        }
+      ]
     }
   ],
   "downloadFailures": [
@@ -66,17 +94,19 @@
       "reason": "{\"error\":\"Attachment endpoint HTTP 404\"}"
     }
   ],
-  "uniqueImageCount": 1,
+  "uniqueImageCount": 2,
   "visualCheck": {
     "selectedScopeOriginalsReadable": true,
     "verifiedAttachmentIndexes": [
-      1
-    ],
-    "missingAttachmentIndexes": [
+      1,
       2
     ],
+    "missingAttachmentIndexes": [],
     "method": "開啟檔案核對原卷及可見題號，逐題核對另存裁圖。"
   },
   "sourceId": "src-more-110",
-  "order": 110
+  "order": 110,
+  "userSuppliedImageIndexes": [
+    2
+  ]
 }

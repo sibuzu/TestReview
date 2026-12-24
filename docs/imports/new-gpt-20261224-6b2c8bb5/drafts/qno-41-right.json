@@ -1,0 +1,98 @@
+{
+  "subject": "Physics-Chemistry",
+  "subjectLabel": "理化",
+  "volume": "綜合",
+  "chapter": "綜合",
+  "date": "2026-12-23",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-23T15:17:32.049606+08:00",
+  "title": "理化第41題｜甲烷完全燃燒需要多少氧氣",
+  "sourceLabel": "薛老理化第2冊複習(ok)｜第二面右欄第41題",
+  "originalQuestionNumber": 41,
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依使用者補傳的第二面全卷照片，逐字核對右欄第41題原題與四選項。原卷黑筆 A 為原作答，紅筆 C 為訂正答案，再獨立計算核對。",
+  "passage": "",
+  "question": "天然氣的主要成分為甲烷，甲烷燃燒可用下式表示：CH₄＋2O₂ → CO₂＋2H₂O\n（原子量：C＝12、H＝1、O＝16），下列敘述何者錯誤？\n\n(A) 甲烷分子中，碳氫兩元素含量的質量比為 3：1\n(B) 甲烷燃燒屬於化學變化\n(C) 完全燃燒 1 克的甲烷，需要 2 克的氧氣\n(D) 甲烷燃燒時，若氧氣供應不足，會產生有毒的一氧化碳",
+  "tables": [],
+  "questionFigures": [],
+  "images": [
+    "assets/originals/gpt6b2c8bb5-qno-41-right-original.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261224-6b2c8bb5/drafts/assets/qno-41-right-original.jpg",
+      "publishAs": "assets/originals/gpt6b2c8bb5-qno-41-right-original.jpg",
+      "attachment": 2,
+      "supplementImage": 4,
+      "cropXYXY": [
+        473,
+        1158,
+        915,
+        1254
+      ]
+    }
+  ],
+  "correctOption": "C",
+  "answer": "(C) 為錯誤敘述。1 克甲烷完全燃燒需要 4 克氧氣。",
+  "studentAnswer": "第二面右欄原卷黑筆 (A)；紅筆訂正 (C)。",
+  "explanation": "反應式的係數給出莫耳數比：1 mol CH₄ 完全燃燒需要 2 mol O₂。CH₄ 的莫耳質量是 12＋4×1＝16 g/mol，O₂ 的莫耳質量是 2×16＝32 g/mol。因此 16 g 甲烷需要 2×32＝64 g 氧氣，把兩者同除以 16，得到 1 g 甲烷需要 4 g 氧氣。所以選 (C)。\n\n原選 (A) 在問一個甲烷分子裡碳與氫的質量比：一個碳的相對質量 12，四個氫的相對質量合計 4，比值為 12：4＝3：1。",
+  "optionAnalysis": [
+    {
+      "label": "A",
+      "text": "甲烷分子中，碳氫兩元素含量的質量比為 3：1",
+      "wordClass": "排除",
+      "meaning": "",
+      "explanation": "一個甲烷分子裡有 1 個碳和 4 個氫，質量比＝12：（4×1）＝3：1，敘述正確。"
+    },
+    {
+      "label": "B",
+      "text": "甲烷燃燒屬於化學變化",
+      "wordClass": "排除",
+      "meaning": "",
+      "explanation": "反應產生二氧化碳和水等新物質，屬化學變化，敘述正確。"
+    },
+    {
+      "label": "C",
+      "text": "完全燃燒 1 克的甲烷，需要 2 克的氧氣",
+      "wordClass": "本題答案",
+      "meaning": "",
+      "explanation": "完全燃燒 1 g 甲烷需 4 g 氧氣，題目寫成 2 g，故選此項。"
+    },
+    {
+      "label": "D",
+      "text": "甲烷燃燒時，若氧氣供應不足，會產生有毒的一氧化碳",
+      "wordClass": "排除",
+      "meaning": "",
+      "explanation": "氧氣供應不足時可能發生不完全燃燒，並生成有毒的一氧化碳，符合本題所考觀念。"
+    }
+  ],
+  "trap": "方程式的 1：2 是 CH₄ 與 O₂ 的莫耳數比。問質量時，把兩邊各乘其莫耳質量。",
+  "explanationFigures": [],
+  "tags": [
+    "甲烷",
+    "燃燒",
+    "莫耳質量",
+    "化學方程式"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2c8bb5-fae0-83ee-84f0-91e6f443920f",
+    "sourceUrl": "https://chatgpt.com/share/6b2c8bb5-fae0-83ee-84f0-91e6f443920f",
+    "sourceTitle": "薛老理化第2冊複習(ok)",
+    "questionAttachment": {
+      "index": 2,
+      "suppliedImageIndex": 4,
+      "method": "user_uploaded_full_face_image",
+      "width": 960,
+      "height": 1706,
+      "sha256": "580a5ed4cbe9c15372255b15d4a91cc8fd7a237f8aab9a68a46a40f788834f14",
+      "decoded": true
+    }
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "method": "Index search checked the distinct topics, original stem/choices, and numerical conditions.",
+    "candidates": []
+  }
+}

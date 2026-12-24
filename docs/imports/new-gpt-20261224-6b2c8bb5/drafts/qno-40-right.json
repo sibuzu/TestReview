@@ -1,0 +1,140 @@
+{
+  "subject": "Physics-Chemistry",
+  "subjectLabel": "理化",
+  "volume": "綜合",
+  "chapter": "綜合",
+  "date": "2026-12-23",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-23T15:17:32.049606+08:00",
+  "title": "理化第40題｜地下水的離子電荷平衡",
+  "sourceLabel": "薛老理化第2冊複習(ok)｜第二面右欄第40題",
+  "originalQuestionNumber": 40,
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "依使用者補傳的第二面全卷照片，逐字核對右欄第40題原題與四選項。原卷黑筆 C 為原作答，紅筆 B 為訂正答案，再獨立計算核對。",
+  "passage": "",
+  "question": "阿世測量他們家附近地下水的成分，其結果如右表。如果地下水中除了純水及表列物質以外，已經沒有其他的成分了，請問「A、B」最可能的組合是下列哪一項？\n\n(A) NO₃⁻、0.02 M\n(B) Cl⁻、0.01 M\n(C) Ca²⁺、0.02 M\n(D) H⁺、0.01 M",
+  "tables": [
+    {
+      "caption": "原卷地下水成分表",
+      "headers": [
+        "成分",
+        "濃度"
+      ],
+      "rows": [
+        [
+          "Na⁺",
+          "0.03 M"
+        ],
+        [
+          "K⁺",
+          "0.02 M"
+        ],
+        [
+          "CO₃²⁻",
+          "0.02 M"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "CaCO₃",
+          "0.09 M"
+        ]
+      ]
+    }
+  ],
+  "questionFigures": [],
+  "images": [
+    "assets/originals/gpt6b2c8bb5-qno-40-right-original.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261224-6b2c8bb5/drafts/assets/qno-40-right-original.jpg",
+      "publishAs": "assets/originals/gpt6b2c8bb5-qno-40-right-original.jpg",
+      "attachment": 2,
+      "supplementImage": 4,
+      "cropXYXY": [
+        475,
+        974,
+        909,
+        1098
+      ]
+    }
+  ],
+  "correctOption": "B",
+  "answer": "(B) Cl⁻、0.01 M",
+  "studentAnswer": "第二面右欄原卷黑筆 (C)；紅筆訂正 (B)。",
+  "explanation": "題幹指定地下水只有純水和表列成分。依題設，整杯水溶液的正、負電荷總量相等。各離子濃度乘以每個離子帶的電荷數，就能比較每公升的電荷量。\n\nNa⁺ 和 K⁺ 都帶一個正電荷，每公升合計 0.03＋0.02＝0.05 mol 的正電荷。CO₃²⁻ 帶兩個負電荷，每公升是 0.02×2＝0.04 mol 的負電荷。表列的 CaCO₃ 以化學式單位計，正、負各二價互相抵銷，淨電荷為零。\n\n表中還需要每公升 0.01 mol 的負電荷。Cl⁻ 每個帶一個負電荷，0.01 M 剛好補足，所以選 (B)。CaCO₃ 的 0.09 M 依原卷照錄；以上計算依題設的形式電荷收支，實際水樣各物種的濃度需另量測。",
+  "optionAnalysis": [
+    {
+      "label": "A",
+      "text": "NO₃⁻、0.02 M",
+      "wordClass": "排除",
+      "meaning": "",
+      "explanation": "NO₃⁻ 帶一個負電荷，0.02 M 會補入 0.02 mol/L 的負電荷，超過缺額 0.01 mol/L。"
+    },
+    {
+      "label": "B",
+      "text": "Cl⁻、0.01 M",
+      "wordClass": "本題答案",
+      "meaning": "",
+      "explanation": "Cl⁻ 帶一個負電荷，0.01 M 補入 0.01 mol/L 的負電荷，正好平衡。"
+    },
+    {
+      "label": "C",
+      "text": "Ca²⁺、0.02 M",
+      "wordClass": "排除",
+      "meaning": "",
+      "explanation": "Ca²⁺ 帶兩個正電荷，0.02 M 會讓正電荷再增加 0.04 mol/L。"
+    },
+    {
+      "label": "D",
+      "text": "H⁺、0.01 M",
+      "wordClass": "排除",
+      "meaning": "",
+      "explanation": "H⁺ 帶一個正電荷，0.01 M 會讓正電荷再增加 0.01 mol/L。"
+    }
+  ],
+  "trap": "先用「濃度×每個離子的電荷數」計算各欄，再看缺正電荷還是缺負電荷。",
+  "explanationFigures": [],
+  "tags": [
+    "電中性",
+    "離子",
+    "莫耳濃度",
+    "電荷量"
+  ],
+  "evidence": {
+    "sourceShareId": "6b2c8bb5-fae0-83ee-84f0-91e6f443920f",
+    "sourceUrl": "https://chatgpt.com/share/6b2c8bb5-fae0-83ee-84f0-91e6f443920f",
+    "sourceTitle": "薛老理化第2冊複習(ok)",
+    "questionAttachment": {
+      "index": 2,
+      "suppliedImageIndex": 4,
+      "method": "user_uploaded_full_face_image",
+      "width": 960,
+      "height": 1706,
+      "sha256": "580a5ed4cbe9c15372255b15d4a91cc8fd7a237f8aab9a68a46a40f788834f14",
+      "decoded": true
+    }
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "method": "Index search checked the distinct topics, original stem/choices, and numerical conditions.",
+    "candidates": []
+  },
+  "monitorReview": {
+    "before": "來源 AI 把原題寫成「地下水成分如下表，請問 A、B 最可能的組合為何？」，漏了題設限定水樣只含純水及表列物質。",
+    "after": "保留原卷完整題幹與成分表，答案 B。解說以題設限定的成分計算正負電荷各 0.05 mol/L，並說明 CaCO₃ 按表列化學式計入淨電荷零。",
+    "reason": "只有表列成分的條件決定能否直接以電荷缺額推得 A、B；若另有未列離子，表中的 0.01 mol/L 缺額就不能直接唯一歸到 A、B。",
+    "register": true,
+    "kind": "原 AI 題幹條件漏錄訂正",
+    "sourceMessages": [
+      80,
+      81
+    ],
+    "sourceUrl": "https://chatgpt.com/share/6b2c8bb5-fae0-83ee-84f0-91e6f443920f"
+  }
+}

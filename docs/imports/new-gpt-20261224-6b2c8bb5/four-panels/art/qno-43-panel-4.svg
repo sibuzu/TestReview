@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 448" role="img" aria-labelledby="title desc">
+<title id="title">用刻度確定總體積二公升</title><desc id="desc">玻璃定量瓶的凹液面最低點對齊二公升環線，放大圖以水平虛線標示對齊位置。</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f2faff"/><stop offset="1" stop-color="#e3f4f3"/></linearGradient>
+  <linearGradient id="glass" x2=".95" y2=".15"><stop stop-color="#dcf7fc"/><stop offset=".22" stop-color="#fff" stop-opacity=".8"/><stop offset=".7" stop-color="#dfedf9"/><stop offset="1" stop-color="#b6dfed"/></linearGradient>
+  <linearGradient id="fluid" x2="0" y2="1"><stop stop-color="#a7e8f6"/><stop offset="1" stop-color="#4ec1dc"/></linearGradient>
+  <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#f1f4f9"/><stop offset="1" stop-color="#95a8ba"/></linearGradient>
+  <filter id="shadow" x="-.35" y="-.35" width="1.7" height="1.7"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#176777" flood-opacity=".16"/></filter>
+  <marker id="arrow" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="11" markerHeight="10" orient="auto-start-reverse"><path d="M1 1L12 6 1 11" fill="none" stroke="#137975" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <pattern id="dot" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="#5c8da6" opacity=".22"/></pattern>
+</defs>
+<rect width="600" height="448" rx="24" fill="url(#bg)"/>
+<path d="M0 362Q132 332 300 361T600 364V448H0Z" fill="#d8ebe9"/>
+<path d="M0 0H600V340H0Z" fill="url(#dot)" opacity=".62"/>
+<g font-family="system-ui, sans-serif" font-weight="700" fill="#17354e" text-anchor="middle"><g filter="url(#shadow)" transform="translate(41 27)">
+ <path d="M143 14H211V159C211 212 269 240 271 312Q273 376 224 384H130Q79 377 81 314C83 240 143 212 143 159Z" fill="url(#glass)" stroke="#3c7391" stroke-width="4"/>
+ <path d="M147 120Q166 135 207 120V161C207 219 265 245 267 313Q269 369 222 380H131Q83 368 85 315C87 244 147 219 147 161Z" fill="url(#fluid)"/>
+ <path d="M148 120Q176 141 206 120M142 132H212" fill="none" stroke="#266782" stroke-width="4" stroke-linecap="round"/>
+ <path d="M201 35V168c1 60 52 88 50 137M104 320q0 36 25 42" stroke="#fff" stroke-width="6" opacity=".7" stroke-linecap="round" fill="none"/>
+ <rect x="138" y="4" width="79" height="20" rx="5" fill="url(#steel)" stroke="#537b8b" stroke-width="3"/>
+</g>
+<path d="M251 159H347" fill="none" stroke="#137975" stroke-width="4" stroke-dasharray="9 7"/>
+<g filter="url(#shadow)">
+<circle cx="438" cy="158" r="97" fill="#f7fdff" stroke="#7abfb7" stroke-width="4"/>
+<path d="M398 100V213M477 100V213" stroke="#477d9a" stroke-width="4"/>
+<path d="M401 133Q437 181 474 133V213H401Z" fill="url(#fluid)"/>
+<path d="M401 133Q437 181 474 133" stroke="#266782" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M369 157H501" stroke="#137975" stroke-width="3" stroke-dasharray="6 5"/><circle cx="438" cy="157" r="5" fill="#137975"/>
+</g>
+<rect x="358" y="284" width="165" height="57" rx="27" fill="#137975"/>
+<text x="440" y="324" font-size="40" fill="#fff">2 L</text>
+<text x="441" y="391" font-size="29" fill="#17354e">1 mol ÷ 2 L</text></g>
+</svg>

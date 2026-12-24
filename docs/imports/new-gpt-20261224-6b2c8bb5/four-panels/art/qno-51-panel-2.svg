@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <title>碳酸鉀溶於水後的離子比例</title>
+  <defs>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#e5faff"/>
+      <stop offset="1" stop-color="#82d5e8"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fff0bc"/>
+      <stop offset="1" stop-color="#f8bc5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="14" fill="#edf7fb"/>
+  <g font-family="Arial, Microsoft JhengHei, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="90" y="26" font-size="21" fill="#223e65">K₂CO₃</text>
+    <text x="109" y="46" font-size="13" fill="#27637a">溶於水</text>
+    <path d="M75 33v15m-5-5 5 5 5-5" fill="none" stroke="#27637a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M21 61h138l-7 8-8 90a7 7 0 0 1-7 6H42a7 7 0 0 1-7-6l-8-90Z" fill="#fafdff" stroke="#345571" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M31 84c23 4 36 3 55-1 25-5 42-3 62 1l-6 73a6 6 0 0 1-6 5H44a6 6 0 0 1-6-5Z" fill="url(#water)"/>
+    <path d="M37 89v55m3 7v6m100-66-4 41" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+    <circle cx="56" cy="103" r="15" fill="url(#gold)" stroke="#aa651b" stroke-width="1.6"/>
+    <circle cx="125" cy="141" r="15" fill="url(#gold)" stroke="#aa651b" stroke-width="1.6"/>
+    <ellipse cx="99" cy="112" rx="28" ry="15" fill="#d8e3ff" stroke="#4b69a7" stroke-width="1.6"/>
+    <text x="56" y="108" font-size="15" fill="#52350e">K⁺</text>
+    <text x="125" y="146" font-size="15" fill="#52350e">K⁺</text>
+    <text x="99" y="117" font-size="15" fill="#2f4f8c">CO₃²⁻</text>
+  </g>
+</svg>

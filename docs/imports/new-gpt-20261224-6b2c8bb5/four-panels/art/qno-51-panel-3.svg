@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+  <title>碳酸根從水接收氫，生成碳酸氫根與氫氧根</title>
+  <defs>
+    <linearGradient id="ionFill" x2="0" y2="1">
+      <stop stop-color="#f4f7ff"/>
+      <stop offset="1" stop-color="#bacaf3"/>
+    </linearGradient>
+    <linearGradient id="ohFill" x2="0" y2="1">
+      <stop stop-color="#e3fbeb"/>
+      <stop offset="1" stop-color="#90dca5"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="4.5" refY="3" orient="auto">
+      <path d="M0 0l6 3-6 3Z" fill="#aa492d"/>
+    </marker>
+  </defs>
+  <rect width="180" height="180" rx="14" fill="#edf7fb"/>
+  <g font-family="Arial, Microsoft JhengHei, sans-serif" font-weight="700" text-anchor="middle">
+    <ellipse cx="40" cy="51" rx="31" ry="21" fill="url(#ionFill)" stroke="#4a63a1" stroke-width="2"/>
+    <text x="40" y="57" font-size="17" fill="#2d457a">CO₃²⁻</text>
+    <path d="M128 46l23 10m-23-10-18-15" stroke="#6f8ea4" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="128" cy="46" r="14" fill="#df7268" stroke="#923d36" stroke-width="1.6"/>
+    <circle cx="151" cy="56" r="10" fill="#fff" stroke="#819bab" stroke-width="1.6"/>
+    <circle cx="109" cy="31" r="10" fill="#ffe3a6" stroke="#b56933" stroke-width="1.6"/>
+    <text x="128" y="51" font-size="14" fill="#fff">O</text>
+    <text x="151" y="60" font-size="12" fill="#3b576a">H</text>
+    <text x="109" y="35" font-size="12" fill="#7d3a23">H</text>
+    <path d="M98 27C86 15 68 15 56 28" fill="none" stroke="#aa492d" stroke-width="2.2" stroke-linecap="round" marker-end="url(#arrow)"/>
+    <text x="129" y="84" font-size="15" fill="#245c73">水 H₂O</text>
+    <path d="M80 91v24l-4-4m20 5V92l4 4" fill="none" stroke="#436781" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="48" cy="145" rx="37" ry="20" fill="url(#ionFill)" stroke="#4a63a1" stroke-width="2"/>
+    <ellipse cx="133" cy="145" rx="32" ry="20" fill="url(#ohFill)" stroke="#317a4e" stroke-width="2"/>
+    <text x="48" y="151" font-size="17" fill="#2d457a">HCO₃⁻</text>
+    <text x="133" y="151" font-size="20" fill="#205e3d">OH⁻</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 448" role="img" aria-labelledby="title desc">
+<title id="title">兩份一公升的溶液</title><desc id="desc">兩個等量燒杯各代表一公升溶液與半莫耳氫氧化鈉，合計兩公升含一莫耳。</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f2faff"/><stop offset="1" stop-color="#e3f4f3"/></linearGradient>
+  <linearGradient id="glass" x2=".95" y2=".15"><stop stop-color="#dcf7fc"/><stop offset=".22" stop-color="#fff" stop-opacity=".8"/><stop offset=".7" stop-color="#dfedf9"/><stop offset="1" stop-color="#b6dfed"/></linearGradient>
+  <linearGradient id="fluid" x2="0" y2="1"><stop stop-color="#a7e8f6"/><stop offset="1" stop-color="#4ec1dc"/></linearGradient>
+  <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#f1f4f9"/><stop offset="1" stop-color="#95a8ba"/></linearGradient>
+  <filter id="shadow" x="-.35" y="-.35" width="1.7" height="1.7"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#176777" flood-opacity=".16"/></filter>
+  <marker id="arrow" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="11" markerHeight="10" orient="auto-start-reverse"><path d="M1 1L12 6 1 11" fill="none" stroke="#137975" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <pattern id="dot" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="#5c8da6" opacity=".22"/></pattern>
+</defs>
+<rect width="600" height="448" rx="24" fill="url(#bg)"/>
+<path d="M0 362Q132 332 300 361T600 364V448H0Z" fill="#d8ebe9"/>
+<path d="M0 0H600V340H0Z" fill="url(#dot)" opacity=".62"/>
+<g font-family="system-ui, sans-serif" font-weight="700" fill="#17354e" text-anchor="middle"><text x="300" y="58" font-size="42" fill="#17354e">0.5 mol/L × 2 L</text>
+<g transform="translate(92 113)" filter="url(#shadow)">
+  <path d="M7 8H137L125 167Q124 182 110 184H30Q15 181 14 168L8 19 0 8Z" fill="url(#glass)" stroke="#37718e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M13 68Q32 61 72 68T131 68L124 166Q123 178 109 179H31Q19 178 18 166Z" fill="url(#fluid)"/>
+  <path d="M15 68Q32 61 72 68T131 68M16 64H48M18 97H38M20 128H44M22 157H38" fill="none" stroke="#317493" stroke-width="3" stroke-linecap="round"/>
+  <path d="M119 24L113 149" stroke="#fff" stroke-width="5" opacity=".75" stroke-linecap="round"/>
+  <text x="77" y="145" font-size="32" fill="#17354e">1 L</text>
+</g><g transform="translate(371 113)" filter="url(#shadow)">
+  <path d="M7 8H137L125 167Q124 182 110 184H30Q15 181 14 168L8 19 0 8Z" fill="url(#glass)" stroke="#37718e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M13 68Q32 61 72 68T131 68L124 166Q123 178 109 179H31Q19 178 18 166Z" fill="url(#fluid)"/>
+  <path d="M15 68Q32 61 72 68T131 68M16 64H48M18 97H38M20 128H44M22 157H38" fill="none" stroke="#317493" stroke-width="3" stroke-linecap="round"/>
+  <path d="M119 24L113 149" stroke="#fff" stroke-width="5" opacity=".75" stroke-linecap="round"/>
+  <text x="77" y="145" font-size="32" fill="#17354e">1 L</text>
+</g>
+<circle cx="301" cy="205" r="32" fill="#fff" stroke="#99d0cd" stroke-width="3"/>
+<path d="M301 188v34m-17-17h34" stroke="#157d78" stroke-width="7" stroke-linecap="round"/>
+<text x="164" y="343" font-size="36" fill="#17354e">0.5 mol</text><text x="444" y="343" font-size="36" fill="#17354e">0.5 mol</text>
+<rect x="174" y="373" width="252" height="53" rx="26" fill="#137975"/><text x="300" y="410" font-size="35" fill="#fff">1 mol</text></g>
+</svg>

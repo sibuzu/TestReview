@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-10-27.0a85dedfba39",
+  "revision": "2026-10-27.dc3d09e686d9",
   "subjects": [
     {
       "id": "Chinese",
@@ -3612,6 +3612,19 @@
       "images": [],
       "content": "",
       "note": "11 題、44 張圖解已通過桌機、手機與單題閱讀正式驗版。"
+    },
+    {
+      "id": "src-more-110",
+      "url": "https://chatgpt.com/share/6b2c8bb5-fae0-83ee-84f0-91e6f443920f",
+      "title": "薛老理化第2冊複習(ok)",
+      "platform": "ChatGPT",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-24",
+      "status": "pending",
+      "transcript": "sources/src-more-110.txt",
+      "images": [],
+      "content": "",
+      "note": "2 題、8 張圖解已通過桌機、手機與單題閱讀正式驗版。第二面原卷未取得，7 道可能錯題待補圖核對。另有 1 項訂正待確認。"
     },
     {
       "id": "src-more-099",
@@ -161797,7 +161810,171 @@
           "第 5 排"
         ]
       }
+    },
+    {
+      "subject": "Physics-Chemistry",
+      "title": "理化第51題｜酸鹼中和後的碳酸鉀溶液",
+      "originalQuestionNumber": "51",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "承上題，上述的化學反應式為：H₂CO₃＋2KOH→K₂CO₃＋2H₂O，當達到滴定終點，酸鹼中和完成時，燒杯中的碳酸鉀溶液將呈\n\n(A) 酸性\n(B) 中性\n(C) 鹼性\n(D) 酸性或中性",
+      "passage": "前題（第50題）作答材料：用右圖裝置測試一瓶未知濃度的氫氧化鉀水溶液。滴定管內裝 100 mL、0.01 M 的碳酸水溶液；燒杯內裝未知濃度的氫氧化鉀水溶液 5 mL，用玻璃棒時時攪拌。",
+      "answer": "(C) 鹼性",
+      "explanation": "依題目反應式，碳酸與氫氧化鉀以 1：2 的莫耳比恰好反應，生成碳酸鉀與水。碳酸鉀在水中解離成鉀離子 K⁺ 與碳酸根離子 CO₃²⁻。\n\n鉀離子對酸鹼性沒有明顯影響。部分碳酸根會從水接受一個氫離子，生成碳酸氫根與氫氧根：CO₃²⁻＋H₂O ⇌ HCO₃⁻＋OH⁻。氫氧根濃度高於氫離子濃度，因此選 (C) 鹼性。\n\n(A) 酸性與反應結果相反。(B) 中性是把「酸鹼恰好反應」誤當成「產物溶液必為中性」。(D) 酸性或中性皆不符合碳酸根水解的結果。",
+      "trap": "中和完成後，先辨認生成的鹽，再判斷鹽的離子與水作用會不會改變酸鹼性。",
+      "tags": [
+        "酸鹼中和",
+        "滴定",
+        "鹽類水解",
+        "碳酸鉀"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "依第一面左欄原卷核對第51題題幹與四個選項；原作答、訂正選項依使用者對話確認，解答另以碳酸根水解核對。",
+      "images": [
+        "assets/originals/gpt6b2c8bb5-qno-51-original.jpg",
+        "assets/originals/gpt6b2c8bb5-qno-51-q50-setup.jpg"
+      ],
+      "sourceLabel": "薛老理化第2冊複習(ok)｜第一面左欄第51題",
+      "studentAnswer": "原選 (B) 中性，訂正 (C) 鹼性。第一面左欄原卷有黑筆 B、紅筆 C，使用者也在原對話確認。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt6b2c8bb5-qno-51-q50-figure.jpg",
+          "alt": "原卷第50題裝置。滴定管盛碳酸水溶液，燒杯盛待測的氫氧化鉀水溶液，玻璃棒攪拌。",
+          "caption": "承上題的原卷裝置圖"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "id": "q-1658",
+      "sourceId": "src-more-110",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-24",
+      "teachingComic": {
+        "title": "理化第51題｜酸鹼中和後的碳酸鉀溶液",
+        "art": "assets/comics/q-1658-art-229fc5899d.svg",
+        "panels": [
+          {
+            "heading": "看清滴定的兩種溶液",
+            "text": "滴定管滴下碳酸 H₂CO₃，燒杯內原有氫氧化鉀 KOH。兩者按 1：2 的莫耳比反應，生成碳酸鉀與水。",
+            "alt": "滴定管中的碳酸滴入盛有 KOH 的燒杯",
+            "image": "assets/comics/q-1658-art-229fc5899d.svg"
+          },
+          {
+            "heading": "找出終點溶液的離子",
+            "text": "碳酸鉀溶於水，每個化學式單位對應 2 個 K⁺ 與 1 個 CO₃²⁻。接下來看碳酸根如何與水作用。",
+            "alt": "示意燒杯中每兩個鉀離子對應一個碳酸根離子",
+            "image": "assets/comics/q-1658-panel-2-art-76a9b4aa97.svg"
+          },
+          {
+            "heading": "碳酸根從水取得氫",
+            "text": "部分 CO₃²⁻ 從水接受一個氫，變成 HCO₃⁻，同時生成 OH⁻。這一步使溶液呈鹼性。",
+            "alt": "碳酸根由水取得氫，生成碳酸氫根和氫氧根的可逆反應",
+            "image": "assets/comics/q-1658-panel-3-art-2c9e6a2f31.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 鹼性",
+          "points": [
+            "酸鹼恰好反應後，仍須檢查生成的鹽。",
+            "碳酸根與水作用生成 OH⁻，室溫下 pH 大於 7。"
+          ],
+          "image": "assets/comics/q-1658-panel-4-art-06677b6a28.svg",
+          "alt": "碳酸鉀水溶液因生成氫氧根，落在 pH 7 右側的鹼性範圍"
+        },
+        "protectedWords": [
+          "H₂CO₃",
+          "KOH",
+          "K₂CO₃",
+          "CO₃²⁻",
+          "HCO₃⁻",
+          "OH⁻"
+        ]
+      }
+    },
+    {
+      "subject": "Physics-Chemistry",
+      "title": "理化第43題｜配製氫氧化鈉水溶液",
+      "originalQuestionNumber": "43",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "欣逸想要配製 0.5 M 的氫氧化鈉（NaOH）水溶液 2 公升，請問他應該如何做比較正確？（Na＝23、H＝1、O＝16）\n\n(A) 先秤取 0.5 mole 的氫氧化鈉固體，投入 1 公升的水中\n(B) 先秤取 20 g 的氫氧化鈉固體，加入少許的水完全溶解後，再加水稀釋到溶液的總體積為 1 公升為止\n(C) 先秤取 1 mole 的氫氧化鈉固體，投入 2 公升的水中\n(D) 先秤取 40 g 的氫氧化鈉固體，加入少許的水完全溶解後，再加水稀釋到溶液的總體積為 2 公升為止",
+      "passage": "",
+      "answer": "（D）秤取 40 g 的氫氧化鈉，完全溶解後加水，使溶液的總體積為 2 公升。",
+      "explanation": "0.5 M 表示每 1 公升溶液含 0.5 莫耳的氫氧化鈉。要配製 2 公升，所需的氫氧化鈉為 0.5 mol/L × 2 L＝1 mol。\n\n依題附相對原子質量，NaOH 式量為 23＋16＋1＝40，莫耳質量為 40 g/mol，所以應秤取 1 mol × 40 g/mol＝40 g。這 40 g 完全溶解後，加水至溶液總體積 2 公升，濃度即為 1 mol ÷ 2 L＝0.5 M，選 D。\n\nA 只有 0.5 mol，且指定的是加進 1 公升水。B 用 20 g（0.5 mol）定容至 1 公升，雖為 0.5 M，成品只有 1 公升。C 使用的莫耳數正確，但 2 公升是加進去的水量，無法據此確定溶液總體積恰為 2 公升。",
+      "trap": "先用目標濃度乘以目標溶液體積算溶質莫耳數，再核對完成後的溶液體積。",
+      "tags": [
+        "氫氧化鈉",
+        "莫耳濃度",
+        "溶液配製",
+        "定容"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "逐字對照分享原卷第一面左欄，第43題的作答來自使用者回報的先考後改成績。日期取原卷首次出現在對話的臺灣日期。",
+      "images": [
+        "assets/originals/gpt6b2c8bb5-qno-43-original.jpg"
+      ],
+      "sourceLabel": "薛老理化第2冊複習（ok）｜第一面左欄原卷第43題",
+      "studentAnswer": "先考後改原選 (B)，訂正 (D)。作答由使用者在分享對話中明確回報。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "id": "q-1659",
+      "sourceId": "src-more-110",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-24",
+      "teachingComic": {
+        "title": "理化第43題｜配製氫氧化鈉水溶液",
+        "art": "assets/comics/q-1659-art-88498653ad.svg",
+        "panels": [
+          {
+            "heading": "先算 2 公升需要幾莫耳",
+            "text": "0.5 M 表示每 1 公升溶液含 0.5 mol。兩公升需要 0.5 × 2＝1 mol 的 NaOH。",
+            "alt": "兩杯各一公升，每杯含半莫耳，合計一莫耳",
+            "image": "assets/comics/q-1659-art-88498653ad.svg"
+          },
+          {
+            "heading": "把莫耳換成天平上的公克",
+            "text": "NaOH 的式量是 23＋16＋1＝40，莫耳質量為 40 g/mol。配製時需要秤取 40 g。",
+            "alt": "將鈉、氧、氫的相對原子質量相加，電子天平示意秤出四十公克",
+            "image": "assets/comics/q-1659-panel-2-art-898a591fb6.svg"
+          },
+          {
+            "heading": "兩種配法的濃度可以相同",
+            "text": "B 用 20 g 定容成 1 L，也能配成 0.5 M，成品只有題目要求的一半。",
+            "alt": "比較 B 的一公升與 D 的兩公升，同濃度時溶質質量也成正比",
+            "image": "assets/comics/q-1659-panel-3-art-a185ceb45c.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "（D）40 g，溶液總體積 2 L",
+          "points": [
+            "先讓 40 g NaOH 完全溶解，再把溶液的總體積補到 2 L。",
+            "C 的 2 L 是起初量取的水，配製需要核對最後的溶液體積。"
+          ],
+          "image": "assets/comics/q-1659-panel-4-art-6ed9264fd1.svg",
+          "alt": "定量瓶內凹液面最低點對準二公升刻度，示意完成定容"
+        },
+        "protectedWords": [
+          "莫耳濃度",
+          "式量",
+          "溶液總體積"
+        ]
+      }
     }
   ],
-  "dataUpdatedAt": "2026-12-23T09:02:27+00:00"
+  "dataUpdatedAt": "2026-12-24T03:15:55+00:00"
 }

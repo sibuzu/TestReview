@@ -48668,6 +48668,57 @@
       "integrationUTCLabelsWentBackwards": false,
       "integrationEventId": "integration-job-15109ee83e7d4037a36b7498b30a0a34",
       "integrationSequence": 1635
+    },
+    {
+      "id": "q-1658",
+      "title": "理化第51題｜酸鹼中和後的碳酸鉀溶液",
+      "subject": "Physics-Chemistry",
+      "lane": 1,
+      "state": "integrated",
+      "startedAt": "2026-12-24T03:14:16.652797+00:00",
+      "explicitNewSourceClaim": true,
+      "jobId": "job-67cb91b929ac40ad848f6f6dd16fd911",
+      "readyAt": "2026-12-24T03:14:16.693451+00:00",
+      "decision": "complete",
+      "reason": "原卷條件與四張獨立新圖已核對。",
+      "evidence": [
+        "docs/comics/q-1658.json"
+      ],
+      "integrationStartedAt": "2026-12-24T03:14:16.721675+00:00",
+      "integrationMonotonicStartNs": 458534885683250,
+      "integrationTimingHost": "WorkNerd",
+      "integrationTimingScope": "begin through formal QA and integration bookkeeping; includes coordination and human visual review",
+      "integratedAt": "2026-12-24T03:15:54.615585+00:00",
+      "integrationQueueSeconds": 0.028224,
+      "integrationMonotonicEndNs": 458627026667973,
+      "integrationTimingEndHost": "WorkNerd",
+      "integrationSeconds": 92.140984723,
+      "integrationTimingValid": true,
+      "integrationTimingMethod": "monotonic",
+      "integrationUTCLabelDifferenceSeconds": 97.89391,
+      "integrationUTCLabelsWentBackwards": false,
+      "integrationEventId": "integration-job-67cb91b929ac40ad848f6f6dd16fd911",
+      "integrationSequence": 1636
+    },
+    {
+      "id": "q-1659",
+      "title": "理化第43題｜配製氫氧化鈉水溶液",
+      "subject": "Physics-Chemistry",
+      "lane": 1,
+      "state": "ready",
+      "startedAt": "2026-12-24T03:14:16.763451+00:00",
+      "explicitNewSourceClaim": true,
+      "jobId": "job-cd6a465b4893402e80d5910fa226789b",
+      "readyAt": "2026-12-24T03:14:16.804090+00:00",
+      "decision": "complete",
+      "reason": "原卷條件與四張獨立新圖已核對。",
+      "evidence": [
+        "docs/comics/q-1659.json"
+      ],
+      "integrationStartedAt": "2026-12-24T03:14:16.831989+00:00",
+      "integrationMonotonicStartNs": 458534996000514,
+      "integrationTimingHost": "WorkNerd",
+      "integrationTimingScope": "begin through formal QA and integration bookkeeping; includes coordination and human visual review"
     }
   ],
   "retryHistory": [
@@ -48711,5 +48762,5 @@
   "pausedAt": "2026-12-10T08:14:15.665123+00:00",
   "resumedAt": "2026-11-17T03:34:51.166129+00:00",
   "resumeReason": "使用者只恢復凍結10題生物；依rework-priority限制，其餘暫停",
-  "nextIntegrationSequence": 1635
+  "nextIntegrationSequence": 1636
 }

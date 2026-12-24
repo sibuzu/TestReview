@@ -1,0 +1,1215 @@
+[01] user 2026-12-23T15:12:23.740097+08:00
+[使用者附件 01]
+这张考卷有答对的，然后有要检讨错题的，有还没有写的。请问怎么样处理这份考卷是先就是先交后考还是先考？还是逐题检讨？还是有什么好的方式可以让他就是处理完这一页？
+
+[02] assistant 2026-12-23T15:12:26.787812+08:00
+
+[03] assistant 2026-12-23T15:12:26.804008+08:00
+
+[04] assistant 2026-12-23T15:12:34.172190+08:00
+我會依照這份考卷「已會、待訂正、未作答」混合的情況，安排一個不必整頁重考、又能保留獨立判斷訓練的流程。
+
+[05] assistant 2026-12-23T15:12:41.858650+08:00
+
+[06] assistant 2026-12-23T15:12:52.668747+08:00
+
+[07] assistant 2026-12-23T15:12:53.219326+08:00
+
+[08] assistant 2026-12-23T15:12:53.224155+08:00
+
+[09] assistant 2026-12-23T15:12:53.304271+08:00
+我建議這一類考卷採用 **「分類處理＋局部先考後改＋整批錯題訂正」**，而不是整頁重新考試，也不是從第一題開始逐題講解。
+
+因為這一頁的題目已經處於不同的學習階段，不適合全部使用同一種教學方式。
+
+## 一、先將題目分成三類
+
+<card gap={3}>
+  <row align=start>
+    <box background="#E5F3E8" radius="lg" size="48px" align=center justify=center>
+      <icon name="check-circle" color="#238447" size="2xl"/>
+    </box>
+    <box flex={1}>
+      **已答對，而且理解**
+      
+      <text color="secondary" size="sm">直接跳過，不重考、不重新講解。</text>
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <box background="#E4EEFF" radius="lg" size="48px" align=center justify=center>
+      <icon name="pencil" color="#3569C8" size="2xl"/>
+    </box>
+    <box flex={1}>
+      **尚未作答**
+      
+      <text color="secondary" size="sm">集中起來，獨立作答，完成後一次交卷批改。</text>
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <box background="#FDE8E5" radius="lg" size="48px" align=center justify=center>
+      <icon name="book-open" color="#C34238" size="2xl"/>
+    </box>
+    <box flex={1}>
+      **已答錯，或猜對但不理解**
+      
+      <text color="secondary" size="sm">等未作答的題目全部完成後，再集中處理。</text>
+    </box>
+  </row>
+</card>
+
+## 二、我建議的實際處理順序
+
+<card gap={2}>
+  <box background="surface-secondary" radius="lg" padding={3} align=center>
+    **整頁考卷**
+    <caption>已對、已錯、未寫</caption>
+  </box>
+  <box align=center><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box border={{size:1,color:"#80B5FF"}} radius="lg" padding={3} align=center>
+    **① 未寫題目｜獨立作答**
+    <caption>不提示、不公布答案</caption>
+  </box>
+  <box align=center><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box border radius="lg" padding={3} align=center>
+    **② 一次交卷批改**
+  </box>
+  <box align=center><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="#E5F3E8" radius="lg" padding={3} align=center>
+        <text color="#238447" weight="medium">答對且理解</text>
+        結束
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="#FDE8E5" radius="lg" padding={3} align=center>
+        <text color="#C34238" weight="medium">新增錯題</text>
+        合併原有錯題
+      </box>
+    </grid-item>
+  </grid>
+  <row justify="end">
+    <box width="50%" align=center><icon name="arrow-down" color="secondary" size="lg"/></box>
+  </row>
+  <box background="surface" border radius="lg" padding={3} align=center>
+    **③ 整批 @錯題 訂正**
+    <caption>核心觀念・四選一決勝・5 秒判斷</caption>
+  </box>
+  <box align=center><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="surface-secondary" radius="lg" padding={3} align=center>
+    **④ 本頁完成**
+    <caption>仍不理解的觀念才個別補教</caption>
+  </box>
+</card>
+
+特別是這張理化考卷，有酸鹼中和、浮力、密度、壓力等相關觀念。如果先講解錯題，可能會無意中提示後面尚未作答的題目，失去測試孩子獨立判斷能力的機會。
+
+若未寫題目的答案已經標在紙上，則需要先遮住答案再作答。
+
+## 三、三種方式的比較
+
+| 處理方式 | 優點 | 缺點 |
+|---|---|---|
+| 整頁重新考試 | 完整模擬考試 | 浪費已經會的題目所需時間 |
+| 逐題作答、即時訂正 | 立即解決觀念問題 | 容易影響後續題目的獨立判斷 |
+| **分類先考後改** | 兼顧效率、獨立判斷與觀念補強 | 需要先區分題目狀態 |
+
+我最推薦第三種。
+
+## 四、以後家長只需要上傳考卷
+
+我可以協助：
+
+- 辨識未作答題目，集中出題。
+- 保留原題、原圖及全部選項。
+- 孩子完成後一次批改。
+- 合併原有錯題與新增錯題，依 @錯題 v2.1 集中訂正。
+
+這張照片有不同試卷的重複題號，也有不同顏色的手寫標記，因此實際執行前，我會先確認哪些是孩子的原選、哪些是老師批改的正解，避免誤判。
+
+**我們的目標不是把每一題都再做一次，而是讓每一道尚未掌握的題目，都成為下一次能獨立做出正確選擇的機會。**
+
+---
+
+<caption>專案規格確認：已實際讀取 PM-00、PM-01 兩份 2026-12-21 家長核准修訂原檔。本次僅提出處理策略，未變更技能版本，也未建立錯題索引或額外作業。</caption>
+
+[10] user 2026-12-23T15:16:00.994697+08:00
+好，那就依照你的建议，先分类先考后改。 我把另外一面就是他有写的部分，然后有错题的部分也一次传给你。
+
+[11] assistant 2026-12-23T15:16:03.360849+08:00
+
+[12] assistant 2026-12-23T15:16:03.362177+08:00
+
+[13] assistant 2026-12-23T15:16:07.363033+08:00
+
+[14] assistant 2026-12-23T15:16:07.449111+08:00
+好，那我們這次就採用 **「分類先考後改」** 模式。
+
+請把另一面的照片也上傳，先不用另外整理或登記題號。
+
+等全部上傳完畢，我會統一處理：
+
+1. **已答對且理解**：跳過。
+2. **未作答**：集中成測驗，先獨立作答，不提供答案。
+3. **原有錯題＋新增錯題**：交卷後整批訂正，強化四選一決勝與可遷移的 5 秒判斷方法。
+4. **仍不理解的題目**：個別深入解說。
+
+若手寫答案或批改標記有疑義，我會先向您確認，不自行猜測。
+
+等您全部上傳完成，我們再開始。
+
+[15] user 2026-12-23T15:17:32.049606+08:00
+[使用者附件 02]
+好，这是另外一面，这面是有写，然后有错题，但是没有未完成的题目
+
+[16] assistant 2026-12-23T15:17:35.054985+08:00
+
+[17] assistant 2026-12-23T15:17:52.709352+08:00
+
+[18] assistant 2026-12-23T15:18:09.255556+08:00
+
+[19] assistant 2026-12-23T15:18:09.350274+08:00
+好，兩面考卷都已收到。第二面既然已全部作答，就不需要重新測驗，等第一面的未完成題目交卷後，再合併錯題一起訂正。
+
+| 考卷 | 處理方式 |
+|---|---|
+| 第一面 | 未寫題目先考，原有錯題暫留 |
+| 第二面 | 已答對的跳過，錯題暫留 |
+| 交卷後 | 兩面錯題合併，整批 @錯題 訂正 |
+
+開始前，請您幫我確認兩件事：
+
+- 黑筆是孩子原本的答案，紅筆是正確答案嗎？
+- 第一面只有**左欄第11題、右欄第42題**尚未作答嗎？左欄第12題的作答標記在照片邊緣，無法確認。
+
+確認後，我就可以直接將未完成題目整理成先考後改測驗，不必請您另外整理整份考卷。
+
+[20] user 2026-12-23T15:19:55.775032+08:00
+對，黑筆是孩子原本的答案，紅筆是正確的答案。第一面的部分，他只有寫左邊的第49、50跟51題。第51題他寫B，可是正確答案應該是C。然後其他的題目都沒有寫。那那個其他題目用紅筆標註的是正確的答案。
+
+[21] assistant 2026-12-23T15:19:58.188004+08:00
+
+[22] assistant 2026-12-23T15:19:58.189972+08:00
+
+[23] assistant 2026-12-23T15:20:07.332830+08:00
+
+[24] assistant 2026-12-23T15:20:16.949790+08:00
+收到，第一面只完成第49～51題，其餘題目即使有紅字，也都要視為未作答。我會先整理未寫題目，並遮住紅筆答案；兩面的既有錯題留到交卷後再處理。
+
+[25] assistant 2026-12-23T15:20:19.954081+08:00
+
+[26] assistant 2026-12-23T15:20:29.640976+08:00
+
+[27] assistant 2026-12-23T15:20:45.065467+08:00
+
+[28] assistant 2026-12-23T15:20:54.626798+08:00
+
+[29] assistant 2026-12-23T15:21:09.049057+08:00
+
+[30] assistant 2026-12-23T15:21:12.491088+08:00
+
+[31] assistant 2026-12-23T15:21:21.063595+08:00
+
+[32] assistant 2026-12-23T15:22:36.391128+08:00
+
+[33] assistant 2026-12-23T15:22:42.677908+08:00
+
+[34] assistant 2026-12-23T15:22:53.066318+08:00
+
+[35] assistant 2026-12-23T15:23:02.550574+08:00
+
+[36] assistant 2026-12-23T15:23:18.854215+08:00
+
+[37] assistant 2026-12-23T15:23:31.027861+08:00
+
+[38] assistant 2026-12-23T15:23:31.031314+08:00
+已確認未完成共 17 題。原卷有重複題號，因此我會在測驗中保留「左欄／右欄＋原題號」，方便交卷後準確定位；目前正在檢查裁切範圍，避免漏掉選項或讓紅筆答案露出。
+
+[39] assistant 2026-12-23T15:23:38.733860+08:00
+
+[40] assistant 2026-12-23T15:23:55.684558+08:00
+
+[41] assistant 2026-12-23T15:24:12.095267+08:00
+
+[42] assistant 2026-12-23T15:24:28.816960+08:00
+
+[43] assistant 2026-12-23T15:24:47.458642+08:00
+
+[44] assistant 2026-12-23T15:25:10.113617+08:00
+
+[45] assistant 2026-12-23T15:25:27.330263+08:00
+
+[46] assistant 2026-12-23T15:25:51.723715+08:00
+
+[47] assistant 2026-12-23T15:25:57.887872+08:00
+
+[48] assistant 2026-12-23T15:25:58.409115+08:00
+The output of this plugin was redacted.
+
+[49] assistant 2026-12-23T15:26:06.464405+08:00
+
+[50] assistant 2026-12-23T15:26:06.983460+08:00
+
+[51] assistant 2026-12-23T15:26:10.831252+08:00
+
+[52] assistant 2026-12-23T15:26:10.836645+08:00
+
+[53] assistant 2026-12-23T15:26:10.931580+08:00
+明白，已依您確認的作答狀態完成分類。
+
+| 考卷 | 作答狀態 | 處理方式 |
+|---|---|---|
+| 第一面第49、50題 | 已答對 | 跳過 |
+| 第一面第51題 | B → C | 留待整批訂正 |
+| 第一面其餘17題 | 未作答 | 現在進行測驗 |
+| 第二面 | 全部已作答 | 錯題留待整批訂正 |
+
+## 開始測驗
+
+[理化混合考卷_17題先考後改.html](sandbox:/mnt/data/理化混合考卷_17題先考後改.html)
+
+本次測驗保留原題照片、選項及圖表，遮住手寫答案，採一題一屏、交卷後一次批改，並提供錯題清單。
+
+已通過裁切檢查及交卷程式邏輯測試，包含頁面內交卷確認功能；尚未在您的實際手機上操作驗證。
+
+**孩子完成交卷後，將錯題清單傳給我即可。** 我會把這17題新增的錯題與兩面考卷原有的錯題合併訂正，不必再上傳原題，也不另外增加練習負擔。
+
+[54] user 2026-12-23T15:34:29.409626+08:00
+原圖的題目的字有點模糊，可不可以請你重新排版？就是讓那個題目清楚列出
+
+[55] assistant 2026-12-23T15:34:32.369046+08:00
+
+[56] assistant 2026-12-23T15:34:32.372560+08:00
+
+[57] assistant 2026-12-23T15:34:32.375704+08:00
+
+[58] assistant 2026-12-23T15:34:37.342651+08:00
+可以。我會把 17 題改成清楚的文字排版，保留必要的原圖與圖表，並維持原本先考後改的交卷方式。
+
+[59] assistant 2026-12-23T15:34:37.561798+08:00
+
+[60] assistant 2026-12-23T15:36:50.654654+08:00
+原本的 17 題與作答紀錄識別我已保留。新版會直接顯示清晰題幹和完整選項；滴定裝置、浮力等原圖仍會附在相應題目中，不另外改畫。
+
+[61] assistant 2026-12-23T15:36:50.698688+08:00
+
+[62] assistant 2026-12-23T15:39:15.391546+08:00
+The output of this plugin was redacted.
+
+[63] assistant 2026-12-23T15:39:24.545199+08:00
+
+[64] assistant 2026-12-23T15:39:24.554685+08:00
+已將原考卷更新為**清晰文字排版版**，不必再放大模糊的照片閱讀題目。
+
+[理化混合考卷_17題先考後改.html](sandbox:/workspace/scratch/5143534dca20/revision/理化混合考卷_17題先考後改.html)
+
+### 本次改善
+- 17 題題幹、68 個選項重新以清晰文字排版。
+- 四個選項分行顯示，可直接點選完整選項作答。
+- 保留必要原圖，圖表數據與重要標示另外以文字呈現。
+- 每題可展開查看原題照片。
+- 維持一題一屏、自動暫存、先考後改及頁面內交卷確認功能。
+
+已通過題目數量及交卷程式邏輯測試，尚未在您的手機上實機驗證。另有一處原題人名辨識不清，以「同學」代稱，不影響解題條件。
+
+**往後這類拍照上傳的考卷，建議都採用「清晰文字＋必要原圖」的方式製作。**
+
+[65] user 2026-12-24T00:25:31.823392+08:00
+理化混合卷｜第一面未寫題｜16/17
+第一面 左欄 43 @錯題 B → D
+
+[66] assistant 2026-12-24T00:25:47.885697+08:00
+
+[67] assistant 2026-12-24T00:25:47.888199+08:00
+
+[68] assistant 2026-12-24T00:25:47.889825+08:00
+
+[69] assistant 2026-12-24T00:25:57.557522+08:00
+這次未完成的 17 題答對了 16 題。我會把新增的 1 題和兩面原有錯題一起核對訂正，已答對的題目不再重做。
+
+[70] assistant 2026-12-24T00:25:58.971962+08:00
+
+[71] assistant 2026-12-24T00:27:17.170361+08:00
+The output of this plugin was redacted.
+
+[72] assistant 2026-12-24T00:27:20.422373+08:00
+The output of this plugin was redacted.
+
+[73] assistant 2026-12-24T00:27:20.426389+08:00
+# 理化混合卷｜整批錯題訂正
+
+<card gap={3}>
+  <caption>第一面未完成題目｜首次作答成果</caption>
+  <row align=center>
+    <title size="2xl" color="success" tabularNums={true}>16 / 17</title>
+    <spacer/>
+    <title size="xl" color="success">94.1%</title>
+  </row>
+  <box background="#E5E7EB" height={10} radius="full" clip={true}>
+    <box background="#24965C" width="94.12%" height="100%" radius="full"/>
+  </box>
+  <text color="secondary" size="sm">新增錯題 1 題，與兩面考卷原有錯題合併訂正。</text>
+</card>
+
+## 第一面｜左欄第43題　溶液配製
+
+<badge color="danger">B → D</badge>
+
+**原題：** 欣逸想要配製 0.5 M 的氫氧化鈉（NaOH）水溶液 2 公升，應如何配製才正確？（Na＝23、H＝1、O＝16）
+
+| 選項 | 判斷 |
+|---|---|
+| A　0.5 mol NaOH 投入 1 L 水中 | ❌ 體積不符 |
+| B　20 g NaOH 溶解後稀釋至溶液總體積 1 L | ❌ 濃度正確，但體積不足 |
+| C　1 mol NaOH 投入 2 L 水中 | ❌ 水的體積不等於溶液總體積 |
+| D　40 g NaOH 溶解後稀釋至溶液總體積 2 L | ✅ |
+
+配製需要的莫耳數：
+
+\[
+n=MV=0.5\times2=1\text{ mol}
+\]
+
+NaOH 的分子量：
+
+\[
+23+16+1=40
+\]
+
+因此需要 40 g 的氫氧化鈉。
+
+<card gap={2}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <badge color="danger">B</badge>
+        <svg viewBox="0 0 150 150" width="140px">
+          <path d="M35 18 V124 Q35 135 47 135 H103 Q115 135 115 124 V18" fill="none" stroke="#8196a6" strokeWidth="3"/>
+          <path d="M37 69 H113 V124 Q113 133 103 133 H47 Q37 133 37 124Z" fill="#a7dbfa"/>
+          <text x="75" y="94" textAnchor="middle" fontSize="15" fill="#185b87">20 g</text>
+          <text x="75" y="115" textAnchor="middle" fontSize="15" fill="#185b87">1 L</text>
+        </svg>
+        **0.5 M**
+        <caption>濃度對，體積錯</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <badge color="success">D</badge>
+        <svg viewBox="0 0 150 150" width="140px">
+          <path d="M35 18 V124 Q35 135 47 135 H103 Q115 135 115 124 V18" fill="none" stroke="#8196a6" strokeWidth="3"/>
+          <path d="M37 35 H113 V124 Q113 133 103 133 H47 Q37 133 37 124Z" fill="#a7dbfa"/>
+          <text x="75" y="80" textAnchor="middle" fontSize="15" fill="#185b87">40 g</text>
+          <text x="75" y="103" textAnchor="middle" fontSize="15" fill="#185b87">2 L</text>
+        </svg>
+        **0.5 M**
+        <caption>濃度、體積都正確</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  **5 秒判斷：** 配製莫耳濃度溶液時，同時核對「溶質質量」及「溶液總體積」，不能只看濃度。
+</card>
+
+---
+
+## 第一面｜左欄第51題　中和後的酸鹼性
+
+<badge color="danger">B → C</badge>
+
+**原題：**
+
+\[
+H_2CO_3+2KOH\rightarrow K_2CO_3+2H_2O
+\]
+
+當酸鹼中和完成時，燒杯中的碳酸鉀溶液將呈何種酸鹼性？
+
+| 選項 | 判斷 |
+|---|---|
+| A　酸性 | ❌ |
+| B　中性 | ❌ |
+| C　鹼性 | ✅ |
+| D　酸性或中性 | ❌ |
+
+碳酸鉀溶於水後，碳酸根離子會與水作用，產生氫氧根離子，因此溶液呈鹼性。
+
+<card gap={2}>
+  <row align=center>
+    <box background="#FDE5E0" radius="md" flex={1} padding={3} align=center>
+      **弱酸**
+      碳酸
+    </box>
+    <icon name="plus" color="secondary"/>
+    <box background="#DCEBFF" radius="md" flex={1} padding={3} align=center>
+      **強鹼**
+      氫氧化鉀
+    </box>
+  </row>
+  <box align=center><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="#DCEBFF" padding={3} radius="md" align=center>
+    **碳酸鉀水溶液｜鹼性**
+  </box>
+  <divider/>
+  **5 秒判斷：** 中和完成不代表 pH＝7，還要判斷生成的鹽溶於水後的酸鹼性。
+</card>
+
+
+
+[74] assistant 2026-12-24T00:27:50.890106+08:00
+
+[75] assistant 2026-12-24T00:27:54.597365+08:00
+The output of this plugin was redacted.
+
+[76] assistant 2026-12-24T00:27:58.504217+08:00
+The output of this plugin was redacted.
+
+[77] assistant 2026-12-24T00:28:26.648523+08:00
+The output of this plugin was redacted.
+
+[78] assistant 2026-12-24T00:28:27.162839+08:00
+---
+
+## 第二面｜左欄第45題　輪胎為什麼是黑色的？
+
+<badge color="danger">D → C</badge>
+
+**原題：** 汽、機車輪胎都是黑色的，其原因與目的為何？
+
+| 選項 | 判斷 |
+|---|---|
+| A　加入氧化銅粉末，減少反射光 | ❌ |
+| B　加入氧化銅粉末，增加與地面的摩擦力 | ❌ |
+| C　加入碳，增加彈力與抗磨損能力 | ✅ |
+| D　加入碳，增強吸收輻射熱能力並維持高壓 | ❌ |
+
+<row align=start>
+  <AsyncImage query="black carbon black rubber car tire tread close up" aspectRatio="4:3" maxWidth="116px"/>
+  <box flex={1}>
+    輪胎橡膠加入碳黑，主要是強化橡膠的機械性能，尤其是耐磨性。
+
+    黑色容易吸收輻射熱雖然是一般物理現象，卻不是本題加入碳黑的主要目的。
+  </box>
+</row>
+
+**5 秒判斷：** 問材料添加的「目的」，要找主要功能，不能只選看似正確的附帶性質。
+
+---
+
+## 第二面｜左欄第47題　蛋白質的性質
+
+<badge color="danger">D → B</badge>
+
+**原題：** 毛布料衣物以鹼性的肥皂洗滌將受到損傷，其主要作用和下列何種現象相似？
+
+| 布料 | 來源 | 主要成分 |
+|---|---|---|
+| 棉布料 | 植物纖維 | 醣類 |
+| 毛布料 | 動物纖維 | 蛋白質 |
+| 達克綸布料 | 合成纖維 | 碳氫化合物（依原題表格） |
+
+| 選項 | 判斷 |
+|---|---|
+| A　綠色植物進行光合作用 | ❌ |
+| B　酒精具有殺菌作用 | ✅ |
+| C　竹筷乾餾會產生可燃性氣體 | ❌ |
+| D　丙酮可以溶解保利龍 | ❌ |
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <AsyncImage query="wool sweater laundry washing wool fabric" aspectRatio="5:3"/>
+    **鹼性肥皂損傷羊毛**
+    <caption>蛋白質結構受到破壞</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="hands applying alcohol hand sanitizer" aspectRatio="5:3"/>
+    **酒精殺菌**
+    <caption>可使蛋白質變性</caption>
+  </grid-item>
+</grid>
+
+D 是丙酮溶解保利龍的現象，與蛋白質變性不同。
+
+**5 秒判斷：** 看見毛料、雞蛋、酒精、高溫或強酸強鹼，優先聯想到蛋白質的變性與結構破壞。
+
+---
+
+## 第二面｜右欄最上方　酒精燃燒的產物
+
+<badge color="danger">D → A</badge>
+
+**題意：** 利用圖示裝置收集酒精燃燒的產物，甲物質選擇哪一種藥品最合適？
+
+| 選項 | 判斷 |
+|---|---|
+| A　NaOH（氫氧化鈉） | ✅ 可吸收二氧化碳，亦具吸濕性 |
+| B　Na₂CO₃（碳酸鈉） | ❌ 並非本題最佳選擇 |
+| C　NaHCO₃（碳酸氫鈉） | ❌ 並非本題最佳選擇 |
+| D　CaSO₄（硫酸鈣） | ❌ 主要作為乾燥劑，不能有效吸收二氧化碳 |
+
+酒精完全燃燒會產生二氧化碳和水。
+
+<card gap={2}>
+  <box background="surface-secondary" padding={3} radius="lg" align=center>
+    **酒精完全燃燒**
+  </box>
+  <box align=center><icon name="arrow-down" color="secondary"/></box>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box border radius="lg" padding={3} align=center>
+        <title size="lg">CO₂</title>
+        二氧化碳
+        <text color="success" weight="medium">NaOH 可吸收</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box border radius="lg" padding={3} align=center>
+        <title size="lg">H₂O</title>
+        水
+        <text color="secondary">CaSO₄ 主要吸水</text>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+**5 秒判斷：** 先確認需要吸收的產物，再選對應藥品。
+
+此題依原卷紅筆答案選 A；原題題號有圈記、文字略模糊，且題幹若未限定要收集哪種燃燒產物，則存在表述不夠明確的問題。
+
+
+
+[79] assistant 2026-12-24T00:29:01.908840+08:00
+
+[80] assistant 2026-12-24T00:27:20.430961+08:00
+# 理化混合卷｜整批錯題訂正
+
+<card gap={3}>
+  <caption>第一面未完成題目｜首次作答成果</caption>
+  <row align=center>
+    <title size="2xl" color="success" tabularNums={true}>16 / 17</title>
+    <spacer/>
+    <title size="xl" color="success">94.1%</title>
+  </row>
+  <box background="#E5E7EB" height={10} radius="full" clip={true}>
+    <box background="#24965C" width="94.12%" height="100%" radius="full"/>
+  </box>
+  <text color="secondary" size="sm">新增錯題 1 題，與兩面考卷原有錯題合併訂正。</text>
+</card>
+
+## 第一面｜左欄第43題　溶液配製
+
+<badge color="danger">B → D</badge>
+
+**原題：** 欣逸想要配製 0.5 M 的氫氧化鈉（NaOH）水溶液 2 公升，應如何配製才正確？（Na＝23、H＝1、O＝16）
+
+| 選項 | 判斷 |
+|---|---|
+| A　0.5 mol NaOH 投入 1 L 水中 | ❌ 體積不符 |
+| B　20 g NaOH 溶解後稀釋至溶液總體積 1 L | ❌ 濃度正確，但體積不足 |
+| C　1 mol NaOH 投入 2 L 水中 | ❌ 水的體積不等於溶液總體積 |
+| D　40 g NaOH 溶解後稀釋至溶液總體積 2 L | ✅ |
+
+配製需要的莫耳數：
+
+\[
+n=MV=0.5\times2=1\text{ mol}
+\]
+
+NaOH 的分子量：
+
+\[
+23+16+1=40
+\]
+
+因此需要 40 g 的氫氧化鈉。
+
+<card gap={2}>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <box align="center" gap={1}>
+        <badge color="danger">B</badge>
+        <svg viewBox="0 0 150 150" width="140px">
+          <path d="M35 18 V124 Q35 135 47 135 H103 Q115 135 115 124 V18" fill="none" stroke="#8196a6" strokeWidth="3"/>
+          <path d="M37 69 H113 V124 Q113 133 103 133 H47 Q37 133 37 124Z" fill="#a7dbfa"/>
+          <text x="75" y="94" textAnchor="middle" fontSize="15" fill="#185b87">20 g</text>
+          <text x="75" y="115" textAnchor="middle" fontSize="15" fill="#185b87">1 L</text>
+        </svg>
+        **0.5 M**
+        <caption>濃度對，體積錯</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box align="center" gap={1}>
+        <badge color="success">D</badge>
+        <svg viewBox="0 0 150 150" width="140px">
+          <path d="M35 18 V124 Q35 135 47 135 H103 Q115 135 115 124 V18" fill="none" stroke="#8196a6" strokeWidth="3"/>
+          <path d="M37 35 H113 V124 Q113 133 103 133 H47 Q37 133 37 124Z" fill="#a7dbfa"/>
+          <text x="75" y="80" textAnchor="middle" fontSize="15" fill="#185b87">40 g</text>
+          <text x="75" y="103" textAnchor="middle" fontSize="15" fill="#185b87">2 L</text>
+        </svg>
+        **0.5 M**
+        <caption>濃度、體積都正確</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  **5 秒判斷：** 配製莫耳濃度溶液時，同時核對「溶質質量」及「溶液總體積」，不能只看濃度。
+</card>
+
+---
+
+## 第一面｜左欄第51題　中和後的酸鹼性
+
+<badge color="danger">B → C</badge>
+
+**原題：**
+
+\[
+H_2CO_3+2KOH\rightarrow K_2CO_3+2H_2O
+\]
+
+當酸鹼中和完成時，燒杯中的碳酸鉀溶液將呈何種酸鹼性？
+
+| 選項 | 判斷 |
+|---|---|
+| A　酸性 | ❌ |
+| B　中性 | ❌ |
+| C　鹼性 | ✅ |
+| D　酸性或中性 | ❌ |
+
+碳酸鉀溶於水後，碳酸根離子會與水作用，產生氫氧根離子，因此溶液呈鹼性。
+
+<card gap={2}>
+  <row align=center>
+    <box background="#FDE5E0" radius="md" flex={1} padding={3} align=center>
+      **弱酸**
+      碳酸
+    </box>
+    <icon name="plus" color="secondary"/>
+    <box background="#DCEBFF" radius="md" flex={1} padding={3} align=center>
+      **強鹼**
+      氫氧化鉀
+    </box>
+  </row>
+  <box align=center><icon name="arrow-down" color="secondary" size="lg"/></box>
+  <box background="#DCEBFF" padding={3} radius="md" align=center>
+    **碳酸鉀水溶液｜鹼性**
+  </box>
+  <divider/>
+  **5 秒判斷：** 中和完成不代表 pH＝7，還要判斷生成的鹽溶於水後的酸鹼性。
+</card>
+
+---
+
+## 第二面｜左欄第45題　輪胎為什麼是黑色的？
+
+<badge color="danger">D → C</badge>
+
+**原題：** 汽、機車輪胎都是黑色的，其原因與目的為何？
+
+| 選項 | 判斷 |
+|---|---|
+| A　加入氧化銅粉末，減少反射光 | ❌ |
+| B　加入氧化銅粉末，增加與地面的摩擦力 | ❌ |
+| C　加入碳，增加彈力與抗磨損能力 | ✅ |
+| D　加入碳，增強吸收輻射熱能力並維持高壓 | ❌ |
+
+<row align=start>
+  <AsyncImage query="black carbon black rubber car tire tread close up" aspectRatio="4:3" maxWidth="116px"/>
+  <box flex={1}>
+    輪胎橡膠加入碳黑，主要是強化橡膠的機械性能，尤其是耐磨性。
+
+    黑色容易吸收輻射熱雖然是一般物理現象，卻不是本題加入碳黑的主要目的。
+  </box>
+</row>
+
+**5 秒判斷：** 問材料添加的「目的」，要找主要功能，不能只選看似正確的附帶性質。
+
+---
+
+## 第二面｜左欄第47題　蛋白質的性質
+
+<badge color="danger">D → B</badge>
+
+**原題：** 毛布料衣物以鹼性的肥皂洗滌將受到損傷，其主要作用和下列何種現象相似？
+
+| 布料 | 來源 | 主要成分 |
+|---|---|---|
+| 棉布料 | 植物纖維 | 醣類 |
+| 毛布料 | 動物纖維 | 蛋白質 |
+| 達克綸布料 | 合成纖維 | 碳氫化合物（依原題表格） |
+
+| 選項 | 判斷 |
+|---|---|
+| A　綠色植物進行光合作用 | ❌ |
+| B　酒精具有殺菌作用 | ✅ |
+| C　竹筷乾餾會產生可燃性氣體 | ❌ |
+| D　丙酮可以溶解保利龍 | ❌ |
+
+<grid columns={2} gap={2}>
+  <grid-item>
+    <AsyncImage query="wool sweater laundry washing wool fabric" aspectRatio="5:3"/>
+    **鹼性肥皂損傷羊毛**
+    <caption>蛋白質結構受到破壞</caption>
+  </grid-item>
+  <grid-item>
+    <AsyncImage query="hands applying alcohol hand sanitizer" aspectRatio="5:3"/>
+    **酒精殺菌**
+    <caption>可使蛋白質變性</caption>
+  </grid-item>
+</grid>
+
+D 是丙酮溶解保利龍的現象，與蛋白質變性不同。
+
+**5 秒判斷：** 看見毛料、雞蛋、酒精、高溫或強酸強鹼，優先聯想到蛋白質的變性與結構破壞。
+
+---
+
+## 第二面｜右欄最上方　酒精燃燒的產物
+
+<badge color="danger">D → A</badge>
+
+**題意：** 利用圖示裝置收集酒精燃燒的產物，甲物質選擇哪一種藥品最合適？
+
+| 選項 | 判斷 |
+|---|---|
+| A　NaOH（氫氧化鈉） | ✅ 可吸收二氧化碳，亦具吸濕性 |
+| B　Na₂CO₃（碳酸鈉） | ❌ 並非本題最佳選擇 |
+| C　NaHCO₃（碳酸氫鈉） | ❌ 並非本題最佳選擇 |
+| D　CaSO₄（硫酸鈣） | ❌ 主要作為乾燥劑，不能有效吸收二氧化碳 |
+
+酒精完全燃燒會產生二氧化碳和水。
+
+<card gap={2}>
+  <box background="surface-secondary" padding={3} radius="lg" align=center>
+    **酒精完全燃燒**
+  </box>
+  <box align=center><icon name="arrow-down" color="secondary"/></box>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box border radius="lg" padding={3} align=center>
+        <title size="lg">CO₂</title>
+        二氧化碳
+        <text color="success" weight="medium">NaOH 可吸收</text>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box border radius="lg" padding={3} align=center>
+        <title size="lg">H₂O</title>
+        水
+        <text color="secondary">CaSO₄ 主要吸水</text>
+      </box>
+    </grid-item>
+  </grid>
+</card>
+
+**5 秒判斷：** 先確認需要吸收的產物，再選對應藥品。
+
+此題依原卷紅筆答案選 A；原題題號有圈記、文字略模糊，且題幹若未限定要收集哪種燃燒產物，則存在表述不夠明確的問題。
+
+---
+
+## 第二面｜右欄第42題　溶解與解離
+
+<badge color="danger">A → B</badge>
+
+**原題：** 觀察某種酸溶於水前後的分子模型，判斷該酸具有何種特性。
+
+<card gap={3}>
+  <svg viewBox="0 0 320 145" width="100%">
+    <path d="M10 15 V111 Q10 119 20 119 H130 Q140 119 140 111 V15" fill="none" stroke="#8497a8" strokeWidth="2.5"/>
+    <path d="M180 15 V111 Q180 119 190 119 H300 Q310 119 310 111 V15" fill="none" stroke="#8497a8" strokeWidth="2.5"/>
+    <path d="M182 32 H308 V111 Q308 117 300 117 H190 Q182 117 182 111Z" fill="#ceeafa" opacity=".65"/>
+    {#each [[28,103],[50,103],[72,103],[94,103],[116,103],[40,87],[66,87],[92,87]] as p}
+      <circle cx={p[0]} cy={p[1]} r="6" fill="#e4a454"/>
+      <circle cx={p[0]+9} cy={p[1]} r="6" fill="#8f9faf"/>
+    {/each}
+    {#each [[195,46],[238,48],[280,48],[216,76],[260,104],[288,78]] as p}
+      <circle cx={p[0]} cy={p[1]} r="6" fill="#e4a454"/>
+      <circle cx={p[0]+9} cy={p[1]} r="6" fill="#8f9faf"/>
+    {/each}
+    <circle cx="196" cy="99" r="6" fill="#e4a454"/>
+    <circle cx="225" cy="102" r="6" fill="#8f9faf"/>
+    <circle cx="270" cy="73" r="6" fill="#e4a454"/>
+    <circle cx="298" cy="103" r="6" fill="#8f9faf"/>
+    <text x="75" y="139" textAnchor="middle" fontSize="12" fill="currentColor">溶解前</text>
+    <text x="245" y="139" textAnchor="middle" fontSize="12" fill="currentColor">溶解後</text>
+  </svg>
+  <caption>觀念示意圖：多數分子仍成對存在，僅少數解離成離子；非原圖的粒子數重現。</caption>
+</card>
+
+| 選項 | 判斷 |
+|---|---|
+| A　易溶於水、在水中易解離 | ❌ |
+| B　易溶於水、在水中不易解離 | ✅ |
+| C　不易溶於水、在水中易解離 | ❌ |
+| D　不易溶於水、在水中不易解離 | ❌ |
+
+兩個判斷必須分開：
+
+- **溶解**：分子是否均勻分散在水中。
+- **解離**：分子是否分離形成離子。
+
+圖中的物質大多已分散在水中，但多數分子仍未解離，所以選 B。
+
+**5 秒判斷：** 分散看溶解，拆開看解離；易溶不等於易解離。
+
+---
+
+## 第二面｜右欄第44題　電解質
+
+<badge color="danger">D → B</badge>
+
+**原題：** 下列哪些物質屬於電解質？
+
+| 物質 | 溶於水後的情況 |
+|---|---|
+| 甲　二氧化碳氣體 | 形成碳酸溶液，可導電 |
+| 乙　二氧化硫氣體 | 形成酸性溶液，可導電 |
+| 丙　氨氣 | 形成鹼性溶液，可導電 |
+| 丁　食鹽晶體 | 解離出離子，可導電 |
+| 戊　葡萄糖晶體 | 主要以分子形式存在，不導電 |
+
+| 選項 | 判斷 |
+|---|---|
+| A　甲、乙、丙、丁、戊 | ❌ |
+| B　甲、乙、丙、丁 | ✅ |
+| C　丙、丁、戊 | ❌ |
+| D　丙、丁 | ❌ |
+
+依本題採用的國中教材判準，應看物質溶於水後是否形成可導電的溶液，而不只是看原來的物態。
+
+**5 秒判斷：** 水中有可自由移動的離子，才有導電的條件。
+
+<caption>教材查證：已取得《自然2下課本PDF_CH3.pdf》PDF 第7頁（課本第68頁）文字層，核對電解質的國中教材定義。更嚴格的化學分類會區分原物質與其和水反應後生成的電解質。</caption>
+
+---
+
+## 第二面｜右欄第40題　溶液電荷平衡
+
+<badge color="danger">C → B</badge>
+
+**原題：** 地下水成分如下表，請問 A、B 最可能的組合為何？
+
+| 成分 | 濃度 |
+|---|---:|
+| Na⁺ | 0.03 M |
+| K⁺ | 0.02 M |
+| CO₃²⁻ | 0.02 M |
+| A | B |
+| CaCO₃ | 0.09 M |
+
+水溶液整體必須維持電中性。
+
+<card gap={3}>
+  <caption>正、負電荷當量濃度比較</caption>
+  <text weight="medium">正電荷　0.05 mol/L</text>
+  <row gap={0} height="30px">
+    <box background="#4D91D5" width="60%" align=center justify=center>
+      <text color="#FFFFFF" weight="medium">Na⁺ 0.03</text>
+    </box>
+    <box background="#2768A8" width="40%" align=center justify=center>
+      <text color="#FFFFFF" weight="medium">K⁺ 0.02</text>
+    </box>
+  </row>
+  <text weight="medium">負電荷　0.04 mol/L</text>
+  <row gap={0} height="30px">
+    <box background="#E69C59" width="80%" align=center justify=center>
+      <text weight="medium" color="#FFFFFF">CO₃²⁻ 0.04</text>
+    </box>
+    <box border={{size:1,color:"#CA7742",style:"dashed"}} width="20%" align=center justify=center>
+      <text size="xs" color="warning">缺 0.01</text>
+    </box>
+  </row>
+  **需要補足 0.01 mol/L 的負電荷。**
+</card>
+
+| 選項 | 判斷 |
+|---|---|
+| A　NO₃⁻、0.02 M | ❌ 負電荷過多 |
+| B　Cl⁻、0.01 M | ✅ 恰好補足 |
+| C　Ca²⁺、0.02 M | ❌ 反而增加正電荷 |
+| D　H⁺、0.01 M | ❌ 反而增加正電荷 |
+
+按原題的表格，CaCO₃ 的化學式淨電荷為零，不影響本題正負電荷差額的計算。
+
+**5 秒判斷：** 看到離子濃度表，要計算「濃度 × 離子電荷數」，不是直接比較濃度。
+
+---
+
+## 第二面｜右欄第41題　甲烷燃燒的質量關係
+
+<badge color="danger">A → C</badge>
+
+**原題：** 甲烷燃燒反應如下，何者**錯誤**？（C＝12、H＝1、O＝16）
+
+\[
+CH_4+2O_2\rightarrow CO_2+2H_2O
+\]
+
+<card gap={2}>
+  <grid columns={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" align=center padding={3}>
+        <title size="lg">CH₄</title>
+        <title size="2xl">16 g</title>
+        <caption>1 mol 甲烷</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="#DCEBFF" radius="lg" align=center padding={3}>
+        <title size="lg" color="#205698">2O₂</title>
+        <title size="2xl" color="#205698">64 g</title>
+        <caption>2 mol 氧氣</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <row align=center justify="center">
+    <title size="xl">1 g</title>
+    <icon name="arrow-right" color="secondary"/>
+    <title size="xl" color="success">4 g 氧氣</title>
+  </row>
+</card>
+
+| 選項 | 判斷 |
+|---|---|
+| A　甲烷中碳、氫質量比為 3：1 | 正確，12：4＝3：1 |
+| B　甲烷燃燒屬於化學變化 | 正確 |
+| C　完全燃燒 1 g 甲烷需要 2 g 氧氣 | **錯誤，應為 4 g** |
+| D　氧氣供應不足時，會產生有毒的一氧化碳 | 正確 |
+
+**5 秒判斷：** 化學反應式的係數比是莫耳數比，不是質量比。題目問公克時，必須乘上分子量。
+
+---
+
+## 本批最值得記住的判斷方法
+
+| 考題觀念 | 下次先檢查什麼？ |
+|---|---|
+| 莫耳濃度 | 溶質質量與溶液總體積 |
+| 酸鹼中和 | 生成的鹽溶於水後的酸鹼性 |
+| 溶解與解離 | 分子是否分散、是否拆開 |
+| 離子電中性 | 濃度乘電荷數 |
+| 化學反應式 | 莫耳數比與質量比 |
+
+這次將未完成題目先獨立作答，再與原有錯題整批訂正，確實避免了重新練習已答對的題目。尤其17題中只有1題新增錯題，這次可以把學習時間集中在上述尚需釐清的觀念。
+
+**PM-01 本批摘要：** 完成9題錯題訂正；已比對原卷紅筆答案。其中酒精燃燒題的題號與收集目標仍有辨識疑義，依原卷答案解析。未另外增加補救題或建立錯題索引。
+
+[81] assistant 2026-12-24T00:29:01.913785+08:00
+---
+
+## 第二面｜右欄第42題　溶解與解離
+
+<badge color="danger">A → B</badge>
+
+**原題：** 觀察某種酸溶於水前後的分子模型，判斷該酸具有何種特性。
+
+<card gap={3}>
+  <svg viewBox="0 0 320 145" width="100%">
+    <path d="M10 15 V111 Q10 119 20 119 H130 Q140 119 140 111 V15" fill="none" stroke="#8497a8" strokeWidth="2.5"/>
+    <path d="M180 15 V111 Q180 119 190 119 H300 Q310 119 310 111 V15" fill="none" stroke="#8497a8" strokeWidth="2.5"/>
+    <path d="M182 32 H308 V111 Q308 117 300 117 H190 Q182 117 182 111Z" fill="#ceeafa" opacity=".65"/>
+    {#each [[28,103],[50,103],[72,103],[94,103],[116,103],[40,87],[66,87],[92,87]] as p}
+      <circle cx={p[0]} cy={p[1]} r="6" fill="#e4a454"/>
+      <circle cx={p[0]+9} cy={p[1]} r="6" fill="#8f9faf"/>
+    {/each}
+    {#each [[195,46],[238,48],[280,48],[216,76],[260,104],[288,78]] as p}
+      <circle cx={p[0]} cy={p[1]} r="6" fill="#e4a454"/>
+      <circle cx={p[0]+9} cy={p[1]} r="6" fill="#8f9faf"/>
+    {/each}
+    <circle cx="196" cy="99" r="6" fill="#e4a454"/>
+    <circle cx="225" cy="102" r="6" fill="#8f9faf"/>
+    <circle cx="270" cy="73" r="6" fill="#e4a454"/>
+    <circle cx="298" cy="103" r="6" fill="#8f9faf"/>
+    <text x="75" y="139" textAnchor="middle" fontSize="12" fill="currentColor">溶解前</text>
+    <text x="245" y="139" textAnchor="middle" fontSize="12" fill="currentColor">溶解後</text>
+  </svg>
+  <caption>觀念示意圖：多數分子仍成對存在，僅少數解離成離子；非原圖的粒子數重現。</caption>
+</card>
+
+| 選項 | 判斷 |
+|---|---|
+| A　易溶於水、在水中易解離 | ❌ |
+| B　易溶於水、在水中不易解離 | ✅ |
+| C　不易溶於水、在水中易解離 | ❌ |
+| D　不易溶於水、在水中不易解離 | ❌ |
+
+兩個判斷必須分開：
+
+- **溶解**：分子是否均勻分散在水中。
+- **解離**：分子是否分離形成離子。
+
+圖中的物質大多已分散在水中，但多數分子仍未解離，所以選 B。
+
+**5 秒判斷：** 分散看溶解，拆開看解離；易溶不等於易解離。
+
+---
+
+## 第二面｜右欄第44題　電解質
+
+<badge color="danger">D → B</badge>
+
+**原題：** 下列哪些物質屬於電解質？
+
+| 物質 | 溶於水後的情況 |
+|---|---|
+| 甲　二氧化碳氣體 | 形成碳酸溶液，可導電 |
+| 乙　二氧化硫氣體 | 形成酸性溶液，可導電 |
+| 丙　氨氣 | 形成鹼性溶液，可導電 |
+| 丁　食鹽晶體 | 解離出離子，可導電 |
+| 戊　葡萄糖晶體 | 主要以分子形式存在，不導電 |
+
+| 選項 | 判斷 |
+|---|---|
+| A　甲、乙、丙、丁、戊 | ❌ |
+| B　甲、乙、丙、丁 | ✅ |
+| C　丙、丁、戊 | ❌ |
+| D　丙、丁 | ❌ |
+
+依本題採用的國中教材判準，應看物質溶於水後是否形成可導電的溶液，而不只是看原來的物態。
+
+**5 秒判斷：** 水中有可自由移動的離子，才有導電的條件。
+
+<caption>教材查證：已取得《自然2下課本PDF_CH3.pdf》PDF 第7頁（課本第68頁）文字層，核對電解質的國中教材定義。更嚴格的化學分類會區分原物質與其和水反應後生成的電解質。</caption>
+
+---
+
+## 第二面｜右欄第40題　溶液電荷平衡
+
+<badge color="danger">C → B</badge>
+
+**原題：** 地下水成分如下表，請問 A、B 最可能的組合為何？
+
+| 成分 | 濃度 |
+|---|---:|
+| Na⁺ | 0.03 M |
+| K⁺ | 0.02 M |
+| CO₃²⁻ | 0.02 M |
+| A | B |
+| CaCO₃ | 0.09 M |
+
+水溶液整體必須維持電中性。
+
+<card gap={3}>
+  <caption>正、負電荷當量濃度比較</caption>
+  <text weight="medium">正電荷　0.05 mol/L</text>
+  <row gap={0} height="30px">
+    <box background="#4D91D5" width="60%" align=center justify=center>
+      <text color="#FFFFFF" weight="medium">Na⁺ 0.03</text>
+    </box>
+    <box background="#2768A8" width="40%" align=center justify=center>
+      <text color="#FFFFFF" weight="medium">K⁺ 0.02</text>
+    </box>
+  </row>
+  <text weight="medium">負電荷　0.04 mol/L</text>
+  <row gap={0} height="30px">
+    <box background="#E69C59" width="80%" align=center justify=center>
+      <text weight="medium" color="#FFFFFF">CO₃²⁻ 0.04</text>
+    </box>
+    <box border={{size:1,color:"#CA7742",style:"dashed"}} width="20%" align=center justify=center>
+      <text size="xs" color="warning">缺 0.01</text>
+    </box>
+  </row>
+  **需要補足 0.01 mol/L 的負電荷。**
+</card>
+
+| 選項 | 判斷 |
+|---|---|
+| A　NO₃⁻、0.02 M | ❌ 負電荷過多 |
+| B　Cl⁻、0.01 M | ✅ 恰好補足 |
+| C　Ca²⁺、0.02 M | ❌ 反而增加正電荷 |
+| D　H⁺、0.01 M | ❌ 反而增加正電荷 |
+
+按原題的表格，CaCO₃ 的化學式淨電荷為零，不影響本題正負電荷差額的計算。
+
+**5 秒判斷：** 看到離子濃度表，要計算「濃度 × 離子電荷數」，不是直接比較濃度。
+
+---
+
+## 第二面｜右欄第41題　甲烷燃燒的質量關係
+
+<badge color="danger">A → C</badge>
+
+**原題：** 甲烷燃燒反應如下，何者**錯誤**？（C＝12、H＝1、O＝16）
+
+\[
+CH_4+2O_2\rightarrow CO_2+2H_2O
+\]
+
+<card gap={2}>
+  <grid columns={2}>
+    <grid-item>
+      <box background="surface-secondary" radius="lg" align=center padding={3}>
+        <title size="lg">CH₄</title>
+        <title size="2xl">16 g</title>
+        <caption>1 mol 甲烷</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="#DCEBFF" radius="lg" align=center padding={3}>
+        <title size="lg" color="#205698">2O₂</title>
+        <title size="2xl" color="#205698">64 g</title>
+        <caption>2 mol 氧氣</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <divider/>
+  <row align=center justify="center">
+    <title size="xl">1 g</title>
+    <icon name="arrow-right" color="secondary"/>
+    <title size="xl" color="success">4 g 氧氣</title>
+  </row>
+</card>
+
+| 選項 | 判斷 |
+|---|---|
+| A　甲烷中碳、氫質量比為 3：1 | 正確，12：4＝3：1 |
+| B　甲烷燃燒屬於化學變化 | 正確 |
+| C　完全燃燒 1 g 甲烷需要 2 g 氧氣 | **錯誤，應為 4 g** |
+| D　氧氣供應不足時，會產生有毒的一氧化碳 | 正確 |
+
+**5 秒判斷：** 化學反應式的係數比是莫耳數比，不是質量比。題目問公克時，必須乘上分子量。
+
+---
+
+## 本批最值得記住的判斷方法
+
+| 考題觀念 | 下次先檢查什麼？ |
+|---|---|
+| 莫耳濃度 | 溶質質量與溶液總體積 |
+| 酸鹼中和 | 生成的鹽溶於水後的酸鹼性 |
+| 溶解與解離 | 分子是否分散、是否拆開 |
+| 離子電中性 | 濃度乘電荷數 |
+| 化學反應式 | 莫耳數比與質量比 |
+
+這次將未完成題目先獨立作答，再與原有錯題整批訂正，確實避免了重新練習已答對的題目。尤其17題中只有1題新增錯題，這次可以把學習時間集中在上述尚需釐清的觀念。
+
+**PM-01 本批摘要：** 完成9題錯題訂正；已比對原卷紅筆答案。其中酒精燃燒題的題號與收集目標仍有辨識疑義，依原卷答案解析。未另外增加補救題或建立錯題索引。
+
+[82] user 2026-12-24T10:57:04.331253+08:00
+45酒精燃燒題的廣俊那題嗎?
+
+[83] assistant 2026-12-24T10:57:08.486875+08:00
+
+[84] assistant 2026-12-24T10:57:08.489358+08:00
+
+[85] assistant 2026-12-24T10:57:08.726441+08:00
+
+[86] assistant 2026-12-24T10:57:17.078449+08:00
+對，就是**第二面右欄第45題「廣俊利用右圖裝置收集酒精燃燒的產物」**那一題。
+
+- 原選：D（CaSO₄）
+- 正解：A（NaOH）
+
+這份混合卷有兩道第45題，需區分：
+
+| 位置 | 考查觀念 | 訂正 |
+|---|---|---|
+| 第二面左欄45題 | 輪胎添加碳黑 | D → C |
+| 第二面右欄45題 | 廣俊的酒精燃燒實驗 | D → A |
+
+兩題都已納入本批9道錯題訂正。

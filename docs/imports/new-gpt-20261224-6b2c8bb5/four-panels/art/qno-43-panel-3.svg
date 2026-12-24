@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 448" role="img" aria-labelledby="title desc">
+<title id="title">核對稀釋後得到的體積</title><desc id="desc">兩支同樣刻度的容器，左側一公升含二十公克，右側兩公升含四十公克，兩者同為零點五莫耳濃度。</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f2faff"/><stop offset="1" stop-color="#e3f4f3"/></linearGradient>
+  <linearGradient id="glass" x2=".95" y2=".15"><stop stop-color="#dcf7fc"/><stop offset=".22" stop-color="#fff" stop-opacity=".8"/><stop offset=".7" stop-color="#dfedf9"/><stop offset="1" stop-color="#b6dfed"/></linearGradient>
+  <linearGradient id="fluid" x2="0" y2="1"><stop stop-color="#a7e8f6"/><stop offset="1" stop-color="#4ec1dc"/></linearGradient>
+  <linearGradient id="steel" x2="0" y2="1"><stop stop-color="#f1f4f9"/><stop offset="1" stop-color="#95a8ba"/></linearGradient>
+  <filter id="shadow" x="-.35" y="-.35" width="1.7" height="1.7"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#176777" flood-opacity=".16"/></filter>
+  <marker id="arrow" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="11" markerHeight="10" orient="auto-start-reverse"><path d="M1 1L12 6 1 11" fill="none" stroke="#137975" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <pattern id="dot" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="#5c8da6" opacity=".22"/></pattern>
+</defs>
+<rect width="600" height="448" rx="24" fill="url(#bg)"/>
+<path d="M0 362Q132 332 300 361T600 364V448H0Z" fill="#d8ebe9"/>
+<path d="M0 0H600V340H0Z" fill="url(#dot)" opacity=".62"/>
+<g font-family="system-ui, sans-serif" font-weight="700" fill="#17354e" text-anchor="middle"><text x="300" y="50" font-size="42" fill="#116766">0.5 mol/L</text>
+<path d="M95 149H503M95 253H503" stroke="#779da9" stroke-width="2" stroke-dasharray="7 7"/>
+<text x="300" y="139" font-size="35" fill="#17354e">2 L</text><text x="300" y="243" font-size="35" fill="#17354e">1 L</text>
+<g transform="translate(109 89)" filter="url(#shadow)">
+ <path d="M16 0H116V229Q116 243 103 243H29Q16 243 16 229Z" fill="url(#glass)" stroke="#37718e" stroke-width="4"/>
+ <path d="M19 164Q41 171 66 165T113 164V228Q113 239 102 239H30Q19 239 19 228Z" fill="url(#fluid)"/>
+ <path d="M17 60h39M17 113h24M17 164h39M17 207h24" stroke="#37718e" stroke-width="3" stroke-linecap="round"/>
+ <path d="M3 246h126" stroke="#37718e" stroke-width="7" stroke-linecap="round"/>
+</g>
+<g transform="translate(354 89)" filter="url(#shadow)">
+ <path d="M16 0H116V229Q116 243 103 243H29Q16 243 16 229Z" fill="url(#glass)" stroke="#37718e" stroke-width="4"/>
+ <path d="M19 60Q42 66 66 61T113 60V228Q113 239 102 239H30Q19 239 19 228Z" fill="url(#fluid)"/>
+ <path d="M17 60h39M17 113h24M17 164h39M17 207h24" stroke="#37718e" stroke-width="3" stroke-linecap="round"/>
+ <path d="M3 246h126" stroke="#37718e" stroke-width="7" stroke-linecap="round"/>
+</g>
+<rect x="102" y="358" width="146" height="57" rx="26" fill="#fff" stroke="#9bb6c5" stroke-width="3"/>
+<rect x="347" y="358" width="146" height="57" rx="26" fill="#137975"/>
+<text x="175" y="397" font-size="31" fill="#17354e">B  20 g</text><text x="420" y="397" font-size="31" fill="#fff">D  40 g</text></g>
+</svg>

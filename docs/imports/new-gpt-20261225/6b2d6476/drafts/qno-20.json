@@ -1,0 +1,184 @@
+{
+  "subject": "Chinese",
+  "subjectLabel": "國文",
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-23",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-23T18:49:48.659967+08:00",
+  "title": "國文第20題｜從薪資差距圖表推算同酬日",
+  "sourceLabel": "115年國文第二次模擬考｜原卷第20題",
+  "originalQuestionNumber": 20,
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "逐字比對上傳原卷。原選取自試卷手寫，訂正答案已由使用者確認與官方相符。",
+  "passage": "「同酬日」代表的意義是：同樣工作一整年，女性還須額外工作多少天，才能達到與男性相同的全年薪資。\n\n依據勞動部調查，臺灣 2025 年男性平均時薪 405 元，女性平均時薪 340 元，薪資差距 16.1%。女性要達到與男性相同的全年薪資，須多工作 59 天。因此自 2026 年 1 月 1 日起算 59 天，可推出 2026 年的「同酬日」為 2 月 28 日（59＝31＋28）。換言之，每一年的同酬日，能反映前一年的男女薪資差距。",
+  "question": "根據以上圖表內容，下列推論何者最恰當？\n\n(A) 2024 年日本、南韓的兩性薪資差距低於臺、美\n(B) 2025 年臺灣男性比女性的全年休假日多了 59 天\n(C) 2020 至 2025 年，臺灣男女的薪資差距逐漸擴大\n(D) 由圖表數字可知臺灣 2025 年同酬日為 2 月 27 日",
+  "tables": [
+    {
+      "caption": "原圖歷年資料",
+      "headers": [
+        "資料年份",
+        "女性須多工作天數",
+        "男女平均時薪落差"
+      ],
+      "rows": [
+        [
+          "2020",
+          "57",
+          "15.5%"
+        ],
+        [
+          "2021",
+          "60",
+          "16.3%"
+        ],
+        [
+          "2022",
+          "60",
+          "16.3%"
+        ],
+        [
+          "2023",
+          "56",
+          "15.1%"
+        ],
+        [
+          "2024",
+          "58",
+          "15.9%"
+        ],
+        [
+          "2025",
+          "59",
+          "16.1%"
+        ]
+      ]
+    },
+    {
+      "caption": "原圖臺美日韓兩性薪資差距（2024年）",
+      "headers": [
+        "地區",
+        "薪資差距"
+      ],
+      "rows": [
+        [
+          "臺灣",
+          "15.9%"
+        ],
+        [
+          "美國",
+          "17.3%"
+        ],
+        [
+          "日本",
+          "28.9%"
+        ],
+        [
+          "南韓",
+          "29.1%"
+        ]
+      ]
+    }
+  ],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt6b2d6476-qno-20-figure.jpg",
+      "alt": "原卷男女同酬日時間示意、歷年薪資差距線柱圖及臺美日韓數據",
+      "caption": "原卷男女同酬日時間示意、歷年薪資差距線柱圖及臺美日韓數據"
+    }
+  ],
+  "images": [
+    "assets/originals/gpt6b2d6476-qno-20-original.jpg"
+  ],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261225/6b2d6476/drafts/assets/qno-20-original.jpg",
+      "publishAs": "assets/originals/gpt6b2d6476-qno-20-original.jpg",
+      "attachment": 6,
+      "cropXYXY": [
+        70,
+        86,
+        929,
+        986
+      ]
+    },
+    {
+      "role": "questionFigure",
+      "laneFile": "docs/imports/new-gpt-20261225/6b2d6476/drafts/assets/qno-20-figure.jpg",
+      "publishAs": "assets/originals/gpt6b2d6476-qno-20-figure.jpg",
+      "attachment": 6,
+      "cropXYXY": [
+        187,
+        286,
+        854,
+        792
+      ]
+    }
+  ],
+  "answer": "（D）依 2024 年資料的 58 天，推得 2025 年同酬日為 2 月 27 日。",
+  "correctOption": "D",
+  "studentAnswer": "原卷手寫選 (C)，使用者確認訂正 (D)。",
+  "explanation": "依文章最後一句，同酬日對應前一年的男女薪資差距。從圖找出 2024 年資料的 58 天，從 2025 年 1 月 1 日起算，1 月有 31 天，剩下 58−31＝27 天，因此 2025 年同酬日是 2 月 27 日，選 D。\n\nA 把大小順序讀反。2024 年日本 28.9%、南韓 29.1%，都高於臺灣 15.9%、美國 17.3%。B 把圖表依薪資差距換算的天數解讀成實際休假差。C 只比較起點和終點，圖中 2022 年的 16.3% 到 2023 年降為 15.1%，所以整段期間有升有降。\n\n依勞動部統計方法，同酬日以 365 個日曆天乘以前一年薪資差距估算天數。原卷 2025 年的 16.1% 約為 59 天，對應 2026 年 2 月 28 日。",
+  "trap": "先將要找的同酬日往前對一年。讀趨勢時檢查各年變化。",
+  "tags": [
+    "圖表閱讀",
+    "同酬日",
+    "性別薪資差距",
+    "數據推論"
+  ],
+  "explanationFigures": [],
+  "evidence": {
+    "sourceShareId": "6b2d6476-06d0-83ee-9735-39697ee556ba",
+    "sourceUrl": "https://chatgpt.com/share/6b2d6476-06d0-83ee-9735-39697ee556ba",
+    "sourceTitle": "115二模國文",
+    "bookletImprint": "115年國文第二次模擬考",
+    "questionAttachment": {
+      "index": 6,
+      "fileId": "file_000000002318920685818f167d2a611a",
+      "messageIndex": 0,
+      "messageId": "f8a663e7-b472-4e04-9ab5-20dc00d9be98",
+      "timestamp": "2026-12-23T18:49:48.659967+08:00",
+      "bytes": 389800,
+      "width": 1080,
+      "height": 1440,
+      "archiveSizeMatched": true,
+      "archiveDimensionsMatched": true,
+      "sha256": "e8ee9cbd85abd100b57dbcaa5970b822a1c4ec33c8554a85c0e7015fe7da3b16",
+      "decoded": true,
+      "path": "docs/imports/new-gpt-20261225/6b2d6476/originals/attachment-06.jpg"
+    },
+    "studentAnswerEvidence": {
+      "source": "原卷題號旁手寫",
+      "answer": "C"
+    },
+    "keyEvidence": {
+      "answer": "D",
+      "transcriptMessage": 34,
+      "method": "使用者確認五題官方答案相符。依原卷獨立解題。"
+    },
+    "cropVerification": "實開裁圖逐字核對題號、完整題幹、選項和作答所需材料。",
+    "references": [
+      {
+        "title": "勞動部：我國115年同酬日為2月28日",
+        "url": "https://www.mol.gov.tw/1607/1632/1633/88294/post"
+      }
+    ]
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "同酬日": [],
+      "女性須多工作天數": [],
+      "男女同酬日退步": []
+    },
+    "comparisonMethod": "完整題幹、四個選項、必要文章與作答圖表的精確及相似比對。"
+  }
+}

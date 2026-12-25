@@ -1,0 +1,72 @@
+{
+  "subject": "Math",
+  "title": "數學第13題｜整圈貼膠帶能完成幾張椅子",
+  "originalQuestionNumber": 13,
+  "chapter": "綜合",
+  "volume": "綜合",
+  "date": "2026-12-23",
+  "dateLabel": "首次對話日期",
+  "question": "學校運動會時，設置在各班加油區的座椅為規格相同的椅子。大雄為了增加班上加油區的辨識度，提議將椅子坐墊側邊的四周以藍色膠帶黏貼一圈進行裝飾，如圖（六）所示。若每張椅子坐墊皆為正方形，且正方形面積為 1500 平方公分，則一捲 30 公尺長的藍色膠帶最多可黏貼好幾張椅子？\n\n(A) 19\n(B) 20\n(C) 50\n(D) 77",
+  "passage": "",
+  "answer": "(A) 19 張",
+  "explanation": "坐墊是正方形，邊長為 √1500＝10√15 公分。貼滿一張椅子需要四條邊，所以一圈長 40√15 公分。\n\n把 30 公尺換成 3000 公分，再計算 3000÷(40√15)＝5√15，約為 19.36。剩下一小段膠帶不足以再繞滿一圈，所以最多完成 19 張。也可不用小數，比較 19²＝361、(5√15)²＝375、20²＝400，得 19＜5√15＜20。\n\n77 接近以「每一邊」作單位所得的段數，題目問的是貼完整四邊的椅子張數。",
+  "trap": "先從面積求邊長，再乘 4 求周長。按完整一圈取可完成的整數張數。",
+  "tags": [
+    "平方根",
+    "周長",
+    "單位換算"
+  ],
+  "verification": "原卷核對",
+  "verificationNote": "依原卷及學生作答證據逐題對照；考試日期欄採可確認的首次對話日期。",
+  "images": [
+    "assets/originals/gpt6b2d6467-qno-13-original.jpg"
+  ],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt6b2d6467-qno-13-figure.jpg",
+      "alt": "原卷圖（六）：膠帶黏貼在正方形坐墊的側邊四周。",
+      "caption": "原卷圖（六）"
+    }
+  ],
+  "sourceLabel": "115 年第二次模擬考｜原卷第 13 題",
+  "studentAnswer": "學生原選 (D)，訂正 (A)。使用者在原對話確認與官方答案相符。",
+  "contentStatus": "完整原題",
+  "correctOption": "A",
+  "explanationFigures": [],
+  "originalAssets": [
+    {
+      "role": "original",
+      "laneFile": "docs/imports/new-gpt-20261225/6b2d6467/drafts/assets/qno-13-original.jpg",
+      "publishAs": "assets/originals/gpt6b2d6467-qno-13-original.jpg",
+      "attachment": 4,
+      "cropXYXY": [
+        48,
+        15,
+        1020,
+        397
+      ]
+    },
+    {
+      "role": "figure",
+      "laneFile": "docs/imports/new-gpt-20261225/6b2d6467/drafts/assets/qno-13-figure.jpg",
+      "publishAs": "assets/originals/gpt6b2d6467-qno-13-figure.jpg",
+      "attachment": 4,
+      "cropXYXY": [
+        651,
+        42,
+        968,
+        246
+      ]
+    }
+  ],
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "comparisonMethod": "逐題完整題幹、四選項與題圖對照原卷，執行題庫索引精確／相似候選比對。"
+  }
+}

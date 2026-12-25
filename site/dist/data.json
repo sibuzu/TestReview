@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2026-10-27.77c808ac911b",
+  "revision": "2026-10-27.5e6c36fc3b2f",
   "subjects": [
     {
       "id": "Chinese",
@@ -3638,6 +3638,71 @@
       "images": [],
       "content": "",
       "note": "補上原卷，新增 1 題與 4 張圖解，來源共 10 道指定錯題已核對並驗版。 第49題B僅記錄核對，第50題C已入庫。整卷答案表不影響這組明示答案。 另有 2 道題的訂正待確認。"
+    },
+    {
+      "id": "src-more-112",
+      "url": "https://chatgpt.com/share/6b2d6467-770c-83ee-80c4-62fed2eca13b",
+      "title": "115二模數學",
+      "platform": "ChatGPT",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-25",
+      "status": "read",
+      "transcript": "sources/src-more-112.txt",
+      "images": [],
+      "content": "",
+      "note": "1 道錯題已依原卷核對，4 張圖解完成正式桌機、手機與單題頁驗版。"
+    },
+    {
+      "id": "src-more-113",
+      "url": "https://chatgpt.com/share/6b2d6476-06d0-83ee-9735-39697ee556ba",
+      "title": "115二模國文",
+      "platform": "ChatGPT",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-25",
+      "status": "read",
+      "transcript": "sources/src-more-113.txt",
+      "images": [],
+      "content": "",
+      "note": "5 道錯題已依原卷核對，20 張圖解完成正式桌機、手機與單題頁驗版。"
+    },
+    {
+      "id": "src-more-114",
+      "url": "https://chatgpt.com/share/6b2d6484-b1ec-83ee-85ee-b982dff968d6",
+      "title": "115二模自然",
+      "platform": "ChatGPT",
+      "date": "2026-12-24",
+      "addedAt": "2026-12-25",
+      "status": "read",
+      "transcript": "sources/src-more-114.txt",
+      "images": [],
+      "content": "",
+      "note": "4 道錯題已依原卷核對，16 張圖解完成正式桌機、手機與單題頁驗版。"
+    },
+    {
+      "id": "src-more-115",
+      "url": "https://chatgpt.com/share/6b2d6494-6724-83ee-bcfb-be32fa8654e0",
+      "title": "115二模英文",
+      "platform": "ChatGPT",
+      "date": "2026-12-24",
+      "addedAt": "2026-12-25",
+      "status": "read",
+      "transcript": "sources/src-more-115.txt",
+      "images": [],
+      "content": "",
+      "note": "5 道錯題已依原卷核對，20 張圖解完成正式桌機、手機與單題頁驗版。"
+    },
+    {
+      "id": "src-more-116",
+      "url": "https://chatgpt.com/share/6b2d64a1-085c-83ee-9d6c-f31dd65a07a2",
+      "title": "115二模社會",
+      "platform": "ChatGPT",
+      "date": "2026-12-23",
+      "addedAt": "2026-12-25",
+      "status": "pending",
+      "transcript": "sources/src-more-116.txt",
+      "images": [],
+      "content": "",
+      "note": "6 道錯題已依原卷核對，24 張圖解完成正式桌機、手機與單題頁驗版。 另有 3 項訂正待確認。"
     },
     {
       "id": "src-more-099",
@@ -163610,7 +163675,1939 @@
           "3：1"
         ]
       }
+    },
+    {
+      "subject": "Math",
+      "title": "數學第13題｜整圈貼膠帶能完成幾張椅子",
+      "originalQuestionNumber": "13",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "學校運動會時，設置在各班加油區的座椅為規格相同的椅子。大雄為了增加班上加油區的辨識度，提議將椅子坐墊側邊的四周以藍色膠帶黏貼一圈進行裝飾，如圖（六）所示。若每張椅子坐墊皆為正方形，且正方形面積為 1500 平方公分，則一捲 30 公尺長的藍色膠帶最多可黏貼好幾張椅子？\n\n(A) 19\n(B) 20\n(C) 50\n(D) 77",
+      "passage": "",
+      "answer": "(A) 19 張",
+      "explanation": "坐墊是正方形，邊長為 √1500＝10√15 公分。貼滿一張椅子需要四條邊，所以一圈長 40√15 公分。\n\n把 30 公尺換成 3000 公分，再計算 3000÷(40√15)＝5√15，約為 19.36。剩下一小段膠帶不足以再繞滿一圈，所以最多完成 19 張。也可不用小數，比較 19²＝361、(5√15)²＝375、20²＝400，得 19＜5√15＜20。\n\n77 接近以「每一邊」作單位所得的段數，題目問的是貼完整四邊的椅子張數。",
+      "trap": "先從面積求邊長，再乘 4 求周長。按完整一圈取可完成的整數張數。",
+      "tags": [
+        "平方根",
+        "周長",
+        "單位換算"
+      ],
+      "verification": "原卷核對",
+      "verificationNote": "依原卷及學生作答證據逐題對照；考試日期欄採可確認的首次對話日期。",
+      "images": [
+        "assets/originals/gpt6b2d6467-qno-13-original.jpg"
+      ],
+      "sourceLabel": "115 年第二次模擬考｜原卷第 13 題",
+      "studentAnswer": "學生原選 (D)，訂正 (A)。使用者在原對話確認與官方答案相符。",
+      "contentStatus": "完整原題",
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt6b2d6467-qno-13-figure.jpg",
+          "alt": "原卷圖（六）：膠帶黏貼在正方形坐墊的側邊四周。",
+          "caption": "原卷圖（六）"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "id": "q-1677",
+      "sourceId": "src-more-112",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "數學第13題｜整圈貼膠帶能完成幾張椅子",
+        "art": "assets/comics/q-1677-art-58dd8b2a68.svg",
+        "panels": [
+          {
+            "heading": "看懂要貼的位置",
+            "text": "藍膠帶要沿正方形坐墊的四邊貼一整圈。",
+            "alt": "有藍色側邊的方形座椅",
+            "image": "assets/comics/q-1677-art-58dd8b2a68.svg"
+          },
+          {
+            "heading": "面積先換成周長",
+            "text": "邊長為 √1500＝10√15 公分，一圈需 40√15 公分。",
+            "alt": "四條邊組成正方形周長",
+            "image": "assets/comics/q-1677-panel-2-art-f92e0b9113.svg"
+          },
+          {
+            "heading": "兩個長度用同一單位",
+            "text": "膠帶有 30 公尺，也就是 3000 公分。以總長除以一圈的長度。",
+            "alt": "刻度帶長度由公尺換算成公分",
+            "image": "assets/comics/q-1677-panel-3-art-aecdfa8abc.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 19 張",
+          "points": [
+            "可貼的圈數為 5√15，介於 19 和 20。",
+            "依貼完四邊的張數取整，最多是 19 張。"
+          ],
+          "image": "assets/comics/q-1677-panel-4-art-1fde153285.svg",
+          "alt": "十九張貼完和第二十張尚未貼完的格子"
+        },
+        "protectedWords": [
+          "平方根",
+          "周長",
+          "單位換算"
+        ]
+      }
+    },
+    {
+      "subject": "Chinese",
+      "title": "國文第4題｜形似字的讀音與聲調",
+      "originalQuestionNumber": "4",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "下列「　」中的形似字，何組讀音相同？\n\n(A) 「睥」睨群雄／「裨」益良多\n(B) 「躋」身國際／遭人排「擠」\n(C) 濫「竽」充數／燙手山「芋」\n(D) 慧「黠」靈巧／交叉「詰」問",
+      "passage": "",
+      "answer": "（A）「睥睨」的睥與「裨益」的裨，在這兩個詞中都讀 ㄅㄧˋ。",
+      "explanation": "讀音要核對聲母、韻母和聲調。A 的「睥睨」指斜眼看、傲視，睥讀 ㄅㄧˋ。「裨益」指幫助，裨也讀 ㄅㄧˋ，兩字在這個詞境同音。\n\nB 的躋讀 ㄐㄧ、擠讀 ㄐㄧˇ，聲調不同。C 的竽是古樂器，讀 ㄩˊ，芋是植物，讀 ㄩˋ。D 的黠讀 ㄒㄧㄚˊ，詰問的詰讀 ㄐㄧㄝˊ，兩字同為第二聲，聲母和韻母都不同。",
+      "trap": "先把字放回題目詞語讀，再逐一確認聲母、韻母和聲調。",
+      "tags": [
+        "形似字",
+        "讀音",
+        "聲調"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "逐字比對上傳原卷。原選取自試卷手寫，訂正答案已由使用者確認與官方相符。",
+      "images": [
+        "assets/originals/gpt6b2d6476-qno-04-original.jpg"
+      ],
+      "sourceLabel": "115年國文第二次模擬考｜原卷第4題",
+      "studentAnswer": "原卷手寫選 (D)，使用者確認訂正 (A)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "id": "q-1678",
+      "sourceId": "src-more-113",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "國文第4題｜形似字的讀音與聲調",
+        "art": "assets/comics/q-1678-art-17759fae4c.svg",
+        "panels": [
+          {
+            "heading": "同音節還要比聲調",
+            "text": "「躋」讀 ㄐㄧ，「擠」讀 ㄐㄧˇ，一聲與三聲不同。",
+            "alt": "一聲水平線與三聲先降後升曲線，對照躋與擠",
+            "image": "assets/comics/q-1678-art-17759fae4c.svg"
+          },
+          {
+            "heading": "回到詞語讀竽與芋",
+            "text": "濫竽充數的「竽」是一種樂器，讀 ㄩˊ。山芋的「芋」讀 ㄩˋ。",
+            "alt": "竹管樂器和芋頭植株，對照二聲與四聲",
+            "image": "assets/comics/q-1678-panel-2-art-6e514a8772.svg"
+          },
+          {
+            "heading": "拆開黠與詰的讀音",
+            "text": "「黠」是 ㄒㄧㄚˊ，「詰」是 ㄐㄧㄝˊ。兩字都是二聲，聲母和韻母都不同。",
+            "alt": "以共同部件吉為分岔起點，對照黠和詰的注音",
+            "image": "assets/comics/q-1678-panel-3-art-c84176e6c4.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "（A）睥、裨都讀 ㄅㄧˋ",
+          "points": [
+            "「睥睨」表示傲視或斜眼看。「裨益」表示幫助。",
+            "放回本題的詞語，兩字聲母、韻母和聲調都相同。"
+          ],
+          "image": "assets/comics/q-1678-panel-4-art-217f5d62b1.svg",
+          "alt": "眼睛與衣襟代表兩字部件，兩支引線匯入同一組ㄅㄧˋ"
+        },
+        "protectedWords": [
+          "睥睨",
+          "裨益",
+          "聲母",
+          "韻母"
+        ]
+      }
+    },
+    {
+      "subject": "Chinese",
+      "title": "國文第6題｜「須」與「鬚」的六書造字法",
+      "originalQuestionNumber": "6",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "根據上文內容，文中的空格處，依序應填入下列何者？\n\n(A) 會意／形聲\n(B) 象形／會意\n(C) 象形／形聲\n(D) 指事／會意",
+      "passage": "「須」是「鬚」的本字。甲骨文象側立人形，下巴處有毛髮，故「須」的字義為「下巴的毛髮」，金文則更凸顯頭部形象。到了小篆，「頁」字在右，表示與頭部顏面相關；「彡」字在左，表示毛髮。《說文》曰：「須，面毛也。从頁从彡。」故小篆「須」在造字上屬於□□字。\n\n之後，因為「須」字被假借為「必須」之義，為表達本義，另加「髟①」以加強毛髮之義，故「鬚」在造字上屬於□□字。\n\n①髟：音ㄅㄧㄠ，形容毛髮披垂。",
+      "answer": "（A）會意／形聲。",
+      "explanation": "第一格只看題目指定的小篆。「彡」表示毛髮，「頁」表示頭部顏面。把兩個部件的意思合起來，得到面部的毛髮，因此是會意。甲骨文的側立人形有圖像特徵，題目以此說明本義，判斷空格時要回到小篆的構字說明。\n\n「須」後來假借為「必須」的須。字形加上髟後，「髟」提示毛髮這個意思，下面的「須」提示 ㄒㄩ 的讀音。「鬚」有表義和表音的部件，因此是形聲。依序選會意、形聲。B、C 都把第一格判為象形，D 兩格分類都與部件作用不符。",
+      "trap": "圈出題幹指定的小篆，再分辨部件分別負責表義或表音。",
+      "tags": [
+        "六書",
+        "會意",
+        "形聲",
+        "小篆",
+        "須",
+        "鬚"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "逐字比對上傳原卷。原選取自試卷手寫，訂正答案已由使用者確認與官方相符。",
+      "images": [
+        "assets/originals/gpt6b2d6476-qno-06-original.jpg"
+      ],
+      "sourceLabel": "115年國文第二次模擬考｜原卷第6題",
+      "studentAnswer": "原卷手寫選 (D)，使用者確認訂正 (A)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt6b2d6476-qno-06-figure.jpg",
+          "alt": "原卷「須」的甲骨文、金文、篆文字形對照",
+          "caption": "原卷「須」的甲骨文、金文、篆文字形對照"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "id": "q-1679",
+      "sourceId": "src-more-113",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "國文第6題｜「須」與「鬚」的六書造字法",
+        "art": "assets/comics/q-1679-art-8cd50728b0.svg",
+        "panels": [
+          {
+            "heading": "找出題目指定的小篆",
+            "text": "甲骨文以側立人形提示字義。第一個空格問小篆「須」的部件。",
+            "alt": "依原卷描繪三種書寫階段的形體輪廓，框出小篆",
+            "image": "assets/comics/q-1679-art-8cd50728b0.svg"
+          },
+          {
+            "heading": "把兩個意思合起來",
+            "text": "「彡」提示毛髮。「頁」提示頭部顏面。兩個部件組成面部毛髮之義。",
+            "alt": "毛髮和頭部的兩種意義結合成面毛",
+            "image": "assets/comics/q-1679-panel-2-art-45ed3d888f.svg"
+          },
+          {
+            "heading": "注意假借造成的分流",
+            "text": "「須」後來用來寫必須。另加「髟」形成「鬚」，保存原來面毛的意思。",
+            "alt": "把須與後來分出的必須和面毛兩種用法連成支線",
+            "image": "assets/comics/q-1679-panel-3-art-d625aa0f54.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "（A）會意／形聲",
+          "points": [
+            "小篆的「須」合頭部與毛髮兩個意思，是會意。",
+            "「鬚」中髟表毛髮，須表讀音 ㄒㄩ，是形聲。"
+          ],
+          "image": "assets/comics/q-1679-panel-4-art-74b48de484.svg",
+          "alt": "鬚字上部連到毛髮意義，下部連到須的讀音"
+        },
+        "protectedWords": [
+          "小篆",
+          "會意",
+          "形聲",
+          "甲骨文"
+        ]
+      }
+    },
+    {
+      "subject": "Chinese",
+      "title": "國文第10題｜顧駿之的作畫習慣與文本證據",
+      "originalQuestionNumber": "10",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "關於顧駿之的繪畫，下列敘述何者最恰當？\n\n(A) 特色——筆法精細且氣韻不凡，兩者超越前人\n(B) 精神——承襲古法創作，堪稱繪畫之集大成者\n(C) 習性——屏除干擾，並講究作畫的時機與心境\n(D) 題材——將蟬雀融入畫作之中，成為繪畫主流",
+      "passage": "「顧駿之，神韻氣力，不逮前賢；精微謹細，有過往哲。始變古則今，賦彩制形，皆創新意。常結構層樓，以為畫所。風雨炎燠之時，故不操筆；天和氣爽之日，方乃染毫。登樓去梯，妻子罕見。畫蟬雀，駿之始也。宋大明中，天下莫敢競矣。」",
+      "answer": "（C）他屏除干擾，並選擇天和氣爽的時候作畫。",
+      "explanation": "「登樓去梯，妻子罕見」說他登上畫樓後移去梯子，連妻子和兒女都少見到他，可看出他屏除干擾。「風雨炎燠之時，故不操筆」和「天和氣爽之日，方乃染毫」寫出他選擇天氣和順、氣候清爽時才動筆。兩項線索共同支持 C。\n\nA 把前兩句混在一起。「不逮前賢」指神韻與氣勢不及前人，「有過往哲」指精微謹細超越前代畫家。B 的「承襲古法」與「始變古則今」「皆創新意」不符。D 的前段可由「畫蟬雀，駿之始也」支持。末句稱許顧駿之在當時畫壇的地位，仍不足以推知蟬雀題材普遍流行。",
+      "trap": "把選項的並列或因果敘述拆成兩段，各自回到原文找證據。",
+      "tags": [
+        "文言文",
+        "顧駿之",
+        "閱讀理解",
+        "證據推論"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "逐字比對上傳原卷。原選取自試卷手寫，訂正答案已由使用者確認與官方相符。",
+      "images": [
+        "assets/originals/gpt6b2d6476-qno-10-original.jpg"
+      ],
+      "sourceLabel": "115年國文第二次模擬考｜原卷第10題",
+      "studentAnswer": "原卷手寫選 (D)，使用者確認訂正 (C)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "id": "q-1680",
+      "sourceId": "src-more-113",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "國文第10題｜顧駿之的作畫習慣與文本證據",
+        "art": "assets/comics/q-1680-art-c234675c19.svg",
+        "panels": [
+          {
+            "heading": "分開兩句畫評",
+            "text": "「不逮前賢」說神韻氣力。「有過往哲」說精微謹細。A 將兩項合併為都超過前人。",
+            "alt": "兩幅畫卷各承載一種評價，標出不逮和有過",
+            "image": "assets/comics/q-1680-art-c234675c19.svg"
+          },
+          {
+            "heading": "找出選擇天氣的線索",
+            "text": "風雨炎熱時他擱筆，天氣和順清爽時才作畫。可從天和氣爽、方乃染毫判斷。",
+            "alt": "雨雲與擱筆對照晴和與染毫",
+            "image": "assets/comics/q-1680-panel-2-art-9d990cde5a.svg"
+          },
+          {
+            "heading": "用樓梯看出屏除干擾",
+            "text": "「登樓去梯」寫出上樓作畫後移去梯子，顯示他安排少受干擾的環境。",
+            "alt": "樓房的二樓畫所，樓梯移到樓下旁邊",
+            "image": "assets/comics/q-1680-panel-3-art-b8cb49b98c.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "（C）習性符合原文",
+          "points": [
+            "去梯屏除干擾，天和氣爽才動筆。",
+            "原文說顧駿之首創蟬雀畫，還缺少證明此畫題成為主流的資料。"
+          ],
+          "image": "assets/comics/q-1680-panel-4-art-3531f7cf1c.svg",
+          "alt": "主題畫卷的蟬雀有原文證據，後續畫卷留問號表示無流行證據"
+        },
+        "protectedWords": [
+          "登樓去梯",
+          "天和氣爽",
+          "精微謹細",
+          "神韻氣力"
+        ]
+      }
+    },
+    {
+      "subject": "Chinese",
+      "title": "國文第12題｜辨別「遏、兢、鍾、飴」的正字",
+      "originalQuestionNumber": "12",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "下列文句，何者用字完全正確？\n\n(A) 面對判決不公不義，民眾怒不可遏，紛紛要求司法改革\n(B) 剛接下新職務的他，凡事競競業業，絲毫不敢掉以輕心\n(C) 儘管科技產品不斷推陳出新，我仍對老式電器情有獨鐘\n(D) 這事費力又不討好，人人避之唯恐不及，他卻甘之如貽",
+      "passage": "",
+      "answer": "（A）「怒不可遏」用字正確，遏是阻止、抑制。",
+      "explanation": "A 的「怒不可遏」指憤怒到了難以抑制的地步，和句中民眾的反應相符。原卷 A 的字上部為「曷」，可和同一頁第 10 題「有過往哲」的「過」相互比對，確定是「遏」。\n\nB 應寫「兢兢業業」，兢有謹慎之意，競用於競爭。C 應寫「情有獨鍾」，鍾有集中、鍾愛之意，鐘指鐘聲或時鐘。D 應寫「甘之如飴」，飴是糖，描述甘心承擔困難。貽有贈送或留下的意思。",
+      "trap": "回到句子語意選字：抑制用遏，謹慎用兢，集中情感用鍾，甘甜用飴。",
+      "tags": [
+        "正字",
+        "成語",
+        "怒不可遏",
+        "兢兢業業",
+        "情有獨鍾",
+        "甘之如飴"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "逐字比對上傳原卷。原選取自試卷手寫，訂正答案已由使用者確認與官方相符。",
+      "images": [
+        "assets/originals/gpt6b2d6476-qno-12-original.jpg"
+      ],
+      "sourceLabel": "115年國文第二次模擬考｜原卷第12題",
+      "studentAnswer": "原卷手寫選 (B)，使用者確認訂正 (A)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "id": "q-1681",
+      "sourceId": "src-more-113",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "國文第12題｜辨別「遏、兢、鍾、飴」的正字",
+        "art": "assets/comics/q-1681-art-48b499215b.svg",
+        "panels": [
+          {
+            "heading": "凡事謹慎用兢",
+            "text": "用「兢兢業業」形容謹慎負責。競的意思是競爭，B 將兢寫成競。",
+            "alt": "查核簿冊代表兢兢業業，跑道代表競爭",
+            "image": "assets/comics/q-1681-art-48b499215b.svg"
+          },
+          {
+            "heading": "感情集中用鍾",
+            "text": "「情有獨鍾」的鍾有集中、鍾愛義。C 原印的鐘可用在時鐘、鐘聲。",
+            "alt": "聚向心形的箭頭與吊鐘對比鍾和鐘",
+            "image": "assets/comics/q-1681-panel-2-art-62e3eb9b80.svg"
+          },
+          {
+            "heading": "甜如糖用飴",
+            "text": "「甘之如飴」的飴是糖。D 的貽指贈送或留下。",
+            "alt": "糖碗象徵飴，禮物盒象徵貽",
+            "image": "assets/comics/q-1681-panel-3-art-694bf1bd85.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "（A）怒不可遏",
+          "points": [
+            "遏帶曷和辶，有阻止或抑制的意思。「怒不可遏」形容怒氣難以抑制。",
+            "A 的成語和上下句語意相合。"
+          ],
+          "image": "assets/comics/q-1681-panel-4-art-d344ce8c9c.svg",
+          "alt": "閘門擋住水流，示意遏字的抑制作用"
+        },
+        "protectedWords": [
+          "怒不可遏",
+          "兢兢業業",
+          "情有獨鍾",
+          "甘之如飴"
+        ]
+      }
+    },
+    {
+      "subject": "Chinese",
+      "title": "國文第20題｜從薪資差距圖表推算同酬日",
+      "originalQuestionNumber": "20",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "根據以上圖表內容，下列推論何者最恰當？\n\n(A) 2024 年日本、南韓的兩性薪資差距低於臺、美\n(B) 2025 年臺灣男性比女性的全年休假日多了 59 天\n(C) 2020 至 2025 年，臺灣男女的薪資差距逐漸擴大\n(D) 由圖表數字可知臺灣 2025 年同酬日為 2 月 27 日",
+      "passage": "「同酬日」代表的意義是：同樣工作一整年，女性還須額外工作多少天，才能達到與男性相同的全年薪資。\n\n依據勞動部調查，臺灣 2025 年男性平均時薪 405 元，女性平均時薪 340 元，薪資差距 16.1%。女性要達到與男性相同的全年薪資，須多工作 59 天。因此自 2026 年 1 月 1 日起算 59 天，可推出 2026 年的「同酬日」為 2 月 28 日（59＝31＋28）。換言之，每一年的同酬日，能反映前一年的男女薪資差距。",
+      "answer": "（D）依 2024 年資料的 58 天，推得 2025 年同酬日為 2 月 27 日。",
+      "explanation": "依文章最後一句，同酬日對應前一年的男女薪資差距。從圖找出 2024 年資料的 58 天，從 2025 年 1 月 1 日起算，1 月有 31 天，剩下 58−31＝27 天，因此 2025 年同酬日是 2 月 27 日，選 D。\n\nA 把大小順序讀反。2024 年日本 28.9%、南韓 29.1%，都高於臺灣 15.9%、美國 17.3%。B 把圖表依薪資差距換算的天數解讀成實際休假差。C 只比較起點和終點，圖中 2022 年的 16.3% 到 2023 年降為 15.1%，所以整段期間有升有降。\n\n依勞動部統計方法，同酬日以 365 個日曆天乘以前一年薪資差距估算天數。原卷 2025 年的 16.1% 約為 59 天，對應 2026 年 2 月 28 日。",
+      "trap": "先將要找的同酬日往前對一年。讀趨勢時檢查各年變化。",
+      "tags": [
+        "圖表閱讀",
+        "同酬日",
+        "性別薪資差距",
+        "數據推論"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "逐字比對上傳原卷。原選取自試卷手寫，訂正答案已由使用者確認與官方相符。",
+      "images": [
+        "assets/originals/gpt6b2d6476-qno-20-original.jpg"
+      ],
+      "sourceLabel": "115年國文第二次模擬考｜原卷第20題",
+      "studentAnswer": "原卷手寫選 (C)，使用者確認訂正 (D)。",
+      "contentStatus": "完整原題",
+      "tables": [
+        {
+          "caption": "原圖歷年資料",
+          "headers": [
+            "資料年份",
+            "女性須多工作天數",
+            "男女平均時薪落差"
+          ],
+          "rows": [
+            [
+              "2020",
+              "57",
+              "15.5%"
+            ],
+            [
+              "2021",
+              "60",
+              "16.3%"
+            ],
+            [
+              "2022",
+              "60",
+              "16.3%"
+            ],
+            [
+              "2023",
+              "56",
+              "15.1%"
+            ],
+            [
+              "2024",
+              "58",
+              "15.9%"
+            ],
+            [
+              "2025",
+              "59",
+              "16.1%"
+            ]
+          ]
+        },
+        {
+          "caption": "原圖臺美日韓兩性薪資差距（2024年）",
+          "headers": [
+            "地區",
+            "薪資差距"
+          ],
+          "rows": [
+            [
+              "臺灣",
+              "15.9%"
+            ],
+            [
+              "美國",
+              "17.3%"
+            ],
+            [
+              "日本",
+              "28.9%"
+            ],
+            [
+              "南韓",
+              "29.1%"
+            ]
+          ]
+        }
+      ],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt6b2d6476-qno-20-figure.jpg",
+          "alt": "原卷男女同酬日時間示意、歷年薪資差距線柱圖及臺美日韓數據",
+          "caption": "原卷男女同酬日時間示意、歷年薪資差距線柱圖及臺美日韓數據"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "id": "q-1682",
+      "sourceId": "src-more-113",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "國文第20題｜從薪資差距圖表推算同酬日",
+        "art": "assets/comics/q-1682-art-c75e38026d.svg",
+        "panels": [
+          {
+            "heading": "先把資料年和次年配對",
+            "text": "同酬日反映前一年的薪資差距。2025 年同酬日應找 2024 年資料。",
+            "alt": "兩組資料年與同酬日的跨年配對，58 天和 59 天各有去向",
+            "image": "assets/comics/q-1682-art-c75e38026d.svg"
+          },
+          {
+            "heading": "逐年檢查薪資差距",
+            "text": "2022 年 16.3%，2023 年 15.1%，中間曾降低。C 的「逐漸擴大」與曲線不符。",
+            "alt": "六年折線，用深色線段凸顯 2022 到 2023 年的下降",
+            "image": "assets/comics/q-1682-panel-2-art-f1aed97c0b.svg"
+          },
+          {
+            "heading": "比較國際數據的大小",
+            "text": "2024 年日本 28.9%、南韓 29.1%，都高於臺灣 15.9%、美國 17.3%。A 弄反大小。",
+            "alt": "有共同零起點的四地薪資差距水平條形圖",
+            "image": "assets/comics/q-1682-panel-3-art-ae743b5629.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "（D）2025 年 2 月 27 日",
+          "points": [
+            "2024 年資料列出 58 天，從 2025 年 1 月 1 日算。",
+            "1 月 31 天加 2 月 27 天等於 58 天。圖表天數是薪資差距指標。"
+          ],
+          "image": "assets/comics/q-1682-panel-4-art-021120e72a.svg",
+          "alt": "用一月與二月的日曆選出第 58 天"
+        },
+        "protectedWords": [
+          "同酬日",
+          "薪資差距",
+          "逐漸擴大"
+        ]
+      }
+    },
+    {
+      "subject": "Biology",
+      "title": "生物第24題｜植物粒線體的呼吸作用",
+      "originalQuestionNumber": "24",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-24",
+      "dateLabel": "首次對話日期",
+      "question": "已知維管束植物可在粒線體中進行某種代謝作用以產生能量，其反應式為：「甲＋乙→丙＋水＋能量」，其中甲、丙為氣體。有關此反應式中各物質的敘述，下列何者正確？\n\n(A) 甲為二氧化碳，主要由氣孔進出\n(B) 乙為葡萄糖，是呼吸作用的原料\n(C) 乙為水，由木質部運輸\n(D) 丙為二氧化碳，由韌皮部運輸",
+      "passage": "",
+      "answer": "(B) 乙為葡萄糖，是呼吸作用的原料。",
+      "explanation": "題目給的線索是粒線體、利用氧氣並產生能量，對應有氧呼吸作用。葡萄糖和氧氣是反應物，產物包括二氧化碳和水，所以甲為氧氣、乙為葡萄糖、丙為二氧化碳。\n\n(A) 將甲誤認為二氧化碳。(B) 正確，葡萄糖是初始原料。(C) 木質部運輸水分是對的，但題式已把水寫在產物端，乙是葡萄糖。(D) 丙是二氧化碳，但在葉片主要經氣孔和外界交換，韌皮部主要輸送糖等有機養分。\n\n植物白天和夜晚都會呼吸。題目從粒線體是在提示整體有氧呼吸；有氧呼吸的最初階段其實先在細胞質進行。",
+      "trap": "先由粒線體與能量辨認有氧呼吸，再依反應式左右判讀原料與產物。",
+      "tags": [
+        "粒線體",
+        "有氧呼吸",
+        "氣孔"
+      ],
+      "verification": "原卷核對",
+      "verificationNote": "依原卷及學生作答證據逐題對照；考試日期欄採可確認的首次對話日期。",
+      "images": [
+        "assets/originals/gpt6b2d6484-qno-24-original.jpg"
+      ],
+      "sourceLabel": "115 年第二次模擬考｜原卷第 24 題",
+      "studentAnswer": "學生原選 (C)，訂正 (B)。依原卷紅筆訂正。",
+      "contentStatus": "完整原題",
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "id": "q-1683",
+      "sourceId": "src-more-114",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "生物第24題｜植物粒線體的呼吸作用",
+        "art": "assets/comics/q-1683-art-fb590bb6c9.webp",
+        "panels": [
+          {
+            "heading": "辨認活的植物也會呼吸",
+            "text": "無論白天或夜晚，植物都需要藉呼吸作用取得可供細胞利用的能量。",
+            "alt": "白天與夜晚環境中的活植物示意",
+            "image": "assets/comics/q-1683-art-fb590bb6c9.webp"
+          },
+          {
+            "heading": "粒線體提示有氧呼吸",
+            "text": "粒線體是有氧呼吸的重要場所。整體反應用到葡萄糖和氧氣。",
+            "alt": "教材式粒線體剖面，有內膜摺疊",
+            "image": "assets/comics/q-1683-panel-2-art-63e004fbcb.webp"
+          },
+          {
+            "heading": "讀懂氣體如何交換",
+            "text": "氣孔可讓氣體進出葉片。題式中甲是氧氣、丙是二氧化碳。",
+            "alt": "葉片表皮的氣孔與兩側保衛細胞",
+            "image": "assets/comics/q-1683-panel-3-art-76399cbb6b.webp"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 乙為葡萄糖",
+          "points": [
+            "有氧呼吸消耗葡萄糖與氧氣，產生二氧化碳、水並釋放能量。",
+            "水在題示反應中已列為產物。"
+          ],
+          "image": "assets/comics/q-1683-panel-4-art-916bf8f73c.webp",
+          "alt": "植物葉片與粒線體的細胞尺度示意"
+        },
+        "protectedWords": [
+          "粒線體",
+          "有氧呼吸",
+          "氣孔"
+        ]
+      }
+    },
+    {
+      "subject": "Physics-Chemistry",
+      "title": "理化第26題｜塑化劑含量的百分比與 ppm",
+      "originalQuestionNumber": "26",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-24",
+      "dateLabel": "首次對話日期",
+      "question": "西元 2024 年，韓國政府抽驗兒童用品，發現一款童鞋的塑化劑「鄰苯二甲酸酯」含量超標，根據韓國國家技術標準院（KATS）的兒童產品安全標準，嬰幼兒產品中的鄰苯二甲酸酯含量上限為 1000 ppm。今文文網購買了一款韓國製塑膠童鞋，其塑化劑含量為 0.71%，依韓國政府規定，此款童鞋的塑化劑含量是否超標？\n\n(A) 0.71% 為 71 ppm，童鞋的塑化劑含量無超標\n(B) 0.71% 為 710 ppm，童鞋的塑化劑含量無超標\n(C) 0.71% 為 7100 ppm，童鞋的塑化劑含量已超標\n(D) 0.71% 為 71000 ppm，童鞋的塑化劑含量已超標",
+      "passage": "",
+      "answer": "(C) 0.71%＝7100 ppm，超過題設上限。",
+      "explanation": "百分率的分母是 100，ppm 的分母是 1,000,000。兩者換到相同分母時，1%＝10,000 ppm，因此 0.71%＝0.71×10,000 ppm＝7100 ppm。\n\n依題目給定的上限 1000 ppm，比較得 7100＞1000，所以選 (C)。亦可先把上限改為 0.10%，再直接比較 0.71%＞0.10%。",
+      "trap": "百分率的數字轉成 ppm 時乘以 10,000；和限值比較前先換成同一單位。",
+      "tags": [
+        "濃度",
+        "ppm",
+        "百分率"
+      ],
+      "verification": "原卷核對",
+      "verificationNote": "依原卷及學生作答證據逐題對照；考試日期欄採可確認的首次對話日期。",
+      "images": [
+        "assets/originals/gpt6b2d6484-qno-26-original.jpg"
+      ],
+      "sourceLabel": "115 年第二次模擬考｜原卷第 26 題",
+      "studentAnswer": "學生原選 (B)，訂正 (C)。依原卷紅筆訂正。",
+      "contentStatus": "完整原題",
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "id": "q-1684",
+      "sourceId": "src-more-114",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "理化第26題｜塑化劑含量的百分比與 ppm",
+        "art": "assets/comics/q-1684-art-f8c55d02cd.svg",
+        "panels": [
+          {
+            "heading": "先看量到的數字",
+            "text": "童鞋含量是 0.71%，題設的上限以 ppm 表示。",
+            "alt": "童鞋與試題給定的0.71%",
+            "image": "assets/comics/q-1684-art-f8c55d02cd.svg"
+          },
+          {
+            "heading": "把分母換成一百萬",
+            "text": "百分率的分母是 100，轉成 ppm 時，分子與分母都放大 10,000 倍。",
+            "alt": "以相等分數把百分率轉成百萬分率",
+            "image": "assets/comics/q-1684-panel-2-art-595157bb16.svg"
+          },
+          {
+            "heading": "在同一單位下比較",
+            "text": "上限是 1000 ppm，0.71% 換算是 7100 ppm。",
+            "alt": "比較1000和7100 ppm的長條",
+            "image": "assets/comics/q-1684-panel-3-art-6e0f7b23f0.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 7100 ppm，超過題設上限",
+          "points": [
+            "1% 等於 10,000 ppm。",
+            "上限也可寫成 0.10%，0.71% 明顯較大。"
+          ],
+          "image": "assets/comics/q-1684-panel-4-art-a36f0922e6.svg",
+          "alt": "同一百分率數線上0.71%超過0.10%"
+        },
+        "protectedWords": [
+          "濃度",
+          "ppm",
+          "百分率"
+        ]
+      }
+    },
+    {
+      "subject": "Physics-Chemistry",
+      "title": "理化第37題｜加水稀釋後食鹽的質量比",
+      "originalQuestionNumber": "37",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-24",
+      "dateLabel": "首次對話日期",
+      "question": "25°C 時，食鹽的溶解度為 36 g／100 g 水，即 100 g 的水最多可溶解 36 g 的食鹽。現有甲、乙、丙三杯飽和食鹽水溶液且杯底皆無食鹽沉澱，質量分別為 100 g、200 g、300 g，今於各杯中加水，使每杯食鹽水溶液的總質量都達 500 g，則此三杯食鹽水中的食鹽質量比為何？\n\n(A) 1：1：1\n(B) 4：3：2\n(C) 3：2：1\n(D) 1：2：3",
+      "passage": "",
+      "answer": "(D) 1：2：3",
+      "explanation": "三杯同溫且都是沒有杯底沉澱的飽和溶液，原來的食鹽質量分率都相同，為 36／(100＋36)。所以食鹽質量一開始就與溶液質量成正比，是 100：200：300＝1：2：3。\n\n三杯加進的是純水，食鹽質量不變，故最終仍為 1：2：3。三杯各加 400、300、200 g 的水，4：3：2 是加水量之比；最終 500 g 相等，比的是溶液總質量。",
+      "trap": "加水改變水量和濃度。因杯底原本沒有沉澱，加水也不會多溶入額外的食鹽。",
+      "tags": [
+        "溶解度",
+        "飽和溶液",
+        "稀釋"
+      ],
+      "verification": "原卷核對",
+      "verificationNote": "依原卷及學生作答證據逐題對照；考試日期欄採可確認的首次對話日期。",
+      "images": [
+        "assets/originals/gpt6b2d6484-qno-37-original.jpg"
+      ],
+      "sourceLabel": "115 年第二次模擬考｜原卷第 37 題",
+      "studentAnswer": "學生原選 (B)，訂正 (D)。依原卷紅筆訂正。",
+      "contentStatus": "完整原題",
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "id": "q-1685",
+      "sourceId": "src-more-114",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "理化第37題｜加水稀釋後食鹽的質量比",
+        "art": "assets/comics/q-1685-art-b6f5f0e443.svg",
+        "panels": [
+          {
+            "heading": "同溫飽和，分率相同",
+            "text": "飽和溶液每 100 g 水含 36 g 食鹽，總質量 136 g。",
+            "alt": "136克飽和溶液由36克食鹽和100克水組成",
+            "image": "assets/comics/q-1685-art-b6f5f0e443.svg"
+          },
+          {
+            "heading": "從原來的總量找比值",
+            "text": "同一質量分率，食鹽質量隨原先溶液質量成正比。",
+            "alt": "三杯原來質量不同",
+            "image": "assets/comics/q-1685-panel-2-art-84f43b24e6.svg"
+          },
+          {
+            "heading": "加的水不帶來食鹽",
+            "text": "加水後總質量都是 500 g，食鹽沒有增加或減少。",
+            "alt": "加水後三杯溶液總質量均為500克而鹽量不同",
+            "image": "assets/comics/q-1685-panel-3-art-89387c0410.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 1：2：3",
+          "points": [
+            "原先 100：200：300 的比值保留。",
+            "4：3：2 來自加進去的水量。"
+          ],
+          "image": "assets/comics/q-1685-panel-4-art-87c0ff8530.svg",
+          "alt": "三杯食鹽質量比是一比二比三"
+        },
+        "protectedWords": [
+          "溶解度",
+          "飽和溶液",
+          "稀釋"
+        ]
+      }
+    },
+    {
+      "subject": "Biology",
+      "title": "生物第42題｜細菌的分類與細胞構造",
+      "originalQuestionNumber": "42",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-24",
+      "dateLabel": "首次對話日期",
+      "question": "肉毒桿菌素是醫學、美容上的常見用藥，是肉毒桿菌產生的一種神經毒素蛋白。下列關於肉毒桿菌的敘述，何者正確？\n\n(A) 屬於原生生物界\n(B) 有細胞壁，沒有葉綠體\n(C) 有蛋白質外殼及遺傳物質\n(D) 沒有細胞核，亦沒有遺傳物質",
+      "passage": "",
+      "answer": "(B) 有細胞壁，沒有葉綠體。",
+      "explanation": "「桿菌」在本題指細菌。按國中五界分類，細菌是原核生物。它有細胞壁與細胞膜，沒有葉綠體，也沒有由核膜包圍的細胞核；遺傳物質仍存在於細胞內。\n\n(A) 原生生物屬真核生物，與本題的細菌不同。(B) 符合本題所指細菌。(C) 把蛋白質外殼與遺傳物質當成整體的描述，較符合病毒的基本構造。(D) 缺乏核膜包圍的細胞核，仍可具有遺傳物質。",
+      "trap": "「沒有細胞核」是說沒有核膜包住 DNA。細菌仍有 DNA。",
+      "tags": [
+        "細菌",
+        "原核生物",
+        "細胞壁"
+      ],
+      "verification": "原卷核對",
+      "verificationNote": "依原卷及學生作答證據逐題對照；考試日期欄採可確認的首次對話日期。",
+      "images": [
+        "assets/originals/gpt6b2d6484-qno-42-original.jpg"
+      ],
+      "sourceLabel": "115 年第二次模擬考｜原卷第 42 題",
+      "studentAnswer": "學生原選 (A)，訂正 (B)。依原卷紅筆訂正。",
+      "contentStatus": "完整原題",
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "id": "q-1686",
+      "sourceId": "src-more-114",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "生物第42題｜細菌的分類與細胞構造",
+        "art": "assets/comics/q-1686-art-2decb9d0a4.webp",
+        "panels": [
+          {
+            "heading": "辨認細菌這類生物",
+            "text": "按國中五界分類，細菌是原核生物。圖是通用細菌構造示意。",
+            "alt": "教學用通用桿狀細菌外觀",
+            "image": "assets/comics/q-1686-art-2decb9d0a4.webp"
+          },
+          {
+            "heading": "找細胞的外層",
+            "text": "本題細菌具有細胞壁，壁內還有細胞膜。它沒有葉綠體。",
+            "alt": "通用細菌剖面顯示外壁與內膜",
+            "image": "assets/comics/q-1686-panel-2-art-58e6ba3b27.webp"
+          },
+          {
+            "heading": "找遺傳物質的位置",
+            "text": "細菌有遺傳物質，DNA 所在的區域沒有核膜包圍。",
+            "alt": "原核細胞內的遺傳物質示意，不見核膜",
+            "image": "assets/comics/q-1686-panel-3-art-d7ae7d3076.webp"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 有細胞壁、沒有葉綠體",
+          "points": [
+            "缺乏核膜包圍的細胞核，細菌仍有遺傳物質。",
+            "圖以一般細菌與植物細胞作構造對照。"
+          ],
+          "image": "assets/comics/q-1686-panel-4-art-5272f0b15f.webp",
+          "alt": "一般細菌和具膜包圍細胞核的植物細胞示意"
+        },
+        "protectedWords": [
+          "細菌",
+          "原核生物",
+          "細胞壁"
+        ]
+      }
+    },
+    {
+      "subject": "English",
+      "title": "英文第12題｜reach 的聯絡用法",
+      "originalQuestionNumber": "12",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-24",
+      "dateLabel": "首次對話日期",
+      "question": "Alice: Mr. Wang is not in the office. How can I ______ him?\nMiss Yang: Just leave a note on the desk. He’ll be back right away.\nAlice: OK. Thanks for telling me.\n\n(A) cover\n(B) present\n(C) reach\n(D) wave",
+      "passage": "",
+      "answer": "(C) reach",
+      "explanation": "Alice 發現王先生不在辦公室，問「How can I ______ him?」。Miss Yang 建議把便條留在桌上，因為他馬上會回來。她在回答「怎麼聯絡到他」，所以填 reach。How can I reach him? 就是「我怎麼才能聯絡到他？」。\n\n(A) cover 常指遮蓋或涵蓋，跟留言建立聯絡無關。(B) present 可指呈現、介紹或頒發，和這裡的需求不同。(D) wave 指揮手，向人揮手一般寫 wave to／at someone。王先生當下不在場，也不合語境。",
+      "trap": "reach 後面接人時，可表示「聯絡到某人」。下一句的回應常能幫你決定多義字的意思。",
+      "tags": [
+        "字彙",
+        "上下文",
+        "聯絡用語"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對分享附件中的原題、全部選項和必要閱讀材料。依原卷黑／紅筆及原對話錯題清單確認原選與訂正，再獨立核對答案。",
+      "images": [
+        "assets/originals/gpt6b2d6494-qno-12-original.jpg"
+      ],
+      "sourceLabel": "115二模英文｜原卷第12題",
+      "studentAnswer": "原選 (B)，訂正 (C)。依原卷及使用者在來源對話的錯題清單。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "id": "q-1687",
+      "sourceId": "src-more-115",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "英文第12題｜reach 的聯絡用法",
+        "art": "assets/comics/q-1687-art-712fb3633b.svg",
+        "panels": [
+          {
+            "heading": "先找求助對象",
+            "text": "Alice 發現王先生不在辦公室，接著問「How can I ______ him?」。",
+            "alt": "Alice 站在空出一席的辦公室旁，想知道怎麼找到王先生。",
+            "image": "assets/comics/q-1687-art-712fb3633b.svg"
+          },
+          {
+            "heading": "從回覆找線索",
+            "text": "Miss Yang 建議留張便條。她回的是怎麼把訊息交給王先生。",
+            "alt": "Miss Yang 建議 Alice 把便條留在辦公桌上。",
+            "image": "assets/comics/q-1687-panel-2-art-bd1311b322.svg"
+          },
+          {
+            "heading": "區分原選兩字",
+            "text": "present 可指呈現，reach 接人可指聯絡到某人。這裡要的是後者。",
+            "alt": "左邊是簡報板，代表 present 的呈現用法。右邊是電話，代表 reach 的聯絡用法。",
+            "image": "assets/comics/q-1687-panel-3-art-43cb8f5b27.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) reach",
+          "points": [
+            "How can I reach him? 就是「我怎麼聯絡到他？」。",
+            "用下一句的回應核對多義字。"
+          ],
+          "image": "assets/comics/q-1687-panel-4-art-90bbf243d2.svg",
+          "alt": "Alice 問 How can I reach him?，圖示便條可以把訊息轉交給 Mr. Wang。"
+        },
+        "protectedWords": [
+          "Miss Yang",
+          "Mr. Wang",
+          "reach him"
+        ]
+      }
+    },
+    {
+      "subject": "English",
+      "title": "英文第29題｜out of the question 與拒絕語氣",
+      "originalQuestionNumber": "29",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-24",
+      "dateLabel": "首次對話日期",
+      "question": "Which is NOT true according to the reading?\n\n(A) When we say the price is too steep, that means the price is too high.\n(B) If we say something is out of the question, it means the thing is possible.\n(C) When Helen knew that her son cheated on the test, she really hit the roof.\n(D) Rita always sticks to her budget, so she always makes a plan about her money at the beginning of the month.",
+      "passage": "The clerk: Come take a look! We have many pretty dresses and skirts.\nEmily: Wow! The long purple dress is so beautiful. I can wear it to my best friend’s party! How much is it?\nThe clerk: Let me see, it is 85 dollars.\nEmily: Wow. The price is too steep. Can you give me a lower price?\nThe clerk: Sorry. The dress is from France, and it has the best design.\nEmily: That’s true. It feels so great, but I have to stick to my budget. As a wife and mother, I have to think twice before taking action, you know. Can’t the price go any lower? I just live around the corner; I come here very often.\nThe clerk: Well, all right. I saw you before. Then, how about 80 dollars?\nEmily: Well, that is still too high. How about 60 dollars?\nThe clerk: That’s out of the question. Do you know Cindy Claude, the actress? She wore a dress like this to the Oscar Award. The reporter said that dress was 500 dollars! Seriously speaking, you can’t find a prettier dress than this.\nEmily: But I am not Cindy Claude; I am just a stay-at-home mom. My husband will go crazy if he knows I spend so much money on a dress. He will hit the roof. Let’s say... 65 dollars?\nThe clerk: Well, three more dollars, and it’s a deal. That is the best I can do.\nEmily: Done! I’ll take it and pay in cash. Here you go.\nThe clerk: Thanks. The receipt is in the bag. Have a nice day.\n\n原文詞彙：design 設計、cash 現金、receipt 收據、according to 根據。",
+      "answer": "(B) If we say something is out of the question, it means the thing is possible.",
+      "explanation": "Emily 覺得 85 美元太高，店員讓到 80 美元。當 Emily 提出 60 美元，店員回答 “That’s out of the question.”，接著辯稱這款洋裝不好取代。這句是在直接拒絕，意思是「絕不可能、免談」。因此選 (B)，它把意思寫成 possible（有可能）。\n\n(A) steep 在價格語境表示高昂。(C) hit the roof 指大發雷霆，與知道孩子作弊的情境相符。(D) stick to her budget 指遵守已訂的預算，月初先規劃金錢與這個行為相符；規劃是訂預算的步驟，片語本身著重於按預算花費。",
+      "trap": "先圈題幹的 NOT，再把片語放回上下文，找語意被顛倒的選項。",
+      "tags": [
+        "閱讀理解",
+        "片語",
+        "否定題",
+        "顧客情境"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對分享附件中的原題、全部選項和必要閱讀材料。依原卷黑／紅筆及原對話錯題清單確認原選與訂正，再獨立核對答案。",
+      "images": [
+        "assets/originals/gpt6b2d6494-qno-29-original.jpg",
+        "assets/originals/gpt6b2d6494-qno-29-passage.jpg"
+      ],
+      "sourceLabel": "115二模英文｜原卷第29題",
+      "studentAnswer": "原選 (D)，訂正 (B)。依原卷及使用者在來源對話的錯題清單。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "id": "q-1688",
+      "sourceId": "src-more-115",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "英文第29題｜out of the question 與拒絕語氣",
+        "art": "assets/comics/q-1688-art-234728e0e0.svg",
+        "panels": [
+          {
+            "heading": "先定位對話主題",
+            "text": "Emily 在服飾店討論價格。她覺得 85 美元太貴，接著試著議價。",
+            "alt": "紫色洋裝和 85 美元的價格牌，提示 steep 指價格高。",
+            "image": "assets/comics/q-1688-art-234728e0e0.svg"
+          },
+          {
+            "heading": "店員拒絕 60 美元",
+            "text": "Emily 問 60 美元可以嗎？店員答 out of the question，意思是免談。",
+            "alt": "60 美元提議對上店員拒絕的語氣。",
+            "image": "assets/comics/q-1688-panel-2-art-1da3592d24.svg"
+          },
+          {
+            "heading": "核對原選 D",
+            "text": "stick to her budget 是遵守預算。月初規劃如何花錢，和這個用法相符。",
+            "alt": "預算簿與金錢圖示，畫出先訂預算、再照預算花用。",
+            "image": "assets/comics/q-1688-panel-3-art-308a83b9ea.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 把拒絕說成有可能",
+          "points": [
+            "題幹問 NOT true。",
+            "店員的回答是 impossible，(B) 卻寫 possible。"
+          ],
+          "image": "assets/comics/q-1688-panel-4-art-6bff9d81f3.svg",
+          "alt": "圖中把 possible 劃掉，與符合對話語氣的 impossible 比較。"
+        },
+        "protectedWords": [
+          "out of",
+          "the question",
+          "her budget"
+        ]
+      }
+    },
+    {
+      "subject": "English",
+      "title": "英文第39題｜文章敘述順序與事件時間軸",
+      "originalQuestionNumber": "39",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-24",
+      "dateLabel": "首次對話日期",
+      "question": "From the reading, which is the correct order of the following points in time?\n\n1. People found a mosquito at the airport in Iceland.\n2. Bjorn showed others his finding on the Internet.\n3. Bjorn saw a flying insect at his place in Iceland.\n4. Iceland was once a country without mosquitoes.\n\n(A) 4→1→3→2.\n(B) 4→3→2→1.\n(C) 1→3→2→4.\n(D) 1→4→3→2.",
+      "passage": "Interesting World News\nBy Rita Jones\nOctober 27, 2025\n\nThe cold weather in Iceland always keeps the place free from mosquitoes; however, the thing might not be the same anymore. Some experts said that they found mosquitoes there, and they are still trying hard to find out where they come from.\n\nMosquitoes are pests—they are trouble to the world. They make people sick, like Dengue Fever and Malaria. People in Iceland are lucky to stay away from them because of its cold weather. On the morning of October 16, a man, Bjorn Hjaltason, found an insect in his yard. At first, he thought it was a fly. When he caught it and took a close look at it, he found it was not a fly but a mosquito! He shared the finding on his Facebook page and called a science group for help. Matthias Alfredsson, a science teacher, traveled about 20 miles from Reykjavik to his place and helped him catch three mosquitoes in total.\n\nMatthias said, “Many years ago, a mosquito took an airplane to Iceland and we found it at the airport. But this time is different. This is the first time we find mosquitoes in nature.” He also told the reporter that this kind of mosquito can live in very cold weather. “We will keep watching them and see if they can get through the winter successfully. If they are still safe and sound next spring, then we can say Iceland is no longer a mosquito-free place.”\n\n原文詞彙：mosquito 蚊子、expert 專家。",
+      "answer": "(A) 4→1→3→2.",
+      "explanation": "題文先把冰島寒冷、原來沒有蚊子作為背景（4）。Matthias 在第三段說 Many years ago，回顧多年前一隻蚊子隨飛機來到冰島、在機場被發現（1）。這是一個早年的外來個案。\n\n這一次是 2025 年 10 月 16 日早上，Bjorn 在自家庭院看到會飛的昆蟲，仔細看才認出是蚊子（3）。他接著在 Facebook 分享（2）。所以，依題文時間順序選 (A) 4→1→3→2。\n\n(B) 把多年前的機場事件排到這次分享之後。(C) 把背景放在最後。(D) 把機場事件放在題文原來的背景以前。文章的敘述順序和事件發生順序不同。",
+      "trap": "文末的 Many years ago 是回顧。先定位每件事的發生時間，再排順序。",
+      "tags": [
+        "閱讀理解",
+        "時間排序",
+        "時間線索",
+        "新聞"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對分享附件中的原題、全部選項和必要閱讀材料。依原卷黑／紅筆及原對話錯題清單確認原選與訂正，再獨立核對答案。",
+      "images": [
+        "assets/originals/gpt6b2d6494-qno-39-original.jpg",
+        "assets/originals/gpt6b2d6494-qno-39-passage.jpg"
+      ],
+      "sourceLabel": "115二模英文｜原卷第39題",
+      "studentAnswer": "原選 (B)，訂正 (A)。依原卷及使用者在來源對話的錯題清單。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "id": "q-1689",
+      "sourceId": "src-more-115",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "英文第39題｜文章敘述順序與事件時間軸",
+        "art": "assets/comics/q-1689-art-5797b7ec9f.svg",
+        "panels": [
+          {
+            "heading": "先辨認文章背景",
+            "text": "文章開頭用寒冷、原先沒有蚊子的冰島作為背景，這是事件 ④。",
+            "alt": "冰島寒冷地景旁畫出沒有蚊子的符號。",
+            "image": "assets/comics/q-1689-art-5797b7ec9f.svg"
+          },
+          {
+            "heading": "找出多年前的事",
+            "text": "Many years ago 指多年前，對應事件 ① 在冰島的機場發現一隻蚊子。",
+            "alt": "飛機和機場跑道對應早年的發現。",
+            "image": "assets/comics/q-1689-panel-2-art-8d0fe9faac.svg"
+          },
+          {
+            "heading": "分清這次的先後",
+            "text": "這次 Bjorn 先在庭院發現昆蟲 ③，確認後才分享到網路 ②。",
+            "alt": "庭院在左、分享畫面在右，箭頭表示先看到再分享。",
+            "image": "assets/comics/q-1689-panel-3-art-d700842e77.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 4→1→3→2",
+          "points": [
+            "先排背景與多年前的機場事件。",
+            "這次的庭院發現早於同一次的網路分享。"
+          ],
+          "image": "assets/comics/q-1689-panel-4-art-de2045a789.svg",
+          "alt": "時間軸從上往下排出寒冷背景、早年機場、庭院發現和上網分享。"
+        },
+        "protectedWords": [
+          "Many years ago",
+          "Bjorn"
+        ]
+      }
+    },
+    {
+      "subject": "English",
+      "title": "英文第41題｜It’s better late than never 的情境",
+      "originalQuestionNumber": "41",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-24",
+      "dateLabel": "首次對話日期",
+      "question": "The husband said to the clergyman, “____41.____ We need to do something before we get crazy.”\n\n(A) I don’t think so.\n(B) It’s a piece of cake.\n(C) It’s better late than never.\n(D) We are as poor as church mice.",
+      "passage": "Ian and Ted lived in a small town. ____40.____ When anything bad happened in their town, their parents could be sure that their two sons were part of it. The parents could think of nothing to fix the problem. One day, the mother heard that a clergyman in town had successful experiences of dealing with children like hers, so she asked her husband to take the boys to talk with him.\n\nThe husband said to the clergyman, “____41.____ We need to do something before we get crazy.” The clergyman agreed to talk with the two boys, but he asked to see them one at a time. Ian went to meet him first. The clergyman told Ian to sit down and asked him seriously, “Where is God?”\n\nIan said nothing, so the clergyman ____42.____, “Where is God?” Again the boy didn’t say a word. So he raised his voice even higher and shook his finger in the boy’s face, “WHERE IS GOD?”\n\nAt that moment, Ian ran out of the house, went home, and hid himself under the bed. Ted followed him and asked, “What happened?” Ian said, “We are in BIG trouble this time. God ____43.____ missing and they think we did it.”\n\n原文詞彙：clergyman 牧師。",
+      "answer": "(C) It’s better late than never.",
+      "explanation": "兩個孩子常惹麻煩，父母之前想不出辦法。現在父親帶他們去找牧師，說 “We need to do something before we get crazy.”。從「現在總得開始處理」的語氣可知，他雖覺得出手較晚，仍比完全不做要好。\n\n因此選 (C) It’s better late than never.（遲做總比不做好）。(A) I don’t think so. 是不同意，此處沒有待反駁的主張。(B) It’s a piece of cake. 指某件事很簡單，與父母一直處理不了的問題不合。(D) We are as poor as church mice. 指非常貧窮，文章談的是教養困境，未提供經濟困難的線索。",
+      "trap": "選諺語時，先讀空格下一句，再核對整句意思。church 和 clergyman 字面相近，但整句要談的是來得晚仍值得做。",
+      "tags": [
+        "克漏字",
+        "諺語",
+        "上下文推論"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對分享附件中的原題、全部選項和必要閱讀材料。依原卷黑／紅筆及原對話錯題清單確認原選與訂正，再獨立核對答案。",
+      "images": [
+        "assets/originals/gpt6b2d6494-qno-41-original.jpg",
+        "assets/originals/gpt6b2d6494-qno-41-passage.jpg"
+      ],
+      "sourceLabel": "115二模英文｜原卷第41題",
+      "studentAnswer": "原選 (D)，訂正 (C)。依原卷及使用者在來源對話的錯題清單。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "id": "q-1690",
+      "sourceId": "src-more-115",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "英文第41題｜It’s better late than never 的情境",
+        "art": "assets/comics/q-1690-art-3380ab6845.svg",
+        "panels": [
+          {
+            "heading": "父母遇到什麼問題",
+            "text": "兩個孩子常闖禍。父母想了很久，才帶他們去找牧師幫忙。",
+            "alt": "父母為 Ian 和 Ted 的行為擔憂，正在找處理辦法。",
+            "image": "assets/comics/q-1690-art-3380ab6845.svg"
+          },
+          {
+            "heading": "用下一句解空格",
+            "text": "父親說 We need to do something，顯示他覺得有必要趕快採取行動。",
+            "alt": "時鐘對照父親說需要採取行動。",
+            "image": "assets/comics/q-1690-panel-2-art-411db426b0.svg"
+          },
+          {
+            "heading": "別被相似字帶走",
+            "text": "a piece of cake 說事情很簡單。as poor as church mice 說很貧窮。兩句都不合求助情境。",
+            "alt": "蛋糕和錢幣分別說明容易與貧窮的兩個干擾意思。",
+            "image": "assets/comics/q-1690-panel-3-art-0dc125d704.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) It’s better late than never.",
+          "points": [
+            "遲做也比完全不做好。",
+            "符合父母現在仍決定開口求助。"
+          ],
+          "image": "assets/comics/q-1690-panel-4-art-53fe4a8dba.svg",
+          "alt": "時鐘指向仍開始採取行動，對應遲做比不做好。"
+        },
+        "protectedWords": [
+          "something",
+          "church mice"
+        ]
+      }
+    },
+    {
+      "subject": "English",
+      "title": "英文第43題｜直接引語中的 is missing",
+      "originalQuestionNumber": "43",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-24",
+      "dateLabel": "首次對話日期",
+      "question": "Ian said, “We are in BIG trouble this time. God ____43.____ missing and they think we did it.”\n\n(A) will be\n(B) is\n(C) was\n(D) would be",
+      "passage": "Ian and Ted lived in a small town. ____40.____ When anything bad happened in their town, their parents could be sure that their two sons were part of it. The parents could think of nothing to fix the problem. One day, the mother heard that a clergyman in town had successful experiences of dealing with children like hers, so she asked her husband to take the boys to talk with him.\n\nThe husband said to the clergyman, “____41.____ We need to do something before we get crazy.” The clergyman agreed to talk with the two boys, but he asked to see them one at a time. Ian went to meet him first. The clergyman told Ian to sit down and asked him seriously, “Where is God?”\n\nIan said nothing, so the clergyman ____42.____, “Where is God?” Again the boy didn’t say a word. So he raised his voice even higher and shook his finger in the boy’s face, “WHERE IS GOD?”\n\nAt that moment, Ian ran out of the house, went home, and hid himself under the bed. Ted followed him and asked, “What happened?” Ian said, “We are in BIG trouble this time. God ____43.____ missing and they think we did it.”\n\n原文詞彙：clergyman 牧師。",
+      "answer": "(B) is",
+      "explanation": "Ian 把牧師的 “Where is God?” 聽成上帝失蹤。他躲到床下，當下告訴 Ted：“We are in BIG trouble this time. God is missing and they think we did it.”。\n\n敘述者用過去式 Ian said，但空格在 Ian 的直接引語裡，他說的是「現在失蹤」。主詞 God 為單數，表示當下的狀態用 is missing，所以選 (B)。同一句的 are、think 都說當下的情況。did 則指他人所懷疑的行為發生在說話以前。\n\n(A) will be 指向未來。(C) was 把失蹤放在過去。(D) would be 通常表示假設或從過去看未來。這三項都不符合 Ian 當下說明的狀況。",
+      "trap": "看到引號先找說話者站在哪個時間點。引號外 said 的過去式不會自動改變引號內每個動詞的時態。",
+      "tags": [
+        "克漏字",
+        "直接引語",
+        "現在簡單式",
+        "時態"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "已核對分享附件中的原題、全部選項和必要閱讀材料。依原卷黑／紅筆及原對話錯題清單確認原選與訂正，再獨立核對答案。",
+      "images": [
+        "assets/originals/gpt6b2d6494-qno-43-original.jpg",
+        "assets/originals/gpt6b2d6494-qno-41-passage.jpg"
+      ],
+      "sourceLabel": "115二模英文｜原卷第43題",
+      "studentAnswer": "原選 (C)，訂正 (B)。依原卷及使用者在來源對話的錯題清單。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "id": "q-1691",
+      "sourceId": "src-more-115",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "英文第43題｜直接引語中的 is missing",
+        "art": "assets/comics/q-1691-art-472072ee28.svg",
+        "panels": [
+          {
+            "heading": "先認出說話者",
+            "text": "Ian 聽到牧師問上帝在哪裡，誤以為上帝失蹤。躲到床底後，他親口把猜測說給 Ted 聽。",
+            "alt": "Ian 躲到床底並對 Ted 說他們現在惹上麻煩了。",
+            "image": "assets/comics/q-1691-art-472072ee28.svg"
+          },
+          {
+            "heading": "分清引號內外",
+            "text": "Ian said 是敘述者在講過去。引號內保留 Ian 自己說話時的時間觀點。",
+            "alt": "敘述句 Ian said 在外，對話氣球內是 God is missing。",
+            "image": "assets/comics/q-1691-panel-2-art-0e16568aa7.svg"
+          },
+          {
+            "heading": "比較現在和先前",
+            "text": "are、is、think 指 Ian 說話時的狀況。did 指有人懷疑他們先前就做了的事。",
+            "alt": "時間線將 did 放在先前，are、is 和 think 放在說話點。",
+            "image": "assets/comics/q-1691-panel-3-art-c3514e6bc6.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) is",
+          "points": [
+            "主詞 God 為單數。",
+            "Ian 以為上帝當下處於失蹤狀態，因此用 God is missing。"
+          ],
+          "image": "assets/comics/q-1691-panel-4-art-fdae514eb3.svg",
+          "alt": "單數主詞 God 與說話當下的時鐘線索一起指向 is missing。"
+        },
+        "protectedWords": [
+          "Ian said",
+          "is missing"
+        ]
+      }
+    },
+    {
+      "subject": "Geography",
+      "title": "地理第6題｜南島語族與紐西蘭毛利語",
+      "originalQuestionNumber": "6",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "圖(四)為某音樂計畫發展的部分簡介。根據圖中內容判斷，下列何者最可能是該計畫團隊實地走訪的國家？\n\n(A) 日本\n(B) 印度\n(C) 紐西蘭\n(D) 斯里蘭卡",
+      "passage": "圖(四)\n「我的祖先來自臺灣！」太平洋島國上一位長老的話，開啟了這個音樂計畫，當時其發起人及音樂製作人歷時三年，實地走訪16個南島語族國家，與上百位音樂家合作田野錄音、拍攝。\n\n2022年，該計畫發行的第二張專輯主題是「為海洋發聲」，邀請15位以女性為主的南島藝術家跨洋共同創作……。",
+      "answer": "(C) 紐西蘭",
+      "explanation": "圖文的關鍵詞是「南島語族國家」。選項中，紐西蘭的毛利族語言屬南島語系，位置也符合太平洋島嶼的線索，因此選 (C)。\n\n南島語系的分布跨越島嶼東南亞、太平洋及印度洋部分島嶼。原選斯里蘭卡雖同為島國，題目要比對的是族群語言分布。此題也只要求判斷哪一國最可能，無須由圖中推定每一次田野行程。",
+      "trap": "同為島國仍要檢查語系。先看「南島語族」，再用太平洋位置縮小範圍。",
+      "tags": [
+        "南島語族",
+        "紐西蘭",
+        "太平洋",
+        "毛利語"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "比對原卷第2頁的題幹、四選項及所附文字／圖表。黑筆原選 D；使用者在原始對話確認六題訂正結果與官方答案一致，此題為 C，解法另行核對。",
+      "images": [
+        "assets/originals/gpt116-qno-06-original.jpg",
+        "assets/originals/gpt116-qno-06-material.jpg"
+      ],
+      "sourceLabel": "115二模社會｜第6題",
+      "studentAnswer": "原卷黑筆選 (D)。使用者確認官方答案 (C)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "C",
+      "optionAnalysis": [
+        {
+          "label": "A",
+          "text": "日本",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "日本的日語屬日本語系，與題文所指的南島語族地區不符。"
+        },
+        {
+          "label": "B",
+          "text": "印度",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "印度主要使用印度–雅利安語支、達羅毗荼語系等語言，這些語言與題目的南島語系不同。"
+        },
+        {
+          "label": "C",
+          "text": "紐西蘭",
+          "wordClass": "本題答案",
+          "meaning": "",
+          "explanation": "紐西蘭毛利語屬南島語系，符合題文所述的跨太平洋南島語族交流。"
+        },
+        {
+          "label": "D",
+          "text": "斯里蘭卡",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "斯里蘭卡雖位於印度洋，其主要語言僧伽羅語、泰米爾語分別屬印度–雅利安語支與達羅毗荼語系。"
+        }
+      ],
+      "id": "q-1692",
+      "sourceId": "src-more-116",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "地理第6題｜南島語族與紐西蘭毛利語",
+        "art": "assets/comics/q-1692-art-c5cf4d5859.webp",
+        "panels": [
+          {
+            "heading": "從田野錄音找線索",
+            "text": "題文寫實地走訪南島語族國家，還引用太平洋長老對臺灣的描述。語系是第一條判斷線索。",
+            "alt": "太平洋海邊的音樂家與田野錄音人員一起錄製音樂，現代情境示意。",
+            "image": "assets/comics/q-1692-art-c5cf4d5859.webp"
+          },
+          {
+            "heading": "沿島嶼看南島語系",
+            "text": "南島語系分布跨越島嶼東南亞及太平洋，北端有臺灣，西南太平洋有紐西蘭。地圖連線僅標示分布實例。",
+            "alt": "標示臺灣與紐西蘭及兩地之間的太平洋島嶼，連線代表分布實例。",
+            "image": "assets/comics/q-1692-panel-2-art-b441b21203.svg"
+          },
+          {
+            "heading": "逐個對照島國與語系",
+            "text": "原選斯里蘭卡是印度洋島國，主要語言與南島語系不同。紐西蘭位於太平洋，毛利語屬南島語系。",
+            "alt": "在同一張地圖定位日本、印度、紐西蘭與斯里蘭卡，標出紐西蘭的毛利語線索。",
+            "image": "assets/comics/q-1692-panel-3-art-17f1875603.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(C) 紐西蘭",
+          "points": [
+            "太平洋島國的位置和毛利語的語系都符合。",
+            "依線索推斷最可能的國家，原圖沒有列出完整行程。"
+          ],
+          "image": "assets/comics/q-1692-panel-4-art-e10a9b984d.webp",
+          "alt": "跨太平洋音樂合作的現代情境示意，人物圍坐在紐西蘭海港旁錄音交流。"
+        },
+        "protectedWords": [
+          "南島語族",
+          "紐西蘭",
+          "斯里蘭卡",
+          "毛利語",
+          "太平洋"
+        ]
+      }
+    },
+    {
+      "subject": "Geography",
+      "title": "地理第20題｜非洲猢猻木與熱帶莽原",
+      "originalQuestionNumber": "20",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "非洲猢猻木的樹齡可達數千年，能適應全年高溫且乾季與雨季降水差異明顯的氣候環境。它們在雨季可大量吸收並儲存水分，一棵大樹甚至可儲存上萬公升的水；乾季時葉子會完全掉落以減少水分蒸發。然而，近年來因氣溫上升與季節性降水型態改變，使部分樹木因缺水乾枯，無法支撐龐大的樹幹而倒塌，成為氣候變遷下的犧牲品。根據上述內容判斷，猢猻木的主要分布範圍最接近下列何者？\n\n(A) 選項 A 地圖\n(B) 選項 B 地圖\n(C) 選項 C 地圖\n(D) 選項 D 地圖",
+      "passage": "",
+      "answer": "(A) 原卷的非洲熱帶莽原分布圖",
+      "explanation": "先把題幹的「全年高溫」和「乾季、雨季的降水差異明顯」合起來判斷。這是熱帶莽原常見的氣候節律。雨季蓄水、乾季落葉，正好對應缺水的季節。題目問主要分布最接近的地圖，(A) 在撒哈拉沙漠以南的西非及東、南非顯示大範圍季節性乾濕的熱帶地帶，與題意相符。\n\n原選 (D) 的陰影位於非洲北端部分地中海沿岸及南端一小帶，對應的典型氣候重點是夏乾冬雨，且全年高溫的條件不如莽原相符。實際樹種分布受土壤、降水等條件影響，題目採區域尺度比較。",
+      "trap": "先定「全年高溫」，再看「有明顯雨季」。兩條線索一起用，才能區分熱帶莽原、雨林和沙漠。",
+      "tags": [
+        "非洲",
+        "熱帶莽原",
+        "乾季與雨季",
+        "猢猻木"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "比對原卷第5頁的題幹、四選項及所附文字／圖表。黑筆原選 D；使用者在原始對話確認六題訂正結果與官方答案一致，此題為 A，解法另行核對。",
+      "images": [
+        "assets/originals/gpt116-qno-20-original.jpg"
+      ],
+      "sourceLabel": "115二模社會｜第20題",
+      "studentAnswer": "原卷黑筆選 (D)。使用者確認官方答案 (A)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt116-qno-20-figure.jpg",
+          "alt": "原卷 A 至 D 四幅非洲分布圖。各圖的灰色區域代表該選項的分布範圍。",
+          "caption": "原卷四選項地圖"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "A",
+      "optionAnalysis": [
+        {
+          "label": "A",
+          "text": "選項 A 地圖",
+          "wordClass": "本題答案",
+          "meaning": "",
+          "explanation": "範圍跨撒哈拉以南的熱帶季節乾濕地帶，也延伸到非洲東部及南部，與熱帶莽原最相符。"
+        },
+        {
+          "label": "B",
+          "text": "選項 B 地圖",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "灰色集中於非洲中部赤道附近，典型全年較多雨，乾、雨季差異與題意不合。"
+        },
+        {
+          "label": "C",
+          "text": "選項 C 地圖",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "西北到東北是一大片沙漠帶，另外有西南沿岸乾燥地帶；雨季的大量降水並非此圖的典型特徵。"
+        },
+        {
+          "label": "D",
+          "text": "選項 D 地圖",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "圖示北部沿岸、南端小範圍，主要對應地中海型氣候的冬雨和夏乾。"
+        }
+      ],
+      "id": "q-1693",
+      "sourceId": "src-more-116",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "地理第20題｜非洲猢猻木與熱帶莽原",
+        "art": "assets/comics/q-1693-art-879608e487.webp",
+        "panels": [
+          {
+            "heading": "由樹木適應反推氣候",
+            "text": "猢猻木的粗壯樹幹能儲存水分。它生活在全年溫暖、雨量隨季節變化明顯的非洲熱帶地帶。",
+            "alt": "雨後的非洲稀樹草原，草地有一棵粗幹、散枝的猢猻木。",
+            "image": "assets/comics/q-1693-art-879608e487.webp"
+          },
+          {
+            "heading": "看同一棵樹的兩個季節",
+            "text": "雨季能大量吸水，乾季落葉以減少水分散失。這兩種狀態反映同一地區的季節變化。",
+            "alt": "同一類非洲猢猻木雨季有綠葉、乾季枝葉稀少的對照。",
+            "image": "assets/comics/q-1693-panel-2-art-074f13c84b.webp"
+          },
+          {
+            "heading": "排除雨林、沙漠與地中海沿岸",
+            "text": "赤道雨林全年多雨，撒哈拉的典型雨量很少。地中海型氣候有夏乾冬雨，位置多在非洲邊緣。",
+            "alt": "非洲地圖區分撒哈拉、季節性稀樹草原與赤道雨林。",
+            "image": "assets/comics/q-1693-panel-3-art-3d00548c5a.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(A) 非洲熱帶莽原分布圖",
+          "points": [
+            "全年高溫，加上乾季與雨季的明顯差別。",
+            "原卷 A 的分布範圍最符合這兩組線索。"
+          ],
+          "image": "assets/comics/q-1693-panel-4-art-22d33a5ec7.svg",
+          "alt": "季節降水示意圖配合非洲莽原分布，對照原卷選項 A。"
+        },
+        "protectedWords": [
+          "猢猻木",
+          "乾季",
+          "雨季",
+          "熱帶莽原",
+          "地中海型氣候"
+        ]
+      }
+    },
+    {
+      "subject": "History",
+      "title": "歷史第23題｜臺灣解嚴與民主化",
+      "originalQuestionNumber": "23",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "「1986年，數百名民眾聚集在艋舺的龍山寺前，要求政府保障人民的集會、結社與政治參與的自由。當時警方以人牆包圍群眾，雙方對峙多時；隔年，民眾再度走上街頭，提出相同訴求，並高喊『要民主自由』等口號。一個多月後，政府終於回應社會訴求……。」上述內容最可能與下列何者有關？\n\n(A) 雷震籌組「中國民主黨」，遭政府壓制\n(B) 多位黨外人士在美麗島事件中被捕入獄\n(C) 學生發起三月學運，要求廢除《臨時條款》\n(D) 政府宣布解除戒嚴，陸續開放黨禁與報禁",
+      "passage": "",
+      "answer": "(D) 政府宣布解除戒嚴，陸續開放黨禁與報禁",
+      "explanation": "題幹從 1986 年寫到「隔年」，把政府的回應定位在 1987 年前後。當時臺灣已出現解除戒嚴、保障集會結社及政治參與的訴求。臺灣地區於 1987 年 7 月 15 日解除戒嚴，黨禁與報禁亦隨後陸續開放，符合 (D)。\n\n原選 (C) 也涉及民主改革，但三月學運（野百合學運）在 1990 年，訴求包括改革國會、廢除《動員戡亂時期臨時條款》。把「隔年」換算成明確年代，就能區分兩個事件。",
+      "trap": "看到「隔年」就換算成 1987 年，再用年代區分解嚴與 1990 年三月學運。",
+      "tags": [
+        "臺灣民主化",
+        "解除戒嚴",
+        "野百合學運",
+        "解禁"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "比對原卷第6頁的題幹、四選項及所附文字／圖表。黑筆原選 C；使用者在原始對話確認六題訂正結果與官方答案一致，此題為 D，解法另行核對。",
+      "images": [
+        "assets/originals/gpt116-qno-23-original.jpg"
+      ],
+      "sourceLabel": "115二模社會｜第23題",
+      "studentAnswer": "原卷黑筆選 (C)。使用者確認官方答案 (D)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "optionAnalysis": [
+        {
+          "label": "A",
+          "text": "雷震籌組「中國民主黨」，遭政府壓制",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "雷震參與籌組中國民主黨主要發生在 1960 年，年代早於題幹。"
+        },
+        {
+          "label": "B",
+          "text": "多位黨外人士在美麗島事件中被捕入獄",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "美麗島事件發生於 1979 年，與題幹所述隔年的政府政策回應不同。"
+        },
+        {
+          "label": "C",
+          "text": "學生發起三月學運，要求廢除《臨時條款》",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "三月學運是 1990 年的野百合學運，與 1987 年的時間線不同。"
+        },
+        {
+          "label": "D",
+          "text": "政府宣布解除戒嚴，陸續開放黨禁與報禁",
+          "wordClass": "本題答案",
+          "meaning": "",
+          "explanation": "1987 年解除戒嚴，黨禁、報禁陸續開放，與題意所指的回應相符。"
+        }
+      ],
+      "id": "q-1694",
+      "sourceId": "src-more-116",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "歷史第23題｜臺灣解嚴與民主化",
+        "art": "assets/comics/q-1694-art-ebd4062a5c.webp",
+        "panels": [
+          {
+            "heading": "在龍山寺前讀到民主訴求",
+            "text": "題幹把民眾集會、結社和政治參與的要求放在 1986 年，畫面呈現民眾和警方對峙的時代背景。",
+            "alt": "教學情境示意，1980 年代民眾聚集在臺北艋舺龍山寺前，警方列成人牆。",
+            "image": "assets/comics/q-1694-art-ebd4062a5c.webp"
+          },
+          {
+            "heading": "把隔年換算成 1987 年",
+            "text": "隔年再度上街，接著是政府的政策回應。1987 年 7 月 15 日臺灣地區解除戒嚴。",
+            "alt": "晚 1980 年代記者在政府辦公空間採訪的情境示意。",
+            "image": "assets/comics/q-1694-panel-2-art-c8fe9883df.webp"
+          },
+          {
+            "heading": "用三月學運排除原選",
+            "text": "1990 年三月學運的地點與訴求另有史實脈絡，重點是改造國會和廢除《臨時條款》。",
+            "alt": "1990 年中正紀念堂廣場的學生靜坐及野百合裝置，教學示意。",
+            "image": "assets/comics/q-1694-panel-3-art-e21b6f4d67.webp"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 解除戒嚴，陸續開放黨禁與報禁",
+          "points": [
+            "題目時間為 1986 年到隔年，也就是 1987 年。",
+            "民主化歷經多步，解嚴和後續兩項解禁依次發展。"
+          ],
+          "image": "assets/comics/q-1694-panel-4-art-649be3fbe7.webp",
+          "alt": "晚 1980 年代民眾購讀不同報刊及公開討論公共事務的情境示意。"
+        },
+        "protectedWords": [
+          "龍山寺",
+          "1986 年",
+          "1987 年",
+          "1990 年",
+          "三月學運",
+          "野百合學運"
+        ]
+      }
+    },
+    {
+      "subject": "History",
+      "title": "歷史第24題｜大員與西班牙的海上貿易競爭",
+      "originalQuestionNumber": "24",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "某位歷史學者提到：「16世紀末，一個國家在馬尼拉建立東亞首座貿易據點，並開闢經黑潮橫渡太平洋返回美洲的航線，逐步擴展在東亞的貿易。由於該國當時可透過馬尼拉與中國商人進行貿易，因此並沒有經營臺灣成為貿易據點的意願。直到其貿易競爭對手『甲勢力』占領大員後，該國才萌生占領臺灣的念頭。」上述「甲勢力」最可能是下列何者？\n\n(A) 英國\n(B) 荷蘭\n(C) 西班牙\n(D) 鄭氏政權",
+      "passage": "",
+      "answer": "(B) 荷蘭",
+      "explanation": "先用馬尼拉與橫越太平洋返美洲的航線定位題幹的「該國」為西班牙。接著看實際占領大員的「甲勢力」：荷蘭東印度公司於 1624 年進占臺灣西南部的大員（今臺南安平），其活動影響西班牙以馬尼拉為中心的海路貿易。西班牙於 1626 年進占臺灣北部雞籠，因此甲是 (B) 荷蘭。\n\n史料也記載西班牙人在 16 世紀末已討論臺灣。荷蘭占領大員加速了西班牙採取具體行動。原卷把這段關係寫成簡化因果，辨認兩方的據點與時間即可作答。",
+      "trap": "將題中的角色寫在據點旁。西班牙對應馬尼拉，荷蘭對應 1624 年的大員。",
+      "tags": [
+        "荷西時期",
+        "大員",
+        "馬尼拉",
+        "臺灣海貿"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "比對原卷第6頁的題幹、四選項及所附文字／圖表。黑筆原選 C；使用者在原始對話確認六題訂正結果與官方答案一致，此題為 B，解法另行核對。",
+      "images": [
+        "assets/originals/gpt116-qno-24-original.jpg"
+      ],
+      "sourceLabel": "115二模社會｜第24題",
+      "studentAnswer": "原卷黑筆選 (C)。使用者確認官方答案 (B)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "optionAnalysis": [
+        {
+          "label": "A",
+          "text": "英國",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "英國與題幹的 1624 年大員據點不符。"
+        },
+        {
+          "label": "B",
+          "text": "荷蘭",
+          "wordClass": "本題答案",
+          "meaning": "",
+          "explanation": "荷蘭東印度公司於 1624 年占領大員，符合題文所問的甲。"
+        },
+        {
+          "label": "C",
+          "text": "西班牙",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "西班牙是經營馬尼拉的「該國」，後來的臺灣據點在北部。"
+        },
+        {
+          "label": "D",
+          "text": "鄭氏政權",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "鄭成功在 1661 年進攻大員，年代晚於荷蘭進占與西班牙據北的先後次序。"
+        }
+      ],
+      "id": "q-1695",
+      "sourceId": "src-more-116",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "歷史第24題｜大員與西班牙的海上貿易競爭",
+        "art": "assets/comics/q-1695-art-49810a9b56.webp",
+        "panels": [
+          {
+            "heading": "用馬尼拉找出「該國」",
+            "text": "馬尼拉是西班牙在亞洲的貿易據點。西班牙能在這裡與中國商人往來，再經太平洋把部分貨品運往美洲。",
+            "alt": "十六世紀末馬尼拉港，西班牙帆船和中國商船停靠，商人在港口交換貨品。",
+            "image": "assets/comics/q-1695-art-49810a9b56.webp"
+          },
+          {
+            "heading": "看到大員就找出「甲」",
+            "text": "1624 年進占大員的是荷蘭東印度公司。大員在今臺南安平附近，位於南臺灣的海上貿易路線。",
+            "alt": "十七世紀早期大員附近有低矮紅磚防禦據點與荷蘭商船，為教學情境示意。",
+            "image": "assets/comics/q-1695-panel-2-art-749dc52013.webp"
+          },
+          {
+            "heading": "分開荷西雙方在臺灣的據點",
+            "text": "西班牙於 1626 年在臺灣北部雞籠設據點。它和先占大員的荷蘭分屬兩方。",
+            "alt": "十七世紀雞籠港和小型西班牙海防據點，為教學情境示意。",
+            "image": "assets/comics/q-1695-panel-3-art-95234d05d2.webp"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 荷蘭",
+          "points": [
+            "先辨認馬尼拉屬西班牙，再查看誰在大員建立據點。",
+            "荷蘭占大員早於西班牙進占雞籠。"
+          ],
+          "image": "assets/comics/q-1695-panel-4-art-e10df036f4.svg",
+          "alt": "同一張地圖標出荷蘭的大員和西班牙的雞籠、馬尼拉，並排列 1624、1626 年。"
+        },
+        "protectedWords": [
+          "馬尼拉",
+          "大員",
+          "西班牙",
+          "荷蘭",
+          "1624 年",
+          "1626 年",
+          "西班牙人"
+        ]
+      }
+    },
+    {
+      "subject": "History",
+      "title": "歷史第38題｜永嘉之禍、人口南遷與江南開發",
+      "originalQuestionNumber": "38",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "表(四)為某段時期中國長江流域以南的行政區數量變化。根據當時政治、社會的發展局勢判斷，表中行政區的數量變化原因，最可能與下列何者有關？\n\n(A) 澶淵之盟簽訂後維持長期和平\n(B) 漢化政策實行後進行都城南遷\n(C) 政府廢封建改行中央集權政策\n(D) 永嘉之禍後北方漢人遷徙避難",
+      "passage": "",
+      "answer": "(D) 永嘉之禍後北方漢人遷徙避難",
+      "explanation": "表中地域是長江以南，時間從三世紀到六世紀，州、郡、縣三類都增加。西晉末年永嘉之禍加劇北方動亂，許多北方人口南渡。移入人口補充江南的勞動力，定居與開發擴大，南方政權因而增加行政區編制。這組年代、地域與人口變化共同支持 (D)。\n\n原選 (C) 描述整體政治制度轉變；表中的線索需要解釋這段時期長江以南行政區增加的具體原因。",
+      "trap": "先圈住「三到六世紀」「長江以南」。符合這兩個條件、又能造成行政區增設的原因是人口南遷。",
+      "tags": [
+        "魏晉南北朝",
+        "永嘉之禍",
+        "江南",
+        "人口遷移"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "比對原卷第10頁的題幹、四選項及所附文字／圖表。黑筆原選 C；使用者在原始對話確認六題訂正結果與官方答案一致，此題為 D，解法另行核對。",
+      "images": [
+        "assets/originals/gpt116-qno-38-original.jpg"
+      ],
+      "sourceLabel": "115二模社會｜第38題",
+      "studentAnswer": "原卷黑筆選 (C)。使用者確認官方答案 (D)。",
+      "contentStatus": "完整原題",
+      "tables": [
+        {
+          "caption": "表(四)",
+          "headers": [
+            "時間／行政區",
+            "州",
+            "郡",
+            "縣"
+          ],
+          "rows": [
+            [
+              "三世紀",
+              "4 個",
+              "47 個",
+              "340 個"
+            ],
+            [
+              "六世紀",
+              "43 個",
+              "145 個",
+              "579 個"
+            ]
+          ]
+        }
+      ],
+      "questionFigures": [],
+      "explanationFigures": [],
+      "correctOption": "D",
+      "optionAnalysis": [
+        {
+          "label": "A",
+          "text": "澶淵之盟簽訂後維持長期和平",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "澶淵之盟是北宋與遼在十一世紀初締結的和約，晚於表中的三至六世紀。"
+        },
+        {
+          "label": "B",
+          "text": "漢化政策實行後進行都城南遷",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "北魏因漢化政策將都城自平城遷往洛陽，地點仍在長江以北。"
+        },
+        {
+          "label": "C",
+          "text": "政府廢封建改行中央集權政策",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "題文數據只呈現長江流域以南的行政區規模變化，不能據此推論廢封建。"
+        },
+        {
+          "label": "D",
+          "text": "永嘉之禍後北方漢人遷徙避難",
+          "wordClass": "本題答案",
+          "meaning": "",
+          "explanation": "永嘉之禍後北方人口南遷，增加江南人口與聚落，有助解釋州郡縣增加。"
+        }
+      ],
+      "id": "q-1696",
+      "sourceId": "src-more-116",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "歷史第38題｜永嘉之禍、人口南遷與江南開發",
+        "art": "assets/comics/q-1696-art-10914af9f5.webp",
+        "panels": [
+          {
+            "heading": "由年代定位人口南渡",
+            "text": "三到六世紀之間，西晉末年的永嘉之禍加劇北方戰亂。許多北方居民渡過長江，前往南方避難及定居。",
+            "alt": "早期中古時期的民眾攜帶家人物品渡過長江，呈現南遷的教學情境。",
+            "image": "assets/comics/q-1696-art-10914af9f5.webp"
+          },
+          {
+            "heading": "人口與技術投入江南",
+            "text": "南遷人口增加了南方勞動力，也帶入作物和農業技術。沿江的農田和聚落因而有機會擴大。",
+            "alt": "江南河岸村落與灌溉農田，居民與移民一同開墾耕作的情境。",
+            "image": "assets/comics/q-1696-panel-2-art-a011168c45.webp"
+          },
+          {
+            "heading": "核對州、郡、縣一起增加",
+            "text": "州由 4 到 43，郡由 47 到 145，縣由 340 到 579。三類數字都向上，反映行政管理範圍和需求擴張。",
+            "alt": "依原卷列出三世紀和六世紀的州、郡、縣數量，組內長條使用同一比例。",
+            "image": "assets/comics/q-1696-panel-3-art-a28666cf2d.svg"
+          }
+        ],
+        "fourth": {
+          "answer": "(D) 永嘉之禍後北方漢人遷徙避難",
+          "points": [
+            "時段三到六世紀，地域長江以南。",
+            "南渡、定居和聚落增多可一起解釋行政區增設。"
+          ],
+          "image": "assets/comics/q-1696-panel-4-art-2af7a44381.webp",
+          "alt": "江南村鎮成長後，文書官員在地方辦事處整理住民名冊的教學情境。"
+        },
+        "protectedWords": [
+          "永嘉之禍",
+          "長江以南",
+          "三世紀",
+          "六世紀",
+          "行政區"
+        ]
+      }
+    },
+    {
+      "subject": "Geography",
+      "title": "地理第44題｜西電東送與中國西部區域開發",
+      "originalQuestionNumber": "44",
+      "chapter": "綜合",
+      "volume": "綜合",
+      "date": "2026-12-23",
+      "dateLabel": "首次對話日期",
+      "question": "上文中提到，近年來中國積極推行的能源轉型政策，最可能對該國的經濟發展造成何種影響？\n\n(A) 促使勞力密集產業回流，鞏固世界工廠地位\n(B) 促進西部經濟區的開發，平衡區域發展不均\n(C) 重振傳統重工業區經濟，提高相關產業效能\n(D) 串聯一帶一路沿線國家，擴大對外投資規模",
+      "passage": "閱讀下列選文，回答第43至45題\n\n過去，中國長年依賴燃煤作為主要能源，尤其是在每年的11月至隔年3月，圖(十八)中位於供暖分界線以北的區域會由政府統一啟動「集中供暖」系統，透過集中熱源再以管線運輸至各個城市，這個過程需要燃燒大量煤炭。但燃煤取暖加上重工業排放廢氣，導致中國北方在冬季陷入嚴重的空氣污染危機。近年來，中國政府積極推行各種能源轉型政策，包括利用內蒙古豐富的風力、太陽能及雲南充沛的水力發電，再透過特高壓電網將電力輸往東部城市的「西電東送」；以及在部分行政區推動「煤改氣」，以天然氣取代煤炭，減少燃煤產生的空氣污染，實現減碳與改善空氣品質。\n\n其中，以鄰近北京市的河北省為例，為改善北京市冬季的空氣品質，河北省政府強力執行冬季供暖「煤改氣」政策，規定部分地區禁止燃燒煤炭，也強制關閉部分高耗能、高污染的工廠等。推行這些措施後，北京市的空氣品質雖有所改善，但代價卻是由無法負擔暖氣費的基層農民及關廠工人在嚴冬中默默承受。",
+      "answer": "(B) 促進西部經濟區的開發，平衡區域發展不均",
+      "explanation": "題目問「對經濟發展」的影響，要抓的是綠電在哪裡生產、用電市場在哪裡。文中舉內蒙古的風力和太陽能、雲南的水力為例，這些資源透過特高壓電網把電輸往東部城市。發電場及電網的建設和營運有機會帶動能源產地的投資，因而可能促進西部開發、緩和區域差距，選 (B)。\n\n文中所說的「煤改氣」與關停部分高耗能、高污染工廠，聚焦空氣品質及轉型成本，和原選 (C) 的重振傳統重工業方向有別。至於政策是否真正縮小區域差距，仍須看實際的收益、就業及成本分布。",
+      "trap": "問經濟影響就定位發電端與用電端。西部建設、東部用電，是選項 B 的對應線索。",
+      "tags": [
+        "中國區域發展",
+        "西電東送",
+        "能源轉型",
+        "集中供暖"
+      ],
+      "verification": "原卷逐題核對",
+      "verificationNote": "比對原卷第12頁的題幹、四選項及所附文字／圖表。黑筆原選 C；使用者在原始對話確認六題訂正結果與官方答案一致，此題為 B，解法另行核對。",
+      "images": [
+        "assets/originals/gpt116-qno-44-original.jpg",
+        "assets/originals/gpt116-qno-44-passage.jpg"
+      ],
+      "sourceLabel": "115二模社會｜第44題",
+      "studentAnswer": "原卷黑筆選 (C)。使用者確認官方答案 (B)。",
+      "contentStatus": "完整原題",
+      "tables": [],
+      "questionFigures": [
+        {
+          "src": "assets/originals/gpt116-qno-44-figure.jpg",
+          "alt": "原卷圖十八。中國北部和西北部有集中供暖覆蓋，圖例另標局部、零星集中供暖及無集中供暖區，並繪秦嶺—淮河線及 1 月平均氣溫 0°C 等溫線。",
+          "caption": "圖(十八) 原卷集中供暖分布"
+        }
+      ],
+      "explanationFigures": [],
+      "correctOption": "B",
+      "optionAnalysis": [
+        {
+          "label": "A",
+          "text": "促使勞力密集產業回流，鞏固世界工廠地位",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "文中沒有提到勞力密集產業回流。主要線索是發電布局和跨區輸電。"
+        },
+        {
+          "label": "B",
+          "text": "促進西部經濟區的開發，平衡區域發展不均",
+          "wordClass": "本題答案",
+          "meaning": "",
+          "explanation": "西部與西南能源產地獲得發電及輸電建設，與區域開發直接相關。"
+        },
+        {
+          "label": "C",
+          "text": "重振傳統重工業區經濟，提高相關產業效能",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "文中提到部分高耗能、高污染工廠被關閉，沒有舊重工業復甦的證據。"
+        },
+        {
+          "label": "D",
+          "text": "串聯一帶一路沿線國家，擴大對外投資規模",
+          "wordClass": "排除",
+          "meaning": "",
+          "explanation": "題文的傳輸範圍為中國境內，與對外投資和一帶一路沿線國家無直接關係。"
+        }
+      ],
+      "id": "q-1697",
+      "sourceId": "src-more-116",
+      "status": "todo",
+      "starred": false,
+      "notes": "",
+      "diagram": "",
+      "addedAt": "2026-12-25",
+      "teachingComic": {
+        "title": "地理第44題｜西電東送與中國西部區域開發",
+        "art": "assets/comics/q-1697-art-e14384ef9c.webp",
+        "panels": [
+          {
+            "heading": "原有供暖為何需要轉型",
+            "text": "北方城市冬季以燃煤集中供暖，加上工業排放，容易增加空氣污染。圖十八用來辨認原有供暖的空間分布。",
+            "alt": "北方冬季城市的集中供暖鍋爐、熱輸送管線和住宅。",
+            "image": "assets/comics/q-1697-art-e14384ef9c.webp"
+          },
+          {
+            "heading": "先定位發電端與用電端",
+            "text": "題文列出內蒙古的風力、太陽能和雲南水力。發電端在西部及西南，使用特高壓電網送電給東部城市。",
+            "alt": "內蒙古、雲南和東部城市的經緯位置，兩個方向箭頭都指向東部。",
+            "image": "assets/comics/q-1697-panel-2-art-1ac01e11e6.svg"
+          },
+          {
+            "heading": "分辨兩種政策的經濟線索",
+            "text": "西電東送需要開發發電場、建設電網。河北的煤改氣則有改善空氣與轉型負擔，也伴隨部分高耗能工廠關閉。",
+            "alt": "內蒙古草地的風機和光電場、雲南山谷的水力設施，連向遠方城市。",
+            "image": "assets/comics/q-1697-panel-3-art-3bd87e0004.webp"
+          }
+        ],
+        "fourth": {
+          "answer": "(B) 促進西部經濟區開發",
+          "points": [
+            "電力向東輸送，生產和建設可帶動產地發展。",
+            "題目問最可能的影響，實際能否縮小差距要看建設收益與成本如何分布。"
+          ],
+          "image": "assets/comics/q-1697-panel-4-art-785fc00e23.svg",
+          "alt": "西部與西南地區的發電設施透過電塔跨區輸電，接到東部城市。"
+        },
+        "protectedWords": [
+          "西電東送",
+          "集中供暖",
+          "特高壓電網",
+          "高耗能",
+          "高污染",
+          "內蒙古",
+          "煤改氣"
+        ]
+      }
     }
   ],
-  "dataUpdatedAt": "2026-12-24T05:35:51+00:00"
+  "dataUpdatedAt": "2026-12-25T03:57:02+00:00"
 }

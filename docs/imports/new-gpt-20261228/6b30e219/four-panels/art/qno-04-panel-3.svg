@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-labelledby="title desc">
+<title id="title">繩長約束令乙走兩倍</title><desc id="desc">一個位移 h 對應兩段承重繩各縮短 h，所以自由端走 2h。</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#edf9fe"/><stop offset="1" stop-color="#d2eaf4"/></linearGradient>
+ <linearGradient id="steel" x2="1" y2="0"><stop stop-color="#29475c"/><stop offset=".31" stop-color="#91abb7"/><stop offset=".56" stop-color="#e1edf3"/><stop offset="1" stop-color="#3c627a"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2=".23"><stop stop-color="#c4e5ec"/><stop offset=".37" stop-color="#ffffff" stop-opacity=".7"/><stop offset=".7" stop-color="#e1f4fa" stop-opacity=".7"/><stop offset="1" stop-color="#aed7e6"/></linearGradient>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#ffdba7"/><stop offset="1" stop-color="#b67643"/></linearGradient>
+ <radialGradient id="red" cx=".33" cy=".25" r=".76"><stop stop-color="#fbada9"/><stop offset=".62" stop-color="#c74e4a"/><stop offset="1" stop-color="#91393b"/></radialGradient>
+ <radialGradient id="blue" cx=".33" cy=".25" r=".76"><stop stop-color="#99d8ed"/><stop offset=".62" stop-color="#378cba"/><stop offset="1" stop-color="#236681"/></radialGradient>
+ <radialGradient id="white" cx=".33" cy=".25" r=".76"><stop stop-color="#fff"/><stop offset=".65" stop-color="#e7edf1"/><stop offset="1" stop-color="#a6b8c5"/></radialGradient>
+ <radialGradient id="dark" cx=".33" cy=".25" r=".76"><stop stop-color="#637785"/><stop offset=".7" stop-color="#364354"/><stop offset="1" stop-color="#15242d"/></radialGradient>
+ <radialGradient id="gold" cx=".33" cy=".25" r=".76"><stop stop-color="#ffe09c"/><stop offset=".65" stop-color="#efb54f"/><stop offset="1" stop-color="#ad6e30"/></radialGradient>
+ <radialGradient id="glow"><stop stop-color="#fff"/><stop offset=".25" stop-color="#fff7be"/><stop offset=".63" stop-color="#ffd47a" stop-opacity=".6"/><stop offset="1" stop-color="#ffd47a" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#214358" flood-opacity=".19"/></filter>
+ <marker id="arrow" viewBox="0 0 14 12" refX="12" refY="6" markerWidth="7" markerHeight="8" orient="auto"><path d="M1 1L12 6 1 11" fill="none" stroke="context-stroke" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+ <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.4" fill="#567884" opacity=".15"/></pattern>
+</defs>
+<rect width="600" height="450" rx="24" fill="url(#bg)"/>
+<path d="M0 0H600V330H0Z" fill="url(#dots)"/>
+<path d="M0 375Q155 352 300 374T600 374V450H0Z" fill="#cee5e9" opacity=".62"/>
+<g font-family="Noto Sans CJK TC,Microsoft JhengHei,system-ui,sans-serif" text-anchor="middle" fill="#17334a" font-weight="700"><rect x="46" y="85" width="232" height="230" rx="19" fill="#ffffff" stroke="#c5dee7" stroke-width="3"/><rect x="323" y="85" width="232" height="230" rx="19" fill="#ffffff" stroke="#c5dee7" stroke-width="3"/><path d="M94 120V251Q157 299 222 251V120" fill="none" stroke="#598491" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><circle cx="158" cy="246" r="45" fill="url(#steel)" stroke="#527788" stroke-width="4"/><circle cx="158" cy="246" r="32.4" fill="none" stroke="#6f91a0" stroke-width="4"/><circle cx="158" cy="246" r="7" fill="#426477" stroke="#b9d4df" stroke-width="3"/><path d="M90 228L90 151" fill="none" stroke="#117877" stroke-width="5" marker-end="url(#arrow)"/><text x="94" y="141" font-size="32" fill="#117877">h</text><path d="M224 228L224 151" fill="none" stroke="#117877" stroke-width="5" marker-end="url(#arrow)"/><text x="228" y="141" font-size="32" fill="#117877">h</text><path d="M436 115V281" fill="none" stroke="#598491" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" /><path d="M474 130L474 276" fill="none" stroke="#a34d16" stroke-width="5" marker-end="url(#arrow)"/><text x="516" y="218" font-size="32" fill="#a34d16">2h</text><text x="164" y="377" font-size="35" fill="#17334a">甲上升</text><text x="438" y="377" font-size="35" fill="#17334a">乙下降</text></g></svg>

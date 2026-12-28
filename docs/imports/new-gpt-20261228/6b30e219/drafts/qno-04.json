@@ -1,0 +1,97 @@
+{
+  "subject": "Physics-Chemistry",
+  "subjectLabel": "理化",
+  "volume": "第五冊",
+  "chapter": "3-4 簡單機械",
+  "date": "2026-12-27",
+  "dateLabel": "首次對話日期",
+  "firstQuestionAt": "2026-12-27T11:53:58.933275+08:00",
+  "title": "理化第4題｜兩側各加等重砝碼後動滑輪的方向",
+  "sourceLabel": "理化3-4簡單機械｜觀念掃描｜滑輪第4題",
+  "originalQuestionNumber": 4,
+  "passage": "",
+  "question": "如右圖所示，在滑輪組的滑輪下分別掛上砝碼甲、乙後，恰好達成平衡，若滑輪重、繩重及摩擦力均皆可忽略不計，今在甲、乙下各加掛一個質量相等的小砝碼，則甲會如何？\n\n(A) 甲將下降\n(B) 甲將上升\n(C) 甲、乙仍保持平衡\n(D) 條件不足，不能判斷",
+  "correctOption": "B",
+  "answer": "（B）甲將上升。",
+  "studentAnswer": "首次作答 (A)，依原題驗算訂正 (B)。",
+  "explanation": "原平衡時，甲由兩段繩承重，乙由一段繩承重，因此 W甲＝2W乙。兩邊各加重量 w 後，甲的實際重量為 2W乙＋w。若要和此時的乙側保持靜止，甲側需重 2×（W乙＋w）＝2W乙＋2w，實際少了 w。乙將下降，透過繩把甲拉上去。\n\n也可用等長繩判斷。甲升高一小段 h 時，連著動滑輪的兩段繩各縮短 h，所以乙可下降 2h。原有重量帶來的位能增減相抵，新加小砝碼在乙側下降較多，故往甲上升的方向移動。A 方向顛倒，C 的原 2：1 比例已改變，D 所需條件均已知。",
+  "trap": "用原本要求的 2：1 平衡比判斷大小。檢查重新靜止所需重量時，別把它當成運動中的張力。",
+  "tags": [
+    "動滑輪",
+    "靜力平衡",
+    "砝碼",
+    "位能"
+  ],
+  "contentStatus": "完整原題",
+  "verification": "原卷逐題核對",
+  "verificationNote": "逐字查對使用者上傳原卷、所有選項和作答附圖，訂正答案依原題獨立驗算。學生原選由首次作答訊息確認。",
+  "images": [
+    "assets/originals/gpt6b30e219-qno-04-original.jpg"
+  ],
+  "tables": [],
+  "questionFigures": [
+    {
+      "src": "assets/originals/gpt6b30e219-qno-04-figure.jpg",
+      "alt": "原卷滑輪組，甲掛動滑輪，乙掛自由繩端，甲和乙底下各加一個小砝碼。",
+      "caption": "原卷滑輪組，甲掛動滑輪，乙掛自由繩端，甲和乙底下各加一個小砝碼。"
+    }
+  ],
+  "explanationFigures": [],
+  "originalAssets": [
+    {
+      "role": "originalQuestion",
+      "laneFile": "docs/imports/new-gpt-20261228/6b30e219/drafts/assets/qno-04-original.jpg",
+      "publishAs": "assets/originals/gpt6b30e219-qno-04-original.jpg",
+      "attachment": 5,
+      "cropXYXY": [
+        113,
+        810,
+        730,
+        954
+      ]
+    },
+    {
+      "role": "questionFigure",
+      "laneFile": "docs/imports/new-gpt-20261228/6b30e219/drafts/assets/qno-04-figure.jpg",
+      "publishAs": "assets/originals/gpt6b30e219-qno-04-figure.jpg",
+      "attachment": 5,
+      "cropXYXY": [
+        759,
+        797,
+        885,
+        958
+      ]
+    }
+  ],
+  "evidence": {
+    "sourceUrl": "https://chatgpt.com/share/6b30e219-0188-83ee-b1d1-b3bab527501a",
+    "sourceShareId": "6b30e219-0188-83ee-b1d1-b3bab527501a",
+    "questionAttachment": 5,
+    "figureAttachment": 5,
+    "studentAnswerEvidence": {
+      "role": "user",
+      "transcriptMessage": 108,
+      "answer": "A"
+    },
+    "keyEvidence": {
+      "answer": "B",
+      "method": "原卷條件獨立推導。分享對話沒有提供出版社答案表。"
+    },
+    "cropVerification": "實際開啟最終裁切原圖，完整題幹、A 到 D 四選項和作答附圖可辨。"
+  },
+  "duplicateCheck": {
+    "status": "no_duplicate_found",
+    "candidateScan": {
+      "exactTextCandidates": [],
+      "similarStems": [],
+      "sharedMaterialNotDuplicate": [],
+      "policy": "Candidates only. Compare complete stem, choices, material and diagrams. Shared passage alone is not a duplicate; a real group keeps every subquestion."
+    },
+    "termSearch": {
+      "各加掛一個質量相等": [],
+      "在滑輪組的滑輪下": [],
+      "乙仍保持平衡": []
+    },
+    "comparisonMethod": "以完整題幹、選項及各作答圖比對精確與相似題，並查關鍵詞。"
+  }
+}

@@ -1,0 +1,3206 @@
+[01] user 2026-12-27T11:53:58.933275+08:00
+[使用者附件 01]
+[使用者附件 02]
+[使用者附件 03]
+[使用者附件 04]
+[使用者附件 05]
+[使用者附件 06]
+[使用者附件 07]
+[使用者附件 08]
+[使用者附件 09]
+[使用者附件 10]
+這是理化的評量三之四的部分，請採用立即回饋的模式。我答錯的話立刻詳解，讓我就是馬上更正錯誤的觀念。
+
+[02] assistant 2026-12-27T11:54:02.331588+08:00
+
+[03] assistant 2026-12-27T11:54:02.342401+08:00
+
+[04] assistant 2026-12-27T11:54:11.909714+08:00
+這次會採用「逐題作答、立即批改」：答錯就先停下來，顯示原圖、解題步驟、錯誤觀念與 5 秒判斷法，再進行下一題。我會把觀念掃描與學習成就評量分開整理。
+
+[05] assistant 2026-12-27T11:54:18.343144+08:00
+
+[06] assistant 2026-12-27T11:54:28.372162+08:00
+
+[07] assistant 2026-12-27T11:54:37.042157+08:00
+
+[08] assistant 2026-12-27T11:54:37.800509+08:00
+The output of this plugin was redacted.
+
+[09] assistant 2026-12-27T11:54:52.321251+08:00
+
+[10] assistant 2026-12-27T11:54:59.685506+08:00
+
+[11] assistant 2026-12-27T11:55:02.548721+08:00
+
+[12] assistant 2026-12-27T11:55:02.553026+08:00
+
+[13] assistant 2026-12-27T11:55:02.643435+08:00
+好，這次理化 **3-4 簡單機械**，我們改採「立即回饋模式」，以建立正確觀念為主，不採整份交卷後才批改。
+
+- **答對：** 簡短確認核心觀念，進入下一題。
+- **答錯：** 立即詳細解析、圖解、錯誤觀念辨析及 5 秒判斷法。
+- **尚未理解：** 先弄懂再繼續，不急著完成題量。
+
+## 第一部分｜觀念掃描：槓桿
+
+<card gap={3}>
+  <caption>第 1 題｜基本概念</caption>
+  如下圖（上傳的第一張照片），取一支均勻材質的木棍置於椅背上端，分別將相同重量的物體掛在木棍上的不同位置，施力於彈簧秤，使木棍維持水平平衡，請問哪一裝置最費力？
+  {#each ["A","B","C"] as option}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn(option)}>（{option}）</button>
+  {/each}
+  <caption>請參照原題圖片作答，作答前不提供提示。</caption>
+</card>
+
+[14] user 2026-12-27T11:55:49.397000+08:00
+C
+
+[15] assistant 2026-12-27T11:55:51.440056+08:00
+
+[16] assistant 2026-12-27T11:55:51.442482+08:00
+
+[17] assistant 2026-12-27T11:55:51.682276+08:00
+
+[18] assistant 2026-12-27T11:55:53.382636+08:00
+<card gap={2}>
+  <title color="success" size="xl"><icon name="check-circle" color="success" size="xl"/> 答對了！C</title>
+  **核心觀念：** 施力臂越短、抗力臂越長，就越費力。
+
+  \[
+  施力\times施力臂=抗力\times抗力臂
+  \]
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    **5 秒判斷：** 先找支點，再比較兩側的力臂長短。
+  </box>
+  <caption>首次作答：1/1 正確｜正確率 100%</caption>
+</card>
+
+<card gap={3}>
+  <caption>槓桿｜第 2 題</caption>
+  **右圖為同學掃地示意圖，此種情況可視為哪一種槓桿？**
+  <AsyncImage query="雙手握長柄掃把掃地示意圖" aspectRatio="16:9" fit="contain" maxHeight={180}/>
+  {#each ["抗力點在中間","施力點在中間","支點在中間","三者情況皆有"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[19] user 2026-12-27T11:56:03.246000+08:00
+D
+
+[20] assistant 2026-12-27T11:56:16.199233+08:00
+
+[21] assistant 2026-12-27T11:56:16.201573+08:00
+
+[22] assistant 2026-12-27T11:56:20.610875+08:00
+可以，之後有圖的題目會把原題附圖一起呈現；剛才那張搜尋示意圖不如原圖準確，我會改用你上傳的照片。
+
+[23] assistant 2026-12-27T11:56:22.014295+08:00
+
+[24] assistant 2026-12-27T11:56:50.462517+08:00
+The output of this plugin was redacted.
+
+[25] assistant 2026-12-27T11:56:56.928953+08:00
+
+[26] assistant 2026-12-27T11:56:57.013021+08:00
+可以，之後每道圖形題都會直接附上你上傳的**原題裁切圖**，不需要再翻課本。
+
+<card gap={2}>
+  <title color="danger" size="lg"><icon name="x-circle" color="danger"/> 第 2 題答錯</title>
+  原選 D → **正解 B（施力點在中間）**
+
+  ![理化3-4_槓桿第2題原圖.jpeg](sandbox:/mnt/data/理化3-4_槓桿第2題原圖.jpeg)
+
+  <svg viewBox="0 0 320 140" width="100%">
+    <line x1="35" y1="64" x2="285" y2="64" stroke="#64748b" strokeWidth="7" strokeLinecap="round"/>
+    <polygon points="35,67 23,88 47,88" fill="#64748b"/>
+    <circle cx="155" cy="64" r="7" fill="#16a34a"/>
+    <circle cx="285" cy="64" r="7" fill="#dc2626"/>
+    <path d="M155 30 V53 L149 44 M155 53 L161 44" stroke="#16a34a" strokeWidth="2.5" fill="none"/>
+    <text x="35" y="108" fontSize="14" textAnchor="middle" fill="currentColor">支點</text>
+    <text x="155" y="21" fontSize="14" textAnchor="middle" fill="#16a34a" fontWeight="bold">施力點</text>
+    <text x="285" y="108" fontSize="14" textAnchor="middle" fill="#dc2626">抗力點</text>
+    <text x="35" y="126" fontSize="12" textAnchor="middle" fill="currentColor">上方的手</text>
+    <text x="155" y="126" fontSize="12" textAnchor="middle" fill="currentColor">下方的手</text>
+    <text x="285" y="126" fontSize="12" textAnchor="middle" fill="currentColor">掃把頭</text>
+  </svg>
+  ### 為什麼不是 D？
+
+  本題指定的是圖中的掃地方式，上方的手作為支點，下方的手負責施力，因此施力點位於支點與抗力點之間。
+
+  這屬於**費力、省時**的槓桿。
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    **5 秒判斷法**
+
+    判斷槓桿種類，不要看工具名稱，要看三個作用點中，**誰在中間**。
+  </box>
+  <caption>累計：答對 1 題／已作答 2 題</caption>
+</card>
+
+<card gap={3}>
+  <caption>槓桿｜第 3 題</caption>
+  **利用右圖中的拔釘器來拔鐵釘時，它的支點在哪裡？**
+
+  ![理化3-4_槓桿第3題原圖.jpeg](sandbox:/mnt/data/理化3-4_槓桿第3題原圖.jpeg)
+
+  {#each ["甲","乙","丙","丁"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[27] user 2026-12-27T11:57:46.722000+08:00
+C
+
+[28] assistant 2026-12-27T11:57:48.229344+08:00
+
+[29] assistant 2026-12-27T11:57:48.231158+08:00
+
+[30] assistant 2026-12-27T11:58:00.184565+08:00
+The output of this plugin was redacted.
+
+[31] assistant 2026-12-27T11:58:04.304486+08:00
+
+[32] assistant 2026-12-27T11:58:04.315875+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 3 題答對！C（丙）</title>
+  拔釘器與木板接觸、作為轉動中心的位置，就是支點。
+
+  **5 秒判斷法：** 找出工具繞著哪個位置轉動。
+  <caption>累計答對 2/3 題｜正確率 67%</caption>
+</card>
+
+<card gap={3}>
+  <caption>槓桿｜第 4 題</caption>
+  **大雄使用瓶蓋起子打開汽水瓶蓋，試問其正確的力圖應為下列哪一種？**
+
+  ![理化3-4_槓桿第4題原圖.jpeg](sandbox:/mnt/data/理化3-4_槓桿第4題原圖.jpeg)
+
+  {#each ["A","B","C","D"] as option}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn(option)}>（{option}）</button>
+  {/each}
+</card>
+
+[33] user 2026-12-27T11:58:38.702000+08:00
+A
+
+[34] assistant 2026-12-27T11:58:40.171154+08:00
+
+[35] assistant 2026-12-27T11:58:40.175322+08:00
+
+[36] assistant 2026-12-27T11:58:40.177846+08:00
+
+[37] assistant 2026-12-27T11:58:41.184344+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 4 題答對！A</title>
+  瓶蓋起子的三個作用點：
+  - A：施力點
+  - B：抗力點
+  - C：支點
+
+  抗力點在中間，屬於**省力、費時的槓桿**。
+
+  <caption>累計答對 3/4 題｜正確率 75%</caption>
+</card>
+
+<card gap={3}>
+  <caption>槓桿｜第 5 題｜觀念延伸</caption>
+  **下列何者不屬於施力點介於支點和抗力點之間的槓桿？**
+
+  {#each ["麵包夾","釣魚竿","天平","筷子"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[38] user 2026-12-27T11:59:03.903000+08:00
+C
+
+[39] assistant 2026-12-27T11:59:06.455494+08:00
+
+[40] assistant 2026-12-27T11:59:06.480517+08:00
+
+[41] assistant 2026-12-27T11:59:06.486065+08:00
+
+[42] assistant 2026-12-27T11:59:16.119069+08:00
+The output of this plugin was redacted.
+
+[43] assistant 2026-12-27T11:59:17.538654+08:00
+
+[44] assistant 2026-12-27T11:59:17.546913+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 5 題答對！C（天平）</title>
+  天平是支點在中間的槓桿；其餘三項皆為施力點在中間的槓桿。
+  <caption>累計答對 4/5 題｜正確率 80%</caption>
+</card>
+
+<card gap={3}>
+  <caption>槓桿｜第 6 題｜觀念延伸</caption>
+  **請問下列哪一項不是省力的工具？**
+
+  ![理化3-4_槓桿第6題原圖.jpeg](sandbox:/mnt/data/理化3-4_槓桿第6題原圖.jpeg)
+
+  {#each ["老虎鉗","瓶蓋起子","麵包夾","獨輪手推車"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[45] user 2026-12-27T11:59:45.572000+08:00
+C
+
+[46] assistant 2026-12-27T11:59:46.816890+08:00
+
+[47] assistant 2026-12-27T11:59:46.996121+08:00
+
+[48] assistant 2026-12-27T11:59:48.049521+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 6 題答對！C（麵包夾）</title>
+  麵包夾的施力臂小於抗力臂，因此費力、省時。
+</card>
+
+<card gap={2}>
+  **槓桿單元完成**
+  <row align="center">
+    <title size="2xl" color="success" tabularNums={true}>5/6</title>
+    <spacer/>
+    <title size="xl" color="success">83.3%</title>
+  </row>
+  <box height={8} background="surface-tertiary" radius="full" clip={true}>
+    <box background="#16a34a" width="83.3%" height="100%"/>
+  </box>
+  <caption>待加強：第 2 題，生活工具的三個作用點辨識。</caption>
+</card>
+
+## 第二部分｜輪軸
+
+<card gap={3}>
+  <caption>輪軸｜第 1 題｜基本概念</caption>
+  **收音機的轉鈕和汽車的方向盤，都是利用哪一種簡單機械的原理？**
+
+  {#each ["滑輪","輪軸","斜面","螺旋"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[49] assistant 2026-12-27T11:59:48.354686+08:00
+
+[50] user 2026-12-27T12:00:28.607000+08:00
+B
+
+[51] assistant 2026-12-27T12:00:30.068759+08:00
+
+[52] assistant 2026-12-27T12:00:30.071609+08:00
+
+[53] assistant 2026-12-27T12:00:30.072648+08:00
+
+[54] assistant 2026-12-27T12:00:31.121234+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 答對了！B（輪軸）</title>
+  大半徑的輪與小半徑的軸固定在同一中心，會同步轉動。
+  <caption>輪軸：1/1 正確｜總累計：6/7 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>輪軸｜第 2 題｜基本概念</caption>
+  **下列哪一種輪軸無法省力？**
+
+  {#each ["方向盤","水龍頭","滾筒狀擀麵棍","喇叭鎖"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[55] assistant 2026-12-27T12:00:31.623103+08:00
+
+[56] user 2026-12-27T12:02:40.595000+08:00
+C
+
+[57] assistant 2026-12-27T12:02:43.768786+08:00
+
+[58] assistant 2026-12-27T12:02:43.887415+08:00
+
+[59] assistant 2026-12-27T12:03:00.850912+08:00
+The output of this plugin was redacted.
+
+[60] assistant 2026-12-27T12:03:02.396722+08:00
+
+[61] assistant 2026-12-27T12:03:02.407512+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 答對了！C（滾筒狀擀麵棍）</title>
+  滾筒狀擀麵棍是施力於軸，帶動較大的輪，因此費力、省時。
+  <caption>輪軸：2/2 正確｜總累計：7/8 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>輪軸｜第 3 題｜觀念延伸</caption>
+  **右圖為一輪軸，其輪與軸半徑比為 4：1，若無摩擦力，則施力大小 F 最小應為多少 kgw，才能將物提升上去？**
+
+  ![理化3-4_輪軸第3題原圖.jpeg](sandbox:/mnt/data/理化3-4_輪軸第3題原圖.jpeg)
+
+  {#each ["5 kgw","10 kgw","40 kgw","80 kgw"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[62] user 2026-12-27T12:04:10.449000+08:00
+A
+
+[63] assistant 2026-12-27T12:04:13.072464+08:00
+
+[64] assistant 2026-12-27T12:04:13.075518+08:00
+
+[65] assistant 2026-12-27T12:04:13.076559+08:00
+
+[66] assistant 2026-12-27T12:04:28.231565+08:00
+The output of this plugin was redacted.
+
+[67] assistant 2026-12-27T12:04:29.888757+08:00
+
+[68] assistant 2026-12-27T12:04:29.914289+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 3 題答對！A（5 kgw）</title>
+  \[
+  F\times4=20\times1
+  \]
+
+  \[
+  F=5\text{ kgw}
+  \]
+
+  <caption>輪軸：3/3 正確｜總累計：8/9 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>輪軸｜第 4-1 題｜精熟挑戰</caption>
+  下圖中，甲、乙、丙、丁、戊共 5 個輪軸懸吊的重物相同。輪半徑相等，軸半徑大小關係：
+
+  甲＝丙＝戊 <escape><</escape> 乙＝丁。
+
+  ![理化3-4_輪軸第4題原圖.jpeg](sandbox:/mnt/data/理化3-4_輪軸第4題原圖.jpeg)
+
+  **向下施力拉動繩子時，哪些輪軸的物體會上升？**
+
+  {#each ["甲丙戊","丙丁戊","乙丁","全部皆會"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[69] user 2026-12-27T12:05:48.287000+08:00
+B
+
+[70] assistant 2026-12-27T12:05:50.803202+08:00
+
+[71] assistant 2026-12-27T12:05:50.807415+08:00
+
+[72] assistant 2026-12-27T12:05:51.105999+08:00
+
+[73] assistant 2026-12-27T12:05:56.235663+08:00
+
+[74] assistant 2026-12-27T12:05:56.242668+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 4-1 題答對！B（丙、丁、戊）</title>
+  施力繩與重物繩位於圓心的相對兩側，向下拉繩才能使重物上升。
+
+  <caption>輪軸：4/4 正確｜總累計：9/10 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>輪軸｜第 4-2 題｜精熟挑戰</caption>
+  ![理化3-4_輪軸第4題原圖.jpeg](sandbox:/mnt/data/理化3-4_輪軸第4題原圖.jpeg)
+
+  各重物重量相同，輪半徑相等，軸半徑大小關係為甲＝丙＝戊 <escape><</escape> 乙＝丁。
+
+  **哪一個輪軸使物體上升的施力最小、最省力？**
+
+  {#each ["甲","丙","丁","戊"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[75] user 2026-12-27T12:11:47.315000+08:00
+B
+
+[76] assistant 2026-12-27T12:11:50.039213+08:00
+
+[77] assistant 2026-12-27T12:11:50.339602+08:00
+
+[78] assistant 2026-12-27T12:11:53.746485+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 4-2 題答對！B（丙）</title>
+  丙的施力作用於大輪，重物懸掛於小軸，因而最省力。
+
+  **5 秒判斷法：** 看轉動方向，再比較施力臂與抗力臂。
+</card>
+
+<card gap={2}>
+  **輪軸單元完成**
+  <row align="center">
+    <title size="2xl" color="success">5/5</title>
+    <spacer/>
+    <title size="xl" color="success">100%</title>
+  </row>
+  <box height={8} background="#16a34a" radius="full"/>
+  <caption>總累計：10/11 正確</caption>
+</card>
+
+
+
+[79] assistant 2026-12-27T12:12:03.688796+08:00
+
+[80] assistant 2026-12-27T12:12:10.706298+08:00
+The output of this plugin was redacted.
+
+[81] assistant 2026-12-27T12:12:12.235091+08:00
+
+[82] assistant 2026-12-27T12:11:53.752377+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 4-2 題答對！B（丙）</title>
+  丙的施力作用於大輪，重物懸掛於小軸，因而最省力。
+
+  **5 秒判斷法：** 看轉動方向，再比較施力臂與抗力臂。
+</card>
+
+<card gap={2}>
+  **輪軸單元完成**
+  <row align="center">
+    <title size="2xl" color="success">5/5</title>
+    <spacer/>
+    <title size="xl" color="success">100%</title>
+  </row>
+  <box height={8} background="#16a34a" radius="full"/>
+  <caption>總累計：10/11 正確</caption>
+</card>
+
+## 第三部分｜滑輪
+
+<card gap={3}>
+  <caption>滑輪｜第 1 題｜基本概念</caption>
+  **如右圖所示，將甲、乙兩物體懸掛於一滑輪組而達靜力平衡，若滑輪及繩的重量皆可忽略不計，則甲、乙的重量關係為何？**
+
+  ![理化3-4_滑輪第1題原圖.jpeg](sandbox:/mnt/data/理化3-4_滑輪第1題原圖.jpeg)
+
+  {#each ["甲＞乙","甲＜乙","甲＝乙","無特定關係"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[83] assistant 2026-12-27T12:12:12.244901+08:00
+## 第三部分｜滑輪
+
+<card gap={3}>
+  <caption>滑輪｜第 1 題｜基本概念</caption>
+  **如右圖所示，將甲、乙兩物體懸掛於一滑輪組而達靜力平衡，若滑輪及繩的重量皆可忽略不計，則甲、乙的重量關係為何？**
+
+  ![理化3-4_滑輪第1題原圖.jpeg](sandbox:/mnt/data/理化3-4_滑輪第1題原圖.jpeg)
+
+  {#each ["甲＞乙","甲＜乙","甲＝乙","無特定關係"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[84] user 2026-12-27T12:14:55.905000+08:00
+C
+
+[85] assistant 2026-12-27T12:14:59.398682+08:00
+
+[86] assistant 2026-12-27T12:14:59.401238+08:00
+
+[87] assistant 2026-12-27T12:14:59.402127+08:00
+
+[88] assistant 2026-12-27T12:15:02.419363+08:00
+<card gap={3}>
+  <title color="danger" size="lg"><icon name="x-circle" color="danger"/> 第 1 題答錯</title>
+  原選 C（甲＝乙）→ **正解 A（甲＞乙）**
+
+  <svg viewBox="0 0 320 270" width="100%">
+    <rect x="50" y="12" width="220" height="9" rx="2" fill="#94a3b8"/>
+    <circle cx="200" cy="63" r="30" fill="#dbeafe" stroke="#64748b" strokeWidth="2"/>
+    <line x1="200" y1="21" x2="200" y2="63" stroke="#64748b" strokeWidth="5"/>
+    <circle cx="110" cy="150" r="30" fill="#dbeafe" stroke="#64748b" strokeWidth="2"/>
+    <path d="M80 21 V150 A30 30 0 0 0 140 150 V63 A45 30 0 0 1 230 63 V190" stroke="#475569" strokeWidth="2.5" fill="none"/>
+    <line x1="110" y1="150" x2="110" y2="207" stroke="#64748b" strokeWidth="4"/>
+    <rect x="80" y="207" width="60" height="35" rx="3" fill="#64748b"/>
+    <text x="110" y="230" fontSize="18" fill="white" textAnchor="middle">甲</text>
+    <rect x="208" y="190" width="44" height="35" rx="3" fill="#64748b"/>
+    <text x="230" y="213" fontSize="18" fill="white" textAnchor="middle">乙</text>
+    {#each [80,140] as x}
+      <path d={`M${x} 133 V100 l-6 8 M${x} 100 l6 8`} stroke="#16a34a" strokeWidth="3" fill="none"/>
+      <text x={x-10} y="92" fill="#16a34a" fontWeight="bold" fontSize="17">T</text>
+    {/each}
+    <path d="M230 178 V145 l-6 8 M230 145 l6 8" stroke="#16a34a" strokeWidth="3" fill="none"/>
+    <text x="245" y="160" fill="#16a34a" fontSize="17" fontWeight="bold">T</text>
+    <text x="110" y="260" fontSize="15" fill="currentColor" textAnchor="middle">重量＝2T</text>
+    <text x="230" y="245" fontSize="15" fill="currentColor" textAnchor="middle">重量＝T</text>
+  </svg>
+
+  ### 錯誤觀念在哪裡？
+
+  同一條理想繩子的張力確實相等，但**支撐物體的繩段數量不同**。
+
+  - 甲：由兩段繩子共同支撐，重量為 2T。
+  - 乙：由一段繩子支撐，重量為 T。
+
+  所以甲的重量是乙的兩倍。
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    **5 秒判斷法**
+
+    不要數滑輪，**要數支撐動滑輪的繩段數**。
+  </box>
+  <caption>總累計答對 10/12 題</caption>
+</card>
+
+<card gap={3}>
+  <caption>滑輪｜第 2 題｜基本概念</caption>
+  **升旗典禮時，升旗手要拉動繩子把國旗往上升；如果仔細觀察旗桿頂端會有一個滑輪在上面，試問此滑輪的種類和功用為何？**
+
+  {#each ["動滑輪、省力","定滑輪、改變施力方向","動滑輪、改變施力方向","定滑輪、省力"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[89] assistant 2026-12-27T12:15:03.777717+08:00
+
+[90] user 2026-12-27T12:17:28.768000+08:00
+B
+
+[91] assistant 2026-12-27T12:17:31.560865+08:00
+
+[92] assistant 2026-12-27T12:17:31.800886+08:00
+
+[93] assistant 2026-12-27T12:17:44.367956+08:00
+The output of this plugin was redacted.
+
+[94] assistant 2026-12-27T12:17:45.866406+08:00
+
+[95] assistant 2026-12-27T12:17:45.874233+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 2 題答對！B</title>
+  旗桿頂端的滑輪位置固定，因此是定滑輪，可以改變施力方向，但不能省力。
+  <caption>總累計：11/13 正確</caption>
+</card>
+
+{@body const [ans,setAns] = DIL.useState("")}
+<card gap={3}>
+  <caption>滑輪｜第 3-1 題｜填充題</caption>
+  利用一滑輪組，在動滑輪下放置一個 80 公斤重的物體，不計滑輪重及摩擦力，如右圖所示。
+
+  ![理化3-4_滑輪第3題原圖.jpeg](sandbox:/mnt/data/理化3-4_滑輪第3題原圖.jpeg)
+
+  **若欲將該物體舉起，F 至少需施力多少 kgw？**
+
+  <row align="center">
+    <box flex={1}><input inputType="number" value={ans} onChange={setAns} placeholder="輸入數值"/></box>
+    kgw
+  </row>
+  <button block disabled={!ans.trim()} onClick={()=>GenUI.issueNewTurn(ans+" kgw")}>確認答案</button>
+</card>
+
+[96] user 2026-12-27T12:18:37.079000+08:00
+40 kgw
+
+[97] assistant 2026-12-27T12:18:38.938208+08:00
+
+[98] assistant 2026-12-27T12:18:38.940154+08:00
+
+[99] assistant 2026-12-27T12:18:41.458020+08:00
+
+[100] assistant 2026-12-27T12:18:41.502275+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 3-1 題答對！40 kgw</title>
+  兩段繩子共同支撐動滑輪。
+
+  \[
+  F=\frac{80}{2}=40\text{ kgw}
+  \]
+
+  <caption>總累計：12/14 正確</caption>
+</card>
+
+{@body const [ans,setAns] = DIL.useState("")}
+<card gap={3}>
+  <caption>滑輪｜第 3-2 題｜填充題</caption>
+  ![理化3-4_滑輪第3題原圖.jpeg](sandbox:/mnt/data/理化3-4_滑輪第3題原圖.jpeg)
+
+  **若欲使重物上升 40 cm，則施力處需拉下多少 cm 的繩子？**
+
+  <row align="center">
+    <box flex={1}><input inputType="number" value={ans} onChange={setAns} placeholder="輸入數值"/></box>
+    cm
+  </row>
+  <button block disabled={!ans.trim()} onClick={()=>GenUI.issueNewTurn(ans+" cm")}>確認答案</button>
+</card>
+
+[101] user 2026-12-27T12:19:04.679000+08:00
+80 cm
+
+[102] assistant 2026-12-27T12:19:09.901150+08:00
+
+[103] assistant 2026-12-27T12:19:09.923803+08:00
+
+[104] assistant 2026-12-27T12:19:09.943606+08:00
+
+[105] assistant 2026-12-27T12:19:20.907640+08:00
+The output of this plugin was redacted.
+
+[106] assistant 2026-12-27T12:19:22.823885+08:00
+
+[107] assistant 2026-12-27T12:19:22.836187+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 3-2 題答對！80 cm</title>
+  動滑輪上升 40 cm，兩段支撐繩各縮短 40 cm，所以需要拉下 80 cm 的繩子。
+
+  **省一半力，移動兩倍距離。**
+  <caption>總累計：13/15 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>滑輪｜第 4 題｜精熟挑戰</caption>
+  如右圖所示，在滑輪組的滑輪下分別掛上砝碼甲、乙後，恰好達成平衡，若滑輪重、繩重及摩擦力均皆可忽略不計。
+
+  ![理化3-4_滑輪第4題原圖.jpeg](sandbox:/mnt/data/理化3-4_滑輪第4題原圖.jpeg)
+
+  **今在甲、乙下各加掛一個質量相等的小砝碼，則甲會如何？**
+
+  {#each ["甲將下降","甲將上升","甲、乙仍保持平衡","條件不足，不能判斷"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[108] user 2026-12-27T12:20:48.733000+08:00
+A
+
+[109] assistant 2026-12-27T12:20:50.626044+08:00
+
+[110] assistant 2026-12-27T12:20:50.629600+08:00
+
+[111] assistant 2026-12-27T12:20:50.894196+08:00
+
+[112] assistant 2026-12-27T12:20:53.025749+08:00
+<card gap={3}>
+  <title color="danger" size="lg"><icon name="x-circle" color="danger"/> 第 4 題答錯</title>
+  原選 A（甲將下降）→ **正解 B（甲將上升）**
+
+  ### 用實際數字來理解
+
+  假設原本甲重 20 kgw，乙重 10 kgw，兩者恰好平衡。現在各增加 1 kgw。
+
+  <svg viewBox="0 0 320 164" width="100%">
+    <text x="80" y="20" fontSize="14" textAnchor="middle" fill="currentColor">甲的重量</text>
+    <text x="240" y="20" fontSize="14" textAnchor="middle" fill="currentColor">乙側平衡甲的能力</text>
+    <rect x="35" y="44" width="90" height="60" rx="5" fill="#64748b"/>
+    <rect x="35" y="39" width="90" height="5" fill="#f59e0b"/>
+    <rect x="195" y="44" width="90" height="60" rx="5" fill="#64748b"/>
+    <rect x="195" y="34" width="90" height="10" fill="#16a34a"/>
+    <text x="80" y="80" fill="white" fontSize="17" textAnchor="middle">21 kgw</text>
+    <text x="240" y="80" fill="white" fontSize="17" textAnchor="middle">22 kgw</text>
+    <text x="80" y="126" fill="currentColor" fontSize="13" textAnchor="middle">20＋1＝21</text>
+    <text x="240" y="126" fill="currentColor" fontSize="13" textAnchor="middle">2 × (10＋1)＝22</text>
+    <text x="160" y="157" fill="#16a34a" fontSize="16" fontWeight="bold" textAnchor="middle">甲上升，乙下降</text>
+  </svg>
+
+  ### 為什麼會這樣？
+
+  甲由兩段繩子支撐，因此乙側增加 1 kgw，能平衡甲側增加 2 kgw 的重量。
+
+  但是甲側只增加了 1 kgw，所以原本的平衡被打破，甲就會上升。
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    **易錯陷阱：** 不能只比較兩邊增加的重量，必須考慮滑輪的省力倍數。
+
+    **5 秒判斷：** 甲加 1，乙的平衡能力加 2，所以甲上升。
+  </box>
+</card>
+
+<card gap={2}>
+  **滑輪單元完成**
+
+  <row align="center">
+    <title size="2xl">3/5</title>
+    <spacer/>
+    <title size="xl">60%</title>
+  </row>
+  <box height={8} background="surface-tertiary" radius="full" clip={true}>
+    <box width="60%" height="100%" background="#f59e0b"/>
+  </box>
+  待加強：滑輪組的受力平衡與繩段數判斷。
+
+  <caption>總累計：13/16 正確</caption>
+</card>
+
+## 第四部分｜斜面與螺旋
+
+<card gap={3}>
+  <caption>斜面與螺旋｜第 1 題｜基本概念</caption>
+  **下列何者為使用斜面可達到之目的？**
+
+  {#each ["省時","省力","省功","改變施力方向"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[113] user 2026-12-27T12:24:49.410000+08:00
+B
+
+[114] assistant 2026-12-27T12:24:51.734215+08:00
+
+[115] assistant 2026-12-27T12:24:51.737692+08:00
+
+[116] assistant 2026-12-27T12:24:53.340599+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 答對！B（省力）</title>
+  斜面是利用增加移動距離來減少所需施力，但不能省功。
+  <caption>總累計：14/17 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>斜面與螺旋｜第 2 題｜基本概念</caption>
+  **登山時，一般不走陡峭的直線路徑，而是沿著彎曲的山路盤旋而上，其原理類似下列何種裝置？**
+
+  {#each ["滑輪","槓桿","螺旋","輪軸"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[117] user 2026-12-27T12:25:06.762000+08:00
+C
+
+[118] assistant 2026-12-27T12:25:08.529214+08:00
+
+[119] assistant 2026-12-27T12:25:08.534982+08:00
+
+[120] assistant 2026-12-27T12:25:19.734256+08:00
+The output of this plugin was redacted.
+
+[121] assistant 2026-12-27T12:25:21.249777+08:00
+
+[122] assistant 2026-12-27T12:25:21.258652+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 2 題答對！C（螺旋）</title>
+  螺旋是斜面環繞圓柱的應用，透過延長路徑達到省力效果。
+  <caption>總累計：15/18 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>斜面與螺旋｜第 3 題｜基本概念</caption>
+  **A、B 兩斜面各對應於甲、乙兩螺絲釘，若要將螺絲釘旋入相同材質的木板內，何者較省力？**
+
+  ![理化3-4_斜面第3題原圖.jpeg](sandbox:/mnt/data/理化3-4_斜面第3題原圖.jpeg)
+
+  {#each ["甲較省力","乙較省力","兩者同樣省力","無法比較"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[123] user 2026-12-27T12:26:12.181000+08:00
+A
+
+[124] assistant 2026-12-27T12:26:14.106157+08:00
+
+[125] assistant 2026-12-27T12:26:14.108851+08:00
+
+[126] assistant 2026-12-27T12:26:25.010941+08:00
+The output of this plugin was redacted.
+
+[127] assistant 2026-12-27T12:26:26.830721+08:00
+
+[128] assistant 2026-12-27T12:26:26.840992+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 3 題答對！A（甲較省力）</title>
+  螺紋越密，相當於斜面越平緩，旋入時越省力，但需要旋轉更多圈。
+  <caption>總累計：16/19 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>斜面與螺旋｜第 4 題｜基本概念</caption>
+  如右圖，將同一物體分別由不同的斜面推上頂端。
+
+  ![理化3-4_斜面第4-5題原圖.jpeg](sandbox:/mnt/data/理化3-4_斜面第4-5題原圖.jpeg)
+
+  **若不考慮任何摩擦阻力，則沿哪一個斜面將物體推上頂端會最省力？**
+
+  {#each ["A","B","C","皆相同"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[129] user 2026-12-27T12:26:44.247000+08:00
+A
+
+[130] assistant 2026-12-27T12:26:46.495732+08:00
+
+[131] assistant 2026-12-27T12:26:46.501053+08:00
+
+[132] assistant 2026-12-27T12:26:46.503127+08:00
+
+[133] assistant 2026-12-27T12:26:48.904386+08:00
+
+[134] assistant 2026-12-27T12:26:49.015625+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 4 題答對！A</title>
+  斜面角度越小，推到相同高度所需的力越小。
+  <caption>總累計：17/20 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>斜面與螺旋｜第 5 題｜基本概念</caption>
+  ![理化3-4_斜面第4-5題原圖.jpeg](sandbox:/mnt/data/理化3-4_斜面第4-5題原圖.jpeg)
+
+  **利用不同斜面將物體推至頂端的過程中，以哪一個斜面施力對物體所作的功最大？**
+
+  {#each ["A","B","C","皆相同"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[135] assistant 2026-12-27T12:26:49.922224+08:00
+
+[136] user 2026-12-27T12:26:53.380000+08:00
+D
+
+[137] assistant 2026-12-27T12:26:56.670338+08:00
+
+[138] assistant 2026-12-27T12:26:56.675625+08:00
+
+[139] assistant 2026-12-27T12:26:56.677315+08:00
+
+[140] assistant 2026-12-27T12:27:06.868961+08:00
+The output of this plugin was redacted.
+
+[141] assistant 2026-12-27T12:27:10.843877+08:00
+
+[142] assistant 2026-12-27T12:27:10.858103+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 5 題答對！D（皆相同）</title>
+  不計摩擦力，同一物體上升相同高度，所需的功相同。
+
+  **省力不等於省功。**
+  <caption>總累計：18/21 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>斜面與螺旋｜第 6 題｜觀念延伸</caption>
+  **搬運工人使用長 3 公尺、高 1 公尺的光滑木板，將 60 kgw 的物體推至貨車上，須施力多少公斤重？**
+
+  ![理化3-4_斜面第6題原圖.jpeg](sandbox:/mnt/data/理化3-4_斜面第6題原圖.jpeg)
+
+  {#each ["20","40","60","180"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option} kgw</button>
+  {/each}
+</card>
+
+[143] user 2026-12-27T12:27:18.247000+08:00
+A
+
+[144] assistant 2026-12-27T12:27:20.079178+08:00
+
+[145] assistant 2026-12-27T12:27:20.082893+08:00
+
+[146] assistant 2026-12-27T12:27:21.085948+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 6 題答對！A（20 kgw）</title>
+  \[
+  F\times3=60\times1
+  \]
+
+  \[
+  F=20\text{ kgw}
+  \]
+  <caption>斜面與螺旋：6/6 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>3-4 觀念掃描｜完成</caption>
+  <row align="center">
+    <title size="2xl" color="success" tabularNums={true}>19/22</title>
+    <spacer/>
+    <title size="xl" color="success">86.4%</title>
+  </row>
+  {#each [{n:"槓桿",s:5,t:6},{n:"輪軸",s:5,t:5},{n:"滑輪",s:3,t:5},{n:"斜面與螺旋",s:6,t:6}] as item}
+    <row align="center">
+      <text size="sm" weight="medium" width="100px">{item.n}</text>
+      <box height={10} radius="full" background="surface-tertiary" flex={1} clip={true}>
+        <box height="100%" width={`${item.s/item.t*100}%`} background={item.s/item.t<0.8?"#f59e0b":"#16a34a"}/>
+      </box>
+      <text size="sm" tabularNums={true}>{item.s}/{item.t}</text>
+    </row>
+  {/each}
+  **優先加強：滑輪組的受力平衡。**
+</card>
+
+## 3-4 學習成就評量（共 31 題）
+
+<card gap={3}>
+  <caption>第 1 題｜槓桿</caption>
+  **下列何種槓桿不是省力裝置？**
+
+  {#each ["裁紙器","起釘器","老虎鉗","長柄掃把"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[147] assistant 2026-12-27T12:27:21.369151+08:00
+
+[148] user 2026-12-27T13:00:44.421000+08:00
+D
+
+[149] assistant 2026-12-27T13:00:46.467931+08:00
+
+[150] assistant 2026-12-27T13:00:46.471965+08:00
+
+[151] assistant 2026-12-27T13:00:46.821977+08:00
+
+[152] assistant 2026-12-27T13:00:48.407395+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 1 題答對！D（長柄掃把）</title>
+  長柄掃把的施力點在中間，屬於費力、省時的槓桿。
+
+  先前答錯的掃把觀念，這次已經答對了！
+  <caption>成就評量：1/1 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 2 題</caption>
+  **使用機械的目的為何？**
+
+  {#each ["省力、省時又操作方便","省力、省時又省功","省力、不省時，但能省功","省力或省時但不能省功"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[153] user 2026-12-27T13:00:58.421000+08:00
+D
+
+[154] assistant 2026-12-27T13:00:59.711285+08:00
+
+[155] assistant 2026-12-27T13:00:59.918114+08:00
+
+[156] assistant 2026-12-27T13:01:15.834039+08:00
+The output of this plugin was redacted.
+
+[157] assistant 2026-12-27T13:01:17.526421+08:00
+
+[158] assistant 2026-12-27T13:01:17.543612+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 2 題答對！D</title>
+  簡單機械可以省力、省時或使操作更方便，但不能省功。
+  <caption>成就評量：2/2 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 3 題</caption>
+  如右圖所示，如果要直接拔起釘在地板上的釘子，需要施 150 公斤重的力量。
+
+  現在有一個小孩力氣只有 15 公斤重，他想用起釘器拔出此釘子。
+
+  ![理化3-4_成就評量第3題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第3題原圖.jpeg)
+
+  **若起釘器的短臂為 5 公分，則長臂需多長才可拔起釘子？**
+
+  {#each ["20 cm","30 cm","40 cm","50 cm"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[159] user 2026-12-27T13:01:41.639000+08:00
+D
+
+[160] assistant 2026-12-27T13:01:43.384295+08:00
+
+[161] assistant 2026-12-27T13:01:43.388527+08:00
+
+[162] assistant 2026-12-27T13:01:53.349431+08:00
+The output of this plugin was redacted.
+
+[163] assistant 2026-12-27T13:01:54.911708+08:00
+
+[164] assistant 2026-12-27T13:01:54.919021+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 3 題答對！D（50 cm）</title>
+  \[
+  15\times L=150\times5
+  \]
+
+  \[
+  L=50\text{ cm}
+  \]
+
+  <caption>成就評量：3/3 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 4 題</caption>
+  **使用下列三把剪刀時，何者最可達到省時之目的？**
+
+  ![理化3-4_成就評量第4題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第4題原圖.jpeg)
+
+  {#each ["A","B","C","以上三者皆相同"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[165] user 2026-12-27T13:02:58.743000+08:00
+C
+
+[166] assistant 2026-12-27T13:03:00.093511+08:00
+
+[167] assistant 2026-12-27T13:03:00.098964+08:00
+
+[168] assistant 2026-12-27T13:03:00.277177+08:00
+
+[169] assistant 2026-12-27T13:03:11.013526+08:00
+The output of this plugin was redacted.
+
+[170] assistant 2026-12-27T13:03:12.232026+08:00
+
+[171] assistant 2026-12-27T13:03:12.293197+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 4 題答對！C</title>
+  C 的施力臂較短、抗力臂較長，剪刀張合相同角度時，可以一次剪過較長的距離，因此省時。
+  <caption>成就評量：4/4 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 5 題</caption>
+  右圖為老虎鉗的規格示意圖，常用來切割電線，O 為轉軸，今於把手末端的施力 F 為 100 N。
+
+  ![理化3-4_成就評量第5題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第5題原圖.jpeg)
+
+  **則電線放在何處較易將電線剪斷？又該處受力多少？**
+
+  {#each ["A 處，受力 500 N","A 處，受力 750 N","B 處，受力 500 N","B 處，受力 750 N"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[172] user 2026-12-27T13:04:42.030000+08:00
+D
+
+[173] assistant 2026-12-27T13:04:44.201983+08:00
+
+[174] assistant 2026-12-27T13:04:44.206760+08:00
+
+[175] assistant 2026-12-27T13:04:44.422800+08:00
+
+[176] assistant 2026-12-27T13:04:45.659475+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 5 題答對！D</title>
+  B 處離支點 O 較近，抗力臂較短，產生的剪力較大。
+
+  \[
+  100\times15=F_B\times2
+  \]
+
+  \[
+  F_B=750\text{ N}
+  \]
+
+  **5 秒判斷：** 越靠近轉軸剪東西，越省力。
+  <caption>成就評量：5/5 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 6 題｜輪軸</caption>
+  **輪直徑為 100 公分，軸直徑為 40 公分，今欲使懸掛於軸上的 800 克重物體等速上升 100 公分，須在輪上下拉繩長多少公分？**
+
+  {#each ["100","150","200","250"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option} cm</button>
+  {/each}
+</card>
+
+[177] user 2026-12-27T13:09:08.008000+08:00
+C
+
+[178] assistant 2026-12-27T13:09:10.395927+08:00
+
+[179] assistant 2026-12-27T13:09:10.402638+08:00
+
+[180] assistant 2026-12-27T13:09:13.602611+08:00
+<card gap={3}>
+  <title color="danger" size="lg"><icon name="x-circle" color="danger"/> 第 6 題答錯</title>
+  原選 C（200 cm）→ **正解 D（250 cm）**
+
+  <svg viewBox="0 0 320 190" width="100%">
+    <circle cx="120" cy="88" r="76" fill="#dbeafe" stroke="#3b82f6" strokeWidth="2"/>
+    <circle cx="120" cy="88" r="30.4" fill="#bfdbfe" stroke="#2563eb" strokeWidth="2"/>
+    <circle cx="120" cy="88" r="3" fill="#334155"/>
+    <path d="M44 88 H196" stroke="#2563eb" strokeWidth="1.5" strokeDasharray="5 3"/>
+    <text x="120" y="45" fill="#1d4ed8" fontSize="15" textAnchor="middle">輪：100 cm</text>
+    <text x="120" y="83" fill="#1e40af" fontSize="12" textAnchor="middle">軸</text>
+    <text x="120" y="101" fill="#1e40af" fontSize="12" textAnchor="middle">40 cm</text>
+    <path d="M196 88 V160 l-6 -9 M196 160 l6 -9" stroke="#dc2626" strokeWidth="2.5" fill="none"/>
+    <text x="205" y="142" fill="#dc2626" fontSize="15" fontWeight="bold">250 cm</text>
+    <path d="M89.6 88 V166" stroke="#64748b" strokeWidth="2"/>
+    <rect x="75" y="161" width="30" height="24" rx="3" fill="#64748b"/>
+    <path d="M62 163 V121 l-5 8 M62 121 l5 8" stroke="#16a34a" strokeWidth="2.5" fill="none"/>
+    <text x="45" y="113" fontSize="13" fill="#16a34a" textAnchor="middle">100 cm</text>
+  </svg>
+
+  ### 解題步驟
+
+  輪與軸轉動的圈數相同，所以繩子移動距離的比值等於直徑的比值。
+
+  \[
+  \frac{輪的移動距離}{軸的移動距離}=\frac{100}{40}=2.5
+  \]
+
+  \[
+  100\times2.5=\boxed{250\text{ cm}}
+  \]
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    **5 秒判斷法：** 輪軸的移動距離比＝半徑比＝直徑比。
+
+    本題的 800 克重是干擾資訊，不必使用。
+  </box>
+  <caption>成就評量：5/6 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 7 題｜輪軸</caption>
+  一輪軸的輪半徑為 20 cm，軸半徑為 5 cm，軸上懸掛 40 kgw 的重物，今欲使物體等速上升 20 cm，不計摩擦力。
+
+  **則下列何項錯誤？**（g＝10 m/s²）
+
+  {#each ["輪上要施力 10 kgw","該力需作功 8 J","輪上的繩子要拉下 80 cm","物體位能增加 80 J"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[181] user 2026-12-27T13:11:35.283000+08:00
+A
+
+[182] assistant 2026-12-27T13:11:37.930230+08:00
+
+[183] assistant 2026-12-27T13:11:37.936569+08:00
+
+[184] assistant 2026-12-27T13:11:38.235683+08:00
+
+[185] assistant 2026-12-27T13:11:54.464742+08:00
+The output of this plugin was redacted.
+
+[186] assistant 2026-12-27T13:11:55.975569+08:00
+
+[187] assistant 2026-12-27T13:11:55.987530+08:00
+<card gap={3}>
+  <title color="danger" size="lg"><icon name="x-circle" color="danger"/> 第 7 題答錯</title>
+  原選 A → **正解 B**
+
+  本題問的是「錯誤」的敘述。
+
+  ### 四個選項逐一核對
+
+  | 選項 | 計算及判斷 | 結果 |
+  |---|---|---|
+  | A | 40 × 5 ÷ 20＝10 kgw | <badge color="success">正確</badge> |
+  | B | 100 N × 0.8 m＝80 J，不是 8 J | <badge color="danger">錯誤</badge> |
+  | C | 20 × 20 ÷ 5＝80 cm | <badge color="success">正確</badge> |
+  | D | 400 N × 0.2 m＝80 J | <badge color="success">正確</badge> |
+
+  ### 特別注意單位換算
+
+  題目指定 g＝10 m/s²，因此：
+
+  - 10 kgw＝100 N
+  - 80 cm＝0.8 m
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    **5 秒判斷法：** 計算功（焦耳）之前，一律先將力換成牛頓、距離換成公尺。
+  </box>
+  <caption>成就評量：5/7 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 8 題｜輪軸</caption>
+  右圖為一輪軸的裝置，欲吊起 40 kgw 的物體，輪上施力為 F，若不計摩擦力。
+
+  ![理化3-4_成就評量第8-10題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第8-10題原圖.jpeg)
+
+  **若輪轉 1 圈，則軸轉多少圈？**
+
+  {#each ["1","2","3","4"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option} 圈</button>
+  {/each}
+</card>
+
+[188] user 2026-12-27T13:14:06.017000+08:00
+B
+
+[189] assistant 2026-12-27T13:14:08.931418+08:00
+
+[190] assistant 2026-12-27T13:14:08.947830+08:00
+
+[191] assistant 2026-12-27T13:14:08.991566+08:00
+
+[192] assistant 2026-12-27T13:14:12.811938+08:00
+
+[193] assistant 2026-12-27T13:14:12.825051+08:00
+<card gap={3}>
+  <title color="danger" size="lg"><icon name="x-circle" color="danger"/> 第 8 題答錯</title>
+  原選 B（2 圈）→ **正解 A（1 圈）**
+
+  <svg viewBox="0 0 320 150" width="100%">
+    {#each [74,246] as x,i}
+      <circle cx={x} cy="60" r="48" fill="#dbeafe" stroke="#3b82f6" strokeWidth="2"/>
+      <circle cx={x} cy="60" r="24" fill="#bfdbfe" stroke="#2563eb" strokeWidth="2"/>
+      <line x1={x} y1="60" x2={x} y2="12" stroke="#dc2626" strokeWidth="3"/>
+      <text x={x} y="132" textAnchor="middle" fontSize="14" fill="currentColor">{i===0?"轉動前":"轉動一圈後"}</text>
+    {/each}
+    <path d="M136 60 H184 l-8 -6 M184 60 l-8 6" stroke="#16a34a" fill="none" strokeWidth="3"/>
+    <text x="160" y="48" textAnchor="middle" fill="#16a34a" fontWeight="bold" fontSize="13">360°</text>
+  </svg>
+
+  ### 關鍵觀念
+
+  輪與軸固定在同一轉軸上，因此一定同步轉動。
+
+  | 比較項目 | 輪：軸 |
+  |---|---|
+  | 半徑 | 2：1 |
+  | 轉動圈數 | **1：1** |
+  | 繩子移動距離 | 2：1 |
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    **5 秒判斷法：** 輪軸同圈數，不同移動距離。
+  </box>
+  <caption>成就評量：5/8 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 9 題</caption>
+  ![理化3-4_成就評量第8-10題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第8-10題原圖.jpeg)
+
+  **此輪軸屬於下列何種類型的機械裝置？**
+
+  {#each ["費力、省時","費力、費時","省力、費時","省力、省時"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[194] user 2026-12-27T13:14:56.577000+08:00
+A
+
+[195] assistant 2026-12-27T13:15:00.652037+08:00
+
+[196] assistant 2026-12-27T13:15:00.656870+08:00
+
+[197] assistant 2026-12-27T13:15:00.658683+08:00
+
+[198] assistant 2026-12-27T13:15:04.813425+08:00
+
+[199] assistant 2026-12-27T13:15:04.995699+08:00
+<card gap={3}>
+  <title color="danger" size="lg"><icon name="x-circle" color="danger"/> 第 9 題答錯</title>
+  原選 A（費力、省時）→ **正解 C（省力、費時）**
+
+  <svg viewBox="0 0 320 185" width="100%">
+    <circle cx="160" cy="70" r="60" fill="#dbeafe" stroke="#3b82f6" strokeWidth="2"/>
+    <circle cx="160" cy="70" r="30" fill="#bfdbfe" stroke="#2563eb" strokeWidth="2"/>
+    <circle cx="160" cy="70" r="4" fill="#475569"/>
+    <line x1="130" y1="70" x2="160" y2="70" stroke="#64748b" strokeWidth="2"/>
+    <line x1="160" y1="70" x2="220" y2="70" stroke="#16a34a" strokeWidth="2"/>
+    <text x="140" y="61" fontSize="13" fill="currentColor">5</text>
+    <text x="190" y="61" fontSize="13" fill="#16a34a">10</text>
+    <path d="M130 70 V144" stroke="#64748b" strokeWidth="2"/>
+    <rect x="101" y="140" width="58" height="28" rx="3" fill="#64748b"/>
+    <text x="130" y="158" fontSize="12" fill="white" textAnchor="middle">40 kgw</text>
+    <path d="M220 70 V151 l-6 -8 M220 151 l6 -8" stroke="#16a34a" strokeWidth="3" fill="none"/>
+    <text x="236" y="131" fill="#16a34a" fontSize="15" fontWeight="bold">F</text>
+    <text x="160" y="183" fontSize="14" fontWeight="bold" textAnchor="middle" fill="#16a34a">施力臂較長 → 省力</text>
+  </svg>
+
+  ### 輪軸的兩種情況
+
+  | 施力位置 | 效果 |
+  |---|---|
+  | 大輪帶動小軸 | <text color="success" weight="medium">省力、費時</text> |
+  | 小軸帶動大輪 | 費力、省時 |
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    **5 秒判斷法：** 看施力 F 的箭頭落在大輪還是小軸。
+  </box>
+  <caption>成就評量：5/9 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 10 題</caption>
+  ![理化3-4_成就評量第8-10題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第8-10題原圖.jpeg)
+
+  **F 最少須施力多少 kgw 才能將物體吊起？**
+
+  {#each ["10","20","40","80"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option} kgw</button>
+  {/each}
+</card>
+
+[200] user 2026-12-27T13:16:37.523000+08:00
+B
+
+[201] assistant 2026-12-27T13:16:40.007891+08:00
+
+[202] assistant 2026-12-27T13:16:40.018869+08:00
+
+[203] assistant 2026-12-27T13:16:40.206145+08:00
+
+[204] assistant 2026-12-27T13:16:41.040622+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 10 題答對！B（20 kgw）</title>
+  \[
+  F\times10=40\times5
+  \]
+
+  \[
+  F=20\text{ kgw}
+  \]
+
+  <caption>成就評量：6/10 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 11 題｜滑輪</caption>
+  **下列何者是定滑輪的作用？**
+
+  {#each ["不改變施力方向但改變作用力大小","不改變施力方向也不改變作用力大小","改變施力方向但不改變作用力大小","改變施力方向也改變作用力大小"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[205] assistant 2026-12-27T13:16:41.616590+08:00
+
+[206] user 2026-12-27T13:16:56.558000+08:00
+C
+
+[207] assistant 2026-12-27T13:17:51.102189+08:00
+
+[208] assistant 2026-12-27T13:17:51.105740+08:00
+
+[209] assistant 2026-12-27T13:17:51.386126+08:00
+
+[210] assistant 2026-12-27T13:17:52.017803+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 11 題答對！C</title>
+  定滑輪只改變施力方向，不改變作用力大小。
+  <caption>成就評量：7/11 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 12 題｜滑輪</caption>
+  **關於滑輪的種類和應用，下列敘述何者錯誤？**
+
+  {#each ["定滑輪是支點在中間的槓桿之應用","動滑輪是抗力點在中間的槓桿之應用","利用定滑輪可以增加施力所作的功","利用動滑輪可以省力，卻無法省時"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[211] assistant 2026-12-27T13:17:54.353151+08:00
+
+[212] user 2026-12-27T13:17:58.741000+08:00
+C
+
+[213] assistant 2026-12-27T13:18:00.072634+08:00
+
+[214] assistant 2026-12-27T13:18:00.076409+08:00
+
+[215] assistant 2026-12-27T13:18:10.875224+08:00
+The output of this plugin was redacted.
+
+[216] assistant 2026-12-27T13:18:12.797129+08:00
+
+[217] assistant 2026-12-27T13:18:12.806130+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 12 題答對！C</title>
+  定滑輪可以改變施力方向，但無法增加施力所作的功。
+  <caption>成就評量：8/12 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 13 題｜滑輪</caption>
+  右圖所示為一個定滑輪與一個動滑輪所組成的滑輪組。若物體 W 的重量為 10 kgw，F 為手拉繩子的力，滑輪與繩子的重量可忽略不計，且不考慮摩擦力。（g＝9.8 m/s²）
+
+  ![理化3-4_成就評量第13題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第13題原圖.jpeg)
+
+  **下列敘述何者錯誤？**
+
+  {#each ["施力 F 至少為 5 kgw，才能提起物體","F 將繩子拉下 1 m，則物體上升 0.5 m","施力 F 等速拉下 1 m 時，對物體作功 49 J","此滑輪組有省力、省時及省功的特性"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[218] user 2026-12-27T13:18:30.360000+08:00
+D
+
+[219] assistant 2026-12-27T13:18:32.000214+08:00
+
+[220] assistant 2026-12-27T13:18:32.202534+08:00
+
+[221] assistant 2026-12-27T13:18:42.633768+08:00
+The output of this plugin was redacted.
+
+[222] assistant 2026-12-27T13:18:44.273903+08:00
+
+[223] assistant 2026-12-27T13:18:44.289635+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 13 題答對！D</title>
+  此滑輪組可以省一半的力，但須拉動兩倍距離，不能省功。
+  <caption>成就評量：9/13 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 14 題｜滑輪</caption>
+  使用如右圖的甲、乙兩滑輪，等速抬起質量相同的物體時，若兩滑輪重量及摩擦阻力可忽略不計。
+
+  ![理化3-4_成就評量第14題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第14題原圖.jpeg)
+
+  **請問 F₁ 和 F₂ 的大小關係為何？**
+
+  {#each ["F₁＝F₂","2F₁＝F₂","F₁＝2F₂","F₁＝4F₂"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[224] user 2026-12-27T13:18:51.343000+08:00
+C
+
+[225] assistant 2026-12-27T13:18:53.072118+08:00
+
+[226] assistant 2026-12-27T13:18:53.076492+08:00
+
+[227] assistant 2026-12-27T13:18:53.225253+08:00
+
+[228] assistant 2026-12-27T13:19:04.091763+08:00
+The output of this plugin was redacted.
+
+[229] assistant 2026-12-27T13:19:05.696316+08:00
+
+[230] assistant 2026-12-27T13:19:05.704281+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 14 題答對！C</title>
+  甲為定滑輪，施力等於物重；乙為動滑輪，施力等於物重的一半。
+
+  \[
+  F_1=2F_2
+  \]
+
+  <caption>成就評量：10/14 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 15 題｜滑輪</caption>
+  如右圖，動滑輪及兩個完全相同之 A、B 彈簧，其質量均可不計，當施力 F 拉 A 彈簧時，B 彈簧伸長量為 4 公分。
+
+  ![理化3-4_成就評量第15題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第15題原圖.jpeg)
+
+  **則此時 A 彈簧之伸長量為多少公分？**
+
+  {#each ["1","2","4","8"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option} 公分</button>
+  {/each}
+</card>
+
+[231] user 2026-12-27T13:19:28.077000+08:00
+D
+
+[232] assistant 2026-12-27T13:19:29.199168+08:00
+
+[233] assistant 2026-12-27T13:19:29.204251+08:00
+
+[234] assistant 2026-12-27T13:19:29.358267+08:00
+
+[235] assistant 2026-12-27T13:19:31.239841+08:00
+<card gap={3}>
+  <title color="danger" size="lg"><icon name="x-circle" color="danger"/> 第 15 題答錯</title>
+  原選 D（8 cm）→ **正解 B（2 cm）**
+
+  <svg viewBox="0 0 320 240" width="100%">
+    <rect x="70" y="12" width="180" height="8" fill="#94a3b8"/>
+    <path d="M120 20 V105 A40 40 0 0 0 200 105 V72" stroke="#64748b" strokeWidth="2.5" fill="none"/>
+    <circle cx="160" cy="105" r="40" fill="#dbeafe" stroke="#64748b" strokeWidth="2"/>
+    <path d="M200 72 l-6 -4 l12 -5 l-12 -5 l12 -5 l-12 -5 l6 -4 V31" stroke="#16a34a" strokeWidth="2" fill="none"/>
+    <path d="M200 31 V22 l-5 7 M200 22 l5 7" stroke="#16a34a" strokeWidth="2.5" fill="none"/>
+    <text x="214" y="56" fill="#16a34a" fontWeight="bold" fontSize="14">A：T</text>
+    <path d="M120 96 V63 l-5 8 M120 63 l5 8 M200 96 V76 l-5 8 M200 76 l5 8" stroke="#16a34a" strokeWidth="2.5" fill="none"/>
+    <text x="100" y="61" fontSize="14" fill="#16a34a">T</text>
+    <path d="M160 105 V153 l-8 4 l16 5 l-16 5 l16 5 l-16 5 l16 5 l-16 5 l8 4 V202" stroke="#dc2626" strokeWidth="2.5" fill="none"/>
+    <rect x="136" y="202" width="48" height="29" rx="3" fill="#64748b"/>
+    <text x="179" y="178" fontSize="14" fill="#dc2626" fontWeight="bold">B：2T</text>
+  </svg>
+
+  ### 這題結合兩個觀念
+
+  **① 動滑輪受力平衡**
+
+  B 彈簧承受的力是 A 彈簧的兩倍，因為有兩段繩子共同支撐動滑輪。
+
+  **② 虎克定律**
+
+  兩個完全相同的彈簧，伸長量與受力大小成正比。
+
+  \[
+  A的伸長量=\frac{4}{2}=\boxed{2\text{ cm}}
+  \]
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    **5 秒判斷法：** 先判斷彈簧受力，再判斷伸長量。不能直接將伸長量乘以 2。
+  </box>
+  <caption>成就評量：10/15 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 16 題｜斜面原理</caption>
+  **一般常見的無障礙坡道是屬於何種形式的機械？**
+
+  {#each ["滑輪","槓桿","斜面","輪軸"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[236] user 2026-12-27T13:20:03.279000+08:00
+C
+
+[237] assistant 2026-12-27T13:20:04.486302+08:00
+
+[238] assistant 2026-12-27T13:20:04.491310+08:00
+
+[239] assistant 2026-12-27T13:20:04.706052+08:00
+
+[240] assistant 2026-12-27T13:20:15.813028+08:00
+The output of this plugin was redacted.
+
+[241] assistant 2026-12-27T13:20:18.192471+08:00
+
+[242] assistant 2026-12-27T13:20:18.215815+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 16 題答對！C（斜面）</title>
+  無障礙坡道透過增加移動距離，減少所需的施力。
+  <caption>成就評量：11/16 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 17 題｜斜面原理</caption>
+  甲沿光滑斜面施力 F₁，將木桶等速推至頂端；乙施力 F₂，直接將木桶由地面垂直等速抬至頂端。
+
+  ![理化3-4_成就評量第17題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第17題原圖.jpeg)
+
+  **則關於兩力大小比較應為何？**
+
+  {#each ["F₁＞F₂","F₁＝F₂","F₁＜F₂","無法比較"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[243] user 2026-12-27T13:20:25.230000+08:00
+C
+
+[244] assistant 2026-12-27T13:20:27.466136+08:00
+
+[245] assistant 2026-12-27T13:20:27.678333+08:00
+
+[246] assistant 2026-12-27T13:20:39.189377+08:00
+The output of this plugin was redacted.
+
+[247] assistant 2026-12-27T13:20:40.926638+08:00
+
+[248] assistant 2026-12-27T13:20:40.934914+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 17 題答對！C</title>
+  斜面能減少所需的施力，因此沿斜面推木桶比直接垂直抬起更省力。
+  <caption>成就評量：12/17 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 18 題｜斜面原理</caption>
+  山間的公路往往繞著山坡盤山而上。
+
+  ![理化3-4_成就評量第18題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第18題原圖.jpeg)
+
+  **這樣的設計主要是使上山的汽車達到下列哪種效果？**
+
+  {#each ["提高功率","減少行駛時間","減小所需的作用力","減小所需的功"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[249] user 2026-12-27T13:20:47.881000+08:00
+C
+
+[250] assistant 2026-12-27T13:20:49.424842+08:00
+
+[251] assistant 2026-12-27T13:20:49.428772+08:00
+
+[252] assistant 2026-12-27T13:20:49.637209+08:00
+
+[253] assistant 2026-12-27T13:21:04.007284+08:00
+The output of this plugin was redacted.
+
+[254] assistant 2026-12-27T13:21:05.415836+08:00
+
+[255] assistant 2026-12-27T13:21:05.423117+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 18 題答對！C</title>
+  盤山公路藉由延長路程、降低坡度，減小所需的作用力。
+  <caption>成就評量：13/18 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 19 題｜斜面原理</caption>
+  如右圖，將質量 m 的重物由斜面底部等速推至頂端，需施力 F。
+
+  ![理化3-4_成就評量第19題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第19題原圖.jpeg)
+
+  **則關於斜面的敘述，下列何者正確？（假設不考慮阻力）**
+
+  <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("A")}>（A）斜面角度 θ 超過 45 度，就會費力</button>
+  <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("B")}>（B）在斜面上，推愈高，需施力愈大</button>
+  <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("C")}>（C）施力作功 \(F\times S=mgH\)，\(F=\frac{H}{S}mg\)</button>
+  <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("D")}>（D）施力作功 \(F\times L=mgH\)，\(F=\frac{H}{L}mg\)</button>
+</card>
+
+[256] user 2026-12-27T13:22:09.067000+08:00
+C
+
+[257] assistant 2026-12-27T13:22:10.231841+08:00
+
+[258] assistant 2026-12-27T13:22:10.237831+08:00
+
+[259] assistant 2026-12-27T13:22:10.431538+08:00
+
+[260] assistant 2026-12-27T13:22:11.385925+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 19 題答對！C</title>
+  作功所使用的距離是實際施力方向的移動距離 S，而不是水平距離 L。
+
+  \[
+  F\times S=mgH
+  \]
+
+  <caption>成就評量：14/19 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 20 題｜螺旋</caption>
+  **有關螺旋的敘述，下列何者錯誤？**
+
+  {#each ["是斜面的一種應用","是一種省力的裝置","螺紋愈密，使用時愈費力","需旋轉的瓶蓋是螺旋的運用"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[261] assistant 2026-12-27T13:22:12.567289+08:00
+
+[262] user 2026-12-27T13:23:00.178000+08:00
+C
+
+[263] assistant 2026-12-27T13:23:01.758329+08:00
+
+[264] assistant 2026-12-27T13:23:02.001727+08:00
+
+[265] assistant 2026-12-27T13:23:13.118516+08:00
+
+[266] user 2026-12-27T13:23:13.122808+08:00
+B
+
+[267] user 2026-12-27T13:23:21.299873+08:00
+C
+
+[268] assistant 2026-12-27T13:23:31.897490+08:00
+The output of this plugin was redacted.
+
+[269] assistant 2026-12-27T13:23:36.511608+08:00
+
+[270] assistant 2026-12-27T13:23:36.524084+08:00
+依照你剛才連續輸入的 C、B、C，分別批改第 20～22 題。
+
+- <text color="success" weight="medium">第 20 題：C，答對。</text> 螺紋越密越省力。
+- <text color="success" weight="medium">第 21 題：B，答對。</text> 甲的斜面坡度較小，平衡時甲的重量必須較大。
+
+<card gap={3}>
+  <title color="danger" size="lg"><icon name="x-circle" color="danger"/> 第 22 題答錯</title>
+  原選 C（方向盤）→ **正解 D（滾筒狀擀麵棍）**
+
+  ![理化3-4_成就評量第22題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第22題原圖.jpeg)
+
+  | 選項 | 施力位置 | 效果 |
+  |---|---|---|
+  | A 螺絲起子 | 輪 | 省力 |
+  | B 門鎖轉鈕 | 輪 | 省力 |
+  | C 方向盤 | 輪 | 省力 |
+  | D 擀麵棍 | 軸 | 費力、省時 |
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    **5 秒判斷法：** 大輪帶小軸＝省力；小軸帶大輪＝費力。
+  </box>
+  <caption>成就評量：16/22 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 23 題</caption>
+  **如右圖所示，人們可以很輕鬆地將水桶自水井中上拉，是利用了什麼機械原理？**
+
+  ![理化3-4_成就評量第23題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第23題原圖.jpeg)
+
+  {#each ["輪軸","滑輪","斜面","螺旋"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[271] user 2026-12-27T13:24:56.943000+08:00
+A
+
+[272] assistant 2026-12-27T13:25:00.335546+08:00
+
+[273] assistant 2026-12-27T13:25:00.341427+08:00
+
+[274] assistant 2026-12-27T13:25:00.536288+08:00
+
+[275] assistant 2026-12-27T13:25:17.774356+08:00
+The output of this plugin was redacted.
+
+[276] assistant 2026-12-27T13:25:19.736493+08:00
+
+[277] assistant 2026-12-27T13:25:19.746362+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 23 題答對！A（輪軸）</title>
+  水井利用搖柄帶動捲繩的軸，以較長的施力臂達到省力效果。
+  <caption>成就評量：17/23 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 24 題｜精熟題</caption>
+  **下列為四種不同機械裝置的示意圖，當各種裝置達平衡時，何者最省力？**
+
+  ![理化3-4_成就評量第24題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第24題原圖.jpeg)
+
+  {#each ["輪軸","斜面與滑輪","滑輪組","槓桿"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[278] user 2026-12-27T13:25:48.691000+08:00
+A
+
+[279] assistant 2026-12-27T13:25:49.843722+08:00
+
+[280] assistant 2026-12-27T13:25:50.096090+08:00
+
+[281] assistant 2026-12-27T13:25:53.473245+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 24 題答對！A</title>
+  四種機械所需的施力比較：
+
+  | 裝置 | 施力（kgw） |
+  |---|---:|
+  | A 輪軸 | <text color="success" weight="medium">20</text> |
+  | B 斜面 | 50 |
+  | C 滑輪組 | 50 |
+  | D 槓桿 | 約 33.3 |
+
+  A 的施力最小，最省力。
+  <caption>成就評量：18/24 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 25 題</caption>
+  **騎自行車上一個陡坡時，沿 S 型路線騎行，這樣做是為了達到下列哪一個目的？**
+
+  {#each ["縮短上坡過程中所走的路程","減少上坡過程中所做的功","減小上坡過程中所施加的力","縮短上坡過程中所用的時間"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[282] user 2026-12-27T13:26:26.828000+08:00
+C
+
+[283] assistant 2026-12-27T13:26:28.014017+08:00
+
+[284] assistant 2026-12-27T13:26:28.017981+08:00
+
+[285] assistant 2026-12-27T13:26:28.173927+08:00
+
+[286] assistant 2026-12-27T13:26:29.516130+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 25 題答對！C</title>
+  S 型路線延長移動距離、降低坡度，使騎車上坡更省力。
+  <caption>成就評量：19/25 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 26 題</caption>
+  現有一輪軸，其輪與軸半徑比為 5：1，將一個 20 kgw 的物體掛於軸上，施力 F 在輪上，欲將物體等速上拉。
+
+  **下列敘述何者錯誤？**
+
+  {#each ["運用此裝置可以省時","施力 F＝4 kgw","施力下拉 10 公分，物體會上升 2 公分","施力讓輪轉一圈，軸也會轉一圈"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[287] assistant 2026-12-27T13:26:30.144329+08:00
+
+[288] user 2026-12-27T13:28:32.965000+08:00
+A
+
+[289] assistant 2026-12-27T13:28:35.757784+08:00
+
+[290] assistant 2026-12-27T13:28:35.762375+08:00
+
+[291] assistant 2026-12-27T13:28:35.917458+08:00
+
+[292] assistant 2026-12-27T13:28:47.331584+08:00
+The output of this plugin was redacted.
+
+[293] assistant 2026-12-27T13:28:49.461211+08:00
+
+[294] assistant 2026-12-27T13:28:49.469657+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 26 題答對！A</title>
+  施力於大輪，帶動小軸，能省力但不能省時。
+
+  先前答錯的輪軸轉動圈數與省力觀念，這次也答對了！
+  <caption>成就評量：20/26 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 27 題</caption>
+  依右圖所示的方法，利用繩索將同一物體從地面拉到高度 h 的位置，假設滑輪平穩轉動，物體與斜面之間的摩擦，以及滑輪和繩索的質量可忽略不計。
+
+  ![理化3-4_成就評量第27題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第27題原圖.jpeg)
+
+  - 甲：利用定滑輪
+  - 乙：利用定滑輪與動滑輪
+  - 丙：利用斜面
+
+  依上述方法慢慢地向上拉起來時，用力拉繩索所作的功分別為 W甲、W乙、W丙。
+
+  **有關這三者的大小關係，下列何者正確？**
+
+  {#each ["W甲＞W乙＞W丙","W甲＝W乙＞W丙","W甲＝W乙＝W丙","W甲＜W乙＜W丙"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[295] user 2026-12-27T13:29:33.499000+08:00
+A
+
+[296] assistant 2026-12-27T13:29:39.529899+08:00
+
+[297] assistant 2026-12-27T13:29:39.536191+08:00
+
+[298] assistant 2026-12-27T13:29:39.539366+08:00
+
+[299] assistant 2026-12-27T13:29:50.212524+08:00
+The output of this plugin was redacted.
+
+[300] assistant 2026-12-27T13:29:52.437705+08:00
+
+[301] assistant 2026-12-27T13:29:52.449333+08:00
+<card gap={3}>
+  <title color="danger" size="lg"><icon name="x-circle" color="danger"/> 第 27 題答錯</title>
+  原選 A → **正解 C（三者所作的功相同）**
+
+  ### 假設物重 100 N、上升 1 m
+
+  <table>
+    <table-row>
+      <table-cell>裝置</table-cell>
+      <table-cell>施力</table-cell>
+      <table-cell>移動距離</table-cell>
+      <table-cell>作功</table-cell>
+    </table-row>
+    {#each [{m:"甲 定滑輪",f:"100 N",d:"1 m"},{m:"乙 滑輪組",f:"50 N",d:"2 m"},{m:"丙 斜面（假設長 4 m）",f:"25 N",d:"4 m"}] as q}
+      <table-row>
+        <table-cell>{q.m}</table-cell>
+        <table-cell>{q.f}</table-cell>
+        <table-cell>{q.d}</table-cell>
+        <table-cell><text color="success" weight="medium">100 J</text></table-cell>
+      </table-row>
+    {/each}
+  </table>
+
+  施力不同、移動距離不同，但物體增加的重力位能完全相同。
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    **5 秒判斷法：** 不計摩擦，同物重、同高度、同樣慢速提升，作功必相同。
+
+    省力 ≠ 省功
+  </box>
+  <caption>成就評量：20/27 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 28 題</caption>
+  阿群到五金行想買一把螺絲起子及螺絲，在木作輕隔間作一個掛勾，看到如右圖的工具。
+
+  ![理化3-4_成就評量第28-29題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第28-29題原圖.jpeg)
+
+  **螺絲起子和螺絲，各是何種簡單機械的應用？**
+
+  {#each ["螺絲起子為螺旋、螺絲為輪軸","螺絲起子為輪軸、螺絲為螺旋","螺絲起子和螺絲皆為輪軸","螺絲起子和螺絲皆為螺旋"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[302] user 2026-12-27T13:31:37.372000+08:00
+B
+
+[303] assistant 2026-12-27T13:31:40.986511+08:00
+
+[304] assistant 2026-12-27T13:31:40.993545+08:00
+
+[305] assistant 2026-12-27T13:31:41.214944+08:00
+
+[306] assistant 2026-12-27T13:31:43.678480+08:00
+
+[307] assistant 2026-12-27T13:31:43.687221+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 28 題答對！B</title>
+  - 螺絲起子：輪軸原理。
+  - 螺絲：螺旋原理。
+  <caption>成就評量：21/28 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 29 題</caption>
+  ![理化3-4_成就評量第28-29題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第28-29題原圖.jpeg)
+
+  **應選哪一種組合，使用起來比較省力？**
+
+  {#each ["甲、丙","甲、丁","乙、丙","乙、丁"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[308] user 2026-12-27T13:31:59.921000+08:00
+C
+
+[309] assistant 2026-12-27T13:32:01.103266+08:00
+
+[310] assistant 2026-12-27T13:32:01.364493+08:00
+
+[311] assistant 2026-12-27T13:32:11.385826+08:00
+The output of this plugin was redacted.
+
+[312] assistant 2026-12-27T13:32:14.538136+08:00
+
+[313] assistant 2026-12-27T13:32:14.550044+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 29 題答對！C（乙、丙）</title>
+  - 乙的螺絲起子握柄較粗，施力臂較長。
+  - 丙的螺絲螺紋較密，省力效果較好。
+  <caption>成就評量：22/29 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>成就評量｜第 30 題｜111 年教育會考補考</caption>
+  在一槓桿上施一外力 F，施力後槓桿不發生轉動，已知外力 F 施力點及槓桿上 P、Q、R、S 四個點的位置如右圖所示。
+
+  ![理化3-4_成就評量第30題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第30題原圖.jpeg)
+
+  **若不計槓桿質量和摩擦力的影響，則此槓桿的支點位置最可能為下列何者？**
+
+  {#each ["P","Q","R","S"] as option,i}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn("ABCD"[i])}>（{"ABCD"[i]}）{option}</button>
+  {/each}
+</card>
+
+[314] user 2026-12-27T13:32:41.657000+08:00
+B
+
+[315] assistant 2026-12-27T13:32:43.285693+08:00
+
+[316] assistant 2026-12-27T13:32:43.424128+08:00
+
+[317] assistant 2026-12-27T13:33:00.130961+08:00
+The output of this plugin was redacted.
+
+[318] assistant 2026-12-27T13:33:01.805567+08:00
+
+[319] assistant 2026-12-27T13:33:01.820580+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 30 題答對！B（Q）</title>
+  施力的作用線通過支點時，力臂為零，因此不會產生使槓桿轉動的力矩。
+  <caption>成就評量：23/30 正確</caption>
+</card>
+
+<card gap={3}>
+  <caption>第 31 題｜109 年教育會考｜最後一題</caption>
+  **右圖為輪軸裝置的正視圖及側視圖，若要使用此裝置「省力地」將重物等速向上抬起，下列何種使用方式最適當？**
+
+  ![理化3-4_成就評量第31題原圖.jpeg](sandbox:/mnt/data/理化3-4_成就評量第31題原圖.jpeg)
+
+  {#each ["A","B","C","D"] as option}
+    <button block color="secondary" variant="outline" onClick={()=>GenUI.issueNewTurn(option)}>（{option}）</button>
+  {/each}
+</card>
+
+[320] user 2026-12-27T13:33:35.727000+08:00
+D
+
+[321] assistant 2026-12-27T13:33:37.102596+08:00
+
+[322] assistant 2026-12-27T13:33:37.112942+08:00
+
+[323] assistant 2026-12-27T13:33:37.259023+08:00
+
+[324] assistant 2026-12-27T13:33:44.275869+08:00
+<card gap={2}>
+  <title color="success" size="lg"><icon name="check-circle" color="success"/> 第 31 題答對！D</title>
+  施力於大輪，重物掛於小軸，且兩者繩子位於圓心的相對兩側，因此能省力地將物體向上抬起。
+
+  **輪軸觀念逐漸修正了！**
+</card>
+
+# 理化 3-4 簡單機械｜練習完成
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>首次作答答對</caption>
+      <title size="2xl" color="success" tabularNums={true}>43/53</title>
+    </grid-item>
+    <grid-item>
+      <caption>總正確率</caption>
+      <title size="2xl" color="success" tabularNums={true}>81.1%</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  {#each [{n:"觀念掃描",s:19,t:22},{n:"學習成就評量",s:24,t:31}] as q}
+    <row align="center">
+      <text weight="medium" size="sm" width="112px">{q.n}</text>
+      <box flex={1} height={12} background="surface-tertiary" radius="full" clip={true}>
+        <box height="100%" background="#16a34a" width={`${q.s/q.t*100}%`}/>
+      </box>
+      <text size="sm" tabularNums={true}>{q.s}/{q.t}</text>
+    </row>
+  {/each}
+</card>
+
+## 一、學習成就評量分析
+
+<card gap={3}>
+  {#each [{n:"槓桿",s:5,t:5},{n:"輪軸",s:1,t:5},{n:"滑輪",s:4,t:5},{n:"斜面與螺旋",s:6,t:6},{n:"綜合與會考題",s:8,t:10}] as q}
+    <row align="center">
+      <text size="sm" width="105px">{q.n}</text>
+      <box flex={1} height={22} radius="sm" background="surface-tertiary" clip={true}>
+        <box height="100%" width={`${q.s/q.t*100}%`} background={q.s/q.t<0.5?"#dc2626":q.s/q.t<1?"#eab308":"#16a34a"}/>
+      </box>
+      <text weight="medium" size="sm" width="44px" textAlign="end">{q.s}/{q.t}</text>
+    </row>
+  {/each}
+</card>
+
+## 二、首次作答錯題清單
+
+| 範圍 | 題號 | 原選 → 正解 | 觀念 |
+|---|---|---|---|
+| 觀念掃描 | 槓桿 2 | D → B | 掃把的施力點 |
+| 觀念掃描 | 滑輪 1 | C → A | 滑輪受力平衡 |
+| 觀念掃描 | 滑輪 4 | A → B | 增加砝碼後的平衡 |
+| 成就評量 | 6 | C → D | 輪軸移動距離比 |
+| 成就評量 | 7 | A → B | 作功與單位換算 |
+| 成就評量 | 8 | B → A | 輪軸轉動圈數 |
+| 成就評量 | 9 | A → C | 輪軸省力判斷 |
+| 成就評量 | 15 | D → B | 滑輪與虎克定律 |
+| 成就評量 | 22 | C → D | 生活工具的輪軸應用 |
+| 成就評量 | 27 | A → C | 省力不等於省功 |
+
+## 三、後續加強方向
+
+值得肯定的是，部分前面答錯的觀念，在後面的題目已經能正確運用，例如第 26、31 題的輪軸原理。
+
+這次的即時回饋有達到**當場修正觀念**的效果。建議隔天優先抽查輪軸、滑輪受力平衡及功的計算，不必重新做整份 53 題，確認孩子在沒有提示的情況下仍能正確判斷。
+
+*本次答案依原題獨立解題核定，未使用出版社答案表。*
+
+[325] user 2026-12-27T17:58:18.434406+08:00
+請針對錯題解析@錯題
+
+[326] assistant 2026-12-27T17:58:19.908790+08:00
+
+[327] assistant 2026-12-27T17:58:19.931318+08:00
+
+[328] assistant 2026-12-27T17:58:27.767830+08:00
+我會把這次 10 道錯題依 @錯題 的整批訂正方式整理，特別針對輪軸、滑輪的重複失分，找出可帶到下一題的判斷方法。
+
+[329] assistant 2026-12-27T17:58:31.174452+08:00
+The output of this plugin was redacted.
+
+[330] assistant 2026-12-27T17:58:35.433151+08:00
+The output of this plugin was redacted.
+
+[331] assistant 2026-12-27T17:58:40.301823+08:00
+The output of this plugin was redacted.
+
+[332] assistant 2026-12-27T17:58:45.651498+08:00
+
+[333] assistant 2026-12-27T17:58:46.167776+08:00
+
+[334] assistant 2026-12-27T17:58:53.527221+08:00
+
+[335] assistant 2026-12-27T17:59:01.937844+08:00
+
+[336] assistant 2026-12-27T17:59:02.353796+08:00
+The output of this plugin was redacted.
+
+[337] assistant 2026-12-27T17:59:10.813120+08:00
+# @錯題｜融合模式 v2.1
+## 理化 3-4　簡單機械｜整批錯題訂正
+
+已讀取目前檔案庫中的 PM-00（2026-12-26 增補版）及 PM-01（2026-12-21 核准修訂版），依三層自適應教學進行。
+
+本次共訂正 **10 道錯題**，保留首次作答紀錄，不另外出題。
+
+<card gap={3}>
+  <caption>本批錯題觀念分布</caption>
+  {#each [{n:"輪軸原理",v:4},{n:"滑輪受力",v:3},{n:"功與能量",v:2},{n:"槓桿辨識",v:1}] as q}
+    <row align="center">
+      <text size="sm" width="90px">{q.n}</text>
+      <box height={16} flex={1} background="surface-tertiary" radius="sm" clip={true}>
+        <box height="100%" width={`${q.v/4*100}%`} background={q.v>=3?"#dc2626":"#eab308"}/>
+      </box>
+      <text weight="medium">{q.v} 題</text>
+    </row>
+  {/each}
+  最需要釐清的是輪軸的**轉動圈數、移動距離、受力大小**三者的差異，以及動滑輪的受力平衡。
+</card>
+
+
+
+[338] assistant 2026-12-27T17:59:24.142350+08:00
+
+[339] assistant 2026-12-27T17:59:24.557104+08:00
+
+[340] assistant 2026-12-27T17:59:28.110365+08:00
+
+[341] assistant 2026-12-27T17:59:46.222357+08:00
+
+[342] assistant 2026-12-27T17:59:46.227977+08:00
+
+[343] assistant 2026-12-27T17:59:10.902362+08:00
+# @錯題｜融合模式 v2.1
+## 理化 3-4　簡單機械｜整批錯題訂正
+
+已讀取目前檔案庫中的 PM-00（2026-12-26 增補版）及 PM-01（2026-12-21 核准修訂版），依三層自適應教學進行。
+
+本次共訂正 **10 道錯題**，保留首次作答紀錄，不另外出題。
+
+<card gap={3}>
+  <caption>本批錯題觀念分布</caption>
+  {#each [{n:"輪軸原理",v:4},{n:"滑輪受力",v:3},{n:"功與能量",v:2},{n:"槓桿辨識",v:1}] as q}
+    <row align="center">
+      <text size="sm" width="90px">{q.n}</text>
+      <box height={16} flex={1} background="surface-tertiary" radius="sm" clip={true}>
+        <box height="100%" width={`${q.v/4*100}%`} background={q.v>=3?"#dc2626":"#eab308"}/>
+      </box>
+      <text weight="medium">{q.v} 題</text>
+    </row>
+  {/each}
+  最需要釐清的是輪軸的**轉動圈數、移動距離、受力大小**三者的差異，以及動滑輪的受力平衡。
+</card>
+
+---
+
+# 第一組｜槓桿
+
+## 觀念掃描第 2 題　D → B
+
+<badge color="secondary">第一層・快速訂正</badge>
+
+**原題：** 右圖為同學掃地示意圖，此種情況可視為哪一種槓桿？
+
+<row align="start">
+  <box width="108px">
+    ![理化3-4_槓桿第2題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_槓桿第2題原圖.jpeg)
+  </box>
+  <box flex={1}>
+    - (A) 抗力點在中間
+    - (B) 施力點在中間
+    - (C) 支點在中間
+    - (D) 三者情況皆有
+  </box>
+</row>
+
+### 觀念圖解
+
+<svg viewBox="0 0 320 126" width="100%">
+  <line x1="35" y1="55" x2="285" y2="55" stroke="#64748b" strokeWidth="7" strokeLinecap="round"/>
+  <polygon points="35,59 23,80 47,80" fill="#64748b"/>
+  <circle cx="154" cy="55" r="7" fill="#16a34a"/>
+  <circle cx="285" cy="55" r="7" fill="#dc2626"/>
+  <text x="35" y="101" fontSize="14" textAnchor="middle" fill="currentColor">支點</text>
+  <text x="154" y="35" fontSize="15" fontWeight="bold" textAnchor="middle" fill="#16a34a">施力點</text>
+  <text x="285" y="101" fontSize="14" textAnchor="middle" fill="#dc2626">抗力點</text>
+  <text x="35" y="120" fontSize="12" textAnchor="middle" fill="currentColor">上方的手</text>
+  <text x="154" y="120" fontSize="12" textAnchor="middle" fill="currentColor">下方的手</text>
+  <text x="285" y="120" fontSize="12" textAnchor="middle" fill="currentColor">掃把頭</text>
+</svg>
+
+| 選項 | 辨析 |
+|---|---|
+| A | 抗力點在末端，不在中間。 |
+| B | <text color="success" weight="medium">正確。下方的手施力，位於中間。</text> |
+| C | 支點是上方的手，不在中間。 |
+| D | 題目限定圖中的操作方式，並非三種皆有。 |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：** 找出支點、施力點與抗力點，再判斷誰在中間。
+</box>
+
+---
+
+# 第二組｜滑輪受力
+
+## 觀念掃描第 1 題　C → A
+
+<badge color="info">第二層・四選一決勝</badge>
+
+**原題：** 如右圖所示，將甲、乙兩物體懸掛於一滑輪組而達靜力平衡，若滑輪及繩的重量皆可忽略不計，則甲、乙的重量關係為何？
+
+<row align="start">
+  <box width="130px">
+    ![理化3-4_滑輪第1題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_滑輪第1題原圖.jpeg)
+  </box>
+  <box flex={1}>
+    - (A) 甲＞乙
+    - (B) 甲＜乙
+    - (C) 甲＝乙
+    - (D) 無特定關係
+  </box>
+</row>
+
+<svg viewBox="0 0 320 249" width="100%">
+  <rect x="50" y="9" width="220" height="8" fill="#94a3b8"/>
+  <circle cx="210" cy="58" r="30" stroke="#64748b" strokeWidth="2" fill="#dbeafe"/>
+  <line x1="210" y1="17" x2="210" y2="58" stroke="#64748b" strokeWidth="4"/>
+  <circle cx="150" cy="145" r="30" stroke="#64748b" strokeWidth="2" fill="#dbeafe"/>
+  <path d="M120 17 V145 A30 30 0 0 0 180 145 V58 A30 30 0 0 1 240 58 V185" stroke="#475569" strokeWidth="2.5" fill="none"/>
+  {#each [120,180,240] as x}
+    <path d={`M${x} 133 V91 l-6 8 M${x} 91 l6 8`} stroke="#16a34a" strokeWidth="2.8" fill="none"/>
+    <text x={x-5} y="83" fontSize="15" fill="#16a34a" fontWeight="bold">T</text>
+  {/each}
+  <line x1="150" y1="145" x2="150" y2="200" stroke="#64748b" strokeWidth="3"/>
+  <rect x="116" y="198" width="68" height="28" rx="3" fill="#64748b"/>
+  <text x="150" y="217" fill="white" textAnchor="middle" fontSize="14">甲：2T</text>
+  <rect x="210" y="185" width="60" height="28" rx="3" fill="#64748b"/>
+  <text x="240" y="204" fill="white" textAnchor="middle" fontSize="14">乙：T</text>
+</svg>
+
+同一條理想繩的張力皆為 T，但甲由兩段繩子支撐，乙只有一段。
+
+\[
+W_{\甲}=2T=2W_{\乙}
+\]
+
+| 選項 | 辨析 |
+|---|---|
+| A | <text color="success" weight="medium">正確。甲是乙重量的兩倍。</text> |
+| B | 大小關係顛倒。 |
+| C | 混淆繩子張力相同與物體重量相同。 |
+| D | 由受力平衡可以確定重量關係。 |
+
+**C、A 決勝差異：** 張力相同，不代表物重相同。
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：數支撐動滑輪的繩段，不是數滑輪。**
+</box>
+
+## 觀念掃描第 4 題　A → B
+
+<badge color="warning">第三層・觀念突破</badge>
+
+**原題：** 如右圖所示，在滑輪組的滑輪下分別掛上砝碼甲、乙後，恰好達成平衡，若滑輪重、繩重及摩擦力均皆可忽略不計，今在甲、乙下各加掛一個質量相等的小砝碼，則甲會如何？
+
+<row align="start">
+  <box width="120px">
+    ![理化3-4_滑輪第4題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_滑輪第4題原圖.jpeg)
+  </box>
+  <box flex={1}>
+    - (A) 甲將下降
+    - (B) 甲將上升
+    - (C) 甲、乙仍保持平衡
+    - (D) 條件不足，不能判斷
+  </box>
+</row>
+
+原本平衡需要符合：
+
+\[
+W_{\甲}=2W_{\乙}
+\]
+
+假設原本甲重 20 kgw、乙重 10 kgw，兩側各增加 1 kgw。
+
+<card gap={2}>
+  <caption>增加砝碼後的平衡條件比較</caption>
+  <row align="center">
+    <text width="85px" size="sm">甲實際重量</text>
+    <box flex={1} height={26} radius="sm" background="surface-tertiary">
+      <box width="95.45%" height="100%" background="#64748b" radius="sm"/>
+    </box>
+    **21 kgw**
+  </row>
+  <row align="center">
+    <text width="85px" size="sm">乙可平衡的甲重量</text>
+    <box flex={1} height={26} background="#16a34a" radius="sm"/>
+    **22 kgw**
+  </row>
+  <title color="success" textAlign="center">甲上升 ↑　乙下降 ↓</title>
+</card>
+
+此處的 22 kgw 是乙側在靜力平衡條件下可平衡的甲側重量，不是運動時的實際繩索拉力。
+
+| 選項 | 辨析 |
+|---|---|
+| A | 把運動方向判斷反了。 |
+| B | <text color="success" weight="medium">正確。乙側增加的平衡能力較大。</text> |
+| C | 雖然各增加相同重量，卻破壞原本的 2：1 關係。 |
+| D | 已知原本平衡和增加量相同，足以判斷。 |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：** 原本是 2：1 的平衡，兩邊各加 1，比例就改變了。
+</box>
+
+## 成就評量第 15 題　D → B
+
+<badge color="warning">第三層・觀念突破</badge>
+
+**原題：** 如右圖，動滑輪及兩個完全相同之 A、B 彈簧，其質量均可不計，當施力 F 拉 A 彈簧時，B 彈簧伸長量為 4 公分，則此時 A 彈簧之伸長量為多少公分？
+
+<row align="start">
+  <box width="95px">
+    ![理化3-4_成就評量第15題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_成就評量第15題原圖.jpeg)
+  </box>
+  <box flex={1}>
+    - (A) 1
+    - (B) 2
+    - (C) 4
+    - (D) 8
+  </box>
+</row>
+
+### 兩階段解題
+
+1. 動滑輪受到兩段繩子的張力，因此 B 彈簧受力是 A 彈簧的兩倍。
+2. 相同彈簧在彈性限度內，伸長量與受到的力成正比。
+
+<card gap={2}>
+  <row align="center">
+    <text weight="medium" width="65px">A 彈簧</text>
+    <box flex={1} background="surface-tertiary" radius="sm" height={18}>
+      <box width="50%" height="100%" background="#16a34a" radius="sm"/>
+    </box>
+    **2 cm**
+  </row>
+  <row align="center">
+    <text weight="medium" width="65px">B 彈簧</text>
+    <box flex={1} background="#64748b" radius="sm" height={18}/>
+    **4 cm**
+  </row>
+  \[
+  x_A=\frac{x_B}{2}=\frac{4}{2}=2\text{ cm}
+  \]
+</card>
+
+| 選項 | 辨析 |
+|---|---|
+| A | 錯誤地將受力比例視為 1：4。 |
+| B | <text color="success" weight="medium">正確。A 的伸長量是 B 的一半。</text> |
+| C | 忽略動滑輪的兩段繩子支撐。 |
+| D | 把 A、B 的受力比例顛倒。 |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：先求受力比例，再求彈簧伸長比例。**
+</box>
+
+---
+
+# 第三組｜輪軸
+
+這是本次最值得集中複習的觀念。
+
+## 成就評量第 6 題　C → D
+
+<badge color="info">第二層・四選一決勝</badge>
+
+**原題：** 輪直徑為 100 公分，軸直徑為 40 公分，今欲使懸掛於軸上的 800 克重的物體等速上升 100 公分，須在輪上下拉繩長多少公分？
+
+- (A) 100
+- (B) 150
+- (C) 200
+- (D) 250
+
+輪和軸同步轉動，每轉一圈各自捲動的繩長為圓周長。
+
+\[
+\frac{輪的繩長}{軸的繩長}
+=\frac{100}{40}=2.5
+\]
+
+\[
+100\times2.5=\boxed{250\text{ cm}}
+\]
+
+| 選項 | 辨析 |
+|---|---|
+| A | 忽略輪與軸的直徑差異。 |
+| B | 不符合 2.5：1 的距離比。 |
+| C | 錯把距離比當成 2：1。 |
+| D | <text color="success" weight="medium">正確。100 × 2.5＝250。</text> |
+
+**易錯陷阱：** 800 克重是干擾資訊，本題只需要直徑比。
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：移動距離比＝半徑比＝直徑比。**
+</box>
+
+## 成就評量第 8、9 題｜共用原圖
+
+右圖為一輪軸的裝置，欲吊起 40 kgw 的物體，輪上施力為 F，若不計摩擦力。
+
+![理化3-4_成就評量第8-10題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_成就評量第8-10題原圖.jpeg)
+
+### 第 8 題　B → A
+
+<badge color="secondary">第一層・快速訂正</badge>
+
+**原題：** 若輪轉 1 圈，則軸轉多少圈？
+
+- (A) 1
+- (B) 2
+- (C) 3
+- (D) 4
+
+{@body const [angle,setAngle] = DIL.useState(0)}
+<card gap={3}>
+  <svg viewBox="0 0 320 210" width="100%">
+    <circle cx="160" cy="98" r="80" fill="#dbeafe" stroke="#3b82f6" strokeWidth="2"/>
+    <circle cx="160" cy="98" r="40" fill="#93c5fd" stroke="#1d4ed8" strokeWidth="2"/>
+    <g transform={`rotate(${angle} 160 98)`}>
+      <line x1="160" y1="98" x2="160" y2="18" stroke="#dc2626" strokeWidth="4"/>
+      <circle cx="160" cy="18" r="5" fill="#dc2626"/>
+      <circle cx="160" cy="58" r="5" fill="#16a34a"/>
+    </g>
+    <circle cx="160" cy="98" r="4" fill="#334155"/>
+    <text x="160" y="202" textAnchor="middle" fill="currentColor" fontSize="14">輪和軸同步轉動</text>
+  </svg>
+  <slider min={0} max={360} step={15} value={angle} onChange={setAngle} marks={[{value:0,label:"0°"},{value:180,label:"180°"},{value:360,label:"360°"}]}/>
+  <grid columns={2}>
+    <grid-item>
+      <caption>大輪轉動圈數</caption>
+      <title color="danger" size="xl">{(angle/360).toFixed(2)}</title>
+    </grid-item>
+    <grid-item>
+      <caption>小軸轉動圈數</caption>
+      <title color="success" size="xl">{(angle/360).toFixed(2)}</title>
+    </grid-item>
+  </grid>
+  <caption>拖動滑桿，觀察輪和軸同步旋轉。</caption>
+</card>
+
+(A) 正確；(B)、(C)、(D) 皆錯，因為輪和軸固定在一起，轉動圈數必定相同。
+
+**B、A 決勝差異：** 半徑比為 2：1，不是轉動圈數比。
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：輪軸同圈數，繩長不同。**
+</box>
+
+### 第 9 題　A → C
+
+<badge color="info">第二層・四選一決勝</badge>
+
+**原題：** 此輪軸屬於下列何種類型的機械裝置？
+
+- (A) 費力、省時
+- (B) 費力、費時
+- (C) 省力、費時
+- (D) 省力、省時
+
+<svg viewBox="0 0 320 186" width="100%">
+  <circle cx="160" cy="70" r="60" fill="#dbeafe" stroke="#3b82f6" strokeWidth="2"/>
+  <circle cx="160" cy="70" r="30" fill="#bfdbfe" stroke="#2563eb" strokeWidth="2"/>
+  <circle cx="160" cy="70" r="3" fill="#64748b"/>
+  <line x1="130" y1="70" x2="160" y2="70" stroke="#dc2626" strokeWidth="3"/>
+  <line x1="160" y1="70" x2="220" y2="70" stroke="#16a34a" strokeWidth="3"/>
+  <text x="143" y="60" textAnchor="middle" fill="#dc2626" fontSize="14">5</text>
+  <text x="190" y="60" textAnchor="middle" fill="#16a34a" fontSize="14">10</text>
+  <path d="M130 70 V140" stroke="#64748b" strokeWidth="2"/>
+  <rect x="100" y="140" width="60" height="28" rx="3" fill="#64748b"/>
+  <text x="130" y="158" fontSize="13" textAnchor="middle" fill="white">40 kgw</text>
+  <path d="M220 70 V146 l-6 -8 M220 146 l6 -8" stroke="#16a34a" strokeWidth="3" fill="none"/>
+  <text x="235" y="133" fontSize="16" fill="#16a34a" fontWeight="bold">F</text>
+  <text x="160" y="184" fontSize="14" textAnchor="middle" fill="#16a34a">施力臂＞抗力臂</text>
+</svg>
+
+| 選項 | 辨析 |
+|---|---|
+| A | 若施力於小軸、帶動大輪才符合。 |
+| B | 不符合圖中施力臂與抗力臂的關係。 |
+| C | <text color="success" weight="medium">正確。施力於大輪，省力但費時。</text> |
+| D | 理想機械不能同時省力又省移動距離。 |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：看 F 作用在哪裡，大輪帶小軸就省力。**
+</box>
+
+## 成就評量第 22 題　C → D
+
+<badge color="info">第二層・四選一決勝</badge>
+
+**原題：** 下圖何者不是省力的輪軸？
+
+![理化3-4_成就評量第22題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_成就評量第22題原圖.jpeg)
+
+| 原選項 | 作用原理 | 判斷 |
+|---|---|---|
+| A 螺絲起子 | 大握柄帶動細軸 | 省力 |
+| B 喇叭鎖 | 大轉鈕帶動軸 | 省力 |
+| C 方向盤 | 大方向盤帶動轉軸 | 省力 |
+| D 滾筒狀擀麵棍 | 小軸帶動大滾筒 | <text color="success" weight="medium">費力（正解）</text> |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：** 不要背工具的名字，直接找施力位置，判斷是輪帶軸還是軸帶輪。
+</box>
+
+---
+
+# 第四組｜功與能量
+
+## 成就評量第 7 題　A → B
+
+<badge color="warning">第三層・觀念突破</badge>
+
+**原題：** 一輪軸的輪半徑為 20 cm，軸半徑為 5 cm，軸上懸掛 40 kgw 的重物，今欲使物體等速上升 20 cm，不計摩擦力，則下列何項錯誤？（g＝10 m/s²）
+
+- (A) 輪上要施力 10 kgw
+- (B) 該力需作功 8 J
+- (C) 輪上的繩子要拉下 80 cm
+- (D) 物體位能增加 80 J
+
+{@body const [step,setStep] = DIL.useState("1")}
+<card gap={3}>
+  <segmented-control value={step} onChange={setStep} options={[{label:"① 施力",value:"1"},{label:"② 距離",value:"2"},{label:"③ 作功",value:"3"}]}/>
+  {#if step==="1"}
+    <caption>利用力矩平衡</caption>
+    \[
+    F\times20=40\times5
+    \]
+    <title color="success" size="xl" textAlign="center">F＝10 kgw＝100 N</title>
+  {:else if step==="2"}
+    <caption>利用輪軸半徑比</caption>
+    \[
+    20\times\frac{20}{5}=80\text{ cm}
+    \]
+    <title color="success" size="xl" textAlign="center">拉下距離＝0.8 m</title>
+  {:else}
+    <caption>將單位換成牛頓、公尺後計算</caption>
+    \[
+    W=Fs=100\times0.8
+    \]
+    <title color="success" size="xl" textAlign="center">作功＝80 J</title>
+  {/if}
+</card>
+
+| 選項 | 核對結果 |
+|---|---|
+| A | 正確，施力為 10 kgw。 |
+| B | <text color="danger" weight="medium">錯誤，作功應為 80 J。</text> |
+| C | 正確，繩子拉下 80 cm。 |
+| D | 正確，位能增加 400 × 0.2＝80 J。 |
+
+**特別注意：本題問的是錯誤選項。**
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：** 遇到焦耳（J），先確認「牛頓 × 公尺」，再計算。
+</box>
+
+## 成就評量第 27 題　A → C
+
+<badge color="warning">第三層・觀念突破</badge>
+
+**原題：** 依右圖所示的方法，利用繩索將同一物體從地面拉到高度 h 的位置。假設滑輪平穩轉動，物體與斜面之間的摩擦、以及滑輪和繩索的質量可忽略不計。甲：利用定滑輪；乙：利用定滑輪與動滑輪；丙：利用斜面。依上述的方法慢慢地向上拉起來時，用力拉繩索所作的功分別為 W甲、W乙、W丙，有關這三者的大小關係，下列何者正確？
+
+![理化3-4_成就評量第27題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_成就評量第27題原圖.jpeg)
+
+- (A) W甲＞W乙＞W丙
+- (B) W甲＝W乙＞W丙
+- (C) W甲＝W乙＝W丙
+- (D) W甲＜W乙＜W丙
+
+<card gap={3}>
+  <caption>以 100 N 的物體上升 1 m 為例</caption>
+  {#each ["甲・定滑輪","乙・滑輪組","丙・斜面"] as item}
+    <row align="center">
+      <text size="sm" width="100px">{item}</text>
+      <box background="#16a34a" height={22} radius="sm" flex={1}/>
+      **100 J**
+    </row>
+  {/each}
+  \[
+  W=mgh
+  \]
+  三種方式到達相同高度，增加的重力位能全部相同。
+</card>
+
+| 選項 | 辨析 |
+|---|---|
+| A | 把省力誤認為省功。 |
+| B | 斜面的作功不會因此減少。 |
+| C | <text color="success" weight="medium">正確。三者作功相同。</text> |
+| D | 即使施力距離不同，作功也不會因此增加。 |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：同一物體、同一高度、不計摩擦、慢慢提升，作功相同。**
+</box>
+
+---
+
+# 本章最重要的決勝觀念
+
+<card gap={3}>
+  <title size="lg">簡單機械｜考前速記</title>
+  <divider/>
+  **① 槓桿**
+
+  \[
+  施力\times施力臂=抗力\times抗力臂
+  \]
+
+  **② 輪軸**
+
+  | 物理量 | 輪與軸的關係 |
+  |---|---|
+  | 轉動圈數 | 相同 |
+  | 繩子移動距離 | 與半徑成正比 |
+  | 平衡所需的力 | 與力臂成反比 |
+
+  **③ 理想滑輪組**
+
+  \[
+  施力=\frac{物重}{支撐動滑輪的繩段數}
+  \]
+
+  **④ 光滑斜面**
+
+  \[
+  施力\times斜面長=物重\times高度
+  \]
+
+  <box background="#e8f2fd" radius="md" padding={3} theme="light">
+    <title color="#1e40af" textAlign="center" size="lg">省力不省功</title>
+    <text color="#1e40af" textAlign="center">所有簡單機械共同的核心原理</text>
+  </box>
+</card>
+
+## PM-01 批次成果摘要
+
+- 完成原題訂正：10/10 題。
+- 首次作答：43/53 題正確。
+- 答案及必要原圖已重新核對，正解依原題獨立推導，尚無出版社答案表可供交叉查驗。
+- 優先複習：輪軸的三種比例、滑輪的受力平衡。
+- 尚未進行獨立再測，因此不能認定觀念已完全精熟。
+
+本次不建立索引、不增加補救題、不啟動適性家教。
+
+[344] assistant 2026-12-27T17:59:46.233192+08:00
+---
+
+# 第一組｜槓桿
+
+## 觀念掃描第 2 題　D → B
+
+<badge color="secondary">第一層・快速訂正</badge>
+
+**原題：** 右圖為同學掃地示意圖，此種情況可視為哪一種槓桿？
+
+<row align="start">
+  <box width="108px">
+    ![理化3-4_槓桿第2題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_槓桿第2題原圖.jpeg)
+  </box>
+  <box flex={1}>
+    - (A) 抗力點在中間
+    - (B) 施力點在中間
+    - (C) 支點在中間
+    - (D) 三者情況皆有
+  </box>
+</row>
+
+### 觀念圖解
+
+<svg viewBox="0 0 320 126" width="100%">
+  <line x1="35" y1="55" x2="285" y2="55" stroke="#64748b" strokeWidth="7" strokeLinecap="round"/>
+  <polygon points="35,59 23,80 47,80" fill="#64748b"/>
+  <circle cx="154" cy="55" r="7" fill="#16a34a"/>
+  <circle cx="285" cy="55" r="7" fill="#dc2626"/>
+  <text x="35" y="101" fontSize="14" textAnchor="middle" fill="currentColor">支點</text>
+  <text x="154" y="35" fontSize="15" fontWeight="bold" textAnchor="middle" fill="#16a34a">施力點</text>
+  <text x="285" y="101" fontSize="14" textAnchor="middle" fill="#dc2626">抗力點</text>
+  <text x="35" y="120" fontSize="12" textAnchor="middle" fill="currentColor">上方的手</text>
+  <text x="154" y="120" fontSize="12" textAnchor="middle" fill="currentColor">下方的手</text>
+  <text x="285" y="120" fontSize="12" textAnchor="middle" fill="currentColor">掃把頭</text>
+</svg>
+
+| 選項 | 辨析 |
+|---|---|
+| A | 抗力點在末端，不在中間。 |
+| B | <text color="success" weight="medium">正確。下方的手施力，位於中間。</text> |
+| C | 支點是上方的手，不在中間。 |
+| D | 題目限定圖中的操作方式，並非三種皆有。 |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：** 找出支點、施力點與抗力點，再判斷誰在中間。
+</box>
+
+---
+
+# 第二組｜滑輪受力
+
+## 觀念掃描第 1 題　C → A
+
+<badge color="info">第二層・四選一決勝</badge>
+
+**原題：** 如右圖所示，將甲、乙兩物體懸掛於一滑輪組而達靜力平衡，若滑輪及繩的重量皆可忽略不計，則甲、乙的重量關係為何？
+
+<row align="start">
+  <box width="130px">
+    ![理化3-4_滑輪第1題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_滑輪第1題原圖.jpeg)
+  </box>
+  <box flex={1}>
+    - (A) 甲＞乙
+    - (B) 甲＜乙
+    - (C) 甲＝乙
+    - (D) 無特定關係
+  </box>
+</row>
+
+<svg viewBox="0 0 320 249" width="100%">
+  <rect x="50" y="9" width="220" height="8" fill="#94a3b8"/>
+  <circle cx="210" cy="58" r="30" stroke="#64748b" strokeWidth="2" fill="#dbeafe"/>
+  <line x1="210" y1="17" x2="210" y2="58" stroke="#64748b" strokeWidth="4"/>
+  <circle cx="150" cy="145" r="30" stroke="#64748b" strokeWidth="2" fill="#dbeafe"/>
+  <path d="M120 17 V145 A30 30 0 0 0 180 145 V58 A30 30 0 0 1 240 58 V185" stroke="#475569" strokeWidth="2.5" fill="none"/>
+  {#each [120,180,240] as x}
+    <path d={`M${x} 133 V91 l-6 8 M${x} 91 l6 8`} stroke="#16a34a" strokeWidth="2.8" fill="none"/>
+    <text x={x-5} y="83" fontSize="15" fill="#16a34a" fontWeight="bold">T</text>
+  {/each}
+  <line x1="150" y1="145" x2="150" y2="200" stroke="#64748b" strokeWidth="3"/>
+  <rect x="116" y="198" width="68" height="28" rx="3" fill="#64748b"/>
+  <text x="150" y="217" fill="white" textAnchor="middle" fontSize="14">甲：2T</text>
+  <rect x="210" y="185" width="60" height="28" rx="3" fill="#64748b"/>
+  <text x="240" y="204" fill="white" textAnchor="middle" fontSize="14">乙：T</text>
+</svg>
+
+同一條理想繩的張力皆為 T，但甲由兩段繩子支撐，乙只有一段。
+
+\[
+W_{\甲}=2T=2W_{\乙}
+\]
+
+| 選項 | 辨析 |
+|---|---|
+| A | <text color="success" weight="medium">正確。甲是乙重量的兩倍。</text> |
+| B | 大小關係顛倒。 |
+| C | 混淆繩子張力相同與物體重量相同。 |
+| D | 由受力平衡可以確定重量關係。 |
+
+**C、A 決勝差異：** 張力相同，不代表物重相同。
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：數支撐動滑輪的繩段，不是數滑輪。**
+</box>
+
+## 觀念掃描第 4 題　A → B
+
+<badge color="warning">第三層・觀念突破</badge>
+
+**原題：** 如右圖所示，在滑輪組的滑輪下分別掛上砝碼甲、乙後，恰好達成平衡，若滑輪重、繩重及摩擦力均皆可忽略不計，今在甲、乙下各加掛一個質量相等的小砝碼，則甲會如何？
+
+<row align="start">
+  <box width="120px">
+    ![理化3-4_滑輪第4題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_滑輪第4題原圖.jpeg)
+  </box>
+  <box flex={1}>
+    - (A) 甲將下降
+    - (B) 甲將上升
+    - (C) 甲、乙仍保持平衡
+    - (D) 條件不足，不能判斷
+  </box>
+</row>
+
+原本平衡需要符合：
+
+\[
+W_{\甲}=2W_{\乙}
+\]
+
+假設原本甲重 20 kgw、乙重 10 kgw，兩側各增加 1 kgw。
+
+<card gap={2}>
+  <caption>增加砝碼後的平衡條件比較</caption>
+  <row align="center">
+    <text width="85px" size="sm">甲實際重量</text>
+    <box flex={1} height={26} radius="sm" background="surface-tertiary">
+      <box width="95.45%" height="100%" background="#64748b" radius="sm"/>
+    </box>
+    **21 kgw**
+  </row>
+  <row align="center">
+    <text width="85px" size="sm">乙可平衡的甲重量</text>
+    <box flex={1} height={26} background="#16a34a" radius="sm"/>
+    **22 kgw**
+  </row>
+  <title color="success" textAlign="center">甲上升 ↑　乙下降 ↓</title>
+</card>
+
+此處的 22 kgw 是乙側在靜力平衡條件下可平衡的甲側重量，不是運動時的實際繩索拉力。
+
+| 選項 | 辨析 |
+|---|---|
+| A | 把運動方向判斷反了。 |
+| B | <text color="success" weight="medium">正確。乙側增加的平衡能力較大。</text> |
+| C | 雖然各增加相同重量，卻破壞原本的 2：1 關係。 |
+| D | 已知原本平衡和增加量相同，足以判斷。 |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：** 原本是 2：1 的平衡，兩邊各加 1，比例就改變了。
+</box>
+
+## 成就評量第 15 題　D → B
+
+<badge color="warning">第三層・觀念突破</badge>
+
+**原題：** 如右圖，動滑輪及兩個完全相同之 A、B 彈簧，其質量均可不計，當施力 F 拉 A 彈簧時，B 彈簧伸長量為 4 公分，則此時 A 彈簧之伸長量為多少公分？
+
+<row align="start">
+  <box width="95px">
+    ![理化3-4_成就評量第15題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_成就評量第15題原圖.jpeg)
+  </box>
+  <box flex={1}>
+    - (A) 1
+    - (B) 2
+    - (C) 4
+    - (D) 8
+  </box>
+</row>
+
+### 兩階段解題
+
+1. 動滑輪受到兩段繩子的張力，因此 B 彈簧受力是 A 彈簧的兩倍。
+2. 相同彈簧在彈性限度內，伸長量與受到的力成正比。
+
+<card gap={2}>
+  <row align="center">
+    <text weight="medium" width="65px">A 彈簧</text>
+    <box flex={1} background="surface-tertiary" radius="sm" height={18}>
+      <box width="50%" height="100%" background="#16a34a" radius="sm"/>
+    </box>
+    **2 cm**
+  </row>
+  <row align="center">
+    <text weight="medium" width="65px">B 彈簧</text>
+    <box flex={1} background="#64748b" radius="sm" height={18}/>
+    **4 cm**
+  </row>
+  \[
+  x_A=\frac{x_B}{2}=\frac{4}{2}=2\text{ cm}
+  \]
+</card>
+
+| 選項 | 辨析 |
+|---|---|
+| A | 錯誤地將受力比例視為 1：4。 |
+| B | <text color="success" weight="medium">正確。A 的伸長量是 B 的一半。</text> |
+| C | 忽略動滑輪的兩段繩子支撐。 |
+| D | 把 A、B 的受力比例顛倒。 |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：先求受力比例，再求彈簧伸長比例。**
+</box>
+
+---
+
+# 第三組｜輪軸
+
+這是本次最值得集中複習的觀念。
+
+## 成就評量第 6 題　C → D
+
+<badge color="info">第二層・四選一決勝</badge>
+
+**原題：** 輪直徑為 100 公分，軸直徑為 40 公分，今欲使懸掛於軸上的 800 克重的物體等速上升 100 公分，須在輪上下拉繩長多少公分？
+
+- (A) 100
+- (B) 150
+- (C) 200
+- (D) 250
+
+輪和軸同步轉動，每轉一圈各自捲動的繩長為圓周長。
+
+\[
+\frac{輪的繩長}{軸的繩長}
+=\frac{100}{40}=2.5
+\]
+
+\[
+100\times2.5=\boxed{250\text{ cm}}
+\]
+
+| 選項 | 辨析 |
+|---|---|
+| A | 忽略輪與軸的直徑差異。 |
+| B | 不符合 2.5：1 的距離比。 |
+| C | 錯把距離比當成 2：1。 |
+| D | <text color="success" weight="medium">正確。100 × 2.5＝250。</text> |
+
+**易錯陷阱：** 800 克重是干擾資訊，本題只需要直徑比。
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：移動距離比＝半徑比＝直徑比。**
+</box>
+
+## 成就評量第 8、9 題｜共用原圖
+
+右圖為一輪軸的裝置，欲吊起 40 kgw 的物體，輪上施力為 F，若不計摩擦力。
+
+![理化3-4_成就評量第8-10題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_成就評量第8-10題原圖.jpeg)
+
+### 第 8 題　B → A
+
+<badge color="secondary">第一層・快速訂正</badge>
+
+**原題：** 若輪轉 1 圈，則軸轉多少圈？
+
+- (A) 1
+- (B) 2
+- (C) 3
+- (D) 4
+
+{@body const [angle,setAngle] = DIL.useState(0)}
+<card gap={3}>
+  <svg viewBox="0 0 320 210" width="100%">
+    <circle cx="160" cy="98" r="80" fill="#dbeafe" stroke="#3b82f6" strokeWidth="2"/>
+    <circle cx="160" cy="98" r="40" fill="#93c5fd" stroke="#1d4ed8" strokeWidth="2"/>
+    <g transform={`rotate(${angle} 160 98)`}>
+      <line x1="160" y1="98" x2="160" y2="18" stroke="#dc2626" strokeWidth="4"/>
+      <circle cx="160" cy="18" r="5" fill="#dc2626"/>
+      <circle cx="160" cy="58" r="5" fill="#16a34a"/>
+    </g>
+    <circle cx="160" cy="98" r="4" fill="#334155"/>
+    <text x="160" y="202" textAnchor="middle" fill="currentColor" fontSize="14">輪和軸同步轉動</text>
+  </svg>
+  <slider min={0} max={360} step={15} value={angle} onChange={setAngle} marks={[{value:0,label:"0°"},{value:180,label:"180°"},{value:360,label:"360°"}]}/>
+  <grid columns={2}>
+    <grid-item>
+      <caption>大輪轉動圈數</caption>
+      <title color="danger" size="xl">{(angle/360).toFixed(2)}</title>
+    </grid-item>
+    <grid-item>
+      <caption>小軸轉動圈數</caption>
+      <title color="success" size="xl">{(angle/360).toFixed(2)}</title>
+    </grid-item>
+  </grid>
+  <caption>拖動滑桿，觀察輪和軸同步旋轉。</caption>
+</card>
+
+(A) 正確；(B)、(C)、(D) 皆錯，因為輪和軸固定在一起，轉動圈數必定相同。
+
+**B、A 決勝差異：** 半徑比為 2：1，不是轉動圈數比。
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：輪軸同圈數，繩長不同。**
+</box>
+
+### 第 9 題　A → C
+
+<badge color="info">第二層・四選一決勝</badge>
+
+**原題：** 此輪軸屬於下列何種類型的機械裝置？
+
+- (A) 費力、省時
+- (B) 費力、費時
+- (C) 省力、費時
+- (D) 省力、省時
+
+<svg viewBox="0 0 320 186" width="100%">
+  <circle cx="160" cy="70" r="60" fill="#dbeafe" stroke="#3b82f6" strokeWidth="2"/>
+  <circle cx="160" cy="70" r="30" fill="#bfdbfe" stroke="#2563eb" strokeWidth="2"/>
+  <circle cx="160" cy="70" r="3" fill="#64748b"/>
+  <line x1="130" y1="70" x2="160" y2="70" stroke="#dc2626" strokeWidth="3"/>
+  <line x1="160" y1="70" x2="220" y2="70" stroke="#16a34a" strokeWidth="3"/>
+  <text x="143" y="60" textAnchor="middle" fill="#dc2626" fontSize="14">5</text>
+  <text x="190" y="60" textAnchor="middle" fill="#16a34a" fontSize="14">10</text>
+  <path d="M130 70 V140" stroke="#64748b" strokeWidth="2"/>
+  <rect x="100" y="140" width="60" height="28" rx="3" fill="#64748b"/>
+  <text x="130" y="158" fontSize="13" textAnchor="middle" fill="white">40 kgw</text>
+  <path d="M220 70 V146 l-6 -8 M220 146 l6 -8" stroke="#16a34a" strokeWidth="3" fill="none"/>
+  <text x="235" y="133" fontSize="16" fill="#16a34a" fontWeight="bold">F</text>
+  <text x="160" y="184" fontSize="14" textAnchor="middle" fill="#16a34a">施力臂＞抗力臂</text>
+</svg>
+
+| 選項 | 辨析 |
+|---|---|
+| A | 若施力於小軸、帶動大輪才符合。 |
+| B | 不符合圖中施力臂與抗力臂的關係。 |
+| C | <text color="success" weight="medium">正確。施力於大輪，省力但費時。</text> |
+| D | 理想機械不能同時省力又省移動距離。 |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：看 F 作用在哪裡，大輪帶小軸就省力。**
+</box>
+
+## 成就評量第 22 題　C → D
+
+<badge color="info">第二層・四選一決勝</badge>
+
+**原題：** 下圖何者不是省力的輪軸？
+
+![理化3-4_成就評量第22題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_成就評量第22題原圖.jpeg)
+
+| 原選項 | 作用原理 | 判斷 |
+|---|---|---|
+| A 螺絲起子 | 大握柄帶動細軸 | 省力 |
+| B 喇叭鎖 | 大轉鈕帶動軸 | 省力 |
+| C 方向盤 | 大方向盤帶動轉軸 | 省力 |
+| D 滾筒狀擀麵棍 | 小軸帶動大滾筒 | <text color="success" weight="medium">費力（正解）</text> |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：** 不要背工具的名字，直接找施力位置，判斷是輪帶軸還是軸帶輪。
+</box>
+
+---
+
+# 第四組｜功與能量
+
+## 成就評量第 7 題　A → B
+
+<badge color="warning">第三層・觀念突破</badge>
+
+**原題：** 一輪軸的輪半徑為 20 cm，軸半徑為 5 cm，軸上懸掛 40 kgw 的重物，今欲使物體等速上升 20 cm，不計摩擦力，則下列何項錯誤？（g＝10 m/s²）
+
+- (A) 輪上要施力 10 kgw
+- (B) 該力需作功 8 J
+- (C) 輪上的繩子要拉下 80 cm
+- (D) 物體位能增加 80 J
+
+{@body const [step,setStep] = DIL.useState("1")}
+<card gap={3}>
+  <segmented-control value={step} onChange={setStep} options={[{label:"① 施力",value:"1"},{label:"② 距離",value:"2"},{label:"③ 作功",value:"3"}]}/>
+  {#if step==="1"}
+    <caption>利用力矩平衡</caption>
+    \[
+    F\times20=40\times5
+    \]
+    <title color="success" size="xl" textAlign="center">F＝10 kgw＝100 N</title>
+  {:else if step==="2"}
+    <caption>利用輪軸半徑比</caption>
+    \[
+    20\times\frac{20}{5}=80\text{ cm}
+    \]
+    <title color="success" size="xl" textAlign="center">拉下距離＝0.8 m</title>
+  {:else}
+    <caption>將單位換成牛頓、公尺後計算</caption>
+    \[
+    W=Fs=100\times0.8
+    \]
+    <title color="success" size="xl" textAlign="center">作功＝80 J</title>
+  {/if}
+</card>
+
+| 選項 | 核對結果 |
+|---|---|
+| A | 正確，施力為 10 kgw。 |
+| B | <text color="danger" weight="medium">錯誤，作功應為 80 J。</text> |
+| C | 正確，繩子拉下 80 cm。 |
+| D | 正確，位能增加 400 × 0.2＝80 J。 |
+
+**特別注意：本題問的是錯誤選項。**
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：** 遇到焦耳（J），先確認「牛頓 × 公尺」，再計算。
+</box>
+
+## 成就評量第 27 題　A → C
+
+<badge color="warning">第三層・觀念突破</badge>
+
+**原題：** 依右圖所示的方法，利用繩索將同一物體從地面拉到高度 h 的位置。假設滑輪平穩轉動，物體與斜面之間的摩擦、以及滑輪和繩索的質量可忽略不計。甲：利用定滑輪；乙：利用定滑輪與動滑輪；丙：利用斜面。依上述的方法慢慢地向上拉起來時，用力拉繩索所作的功分別為 W甲、W乙、W丙，有關這三者的大小關係，下列何者正確？
+
+![理化3-4_成就評量第27題原圖.jpeg](sandbox:/workspace/scratch/6ce0b807f86f/error_figs/理化3-4_成就評量第27題原圖.jpeg)
+
+- (A) W甲＞W乙＞W丙
+- (B) W甲＝W乙＞W丙
+- (C) W甲＝W乙＝W丙
+- (D) W甲＜W乙＜W丙
+
+<card gap={3}>
+  <caption>以 100 N 的物體上升 1 m 為例</caption>
+  {#each ["甲・定滑輪","乙・滑輪組","丙・斜面"] as item}
+    <row align="center">
+      <text size="sm" width="100px">{item}</text>
+      <box background="#16a34a" height={22} radius="sm" flex={1}/>
+      **100 J**
+    </row>
+  {/each}
+  \[
+  W=mgh
+  \]
+  三種方式到達相同高度，增加的重力位能全部相同。
+</card>
+
+| 選項 | 辨析 |
+|---|---|
+| A | 把省力誤認為省功。 |
+| B | 斜面的作功不會因此減少。 |
+| C | <text color="success" weight="medium">正確。三者作功相同。</text> |
+| D | 即使施力距離不同，作功也不會因此增加。 |
+
+<box background="surface" radius="lg" padding={3}>
+  **5 秒判斷：同一物體、同一高度、不計摩擦、慢慢提升，作功相同。**
+</box>
+
+---
+
+# 本章最重要的決勝觀念
+
+<card gap={3}>
+  <title size="lg">簡單機械｜考前速記</title>
+  <divider/>
+  **① 槓桿**
+
+  \[
+  施力\times施力臂=抗力\times抗力臂
+  \]
+
+  **② 輪軸**
+
+  | 物理量 | 輪與軸的關係 |
+  |---|---|
+  | 轉動圈數 | 相同 |
+  | 繩子移動距離 | 與半徑成正比 |
+  | 平衡所需的力 | 與力臂成反比 |
+
+  **③ 理想滑輪組**
+
+  \[
+  施力=\frac{物重}{支撐動滑輪的繩段數}
+  \]
+
+  **④ 光滑斜面**
+
+  \[
+  施力\times斜面長=物重\times高度
+  \]
+
+  <box background="#e8f2fd" radius="md" padding={3} theme="light">
+    <title color="#1e40af" textAlign="center" size="lg">省力不省功</title>
+    <text color="#1e40af" textAlign="center">所有簡單機械共同的核心原理</text>
+  </box>
+</card>
+
+## PM-01 批次成果摘要
+
+- 完成原題訂正：10/10 題。
+- 首次作答：43/53 題正確。
+- 答案及必要原圖已重新核對，正解依原題獨立推導，尚無出版社答案表可供交叉查驗。
+- 優先複習：輪軸的三種比例、滑輪的受力平衡。
+- 尚未進行獨立再測，因此不能認定觀念已完全精熟。
+
+本次不建立索引、不增加補救題、不啟動適性家教。

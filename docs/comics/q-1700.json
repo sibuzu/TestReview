@@ -1,0 +1,63 @@
+{
+  "id": "q-1700",
+  "originalQuestionNumber": 4,
+  "title": "理化第4題｜兩側各加等重砝碼後動滑輪的方向",
+  "art": "docs/imports/new-gpt-20261228/6b30e219/four-panels/art/qno-04-panel-1.svg",
+  "protectedWords": [
+    "小砝碼",
+    "滑輪組",
+    "動滑輪"
+  ],
+  "panels": [
+    {
+      "heading": "原來甲重是乙的兩倍",
+      "text": "左側兩股繩承托甲，乙接在一股繩上。原來平衡必須 W甲＝2W乙。",
+      "alt": "有兩個附加小砝碼、左右承繩數不同的滑輪組",
+      "image": "docs/imports/new-gpt-20261228/6b30e219/four-panels/art/qno-04-panel-1.svg"
+    },
+    {
+      "heading": "兩側加上相同的 w",
+      "text": "現在甲實際為 2W乙＋w。若維持靜止，甲應為 2(W乙＋w)，還少一份 w。",
+      "alt": "兩列重量條比較甲的實際重量與保持平衡需要的重量",
+      "image": "docs/imports/new-gpt-20261228/6b30e219/four-panels/art/qno-04-panel-2.svg"
+    },
+    {
+      "heading": "利用繩長檢核方向",
+      "text": "甲若上升 h，兩股繩各縮短 h，乙下降 2h。新增的乙側小砝碼下降得較多。",
+      "alt": "兩股各縮短 h 的承重繩與單股末端長度 2h 的對照",
+      "image": "docs/imports/new-gpt-20261228/6b30e219/four-panels/art/qno-04-panel-3.svg"
+    }
+  ],
+  "fourth": {
+    "answer": "（B）甲將上升",
+    "points": [
+      "增加後，甲的實際重量不足以平衡乙側。",
+      "乙下降，帶動甲上升。"
+    ],
+    "image": "docs/imports/new-gpt-20261228/6b30e219/four-panels/art/qno-04-panel-4.svg",
+    "alt": "甲上升、乙下降的雙向箭頭放回滑輪組"
+  },
+  "nativeArt": "assets/comics/q-1700-art-80a142cb08.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "visualChecked": true,
+  "checkedAt": "2026-12-28T11:50:05.800430+00:00",
+  "validationFile": "docs/comics/q-1700-validation.json",
+  "rootReview": {
+    "visualChecked": true,
+    "checkedAt": "2026-12-28T11:50:05.918645+00:00",
+    "reviewerAgent": "/root/integration",
+    "validationFile": "docs/comics/q-1700-validation.json",
+    "method": "核對原卷裁圖、四格配對及桌機手機正式題頁。"
+  }
+}

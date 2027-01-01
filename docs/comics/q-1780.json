@@ -1,0 +1,56 @@
+{
+  "id": "q-1780",
+  "title": "從起迄點判斷大圓航線",
+  "art": "docs/imports/new-gpt-20270101/6b37be68/four-panels/art/q-1780-panel-1.svg",
+  "panels": [
+    {
+      "image": "docs/imports/new-gpt-20270101/6b37be68/four-panels/art/q-1780-panel-1.svg",
+      "heading": "先看航班的起迄點",
+      "text": "把四組城市標在地圖上。只有東京和紐約都在北半球，其餘三組的兩端都落在南半球。",
+      "alt": "先看航班的起迄點，東京和紐約同在北半球"
+    },
+    {
+      "image": "docs/imports/new-gpt-20270101/6b37be68/four-panels/art/q-1780-panel-2.svg",
+      "heading": "把航線放回球面",
+      "text": "球面最短路徑稱為大圓航線。東京到紐約的理想大圓線最高到約北緯70°，經過北極地區。",
+      "alt": "把航線放回球面，大圓航線向北越過北極圈"
+    },
+    {
+      "image": "docs/imports/new-gpt-20270101/6b37be68/four-panels/art/q-1780-panel-3.svg",
+      "heading": "核對另外三條大圓路線",
+      "text": "南半球端點之間的這三條最短路線沒有向北跨赤道，因此都不會經過北極地區。",
+      "alt": "核對另外三條大圓路線，另外三組航線都在南側"
+    }
+  ],
+  "fourth": {
+    "answer": "(A) 日本東京——美國紐約",
+    "points": [
+      "將同一條球面航線轉到平面地圖，仍能看到它越過北極圈。選 A，圖為理想大圓線，實際航跡會受運行條件影響。"
+    ],
+    "image": "docs/imports/new-gpt-20270101/6b37be68/four-panels/art/q-1780-panel-4.svg",
+    "alt": "比對大圓線與北極圈，東京往紐約最可能經過北極區"
+  },
+  "protectedWords": [],
+  "nativeArt": "assets/comics/q-1780-art-44138bda3f.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "visualChecked": true,
+  "checkedAt": "2027-01-01T15:46:18.640503+00:00",
+  "validationFile": "docs/comics/q-1780-validation.json",
+  "rootReview": {
+    "visualChecked": true,
+    "checkedAt": "2027-01-01T15:46:18.886671+00:00",
+    "reviewerAgent": "/root/comic_lane_1",
+    "method": "原卷裁切、正式桌機與手機、四張圖與單題閱讀頁實看。"
+  }
+}

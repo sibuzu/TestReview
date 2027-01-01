@@ -1,0 +1,376 @@
+{
+  "sourceId": "src-more-125",
+  "sourceUrl": "https://chatgpt.com/share/6b37be68-8ec8-83ee-b20c-f36bcfa4bd19",
+  "sourceOriginalsOpened": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "localMapInputs": [
+    {
+      "name": "Natural Earth 1:50m Land",
+      "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/",
+      "sha256": "9e0729ee253ca7d7a5c4ae9395fb1902264c5377c52e224d13dd85010e2835d9"
+    },
+    {
+      "name": "Natural Earth 1:50m Rivers, Lake Centerlines",
+      "url": "https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-rivers-lake-centerlines/",
+      "sha256": "f286e0ce978fde999ca2d7a78c764be08542e19b63cded52b05c12d5173ccc51"
+    }
+  ],
+  "checks": [
+    {
+      "item": "ge1",
+      "reference": "Australian Antarctic Program 帝王企鵝棲息地與外觀",
+      "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/"
+    },
+    {
+      "item": "ge28",
+      "reference": "鹿特丹市政府三角洲位置及海平面升高風險",
+      "url": "https://www.rotterdam.nl/waterveiligheid"
+    },
+    {
+      "item": "ge29",
+      "reference": "IPCC 冰川融水峰值後補給下降及季節差異",
+      "url": "https://www.ipcc.ch/srocc/chapter/chapter-2/"
+    }
+  ],
+  "items": {
+    "ge2": {
+      "answer": "B",
+      "sourceAttachment": 1,
+      "sourceSHA256": "f00b99c2abb33a7e01a3b4ddf76e3a545efc83df14d6aa185e6c49b0ccba1f8f",
+      "designEvidence": "俄羅斯北岸、白令海峽、亞歐傳統航線與水域定位；不同路徑在海岸底圖上作教學示意。",
+      "panels": [
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge2-panel-1.svg",
+          "sha256": "4d0c8ac2bd2e02ecfbde273c83db3e79f5db6771017f82bd4a0497e5acc6ea5f",
+          "alt": "在北極地圖追蹤航道，北方港口沿俄羅斯北岸通往東亞",
+          "number": 1,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge2-panel-2.svg",
+          "sha256": "327ba1900487bccc88ed4384d78fa7137a581110e6a99e66da546a693e85da2a",
+          "alt": "傳統航線經過哪裡？，地中海、蘇伊士運河、紅海、印度洋",
+          "number": 2,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge2-panel-3.svg",
+          "sha256": "acd6ebd96e7a0be8bd722a9848be03d2988982d86d2d716f206f9efc7bb4d096",
+          "alt": "比較四個水域的位置，先找哪個水域原本服務亞歐航線",
+          "number": 3,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge2-panel-4.svg",
+          "sha256": "39654acddc3f00edb5cce14ef5a151242c7c9a6a4c826f523ccc3ac82af3c45e",
+          "alt": "同一運輸功能的兩條航線，部分亞歐航班可改走北方",
+          "number": 4,
+          "method": "新製原生 SVG"
+        }
+      ]
+    },
+    "ge4": {
+      "answer": "C",
+      "sourceAttachment": 2,
+      "sourceSHA256": "4b28b01029a5faff55f62c0c5c0284c2be5aa5d7a7105f71feedef91d6abd9f6",
+      "designEvidence": "同起點挪威北部、終點中國青島，比較經北極與經地中海的路線；航線為示意，不當實際船班航跡。",
+      "panels": [
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge4-panel-1.svg",
+          "sha256": "4c3bacac79e6e1d97771f9e7c2a7f65e12d0ae5eaf7792f9b39e2ae94fb938cc",
+          "alt": "定位挪威與中國青島，沿俄羅斯北岸向東航行",
+          "number": 1,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge4-panel-2.svg",
+          "sha256": "c234c06d42c3254c688c769314166a78c4dc58247801b6a02c4bf1c2bb2e22c3",
+          "alt": "傳統航線往南繞行，依序經地中海、紅海、印度洋",
+          "number": 2,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge4-panel-3.svg",
+          "sha256": "425c898f22c9ef3ced9c5ad7d2e293b746765e59961a9c1e7e2d1f073cc1a40b",
+          "alt": "核對選項提到的水域，美洲水域與極地風向各自判讀",
+          "number": 3,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge4-panel-4.svg",
+          "sha256": "493a3e42116c8cbe5319d7f82ef5f11e07bd132fb8431008ae452bbae3533f21",
+          "alt": "相同起迄點比較航程，北線少繞經地中海與印度洋",
+          "number": 4,
+          "method": "新製原生 SVG"
+        }
+      ]
+    },
+    "ge8": {
+      "answer": "C",
+      "sourceAttachment": 3,
+      "sourceSHA256": "ed8c5023454bee1fe71517353daf171bc4f3bcd97bc4b927bbcb6b3cdebd6238",
+      "designEvidence": "原卷二月海冰曲線按整體輪廓重繪，比較方向時不反推每年實測值或以指標高低直接相減。",
+      "panels": [
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge8-panel-1.svg",
+          "sha256": "6259dccf41f3db6bff1c3cdb018ae845422ea90336c4e4e1ea5a22005adc01bc",
+          "alt": "讀懂二月海冰面積圖，曲線依原卷趨勢示意",
+          "number": 1,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge8-panel-2.svg",
+          "sha256": "033d1b0425e6000177ed4735a9e071eafce65aedcd527671c11cc575eba938d4",
+          "alt": "看整段方向，保留波動，局部回升沒有改變長期方向",
+          "number": 2,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge8-panel-3.svg",
+          "sha256": "4fdf69ee50a80e0219de3f934bfa4e530b28111adc5ea9b6c49e98b0ce24ff55",
+          "alt": "四種變化的方向，各曲線只比較趨勢方向",
+          "number": 3,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge8-panel-4.svg",
+          "sha256": "5b4f0ffc8fb9f2380dcf6a1370e40a498b072f93b01945be1b2ea4a651e1010a",
+          "alt": "找出同向的一組，海冰面積、熱帶雨林面積都下降",
+          "number": 4,
+          "method": "新製原生 SVG"
+        }
+      ]
+    },
+    "ge1": {
+      "answer": "B",
+      "sourceAttachment": 3,
+      "sourceSHA256": "ed8c5023454bee1fe71517353daf171bc4f3bcd97bc4b927bbcb6b3cdebd6238",
+      "designEvidence": "用南極投影說明出發方向，地圖上的沿海區帶標記為教學示意，四格末圖為帝王企鵝自然場景。",
+      "panels": [
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge1-panel-1.svg",
+          "sha256": "854b5ee280a005d95774e88b3fef078bec5444149c857f540b275ead7602c81e",
+          "alt": "從南極點向外走，每一條出發的方向都通往北",
+          "number": 1,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge1-panel-2.svg",
+          "sha256": "05ceca45ebec0730204948bb7bc0eb7391ab8f9fb45de9f010d3d889921a709c",
+          "alt": "旅程穿過南極沿海，南極點在內陸，企鵝多在沿海活動",
+          "number": 2,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge1-panel-3.svg",
+          "sha256": "abf35bac9839e8ef969dde8c5effacec6ec5224877ae7122c2c522a10009f7dd",
+          "alt": "把四種動物放回地圖，澳洲、北極、南極沿海分開看",
+          "number": 3,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge1-panel-4.webp",
+          "sha256": "55b9e5ce5d863b572652b09254c47b49c198dc8b5616dfea5b98a0a12395188c",
+          "alt": "南極沿海的企鵝，旅途中可見到企鵝",
+          "number": 4,
+          "method": "OpenAI 內建 ImageGen",
+          "promptSummary": "Square geography textbook natural history scene, refined gouache and field guide color illustration of emperor penguin adults and one grey chick on coastal Antarctic sea ice, snowy coast and blue sea, no text, no polar bears.",
+          "originalLocalFilename": "exec-78f33979-a938-45e4-8e6c-a5f26d16aa59.png",
+          "originalSHA256": "b18aafbcbd6ea80dd5527f76a48f82ff43eb6f1becb1d045ec78fd126d33a84c",
+          "encoding": "原尺寸 WebP Quality 88"
+        }
+      ]
+    },
+    "ge10": {
+      "answer": "A",
+      "sourceAttachment": 4,
+      "sourceSHA256": "862a77825daa63456389775ce4473a43a9ecca51c9c7cd58d8d4e5c64078f2a2",
+      "designEvidence": "八個城市按地理經緯度定位，以球面線性插值計算四條大圓線，東京到紐約最高緯度約 70°N，為路線示意。",
+      "panels": [
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge10-panel-1.svg",
+          "sha256": "44138bda3fdea339ef08e70467f55ab59922e0cb2dfd2588215e583b7bb948be",
+          "alt": "先看航班的起迄點，東京和紐約同在北半球",
+          "number": 1,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge10-panel-2.svg",
+          "sha256": "ec9a0f1d0840f1b6de309299aedd48f2e6c69523a3924be15e3c1625eac9321d",
+          "alt": "把航線放回球面，大圓航線向北越過北極圈",
+          "number": 2,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge10-panel-3.svg",
+          "sha256": "0e50d85613c0e675c6c2460b1c9048b4c78f290e58e51bcdba46f20c51876ce2",
+          "alt": "核對另外三條大圓路線，另外三組航線都在南側",
+          "number": 3,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge10-panel-4.svg",
+          "sha256": "b532b5cf54ae7d004bc947b5e97172406e156cc6d4fa5820629174202d1d88b8",
+          "alt": "比對大圓線與北極圈，東京往紐約最可能經過北極區",
+          "number": 4,
+          "method": "新製原生 SVG"
+        }
+      ]
+    },
+    "ge20": {
+      "answer": "D",
+      "sourceAttachment": 5,
+      "sourceSHA256": "cc5ca4a5ac09cc3071a20b3c05b16ac0d95a338bcf3a718251d2ba662d942662",
+      "designEvidence": "所有引用氣溫為原卷臺北測站 1981–2010 數值，最後一格的逐日柱形只示意連續五日達標。",
+      "panels": [
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge20-panel-1.svg",
+          "sha256": "4dce4f79bb10d8bf7cb23de313b3cb0eeaec90f31ca76fabb50ad2fee0524e76",
+          "alt": "先找歷年最暖的月份，臺北月平均氣溫以 7 月最高",
+          "number": 1,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge20-panel-2.svg",
+          "sha256": "1d83126f21094ffa06ed6d67569aee6dc1f308e4cfb906309b001c171ae96bd1",
+          "alt": "再讀 7 月的最高氣溫，基準是 34.3°C",
+          "number": 2,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge20-panel-3.svg",
+          "sha256": "6d4c9f94186e152952c9ef4ffd9d0a521191425e04c24403c1ea3ac68c49925b",
+          "alt": "比較三種加溫基準，34.3 + 5 = 39.3°C",
+          "number": 3,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge20-panel-4.svg",
+          "sha256": "e736344812c94b6c3502d7523cd82db4d22b8da253579da49e9618efcc3caa7e",
+          "alt": "五天都要達到同一門檻，連續 5 日，每日最高溫 ≥ 39.3°C",
+          "number": 4,
+          "method": "新製原生 SVG"
+        }
+      ]
+    },
+    "ge25": {
+      "answer": "A",
+      "sourceAttachment": 6,
+      "sourceSHA256": "711250e1bc3716f8ed7e4a4d24254ab110289e1f7c2e7716cac040a2afacef8d",
+      "designEvidence": "工業排放、季節現象與變暖機制圖是教學示意，棕熊和候鳥情境用新圖，保留各地及種群差異。",
+      "panels": [
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge25-panel-1.svg",
+          "sha256": "970f863e9fdd9a511a39ec939992b3091014fa7eef9a472956ed0d5ceb2d0a01",
+          "alt": "先抓住「延後」的共同訊息，晚一點冷，冬眠與南飛可跟著延後",
+          "number": 1,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge25-panel-2.webp",
+          "sha256": "6d081dab66eddd79e95427e95cf59b400d0f2f0551c803a8efa8bb3176fd013b",
+          "alt": "延後是行為的觀察結果，棕熊在活動，候鳥較晚離開",
+          "number": 2,
+          "method": "OpenAI 內建 ImageGen",
+          "promptSummary": "Square geography textbook gouache of a brown bear active in a mild late-autumn Northern Hemisphere woodland and a flock of geese at an unfrozen marsh, distant frost, no words or arrows.",
+          "originalLocalFilename": "exec-11fb52d8-f1cd-4339-b382-6fa4bbf9299f.png",
+          "originalSHA256": "d6416dab4ef76d263204e15eaf3882ca043c9a1beb9e70be0b8cff92e8c5434e",
+          "encoding": "原尺寸 WebP Quality 88"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge25-panel-3.svg",
+          "sha256": "7cfdab1819765e2a08f13076d735311d96ff54bd6913c7f63ce70f1f199f828e",
+          "alt": "暖化的主要人為原因，燃燒化石燃料增加溫室氣體",
+          "number": 3,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge25-panel-4.svg",
+          "sha256": "d917eed3c5b8bdcf0ea097c2a77d10dc3359c5aa85ffd03da6ce7ada2527dc1b",
+          "alt": "串起工業化與季節反應，溫室氣體增加 → 暖秋 → 行為延後",
+          "number": 4,
+          "method": "新製原生 SVG"
+        }
+      ]
+    },
+    "ge28": {
+      "answer": "C",
+      "sourceAttachment": 6,
+      "sourceSHA256": "711250e1bc3716f8ed7e4a4d24254ab110289e1f7c2e7716cac040a2afacef8d",
+      "designEvidence": "以自然地理底圖和城市經緯度定位，在北海三角洲另畫近岸河口和防洪示意；未斷言城市一定淹水。",
+      "panels": [
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge28-panel-1.svg",
+          "sha256": "691cde0cb407012a79847e92b877254851f2ac3cfd67f05e9b0afac13ccac6f0",
+          "alt": "圈出容易受淹的地形，海面升高時，沿海低地更暴露",
+          "number": 1,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge28-panel-2.svg",
+          "sha256": "d514c9e939ac98824fdd07256a37b67b68c447498c3cd75a2231c735d021455c",
+          "alt": "找到北海河口的鹿特丹，鹿特丹位於荷蘭河口低地",
+          "number": 2,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge28-panel-3.svg",
+          "sha256": "361fdc48966525565157293cadf61c556ab92dced214a17d35f49303323f01cd",
+          "alt": "把四座城市放在同張地圖，其餘三城都在內陸或高地",
+          "number": 3,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge28-panel-4.svg",
+          "sha256": "1aadff2b22dd17a5bb356ae38e0e5739124cddc43aff3a2e5ddecde8365aa784",
+          "alt": "地勢與防洪設施一起看，沿海低地有風險，也能做防護",
+          "number": 4,
+          "method": "新製原生 SVG"
+        }
+      ]
+    },
+    "ge29": {
+      "answer": "A",
+      "sourceAttachment": 7,
+      "sourceSHA256": "9d845fb70ff361c7fb1e8437b1acb0151fb4f9d8a622951405165124f16d310a",
+      "designEvidence": "河道採 Natural Earth 簡化線形；高原邊界與冰川剖面為教學示意，區分短期融水增加及長期減少可能性。",
+      "panels": [
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge29-panel-1.svg",
+          "sha256": "35533bd930499d8ed0f9a0d9f90eec1e7dd3fbd58dcb2b48d01fe357e2b3fc16",
+          "alt": "先找青藏高原的河源，高原東北部有黃河源區",
+          "number": 1,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge29-panel-2.svg",
+          "sha256": "f8869562b05e0613e05ef477b8d56558a08d04bcfe4a2c1feb1828e39bf7a2dc",
+          "alt": "短期：加速融冰，冰體失去的水可以暫時進入河道",
+          "number": 2,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge29-panel-3.svg",
+          "sha256": "9a5941e03c757cd84bd48873b466933e9c77ea214661de78b0eb0cd71fa67380",
+          "alt": "比較四條河川的源區，只有黃河連到題幹的青藏高原源區",
+          "number": 3,
+          "method": "新製原生 SVG"
+        },
+        {
+          "path": ".cache/intake-20270101-two/geo-art/ge29-panel-4.svg",
+          "sha256": "272495e82881c22e30ec1e23be663424d79c2783cc42a22a0e87d667b060be87",
+          "alt": "長期：可供融化的冰量變少，融水補給減少，黃河可能有缺水壓力",
+          "number": 4,
+          "method": "新製原生 SVG"
+        }
+      ]
+    }
+  }
+}

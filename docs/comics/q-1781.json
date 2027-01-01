@@ -1,0 +1,56 @@
+{
+  "id": "q-1781",
+  "title": "用氣溫表判斷熱浪門檻",
+  "art": "docs/imports/new-gpt-20270101/6b37be68/four-panels/art/q-1781-panel-1.svg",
+  "panels": [
+    {
+      "image": "docs/imports/new-gpt-20270101/6b37be68/four-panels/art/q-1781-panel-1.svg",
+      "heading": "先找歷年最暖的月份",
+      "text": "先讀第一列的氣溫平均值，找出歷年最暖月。比較 12 個月後，7 月是 29.6°C。",
+      "alt": "先找歷年最暖的月份，臺北月平均氣溫以 7 月最高"
+    },
+    {
+      "image": "docs/imports/new-gpt-20270101/6b37be68/four-panels/art/q-1781-panel-2.svg",
+      "heading": "再讀 7 月的最高氣溫",
+      "text": "最暖月定位後換到該月的最高氣溫平均值，取 34.3°C。29.6°C 只用來找到 7 月。",
+      "alt": "再讀 7 月的最高氣溫，基準是 34.3°C"
+    },
+    {
+      "image": "docs/imports/new-gpt-20270101/6b37be68/four-panels/art/q-1781-panel-3.svg",
+      "heading": "比較三種加溫基準",
+      "text": "使用 26.6°C 的全年平均最高值會得到 A；忘記加 5 則得到 B；取 7 月平均氣溫會得到 C。",
+      "alt": "比較三種加溫基準，34.3 + 5 = 39.3°C"
+    }
+  ],
+  "fourth": {
+    "answer": "(D) 連續5日出現39.3°C以上",
+    "points": [
+      "用題目提供的標準逐日檢查。連續五天的每日最高氣溫都達 39.3°C 以上，所以選 D。"
+    ],
+    "image": "docs/imports/new-gpt-20270101/6b37be68/four-panels/art/q-1781-panel-4.svg",
+    "alt": "五天都要達到同一門檻，連續 5 日，每日最高溫 ≥ 39.3°C"
+  },
+  "protectedWords": [],
+  "nativeArt": "assets/comics/q-1781-art-4dce4f79bb.svg",
+  "layoutVersion": "native-four-images-v7",
+  "nativeLayout": {
+    "width": "100%",
+    "height": "auto",
+    "artWidth": 180,
+    "fontSize": 14,
+    "equalColumnWidths": true,
+    "equalHeightWithinRow": true,
+    "independentRowHeights": true,
+    "singleColumnNaturalHeight": true,
+    "narrowSingleColumn": true
+  },
+  "visualChecked": true,
+  "checkedAt": "2027-01-01T15:46:18.973056+00:00",
+  "validationFile": "docs/comics/q-1781-validation.json",
+  "rootReview": {
+    "visualChecked": true,
+    "checkedAt": "2027-01-01T15:46:19.122187+00:00",
+    "reviewerAgent": "/root/comic_lane_1",
+    "method": "原卷裁切、正式桌機與手機、四張圖與單題閱讀頁實看。"
+  }
+}
